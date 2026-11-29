@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added a publication check to the validator: it rejects local user names in paths, raw agent session identifiers, private network addresses, personal mail addresses, unredacted account usage lines and secret-shaped values, and reads an optional local deny-list. See `docs/publication-redactions.md`.
 - Prepared the repository for public release: replaced account and machine identifiers with placeholders, left out Hero Forge-derived images and most of the private FusionAI copy, retired `BM-0002`, and added an MIT licence with a third-party notice. See `docs/publication-redactions.md`.
 - Added `RES-0030` Kiln as a planned-test method reference for agent self-inspection and revision loops, verified against the repository at commit 9e6dfe0 (npm 1.2.2).
 - Added `EXP-0018` comparing a Kiln-informed capture-critique-revise-verify loop against the current FusionAI closed-eval agent procedure on the Halo Stacking Shade candidates, with six predeclared criteria.

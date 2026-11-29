@@ -134,6 +134,7 @@ artifacts/        Shared artifact policy and external evidence manifests
 - Require a human verdict before concluding an experiment.
 - Require repeated evidence before calling a technique reproducible or production-useful.
 - Re-run benchmarks when models, workflows, or important constraints change.
+- Keep account, machine and credential detail out of records. This repository is public; the validator rejects the common forms, and `docs/publication-redactions.md` lists the rest.
 
 See `resources/CATALOG.md` for the generated external catalog, `style-directions/CATALOG.md` for seeded visual systems, `docs/toolchain-map.md` for how they connect to FusionAI and Aire, and `docs/external-resource-policy.md` for the evidence boundary.
 

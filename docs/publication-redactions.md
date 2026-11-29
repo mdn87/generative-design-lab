@@ -54,3 +54,37 @@ Run and evidence records pin the SHA-256, and sometimes the byte size, of the
 files they cite. Where an edited file was pinned, the recorded hash and size
 were updated to the published bytes. Hashes of files that were left out are
 unchanged, so they still identify the original files.
+
+## Keeping new records publishable
+
+Everything committed here is public, including run logs written by agents.
+`python scripts/validate_repo.py` fails when a file that is tracked, or that is
+new and not ignored, contains one of the forms below. CI runs it on every push
+and pull request.
+
+| Rule | What it catches | What to do |
+| --- | --- | --- |
+| user name in a path | A Windows, macOS or Linux home folder, or an agent project-folder name, that holds a name other than `user` | Replace the name with `user` |
+| session identifier | A raw identifier under `session_id`, `parent_id`, `thread_id` or `native_session_id` | Replace it with `sha256:` followed by its SHA-256 |
+| private network address | An address in the 10.x, 172.16 to 172.31 or 192.168 ranges | Replace the host with a placeholder |
+| personal mail address | An address at a consumer mail provider | Remove it or use a no-reply address |
+| account usage state | A rate-limit event line in a session log that is not marked redacted | Replace the line with a redacted event |
+| secret-shaped value | Common API-token prefixes and private-key blocks | Remove it and rotate the credential |
+
+A finding gives the rule and a line number and never repeats the matched text,
+because CI logs are public too.
+
+The check cannot recognise everything. Keep these out by hand:
+
+- user names and resource identifiers on outside services;
+- credit balances, quota counts and wording about how runs were billed;
+- files copied from private repositories;
+- third-party images with no recorded right to redistribute them.
+
+For names the patterns cannot know, list one literal per line in
+`.vol/publication-denylist.txt`. That folder is ignored, so the list stays on
+your machine. When the file exists the validator also rejects those literals.
+
+After editing a file that another record pins by hash, update the recorded
+`sha256` and byte size, then run `python scripts/build_index.py` and the
+validator.
