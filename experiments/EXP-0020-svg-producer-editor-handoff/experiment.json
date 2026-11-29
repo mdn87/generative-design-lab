@@ -1,0 +1,187 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0020",
+  "title": "Designer-to-editor handoff for an editable SVG family",
+  "slug": "svg-producer-editor-handoff",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-11-21",
+  "updated_at": "2026-11-21",
+  "question": "Does a fresh SVG editor carry the upstream glyph decision into its revision, and how do visual preference and end-to-end token use compare across two handoff methods?",
+  "design_problem": "Resolve ambiguous team badges and the stepped resolution path in the editable Northstar Relay illustration family from EXP-0006.",
+  "intended_deliverable": "Two separately generated editable SVG families, a blind browser comparison, a human visual preference and reconciled token totals.",
+  "hypothesis": "A verified receiver-specific capsule may preserve the selected glyph and reduce repeated work enough to justify its preparation cost.",
+  "baseline": {
+    "type": "existing_asset",
+    "description": "The two editable SVG originals and their shared generator from RUN-0006-001. The ordinary written handoff is the measured comparison method.",
+    "measured": true,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "The original pair passed Inkscape import and export; Matt chose the ordinary revision in this visual comparison."
+    },
+    "artifact_refs": [
+      {
+        "role": "original-editable-generator",
+        "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/generate_assets.py",
+        "external_location": null,
+        "media_type": "text/x-python",
+        "status": "available",
+        "sha256": "fea179499801bc5915866ba01d8d4a4fd5a5743b56c2019293fd25d9a2cf278f",
+        "byte_size": 12482
+      },
+      {
+        "role": "original-coordinated-response",
+        "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+        "external_location": null,
+        "media_type": "image/svg+xml",
+        "status": "available",
+        "sha256": "70da3dabd47d783fd8f273d52fdf52717fe2e7a7209ebd8c94bb0c8d32015bf3",
+        "byte_size": 6265
+      },
+      {
+        "role": "original-service-health",
+        "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+        "external_location": null,
+        "media_type": "image/svg+xml",
+        "status": "available",
+        "sha256": "5eb472c45cb6f1db6e63af19e097c9c1e287e0ee4ee806d80b863fff0ade52f1",
+        "byte_size": 6241
+      }
+    ],
+    "notes": "Both arms started from the same repository blobs."
+  },
+  "constraints": [
+    "One common designer, identical editable sources and revision brief, one native producer and one fresh child editor per lane.",
+    "Only the startup handoff varies. Both editors may consult the ordinary source note. The chosen glyph is outside the common brief.",
+    "The visual verdict precedes the method reveal and token comparison."
+  ],
+  "variables": {
+    "independent": [
+      "Ordinary producer note or TORC capsule derived from the same authentic note."
+    ],
+    "controlled": [
+      "Common glyph decision, two starting SVGs, generator, brief, model, medium effort, workspace grant, access to source, review scale and time limit."
+    ],
+    "dependent": [
+      "Decision preservation, reproducibility, editable output, human visual preference and total input plus output tokens."
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "Editable pair reproduces.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Both fresh SVG exports and their manifest match the submitted bytes.",
+      "evidence_needed": "Prespecified controls, native receipts, SVG geometry evidence and paired accounting."
+    },
+    {
+      "id": "C02",
+      "description": "The family change applies to both assets.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "All five main status-card surfaces and their corresponding shadows have 56-unit corner radii.",
+      "evidence_needed": "Prespecified controls, native receipts, SVG geometry evidence and paired accounting."
+    },
+    {
+      "id": "C03",
+      "description": "The coordinated-response transition changes.",
+      "category": "composition",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "A newly curved continuous transition and three named team badge groups are present.",
+      "evidence_needed": "Prespecified controls, native receipts, SVG geometry evidence and paired accounting."
+    },
+    {
+      "id": "C04",
+      "description": "The fresh editor preserves the upstream choice.",
+      "category": "handoff",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "All three badges implement the chosen terminal arrangement, fill roles and two-link topology.",
+      "evidence_needed": "Prespecified controls, native receipts, SVG geometry evidence and paired accounting."
+    },
+    {
+      "id": "C05",
+      "description": "Each in-scope response is attributed once.",
+      "category": "cost_latency",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Native totals and Tuan per-response counters agree, including the shared designer, calibration, lane producers, editors and coordination through blind delivery.",
+      "evidence_needed": "Prespecified controls, native receipts, SVG geometry evidence and paired accounting."
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0004",
+    "CAP-0010"
+  ],
+  "style_direction_ids": [
+    "SD-0002"
+  ],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "original-editable-generator",
+      "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/generate_assets.py",
+      "external_location": null,
+      "media_type": "text/x-python",
+      "status": "available",
+      "sha256": "fea179499801bc5915866ba01d8d4a4fd5a5743b56c2019293fd25d9a2cf278f",
+      "byte_size": 12482
+    },
+    {
+      "role": "original-coordinated-response",
+      "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+      "external_location": null,
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "70da3dabd47d783fd8f273d52fdf52717fe2e7a7209ebd8c94bb0c8d32015bf3",
+      "byte_size": 6265
+    },
+    {
+      "role": "original-service-health",
+      "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+      "external_location": null,
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "5eb472c45cb6f1db6e63af19e097c9c1e287e0ee4ee806d80b863fff0ade52f1",
+      "byte_size": 6241
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Verified TORC capsule",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "Revise both illustrations using a fresh editor."
+    },
+    {
+      "sequence": 2,
+      "method": "Ordinary written handoff",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "Revise both illustrations using a fresh editor."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "Matt preferred Edit B, the ordinary written handoff. Both fresh editors implemented the frozen design choice.",
+    "TORC used 630,039 more end-to-end tokens (14.60%) in this pair. Its producer and editor used 78,528 fewer tokens. Four preparation and diagnostic coordinator responses cost 708,567 tokens.",
+    "The TORC editor also read the ordinary note. Both had equal access. The glyph result alone cannot attribute the decision to the capsule."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0020-svg-producer-editor-handoff/conclusion.md",
+  "next_action": "Use Edit B as the human-selected revision for this pair. The study-wide usefulness verdict remains open.",
+  "tags": [
+    "svg",
+    "handoff",
+    "paired-pilot",
+    "token-accounting",
+    "human-review"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "sha256": {
+    "revision_loop_probe.py": "c6e4e4e43e07634e449379884358d038f8abeec98b100d21090194453801ba31",
+    "run_revision_audit.py": "6487f3e4aab5943ebe781437bbf12689ecb64bef98fe343ca8e05efce4d04ca9"
+  },
+  "note": "Captured after execution and before the first source edit; these source files were unchanged during these attempts."
+}

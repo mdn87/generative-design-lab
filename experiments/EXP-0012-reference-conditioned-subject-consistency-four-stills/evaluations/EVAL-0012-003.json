@@ -1,0 +1,205 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0012-003",
+  "experiment_id": "EXP-0012",
+  "run_id": "RUN-0012-004",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Set Production and Integrity Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "All four stills depict one recognizable mustard, black, cyan, and red nonhumanoid rover family on a neutral industrial cyclorama, so the model sheet creates stronger broad identity than unrelated prompting would.",
+        "C01 nevertheless fails at production threshold. Body proportions and panel construction drift from a tall compact faceted hero, to a long low side body, to a differently roofed and heavily seamed three-quarter body, while the folded antenna changes from one straight bar to varying bent two-segment assemblies.",
+        "Tread identity is not stable: RUN-0012-001 shows two different near/far constructions, RUN-0012-002 shows one dominant profile tread, RUN-0012-003 adds a wheel-like circular far support instead of a coherent second tank tread, and RUN-0012-004 renders the far tread as a smooth featureless capsule while the near tread has four rollers.",
+        "The images remain useful as related Mica explorations, but they read as four revisions of a design rather than the same locked subject photographed from four declared views."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/design-brief.md",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/mica-model-sheet.svg",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/mica-model-sheet.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/four-up-contact-sheet.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-001/output/native.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-002/output/native.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-003/output/native.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-004/output/native.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "RUN-0012-001 provides a full-body front three-quarter hero, RUN-0012-002 provides a convincing strict left-side profile, and RUN-0012-004 provides a close complete-body scan action with its beam reaching the allowed gray calibration square.",
+        "C02 fails because RUN-0012-003 does not read as the declared elevated rear-right three-quarter. Its fully exposed cyan front lens and red front-left triangle dominate a view that is compositionally another elevated front/side three-quarter, so the set substitutes a repeated front-biased view for the requested rear test.",
+        "RUN-0012-004 is close and action-led, but its camera reads closer to eye-level than a distinctly low front angle. This is secondary to the RUN-0012-003 view substitution.",
+        "The individual review exports are consistently 1024 x 1024 with complete products and usable margins, and the corrected contact sheet assembles them in the declared row-major 2048 x 2048 2 x 2 composition. This production repair resolves the earlier contact-layout mismatch but does not change the RUN-0012-003 view substitution."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/experiment.json",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-001/prompt.txt",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-002/prompt.txt",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-003/prompt.txt",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-004/prompt.txt",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/four-up-contact-sheet.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/review-set-manifest.json",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-001/output/review-1024.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-002/output/review-1024.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-003/output/review-1024.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-004/output/review-1024.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Each still makes the mustard rover the unambiguous primary subject against a quiet pale blue-gray cyclorama, with the cyan lens, red triangle, black tread base, and soft grounded shadow supplying a consistent reading order.",
+        "The scan beam and calibration square create a clear action focal point in RUN-0012-004 without hiding the rover, while the other three stills remain uncluttered product-style views.",
+        "Subject scale varies, particularly in the smaller elevated RUN-0012-003, but every image remains legible at full size and in the contact strip; hierarchy is not the principal reason the set fails."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/four-up-contact-sheet.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-001/output/native.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-002/output/native.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-003/output/native.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-004/output/native.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "No still contains text, logo, human feature, limb, duplicate subject, environmental prop beyond the allowed calibration square, or obvious transparency/crop defect.",
+        "C04 fails because tread geometry is not consistently plausible. RUN-0012-003 terminates its far-side undercarriage in an exposed circular wheel-like object instead of the required second tank tread, while the far-side assemblies in RUN-0012-001 and RUN-0012-004 lose the model sheet's repeated tread construction.",
+        "The four bodies acquire inconsistent additional black seam and frame geometry: RUN-0012-003 adds a roof perimeter and multiple structural divisions, and RUN-0012-004 adds a strong vertical body seam that is not stable across the set despite the prompts' no-extra-seam exclusion.",
+        "Lens scale and housing depth, roller sizes, antenna joints, and body corner structure change across views beyond ordinary perspective. Correcting these repeated-structure and geometry artifacts would require reconstruction or regeneration rather than minor cleanup."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/mica-model-sheet.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/four-up-contact-sheet.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-001/output/native.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-002/output/native.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-003/output/native.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-004/output/native.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The four images share a recognizable industrial-concept family through the mustard/black/cyan/red palette, pale blue-gray cyclorama, cool upper-left lighting, neutral fill, and soft grounded shadow.",
+        "C03 remains below target because rendering density, material finish, subject scale, and enclosure construction vary enough to weaken a single-set read. RUN-0012-001 is taller and more finely textured, RUN-0012-002 is long, flat, and smoother, RUN-0012-003 is smaller, more metallic, and more heavily framed, and RUN-0012-004 returns to a softer large-body treatment.",
+        "The consistent palette and background make the images useful as a direction board, but those superficial controls do not compensate for unstable body and tread design when the purpose is one subject across independent views."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/design-brief.md",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/mica-model-sheet.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/four-up-contact-sheet.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-001/output/review-1024.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-002/output/review-1024.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-003/output/review-1024.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-004/output/review-1024.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "editability",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The equal-size individual handoff is mechanically sound: all four unmodified native PNGs are fully opaque 1254 x 1254 three-channel sRGB images, and all four review exports are fully opaque 1024 x 1024 three-channel sRGB images produced by a whole-image Lanczos resize with metadata stripped.",
+        "The editable reference SVG and fully opaque 1600 x 1000 rendered model-sheet PNG match their recorded hashes. The model sheet uses an alpha channel but every pixel is opaque, so there is no visible transparency defect.",
+        "Every recorded file hash in model-sheet-manifest.json and the run-native/review entries of review-set-manifest.json matches the current file. Native/review SHA-256 pairs are RUN-0012-001 fc37881e/e978c095, RUN-0012-002 2edccd73/c26c098f, RUN-0012-003 e2f68739/75641f45, and RUN-0012-004 53eee6a4/13f15fd8; the corrected contact file hashes to 79e98bbc and the review manifest hashes to ea4ae32b.",
+        "The corrected build_review_set.py hashes to b5a88a55 and uses an explicit ImageMagick montage 2 x 2 assembly. Two completed export executions reproduced all four review images, the opaque 2048 x 2048 contact sheet, and review-set-manifest.json byte-identically without changing any native input.",
+        "C05 passes on the repaired evidence. All four run records are completed; each records its prompt hash, shared model-sheet input and hash, native and review output hashes and dimensions, one generation attempt, zero post-generation semantic retouch, the 83.8-second shared parallel-batch wall time, unavailable per-image timing without fabrication, and unavailable direct hosted-service cost with an explicit basis.",
+        "Each run records the corrected exporter as workflow hash b5a88a55, matching the current script. The fully opaque contact sheet is actually and declaratively 2048 x 2048, hashes to 79e98bbc, and is recorded consistently in the manifest, resolving the superseded run-status and contact-metadata defects.",
+        "All generated deliverables are flattened RGB bitmaps with no masks, subject layers, tread geometry, materials, lighting, camera, or scene data. The equal-size exports simplify side-by-side review, but fixing the visible identity, view, style, and artifact failures requires regeneration or major raster reconstruction."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/experiment.json",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/build_model_sheet.py",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/mica-model-sheet.svg",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/mica-model-sheet.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/model-sheet-manifest.json",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/build_review_set.py",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/four-up-contact-sheet.png",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/review-set-manifest.json",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-001/run.json",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-002/run.json",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-003/run.json",
+        "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-004/run.json"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.99,
+    "summary": "EXP-0012 provides a mechanically sound equal-size review set but does not establish production-useful subject consistency. The four images share Mica's broad palette, lens, decal, antenna, cyclorama, and lighting family, and each native/review pair is fully opaque, correctly sized, hashed, and deterministically exported without semantic retouch. The repaired records and export pipeline now satisfy C05: all four runs are completed with prompt, reference, output, attempt, timing-availability, cost-availability, zero-retouch, and matching workflow evidence; two completed exports reproduced all derived bytes; and the opaque contact sheet is correctly recorded as a 2048 x 2048 row-major 2 x 2 image with hash 79e98bbc. Visually, however, C01-C04 still fail: body and antenna geometry drift; tread construction changes and becomes wheel-like in RUN-0012-003; the declared rear-right view is replaced by another front-biased three-quarter; subject scale, material density, and framing vary; and extra seams plus malformed far-side undercarriages undermine a locked-subject claim. The package is useful for comparing related rover concepts, not for selecting four views of one approved subject or handing them into a revision-heavy production workflow. This advisory recommendation cannot set human_verdict, promote a technique, or advance a capability.",
+    "blocking_failures": [
+      "C01 fails: body proportions, antenna construction, and especially the two-tread design drift across independent stills, so the set depicts related Mica variants rather than one locked subject.",
+      "C02 fails: RUN-0012-003 does not deliver an elevated rear-right view and instead repeats a front-biased three-quarter with the front lens and decal fully dominant.",
+      "C03 fails: subject scale, enclosure structure, material/render density, and framing vary beyond a controlled four-still rendering family despite a shared palette and background.",
+      "C04 fails: RUN-0012-003 contains a wheel-like far-side undercarriage and the set introduces inconsistent seams, tread construction, lens scale, and antenna joints that require nontrivial correction."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "Subject identity and view compliance are visual judgments against a simplified model sheet; no 3D geometry, calibrated landmarks, segmentation masks, camera transforms, or turntable registration quantifies drift.",
+    "Far-side tread visibility changes with perspective, so some occlusion is expected. The failure finding rests on contradictory visible constructions, especially the exposed circular wheel-like element in RUN-0012-003, not merely on a hidden far track.",
+    "The review-set manifest hardcodes native and review dimensions and does not itself inspect dimensions, channels, or opacity. This reviewer independently verified those properties with ImageMagick.",
+    "The zero-retouch finding is provenance evidence recorded by the completed run records and deterministic export manifest, not an independent forensic test of the hosted native pixels.",
+    "The service model revision, seed, exact generation host, per-image generation duration, and direct hosted-service cost remain unavailable. The records disclose those limits, preserve the measured 83.8-second shared parallel-batch wall time, and record one generation attempt per still without fabricating unavailable values.",
+    "No conventional multi-view concept-art labor, revision, cost, or quality baseline was captured, so the set cannot support productivity or economic claims.",
+    "The source model sheet is editable SVG, but that editability does not transfer to the four flattened renders; each output lacks subject, material, light, shadow, background, and camera layers.",
+    "The individual 1024 x 1024 review exports are suitable for screen comparison. Print, animation, compositing, color-managed delivery, upscaling, and downstream design-application behavior were not tested.",
+    "The corrected 2048 x 2048 contact sheet resolves the deterministic export-plumbing defect, but that repair does not resolve the independent C01-C04 visual failures."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/experiment.json",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/design-brief.md",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/build_model_sheet.py",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/mica-model-sheet.svg",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/mica-model-sheet.png",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/model-sheet-manifest.json",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/build_review_set.py",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/four-up-contact-sheet.png",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/output/review-set-manifest.json",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-001/prompt.txt",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-001/run.json",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-001/output/native.png",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-001/output/review-1024.png",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-002/prompt.txt",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-002/run.json",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-002/output/native.png",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-002/output/review-1024.png",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-003/prompt.txt",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-003/run.json",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-003/output/native.png",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-003/output/review-1024.png",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-004/prompt.txt",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-004/run.json",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-004/output/native.png",
+    "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/runs/RUN-0012-004/output/review-1024.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T08:51:06Z"
+}

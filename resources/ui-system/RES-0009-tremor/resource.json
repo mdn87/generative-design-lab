@@ -1,0 +1,76 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0009",
+  "name": "Tremor",
+  "category": "ui-system",
+  "resource_type": "open-source-library",
+  "status": "watchlist",
+  "summary": "Open React and Tailwind components focused on charts, KPI displays, and operational dashboards.",
+  "roles": [
+    "style-direction-source",
+    "implementation-source",
+    "data-visualization"
+  ],
+  "modalities": [
+    "ui",
+    "web",
+    "data-visualization"
+  ],
+  "access": {
+    "delivery": [
+      "copy-paste",
+      "source-code"
+    ],
+    "commercial_model": "mixed",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "permissive-open-source",
+    "code_license": "Apache-2.0 for the open template and components; verify selected artifact",
+    "model_license": null,
+    "asset_license": "Premium blocks and templates are separate",
+    "requires_review": true,
+    "notes": "Keep open components distinct from paid blocks."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://tremor.so/",
+      "kind": "official"
+    },
+    {
+      "label": "Open dashboard template",
+      "url": "https://github.com/tremorlabs/template-dashboard-oss",
+      "kind": "repository"
+    }
+  ],
+  "candidate_use_cases": [
+    "Analytics-console style direction.",
+    "Benchmark dashboard hierarchy and chart density."
+  ],
+  "known_risks": [
+    "Chart polish can obscure poor metric selection.",
+    "Dashboard conventions may be unsuitable for marketing or editorial layouts."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0001",
+      "role": "Analytics Console reference direction",
+      "status": "candidate"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "data-visualization",
+    "open-source-library",
+    "ui",
+    "ui-system",
+    "web"
+  ]
+}

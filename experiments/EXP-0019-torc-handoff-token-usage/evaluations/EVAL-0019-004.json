@@ -1,0 +1,69 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0019-004",
+  "experiment_id": "EXP-0019",
+  "run_id": "RUN-0019-004",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Blinded Blender replay and independent G-code inspection",
+    "provider": null,
+    "model": null,
+    "version": "pair-02"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "repeatability",
+      "verdict": "pass",
+      "score": 3,
+      "observations": [
+        "100,000 triangles at 55.300 mm. Submitted and replayed geometry hashes are recorded at 0.001 mm precision."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0019-torc-handoff-token-usage/evidence/pair-02/blind-scores.json"
+      ]
+    },
+    {
+      "criterion_id": "handoff",
+      "verdict": "pass",
+      "score": 3,
+      "observations": [
+        "Model extrusion on 201 submitted layers and 201 re-sliced layers."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0019-torc-handoff-token-usage/evidence/pair-02/blind-scores.json"
+      ]
+    },
+    {
+      "criterion_id": "cleanup-burden",
+      "verdict": "pass",
+      "score": 3,
+      "observations": [
+        "One analysis retry corrected a parser that missed leading-decimal extrusion values in unchanged G-code. The worker reported 200 extruding layers. Independent inspection counted 201. Its Blender and slicer each completed on the first attempt."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0019-torc-handoff-token-usage/evidence/pair-02/blind-scores.json"
+      ]
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 1,
+    "summary": "W6F8BA passed 4/4 frozen checks. The paired visual preference belongs to Matt.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "Offline export only. Any floating-region warning is retained in the score evidence.",
+    "Exact G-code move counts are recorded as diagnostics. The frozen slice check requires the same effective settings and model extrusion on at least two layers."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0019-torc-handoff-token-usage/evidence/pair-02/blind-scores.json"
+  ],
+  "created_at": "2026-11-21T05:43:58.915491+00:00"
+}

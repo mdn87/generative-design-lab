@@ -1,0 +1,177 @@
+{
+  "record_type": "component_manifest",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0007",
+  "run_id": "RUN-0007-002",
+  "tile_size": 256,
+  "field_size": 768,
+  "repeat_scales": {
+    "small": 96,
+    "medium": 192,
+    "large": 256
+  },
+  "tokens": {
+    "background": "#FCF9F4",
+    "navy": "#17345F",
+    "teal": "#159D91",
+    "amber": "#F3A712",
+    "pale_blue": "#DDE9F4",
+    "white": "#FFFFFF"
+  },
+  "components": [
+    "motif-edge-orbit",
+    "motif-edge-capsule",
+    "motif-corner-signal",
+    "motif-sprig",
+    "motif-loop",
+    "motif-dot-cluster",
+    "tile-art"
+  ],
+  "wrap_validation": {
+    "complete": true,
+    "required_case_count": 3,
+    "validated_case_count": 3,
+    "missing_counterparts": {},
+    "cases": {
+      "horizontal-edge-orbit": [
+        {
+          "x": 0,
+          "y": 78
+        },
+        {
+          "x": 256,
+          "y": 78
+        }
+      ],
+      "vertical-edge-capsule": [
+        {
+          "x": 142,
+          "y": 0
+        },
+        {
+          "x": 142,
+          "y": 256
+        }
+      ],
+      "four-corner-signal": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 256,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 256
+        },
+        {
+          "x": 256,
+          "y": 256
+        }
+      ]
+    }
+  },
+  "constraints": {
+    "editable_vector_primitives": true,
+    "named_groups_and_components": true,
+    "solid_color_only": true,
+    "embedded_rasters": false,
+    "visible_text": false,
+    "external_resources": false
+  },
+  "outputs": [
+    {
+      "path": "output/source-tile.svg",
+      "sha256": "9995840c0d91d9d716cb4c66c9ca38ea88bc1f8400efd2e4b40d8cf47eb5f251",
+      "byte_size": 3938,
+      "inspection": {
+        "element_counts": {
+          "circle": 13,
+          "defs": 1,
+          "desc": 1,
+          "g": 12,
+          "path": 7,
+          "rect": 2,
+          "svg": 1,
+          "title": 1,
+          "use": 13
+        },
+        "named_elements": 28,
+        "unique_ids": 28,
+        "forbidden_elements": [],
+        "external_references": []
+      }
+    },
+    {
+      "path": "output/repeat-small.svg",
+      "sha256": "9830764f35615171b66b9b502641bb08282af957f98f476eccf8ab28f9391ca6",
+      "byte_size": 4204,
+      "inspection": {
+        "element_counts": {
+          "circle": 13,
+          "defs": 2,
+          "desc": 1,
+          "g": 12,
+          "path": 7,
+          "pattern": 1,
+          "rect": 3,
+          "svg": 1,
+          "title": 1,
+          "use": 13
+        },
+        "named_elements": 30,
+        "unique_ids": 30,
+        "forbidden_elements": [],
+        "external_references": []
+      }
+    },
+    {
+      "path": "output/repeat-medium.svg",
+      "sha256": "1364d9468b728a1bb35b7c63e2f177d87281884144b875a1b2c81a89be3a07b9",
+      "byte_size": 4212,
+      "inspection": {
+        "element_counts": {
+          "circle": 13,
+          "defs": 2,
+          "desc": 1,
+          "g": 12,
+          "path": 7,
+          "pattern": 1,
+          "rect": 3,
+          "svg": 1,
+          "title": 1,
+          "use": 13
+        },
+        "named_elements": 30,
+        "unique_ids": 30,
+        "forbidden_elements": [],
+        "external_references": []
+      }
+    },
+    {
+      "path": "output/repeat-large.svg",
+      "sha256": "87d6482f38ea1d790c1c936f1fc5381f23ecd9a6c5a414bbba6bf9fc923b6e6d",
+      "byte_size": 4207,
+      "inspection": {
+        "element_counts": {
+          "circle": 13,
+          "defs": 2,
+          "desc": 1,
+          "g": 12,
+          "path": 7,
+          "pattern": 1,
+          "rect": 3,
+          "svg": 1,
+          "title": 1,
+          "use": 13
+        },
+        "named_elements": 30,
+        "unique_ids": 30,
+        "forbidden_elements": [],
+        "external_references": []
+      }
+    }
+  ]
+}

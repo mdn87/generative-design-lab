@@ -1,0 +1,6 @@
+Use case: precise-object-edit
+Asset type: portrait product advertisement, object-removal comparison
+Input images: Image 1 is the edit target and authoritative source for every pixel outside the named removal region.
+Primary request: Remove the large center jewelry-display bust and its necklace from the tabletop immediately left of the M5 CNC machine. Reconstruct the machine enclosure and wooden tabletop that the bust covered.
+Constraints: Change only the large center bust, its necklace, its contact shadow, and the pixels it occludes. Preserve the M5 CNC machine, its window, enclosure, controls, screen, labels, geometry, and lighting. Preserve the two smaller jewelry busts, chess pieces, small tabletop objects, headline, supporting copy, footer icons and labels, crop, and portrait aspect ratio.
+Avoid: remaining jewelry fragments, replacement props, extra chess pieces, repeated texture, smears, floating shadows, altered text, altered machine parts, new objects, logos, watermarks, or decorative graphics.

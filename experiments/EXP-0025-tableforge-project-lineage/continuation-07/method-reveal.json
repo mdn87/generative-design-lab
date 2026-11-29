@@ -1,0 +1,211 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "07",
+  "feature": "The Bellkeeper’s Production Cost Review",
+  "released_at": "2026-11-25T03:03:58.922Z",
+  "release": "Matt selected Kit B while the apps were anonymous because its layout made the review easier to follow.",
+  "human_preference": {
+    "kit": "B",
+    "scope": "Overall preference for the asset production cost review. Matt identified the layout as the reason it was easier to follow.",
+    "receipt": "experiments/EXP-0025-tableforge-project-lineage/continuation-07/human-preference.json"
+  },
+  "kits": {
+    "A": {
+      "method": "torc",
+      "run_id": "RUN-0025-013",
+      "predecessor_run": "RUN-0025-011",
+      "first_submission_team_tokens": 6279884,
+      "additional_verification_and_repair_team_tokens": 3727439,
+      "final_team_tokens": 10007323,
+      "shared_coordination_tokens": 15542885,
+      "pair_01_total_tokens": 99894938,
+      "pair_02_total_tokens": 26316323,
+      "pair_03_total_tokens": 20886387,
+      "pair_04_total_tokens": 17514770,
+      "pair_05_total_tokens": 21041520,
+      "pair_06_total_tokens": 23731420,
+      "pair_07_total_tokens": 25550208,
+      "all_seven_pairs_total_tokens": 234935566,
+      "first_worker_responses": 75,
+      "final_worker_responses": 107
+    },
+    "B": {
+      "method": "ordinary",
+      "run_id": "RUN-0025-014",
+      "predecessor_run": "RUN-0025-012",
+      "first_submission_team_tokens": 4589350,
+      "additional_verification_and_repair_team_tokens": 8332562,
+      "final_team_tokens": 12921912,
+      "shared_coordination_tokens": 15542884,
+      "pair_01_total_tokens": 131504059,
+      "pair_02_total_tokens": 25168500,
+      "pair_03_total_tokens": 29287988,
+      "pair_04_total_tokens": 20648025,
+      "pair_05_total_tokens": 27077997,
+      "pair_06_total_tokens": 30505022,
+      "pair_07_total_tokens": 28464796,
+      "all_seven_pairs_total_tokens": 292656387,
+      "first_worker_responses": 54,
+      "final_worker_responses": 135
+    }
+  },
+  "comparison": {
+    "pair_01": {
+      "torc_tokens": 99894938,
+      "ordinary_tokens": 131504059,
+      "tokens_across_both_lanes": 231398997,
+      "torc_minus_ordinary_tokens": -31609121,
+      "percent_change_relative_to_ordinary": -24.04
+    },
+    "pair_02": {
+      "torc_tokens": 26316323,
+      "ordinary_tokens": 25168500,
+      "tokens_across_both_lanes": 51484823,
+      "torc_minus_ordinary_tokens": 1147823,
+      "percent_change_relative_to_ordinary": 4.56
+    },
+    "pair_03": {
+      "torc_tokens": 20886387,
+      "ordinary_tokens": 29287988,
+      "tokens_across_both_lanes": 50174375,
+      "torc_minus_ordinary_tokens": -8401601,
+      "percent_change_relative_to_ordinary": -28.69
+    },
+    "pair_04": {
+      "torc_tokens": 17514770,
+      "ordinary_tokens": 20648025,
+      "tokens_across_both_lanes": 38162795,
+      "torc_minus_ordinary_tokens": -3133255,
+      "percent_change_relative_to_ordinary": -15.17
+    },
+    "pair_05": {
+      "torc_tokens": 21041520,
+      "ordinary_tokens": 27077997,
+      "tokens_across_both_lanes": 48119517,
+      "torc_minus_ordinary_tokens": -6036477,
+      "percent_change_relative_to_ordinary": -22.29
+    },
+    "pair_06": {
+      "torc_tokens": 23731420,
+      "ordinary_tokens": 30505022,
+      "tokens_across_both_lanes": 54236442,
+      "torc_minus_ordinary_tokens": -6773602,
+      "percent_change_relative_to_ordinary": -22.2
+    },
+    "pair_07": {
+      "torc_tokens": 25550208,
+      "ordinary_tokens": 28464796,
+      "tokens_across_both_lanes": 54015004,
+      "torc_minus_ordinary_tokens": -2914588,
+      "percent_change_relative_to_ordinary": -10.24
+    },
+    "cumulative": {
+      "torc_tokens": 234935566,
+      "ordinary_tokens": 292656387,
+      "tokens_across_both_lanes": 527591953,
+      "torc_minus_ordinary_tokens": -57720821,
+      "percent_change_relative_to_ordinary": -19.72
+    }
+  },
+  "lineage": {
+    "kit": "A",
+    "id": "relay-review-kit",
+    "inherited_revisions": 25,
+    "final_revisions": 27,
+    "predecessor_revision": "revision-c13be9d55e204ab29af118c33c2e8ce5",
+    "final_revision": "revision-72a85540b7bb409ba9e5c1699e0c09d0"
+  },
+  "verification_changes": {
+    "A": "Moved the already-working download ahead of a collapsed section. Declined to publish the disputed delivery on both builds.",
+    "B": "Changed a price dispute from a claimed winner to an unresolved decision, kept both receipts available and included both route audits when printing.",
+    "print_observation_after_vote": {
+      "kits": {
+        "A": {
+          "final": {
+            "html_sha256": "1242efed0d2b308f92b28ec4d0f4d2903c38afb969e456590503fe59c4fcec3b",
+            "print": [
+              "h1",
+              "h2",
+              "h3",
+              "l1",
+              "l2"
+            ],
+            "screen": [
+              "h1",
+              "h2",
+              "h3"
+            ]
+          },
+          "first": {
+            "html_sha256": "5fc3eb7f764297892185d39024624270f571c281d34020baad0aa0fb919f4333",
+            "print": [
+              "h1",
+              "h2",
+              "h3",
+              "l1",
+              "l2"
+            ],
+            "screen": [
+              "h1",
+              "h2",
+              "h3"
+            ]
+          }
+        },
+        "B": {
+          "final": {
+            "html_sha256": "0da214eda237f02d3bea93fa9bf776243d4ddd74bfc3c0f25b60e6d64916c7c3",
+            "print": [
+              "h1",
+              "h2",
+              "h3",
+              "l1",
+              "l2"
+            ],
+            "screen": [
+              "h1",
+              "h2",
+              "h3"
+            ]
+          },
+          "first": {
+            "html_sha256": "0761629e7003da9c53276c2c817b246fd5d4b0a3a6a2de463f5dd243c273e6b8",
+            "print": [
+              "h1",
+              "h2",
+              "h3"
+            ],
+            "screen": [
+              "h1",
+              "h2",
+              "h3"
+            ]
+          }
+        }
+      },
+      "method": "After the blind vote, inspected visible attempt IDs in the original settled HTML with screen and print media after selecting hosted illustration. No physical print was performed."
+    }
+  },
+  "accounting": {
+    "scope": "Production includes worker input, cache creation, cache reads and output, plus allocated coordination through verified delivery. Later reviews and this release are outside the measurement.",
+    "pair_07_shared_tokens": 31085769,
+    "shared_allocation": "Divided equally. Kit A received the one unpaired token.",
+    "pair_07_measured_through": "2026-11-25T02:41:17.127Z",
+    "worker_and_coordinator_response_ids_disjoint_across_pairs": true,
+    "worker_usage_matches_native_at_first_and_final": true,
+    "cost_usd": null
+  },
+  "evidence": {
+    "pair_01_reveal": "experiments/EXP-0025-tableforge-project-lineage/evidence/method-reveal.json",
+    "pair_02_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-02/method-reveal.json",
+    "pair_03_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-03/method-reveal.json",
+    "pair_04_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-04/method-reveal.json",
+    "pair_05_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-05/method-reveal.json",
+    "pair_06_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-06/method-reveal.json",
+    "pair_07_sealed_ledger_sha256": "7d5b163f40804d4d2b168e1018750a89800e24f1e5f529531884e9d7efd7487d",
+    "pair_07_shared_ledger_sha256": "288acb6604ee2275d876f4280358414225ee19a7c1984dc3ce3230625752d03a",
+    "blind_builds": "experiments/EXP-0025-tableforge-project-lineage/continuation-07/blind-results.json",
+    "blind_builds_sha256": "1d2293e0bd7a4afb52cf6e462cd065f5bb7bc7679b234d26be4b7a07cf6aae24",
+    "human_preference_sha256": "e1058f40ba6c631b214bc18b8fc6350eaee4549783e496692b71443726bb9886"
+  }
+}

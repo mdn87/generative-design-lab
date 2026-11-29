@@ -1,0 +1,100 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "03",
+  "feature": "The Bellkeeper’s Trace",
+  "released_at": "2026-11-24T05:22:56.005Z",
+  "release": "Matt chose Kit B while the methods and token totals were sealed and asked for the results.",
+  "human_preference": {
+    "kit": "B",
+    "scope": "Overall preference for the player reveal pair.",
+    "receipt": "experiments/EXP-0025-tableforge-project-lineage/continuation-03/human-preference.json"
+  },
+  "kits": {
+    "A": {
+      "method": "ordinary",
+      "run_id": "RUN-0025-005",
+      "predecessor_run": "RUN-0025-004",
+      "first_submission_team_tokens": 9916185,
+      "additional_verification_and_repair_team_tokens": 9474674,
+      "final_team_tokens": 19390859,
+      "shared_coordination_tokens": 9897129,
+      "pair_03_total_tokens": 29287988,
+      "pair_01_total_tokens": 131504059,
+      "pair_02_total_tokens": 25168500,
+      "all_three_pairs_total_tokens": 185960547,
+      "first_worker_responses": 105,
+      "final_worker_responses": 190
+    },
+    "B": {
+      "method": "torc",
+      "run_id": "RUN-0025-006",
+      "predecessor_run": "RUN-0025-003",
+      "first_submission_team_tokens": 6591752,
+      "additional_verification_and_repair_team_tokens": 4397507,
+      "final_team_tokens": 10989259,
+      "shared_coordination_tokens": 9897128,
+      "pair_03_total_tokens": 20886387,
+      "pair_01_total_tokens": 99894938,
+      "pair_02_total_tokens": 26316323,
+      "all_three_pairs_total_tokens": 147097648,
+      "first_worker_responses": 66,
+      "final_worker_responses": 114
+    }
+  },
+  "comparison": {
+    "pair_01": {
+      "torc_tokens": 99894938,
+      "ordinary_tokens": 131504059,
+      "tokens_across_both_lanes": 231398997,
+      "torc_minus_ordinary_tokens": -31609121,
+      "percent_change_relative_to_ordinary": -24.04
+    },
+    "pair_02": {
+      "torc_tokens": 26316323,
+      "ordinary_tokens": 25168500,
+      "tokens_across_both_lanes": 51484823,
+      "torc_minus_ordinary_tokens": 1147823,
+      "percent_change_relative_to_ordinary": 4.56
+    },
+    "pair_03": {
+      "torc_tokens": 20886387,
+      "ordinary_tokens": 29287988,
+      "tokens_across_both_lanes": 50174375,
+      "torc_minus_ordinary_tokens": -8401601,
+      "percent_change_relative_to_ordinary": -28.69
+    },
+    "cumulative": {
+      "torc_tokens": 147097648,
+      "ordinary_tokens": 185960547,
+      "tokens_across_both_lanes": 333058195,
+      "torc_minus_ordinary_tokens": -38862899,
+      "percent_change_relative_to_ordinary": -20.9
+    }
+  },
+  "lineage": {
+    "kit": "B",
+    "id": "relay-review-kit",
+    "inherited_revisions": 17,
+    "final_revisions": 19,
+    "predecessor_revision": "revision-25ab4316f3084cd7b8396f676bc5ec79",
+    "final_revision": "revision-97ff98584ee34c5e8fd0f87040cf95cd"
+  },
+  "accounting": {
+    "scope": "Production through verified blind delivery. Worker totals include input, cache reads, cache creation and output. First submission and subsequent verification and repair sum to final worker usage. Round totals add each lane’s share of coordination. The later judgment and reveal are outside this interval.",
+    "pair_03_shared_tokens": 19794257,
+    "shared_allocation": "Split equally. The single odd token goes to anonymous Kit A.",
+    "pair_03_measured_through": "2026-11-24T05:08:45.588Z",
+    "worker_and_coordinator_response_ids_disjoint_across_pairs": true,
+    "worker_usage_matches_native_at_first_and_final": true,
+    "cost_usd": null
+  },
+  "evidence": {
+    "pair_01_reveal": "experiments/EXP-0025-tableforge-project-lineage/evidence/method-reveal.json",
+    "pair_02_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-02/method-reveal.json",
+    "pair_03_sealed_ledger_sha256": "65f2bf135a24904e65a3db2086841d9fc22be46be910e28ee99f40b1572a79c2",
+    "pair_03_shared_ledger_sha256": "5e59659a4ae497d494e5640f98e1517937ca1f66096b8854c8691284a505806f",
+    "blind_builds": "experiments/EXP-0025-tableforge-project-lineage/continuation-03/blind-results.json",
+    "blind_builds_sha256": "0185cc23699e72bcf3970c7425ff7715bbe5f4f4e629cbced6c7ddd9cd634424",
+    "human_preference_sha256": "574adc23ada0160ba83394170118a0016bbbdb945615aefe74860d7094357f50"
+  }
+}

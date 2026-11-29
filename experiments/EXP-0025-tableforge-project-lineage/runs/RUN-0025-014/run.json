@@ -1,0 +1,106 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0025-014",
+  "experiment_id": "EXP-0025",
+  "iteration": 14,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {
+    "provider": "Anthropic Claude Code",
+    "model": "claude-opus-5-5",
+    "model_revision": null,
+    "deployment": "desktop_app"
+  },
+  "environment": {
+    "hardware": "4070pc",
+    "software": [
+      "Claude Code 2.1.325",
+      "Tuan 0.27.0"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "One independently metered native CLI session on the Windows desktop with one matched verification turn."
+  },
+  "workflow": {
+    "name": "TableForge asset production cost continuation, blind pair 07",
+    "version": "1",
+    "hash": null,
+    "files": [
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-07/brief.md",
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-07/protocol.md",
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-07/prepare_receipts.py",
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-07/inputs-manifest.json",
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-07/check_costs.py",
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-07/check_costs_ui.py"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0025-tableforge-project-lineage/continuation-07/brief.md",
+    "negative_prompt_path": null,
+    "prompt_sha256": "fd3d08d73c16f2f62a8ab9bae20cd78a1bb56452fe8efef96d75c4b0e0ad9fa6",
+    "notes": "Both teams received identical stage prompts, receipt deliveries and product requirements."
+  },
+  "parameters": {
+    "anonymous_kit": "B",
+    "fresh_worker": true,
+    "effort": "high",
+    "worker_sessions": 1,
+    "worker_children": 0,
+    "meter_bound_before_start": true,
+    "receipt_matches_native_for_both_stages": true
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "project_context_method",
+    "from": null,
+    "to": "held for blind judgment",
+    "reason": "Continue each team’s existing handoff method, source and project history."
+  },
+  "input_assets": [
+    {
+      "role": "Four synthetic production receipt deliveries with original asset hashes",
+      "path": "experiments/EXP-0025-tableforge-project-lineage/continuation-07/inputs-manifest.json",
+      "external_location": null,
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "a3e313da42738007428d54feddae1cc0813fdfc979bf1f05dc127c2eced5be9a",
+      "byte_size": 7099
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "Anonymous offline asset cost comparisons and original receipt evidence",
+      "path": ".vol/exp25/continuation-07/TableForge-Asset-Cost-Blind.zip",
+      "external_location": ".vol/exp25/continuation-07/TableForge-Asset-Cost-Blind.zip",
+      "media_type": "application/zip",
+      "status": "external",
+      "sha256": "e1695ad1abc989b8bd9bbb56275864632268e21ef03332828a13a5bf37b31e77",
+      "byte_size": 4956300
+    },
+    {
+      "role": "Cost and browser observations",
+      "path": ".vol/exp25/continuation-07/public/checks.json",
+      "external_location": ".vol/exp25/continuation-07/public/checks.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "6c86d9dbe69ce7b86499901df76ec9acada0c667984bb779a5561b6e72494d01",
+      "byte_size": 549150
+    }
+  ],
+  "timing": {
+    "started_at": "2026-11-25T01:42:34.319Z",
+    "ended_at": "2026-11-25T02:39:42.835Z",
+    "duration_seconds": 3428.516
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "Tuan worker and coordination token counts are sealed through blind delivery. No production invoice was captured.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Frozen first and final source, receipt packs, actual output reports, browser observations and Tuan ledgers are identifiable by hash."
+}

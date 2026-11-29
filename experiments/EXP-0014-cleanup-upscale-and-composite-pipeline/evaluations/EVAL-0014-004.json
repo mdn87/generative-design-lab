@@ -1,0 +1,189 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0014-004",
+  "experiment_id": "EXP-0014",
+  "run_id": "RUN-0014-002",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Strict retoucher lens",
+    "provider": "Anthropic",
+    "model": "Claude Opus 4.8 workflow subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "cleanup-burden",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Zoomed the subject silhouette against the dark plate at 200-300%: edges are clean and anti-aliased with NO keying residue, NO green/blue matte fringe, and NO halo ring. The right body edge under sigmoidal contrast stretch falls off directly to plate color with no spill.",
+        "Alpha-extracted the transparent source: the matte is solid (fully opaque body, no keying holes) with a crisp edge; the antenna, the most keying-prone thin element, is captured intact with no breakup. Because RUN-2 uses this pre-masked alpha, no keying step exists to leave residue.",
+        "Edge-detect pass shows a single continuous contour with no double-edge or upscale halo; the Lanczos 2x upscale did not introduce ringing or crunchy edges. Uniform speckle across the frame is the intentional seeded grain, applied to subject AND plate so grain matches across the composite.",
+        "Contact shadow under the treads is soft and directionally consistent (baked from source alpha), grounding the subject rather than leaving it floating. No manual retouch was applied and none is needed to ship \u2014 this removes the entire keying/masking cleanup step vs the RUN-1 keyed branch."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "repeatability",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Two separate executions produced byte-identical final PNGs; the build_pipeline.py fixes ImageMagick -seed (grain_seed 11) and strips metadata, so determinism is by construction, not luck.",
+        "RUN-2 requires no manual selection or masking (manifest: manual_masking_required=false; steps are trim/upscale2x/composite/grain only). Removing the key step removes the operator-variance surface that made RUN-1 fragile.",
+        "The committed script + manifest with input SHA-256s form a reproducible record independent of the gitignored binaries, so the same result is reachable across operators given the same transparent source."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "criterion_id": "cost-latency",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Local ImageMagick finishing adds $0.00 and runs sub-second; only upstream generation costs money (RUN-2 $0.0430, RUN-1 $0.0637).",
+        "Deterministic re-runs mean no re-generation spend to reproduce; finishing is a fixed near-zero marginal cost per deliverable.",
+        "Material speed/cost advantage over a manual retouch pass, which would add human time and would be the dominant cost if keying cleanup were required (as in the RUN-1 branch)."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Deliverable is a flat 1600x1000 sRGB PNG at final composite spec, ready to enter a layout tool as-is; no reconstruction needed.",
+        "Manifest documents the type-safe zone (x96 y180 w504 h580) and grain seed; the left-40% headline zone was verified genuinely clear (only the yellow accent bar and baseline rule present, zero subject bleed), so a designer can drop headline copy without collision.",
+        "Committed script + manifest + input hashes give downstream operators an auditable, re-runnable record \u2014 simpler handoff than a hand-masked PSD whose selections live only in one artist's file."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "criterion_id": "policy-license",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Subject is synthetic, unbranded, and text-free; the brand plate is original SVG-rendered; no third-party marks or type are baked in, so no visible licensing conflict.",
+        "The pink triangle glyph on the subject reads as a generic decorative mark, not a recognizable protected logo; no blocking issue observed.",
+        "No embedded metadata (outputs are -strip'd), so no leaked provenance/credential concerns in the delivered file."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "criterion_id": "decision-value",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "The comparison sheet directly contrasts the two strategies and makes the risk legible: RUN-1 (opaque source, multi-corner fuzz key) shows visible streak/keying-residue artifacts trailing across the plate and imperfect trim (manifest self-labels 'imperfect on gradient bg'), while RUN-2 (transparent source) is clean.",
+        "This reveals the actionable option clearly: source a pre-masked/transparent asset upstream to eliminate the entire keying cleanup burden rather than fighting a gradient-background key downstream.",
+        "Honest presentation (no manual retouch applied to either run) means the shown quality is the real automated quality, so the decision to standardize on transparent-source sourcing is well-supported by evidence, not by hidden hand-fixing."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.9
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.88,
+    "summary": "RUN-0014-002 (transparent source) is a clean, shippable product-hero composite: I inspected the silhouette, antenna, contact shadow, and matte at high magnification and found no keying residue, matte fringe, or upscale halos, and the reserved left-40% headline zone is genuinely clear of subject bleed. Cleanup burden is effectively zero (no manual retouch applied or needed), the finishing pipeline is deterministic to byte-identical outputs, costs $0.00 locally at sub-second latency, and hands off as a spec-correct 1600x1000 PNG with a documented type-safe zone. The comparison sheet earns its keep by exposing the RUN-1 keyed branch's streak artifacts, making the case to standardize on transparent-source sourcing. All five gates pass; recommend advancing this run.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "The reviewer inspected the still source, intermediate layers, and final composite PNGs plus the comparison sheet; it did not perform manual retouch or interactive editing.",
+    "can_see_images was reported as True by the reviewer."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+    "rubrics/production-readiness-v1.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+  ],
+  "created_at": "2026-08-23T13:47:53Z"
+}

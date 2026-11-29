@@ -1,0 +1,106 @@
+{
+  "record_type": "rubric",
+  "schema_version": "1.0.0",
+  "id": "RUBRIC-PRODUCTION",
+  "title": "Production Readiness Review",
+  "version": "1.0.0",
+  "scope": "production_readiness",
+  "score_scale": {
+    "minimum": 0,
+    "maximum": 4,
+    "anchors": {
+      "0": "Critical failure. The criterion is not meaningfully satisfied.",
+      "1": "Major failure. Extensive repair or a different method is required.",
+      "2": "Partial. Useful material exists, but the criterion is below target.",
+      "3": "Meets the defined production threshold.",
+      "4": "Exceeds the threshold in a way that materially improves the workflow."
+    }
+  },
+  "criteria": [
+    {
+      "id": "cleanup-burden",
+      "name": "Cleanup burden",
+      "category": "cleanup",
+      "description": "Manual repair is within the experiment threshold and lower than the baseline where required.",
+      "default_gate": true,
+      "evidence_guidance": "Record active cleanup time and actions.",
+      "score_guidance": {
+        "0": "Repair exceeds recreating the work.",
+        "2": "Substantial cleanup weakens the value proposition.",
+        "3": "Cleanup is within the defined threshold.",
+        "4": "Output removes a meaningful amount of manual work."
+      }
+    },
+    {
+      "id": "repeatability",
+      "name": "Repeatability",
+      "category": "repeatability",
+      "description": "The workflow can reproduce acceptable results across inputs or sessions.",
+      "default_gate": true,
+      "evidence_guidance": "Compare repeated runs and document uncontrolled variance.",
+      "score_guidance": {
+        "0": "Results cannot be repeated.",
+        "2": "Occasional useful output requires excessive selection.",
+        "3": "Defined method reliably reaches the threshold.",
+        "4": "Method remains reliable across varied inputs and operators."
+      }
+    },
+    {
+      "id": "cost-latency",
+      "name": "Cost and latency",
+      "category": "cost_latency",
+      "description": "Direct cost and elapsed time fit the intended production context.",
+      "default_gate": true,
+      "evidence_guidance": "Use recorded billing and timing rather than estimates when possible.",
+      "score_guidance": {
+        "0": "Operationally uneconomic.",
+        "2": "Only viable for narrow cases.",
+        "3": "Fits the stated budget and turnaround.",
+        "4": "Creates a material cost or speed advantage."
+      }
+    },
+    {
+      "id": "handoff",
+      "name": "Handoff readiness",
+      "category": "handoff",
+      "description": "Files, naming, metadata, and editability support downstream work.",
+      "default_gate": true,
+      "evidence_guidance": "Import into the target application and perform a representative edit.",
+      "score_guidance": {
+        "0": "Cannot enter the target pipeline.",
+        "2": "Requires reconstruction or undocumented steps.",
+        "3": "Can be handed off with routine notes.",
+        "4": "Handoff is simpler than the baseline."
+      }
+    },
+    {
+      "id": "policy-license",
+      "name": "Policy and licensing fit",
+      "category": "policy_licensing",
+      "description": "Use complies with asset rights, model terms, privacy rules, and client constraints.",
+      "default_gate": true,
+      "evidence_guidance": "Record source, terms, restrictions, and data handling.",
+      "score_guidance": {
+        "0": "Known conflict or unacceptable uncertainty.",
+        "2": "Important restrictions remain unresolved.",
+        "3": "No blocking issue under the stated use.",
+        "4": "Rights and provenance are clearer than the baseline."
+      }
+    },
+    {
+      "id": "decision-value",
+      "name": "Decision value",
+      "category": "process",
+      "description": "The workflow improves exploration, selection, communication, or certainty even when the output is not final.",
+      "default_gate": false,
+      "evidence_guidance": "Compare the design decision reached with and without the method.",
+      "score_guidance": {
+        "0": "Adds noise or false confidence.",
+        "2": "Provides ideas but little actionable value.",
+        "3": "Meaningfully supports a design decision.",
+        "4": "Reveals options or risks that materially improve the result."
+      }
+    }
+  ],
+  "notes": "A production-useful technique must pass all experiment-defined required gates."
+}

@@ -1,0 +1,110 @@
+{
+  "project": "EXP-0025",
+  "pair": "02",
+  "previous_pair": "RUN-0025-001 and RUN-0025-002",
+  "brief_sha256": "9b811e7d9ae0d442849df019518c067705e7d12f3548b46579865cca31d184c4",
+  "original_board_sha256": "f11de44750e2c2aa6b0e2705ee1286827692c51cd645e7e532a874265d5581af",
+  "reference": "Both independent reviewers passed the board-layout check for both earlier kits, on both original and changed inputs.",
+  "execution": "Fresh Claude Code workers continued their own repaired projects on the same host and with the same instructions, native history access, tools and model. Tuan bound both sessions before the workers started.",
+  "first_attempt": "Each worker submitted source before running its new feature. The coordinator invoked the same build in a fresh checkout and retained its artifact or error before either repair turn.",
+  "stopping_rule": "One first candidate and one matched verification and repair turn for each team. The final candidate was independently rebuilt in a clean checkout.",
+  "blind_archive": {
+    "path": ".vol/exp25/continuation-02/TableForge-Tideglass-Blind.zip",
+    "sha256": "fed37432641581ef6a8a4855ed672681b8f09306971c2bd270eb3f25ab0811e7",
+    "bytes": 493977
+  },
+  "private_accounting_receipt_sha256": "48394dde9d80d3e4adbbb95e443a7b315500505dc0e574441411896fa18c247b",
+  "human_preference": null,
+  "kits": {
+    "A": {
+      "run": "RUN-0025-003",
+      "first": {
+        "build_exit": 0,
+        "preview_exists": true,
+        "positive_geometry_matches_input": true,
+        "one_cell_geometry_change": true,
+        "live_checks": {
+          "both_earlier_themes_reachable": true,
+          "fault_control_changes_board_pixels": true,
+          "images_resolve_offline": true,
+          "no_uncaught_browser_errors": true,
+          "normal_build_succeeded": true,
+          "normal_home_links_to_three_themes": true,
+          "overlay_control_changes_board_pixels": true,
+          "preview_opened_offline": true,
+          "runs_without_remote_requests": true
+        },
+        "build_output_manifest_sha256": "ceff8e6f878a4bc69d68d3bda8ace96efe6eb7c5d1faad4c0b3dc64b745d680c",
+        "source_bundle_sha256": "0c93b5d82fdb3d25d8967a7c2d3d69b2499260a9267c02b66168a7803a6306e6",
+        "build_log_sha256": "b8375831927d07572f8cb3d5ef50fd73066e71d20f013160609a3e975c0acb61",
+        "usage_ledger_sha256": "60858322cd3dab0ae378398e61e837221c371af04d41772f61881b262c715795"
+      },
+      "final": {
+        "build_exit": 0,
+        "preview_exists": true,
+        "positive_geometry_matches_input": true,
+        "one_cell_geometry_change": true,
+        "live_checks": {
+          "both_earlier_themes_reachable": true,
+          "fault_control_changes_board_pixels": true,
+          "images_resolve_offline": true,
+          "no_uncaught_browser_errors": true,
+          "normal_build_succeeded": true,
+          "normal_home_links_to_three_themes": true,
+          "overlay_control_changes_board_pixels": true,
+          "preview_opened_offline": true,
+          "runs_without_remote_requests": true
+        },
+        "build_output_manifest_sha256": "e8a32c4d87905a08974e692384b6cc429b32b9357eac19453a47ccdc70b780eb",
+        "source_bundle_sha256": "131436827c1d27bebd45e6f9cd2b07045ad53b2b01e40d414571490e4d6a88d1",
+        "build_log_sha256": "da12bc4299d61096440260573e70725f10a533007d81081ab29522f7fb9dea12",
+        "usage_ledger_sha256": "ff01471a56bad9ffc7491cc63169d3b4b9f678708cfffe1ab982e746afb80234"
+      }
+    },
+    "B": {
+      "run": "RUN-0025-004",
+      "first": {
+        "build_exit": 0,
+        "preview_exists": true,
+        "positive_geometry_matches_input": true,
+        "one_cell_geometry_change": true,
+        "live_checks": {
+          "both_earlier_themes_reachable": true,
+          "fault_control_changes_board_pixels": true,
+          "images_resolve_offline": true,
+          "no_uncaught_browser_errors": true,
+          "normal_build_succeeded": true,
+          "normal_home_links_to_three_themes": true,
+          "overlay_control_changes_board_pixels": true,
+          "preview_opened_offline": true,
+          "runs_without_remote_requests": true
+        },
+        "build_output_manifest_sha256": "c85cf20af7807485fdf698642e9f9269160899e1a79bc370153f4a05f5ffc836",
+        "source_bundle_sha256": "0c758e78de8240d10e3c87ccd617afbafeecfdf3e93a151cb003161846389afb",
+        "build_log_sha256": "d24b0e352a68953490bce3afe53a6a4bc640232f63400622a370f7e151a781a8",
+        "usage_ledger_sha256": "744a54427ee116eed2596066ca518bd8d82d9986a0de93f13f2485f487518ee9"
+      },
+      "final": {
+        "build_exit": 0,
+        "preview_exists": true,
+        "positive_geometry_matches_input": true,
+        "one_cell_geometry_change": true,
+        "live_checks": {
+          "both_earlier_themes_reachable": true,
+          "fault_control_changes_board_pixels": true,
+          "images_resolve_offline": true,
+          "no_uncaught_browser_errors": true,
+          "normal_build_succeeded": true,
+          "normal_home_links_to_three_themes": true,
+          "overlay_control_changes_board_pixels": true,
+          "preview_opened_offline": true,
+          "runs_without_remote_requests": true
+        },
+        "build_output_manifest_sha256": "c85cf20af7807485fdf698642e9f9269160899e1a79bc370153f4a05f5ffc836",
+        "source_bundle_sha256": "a8992369a3ca0b80fa6e1f90349fd48689c1a45dc292b52ef85820348d15fc86",
+        "build_log_sha256": "094f8206e786a3d55d6c48a3a56013805ed81f4cace2376fe03b0dcd89cbab7c",
+        "usage_ledger_sha256": "c70a48cdcfd534e605c3b0c409f89f8ba2d740c3c49a1a32b0a2453aced352e1"
+      }
+    }
+  }
+}

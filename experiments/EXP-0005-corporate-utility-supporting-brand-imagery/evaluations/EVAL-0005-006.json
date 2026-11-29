@@ -1,0 +1,134 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0005-006",
+  "experiment_id": "EXP-0005",
+  "run_id": "RUN-0005-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Comparative Set Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Two workflow panels, three connected team portraits, and a large amber-to-teal directional path make coordinated incident response and resolution immediately legible without text.",
+        "The communication subject succeeds, although representing the requested abstract team nodes as illustrated people directly violates an explicit content exclusion."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/prompt.txt",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The left attention panel and right success panel are connected by one unambiguous left-to-right resolution path, with exactly three circular team nodes connected around them.",
+        "The arrangement is centered and remains inside the square safe area, though it is denser and approaches the left and right margins more closely than RUN-0005-001."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The amber-to-teal arrow and two large workflow panels establish the response sequence at thumbnail size, while the three portraits read as supporting participants.",
+        "Multiple check marks, node links, card rows, shadows, and character details add competition, but the central resolution path remains dominant."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "Three illustrated people occupy major compositional positions despite the explicit no-people rule, and replacing them with abstract nodes would require regeneration or substantial reconstruction.",
+        "The PNG uses partial transparency and has no warm off-white background, while extensive gradients, glossy highlights, layered shadows, and dimensional treatment violate the flat/no-3D/no-decorative-gradient exclusions.",
+        "Edges and symbols are otherwise clean, with no embedded words or malformed text-like marks, but the large prohibited elements fail the experiment's defect gate."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Deep navy outlines, teal success, amber attention, pale-blue panels, rounded geometry, check/alert icons, and SaaS workflow imagery make this recognizably related to RUN-0005-001.",
+        "The absent warm off-white ground, illustrated people, heavy gradients, brighter highlights, deeper shadows, and higher detail density create a materially more dimensional and character-led mode than the flat, restrained SD-0002 contract.",
+        "RUN-0005-001 follows the contract more closely by a clear margin; the shared palette and icon vocabulary are insufficient to meet the experiment's no-blocking-shift family threshold."
+      ],
+      "evidence_refs": [
+        "style-directions/SD-0002-corporate-utility/style-direction.json",
+        "style-directions/SD-0002-corporate-utility/DESIGN.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The 1254 x 1254 RGBA PNG has clean transparency and adequate raster resolution, so it can be placed technically in a support-card workflow.",
+        "Bringing it into the declared family requires replacing three portraits with abstract nodes, adding the warm off-white ground, flattening gradients and shadows, and simplifying detail; without layers or vector source, that is major reconstruction."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.99,
+    "summary": "RUN-0005-002 communicates coordinated response successfully and shares enough palette, rounded geometry, navy outline, and status iconography with RUN-0005-001 to look broadly related. It does not follow the fixed contract closely enough to form a materially consistent production family: the transparent ground, three prohibited people, heavier gradients, dimensional highlights and shadows, and denser detail are blocking shifts. RUN-0005-001 is the better contract match by a clear margin. The hypothesis is not supported by this pair; regenerate this companion using abstract nodes and flatter treatment. This advisory finding cannot set the human verdict.",
+    "blocking_failures": [
+      "Three illustrated people violate the explicit no-people constraint and replace the requested abstract team nodes.",
+      "The transparent background omits the required warm off-white field.",
+      "Heavy gradients, glossy highlights, dimensional shadows, and increased detail density break the flat restrained family established more successfully by RUN-0005-001."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote the style direction, or advance a capability.",
+    "SD-0002 has no completed reference capture, so this review measures contract-only control and cannot assess fidelity to reference images.",
+    "No native vector files, layers, seed, exact hosted model revision, or direct cost were available."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/experiment.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+    "style-directions/SD-0002-corporate-utility/style-direction.json",
+    "style-directions/SD-0002-corporate-utility/DESIGN.md",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/prompt.txt",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T06:56:27Z"
+}

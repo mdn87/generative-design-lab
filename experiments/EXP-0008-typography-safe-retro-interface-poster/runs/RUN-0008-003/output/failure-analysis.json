@@ -1,0 +1,25 @@
+{
+  "record_type": "failure_analysis",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0008",
+  "run_id": "RUN-0008-003",
+  "classification": "renderer_external_asset_resolution",
+  "observed_behavior": "The corrected headline fit, but the generated background did not render. The center of the poster was transparent while the type surfaces remained visible.",
+  "root_cause": "RSVG 2.40.20 did not resolve the ../../RUN-0008-002 relative image reference used by the SVG. A diagnostic stream replacing the same reference with an absolute file URI rendered the expected center pixel, confirming path resolution rather than missing evidence or corrupt pixels.",
+  "failed_artifacts": {
+    "poster-layout.svg": {
+      "sha256": "0051308cb367591283a213134b027af6e50452196cc1525c9c97b6dd563464a1",
+      "byte_size": 1961
+    },
+    "final-poster-preview.png": {
+      "sha256": "6e92786f93c5ed1547f2ea99bc89923c02c58328348d97b10a3b9de759e56b75",
+      "byte_size": 46794
+    },
+    "typography-manifest.json": {
+      "sha256": "cb1b9a72b625bcd97e1a9b134bac8e7fd88c387df7d9dfa9286a07a7808cf185",
+      "byte_size": 2092
+    }
+  },
+  "superseded_by": "RUN-0008-004",
+  "proposed_corrective_action": "Copy the immutable generated background byte-for-byte into the superseding run, verify its SHA-256 against RUN-0008-002, use a same-directory internal reference, and reject a transparent or low-color final render."
+}

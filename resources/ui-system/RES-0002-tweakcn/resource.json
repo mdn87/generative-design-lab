@@ -1,0 +1,74 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0002",
+  "name": "TweakCN",
+  "category": "ui-system",
+  "resource_type": "open-source-tool",
+  "status": "planned-test",
+  "summary": "Visual shadcn/ui theme editor for producing versioned token sets and differentiated theme presets.",
+  "roles": [
+    "theme-authoring",
+    "style-direction-source",
+    "token-export"
+  ],
+  "modalities": [
+    "ui",
+    "web"
+  ],
+  "access": {
+    "delivery": [
+      "web",
+      "source-code"
+    ],
+    "commercial_model": "open-source",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "permissive-open-source",
+    "code_license": "Repository license must be rechecked before redistribution",
+    "model_license": null,
+    "asset_license": "Preset provenance varies",
+    "requires_review": true,
+    "notes": "Use exported tokens and citations, not bundled screenshots or presets without provenance."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://tweakcn.com/",
+      "kind": "official"
+    },
+    {
+      "label": "Source repository",
+      "url": "https://github.com/jnsahaj/tweakcn",
+      "kind": "repository"
+    }
+  ],
+  "candidate_use_cases": [
+    "Generate controlled shadcn token variants.",
+    "Freeze a theme as a style-direction pack."
+  ],
+  "known_risks": [
+    "Preset names and contents can change.",
+    "A theme token set alone does not define hierarchy, layout, or motion."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0001",
+      "role": "Token source for Graphite Product UI",
+      "status": "candidate"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "open-source-tool",
+    "ui",
+    "ui-system",
+    "web"
+  ]
+}

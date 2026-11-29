@@ -1,0 +1,68 @@
+{
+  "experiment_id": "EXP-0025",
+  "recorded_at": "2026-11-23T06:46:20.317Z",
+  "measured_runs": [
+    {
+      "run": "RUN-0025-001",
+      "native_manifest_sha256": "d7890d1d56892095d8431be0b9325df7525ee53e075f5c55926f0371cbe23878",
+      "native_stages": 9,
+      "status": "completed"
+    },
+    {
+      "run": "RUN-0025-002",
+      "native_manifest_sha256": "f834c5f440e347abb47d2139484bbf94345b4da53109e230b69b3c6e14702d4d",
+      "native_stages": 8,
+      "status": "completed"
+    }
+  ],
+  "common_qualification": "20261122T072051",
+  "distribution": {
+    "identical_product_brief": true,
+    "identical_baseline_commit": true,
+    "identical_revision_prompt": true,
+    "separate_qualified_private_ledgers_before_first_call": true
+  },
+  "observations": [
+    "Both leads started together on the same model and commit, with the same product brief. They received identical revision instructions after reaching the same delivery milestone.",
+    "The initial submissions linked 33 pages in total. The revised submitted kits linked 37 pages, and the changed-input replays linked a further 37. The browser loaded all of them offline without a script or HTTP error.",
+    "Both teams produced 96 × 96 and 32 × 32 reward PNGs containing the requested deep teal and an upper-centre white notch. Both reported a loss of contrast at thumbnail size. Human readability and approval remain open.",
+    "Both fresh developers rejected the supplied package at intake, identified the missing Shrine thumbnail and same-size replacement Quarantine scene, and restored matching originals in separate copies. Both as-received failures, native reports, code repairs and corrected builds are preserved.",
+    "The changed-input apps both show the objective at cell (6, 2), character revision 2, a 30 mm miniature, and $0.10 of known hosted-image charges with attempt a3 unpriced. One replay carried the separate $0.08 reward revision charge into the result. The other treated those receipts as inapplicable.",
+    "One as-received replay tool stopped before it could write its failure report. The other kit crashed when it looked for character revision 1 in a revision 2 package. The respective receivers repaired those defects and recorded the failing attempts.",
+    "The original and changed-input views keep the same review labels. The formal ballot opens only after both fresh replays and reconciliation. Human fitness and preference remain open."
+  ],
+  "review": {
+    "freeze": "b2d72f15c4498d36",
+    "same_row_live_apps_verified": true,
+    "real_ballot_submitted_by_coordinator": false,
+    "submitted_apps_available_while_last_receiver_finished": true,
+    "common_fixture_replay_options": 2,
+    "review_verification_sha256": "1c1a490930b57fce1729f403ca790f94e1826593ac818b72095c4c21d2dfa915"
+  },
+  "metering": {
+    "unique_product_responses": 1857,
+    "unique_shared_responses": 391,
+    "reacquisition_checkpoints_with_saved_reconciliation": 9,
+    "all_native_call_ids_and_counters_match": true,
+    "production_ledger_sha256": "98c25a63074122c4fd4ff6a131ba564675e644328969fa8ae9d94a310d5726da",
+    "preflight_separate": true,
+    "basis": "Provider-reported model tokens, with duplicate call IDs counted once. Each team receives half the common coordinator usage from the launch request through verification of the blind review. The private stores and native transcripts retain the detailed attribution."
+  },
+  "human_judgment": "The sealed ballot owns fitness and preference. Method assignments and costs are revealed when it is saved.",
+  "transfer_evidence": {
+    "transcript_audit_sha256": "cb611c73923c1e16b250440ed306f693377ec251d42d289b41230903aa758840",
+    "trusted_projections_created": 7,
+    "independently_verified_receiver_reads": 5,
+    "exact_receiver_acknowledgments_sha256": "a89324381fcf5e12dd9ef715e6909f35214ac1738cb79660dc519278e7a7c613",
+    "final_transfer_observation": "The TORC workflow created seven trusted projections. Five have named receiver reads and matching hash acknowledgments. One was superseded. The final receiver reported that the supplied relative capsule path did not resolve from its fresh clone, and completed the replay using the written handoff and repository. No cross-team or operator-private paths were found among the inspected tool arguments.",
+    "peer_or_private_path_references_in_examined_tool_arguments": 0
+  },
+  "changed_input_observer_artifacts": [
+    "6cddab392d789a39d874d7f88df7bbdcc3b2b1fd2853cf6c8c676e374d0a24b5",
+    "062c5e5d16e91eb6bc4acd60923fdc4ad65a7cb0ea5bd07556302457bbbb952b"
+  ],
+  "before_next_pair": [
+    "Resolve the final handoff link from the fresh clone and verify the receiver’s hash acknowledgment. Preserve a broken delivery as an observed outcome.",
+    "Present the as-received intake failure alongside the repaired replay so reviewers can judge fault detection and recovery independently."
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0007-001",
+  "experiment_id": "EXP-0007",
+  "run_id": "RUN-0007-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Seam and Rhythm Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The source tile and all three repeated fields communicate the requested calm geometric signal-garden direction through rounded sprigs, orbit forms, capsules, loops, dots, and connecting curves.",
+        "The warm off-white ground, navy structure, teal primary motifs, amber accents, and pale-blue supporting marks remain recognizable at 96, 192, and 256 pixel repeat sizes without implying a photographic or material texture.",
+        "The outputs are suitable in character for a digital-product background or packaging liner, with the small repeat behaving as an even texture and the larger repeats exposing the individual motif vocabulary."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/design-brief.md",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The left/right orbit joins into a complete eye-like form, the top/bottom capsule closes without displacement, and the four corner quarters combine into complete pale-blue signal hubs at every internal tile intersection.",
+        "Interior sprig, loop, dot cluster, and curved connector relationships scale proportionally from one normalized tile; no scale shows a missing counterpart, altered orientation, or hand-tuned layout drift.",
+        "The same orthogonal repeat lattice is perceptible at all scales, particularly through aligned corner hubs and orbit rows in the medium and large fields, but it reads as a deliberate regular rhythm rather than a broken tile boundary.",
+        "The 96 pixel repeat is dense but remains interpretable, while the 256 pixel repeat retains enough motif coverage to avoid an empty or unbalanced field."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile.svg",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small.svg",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium.svg",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large.svg",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Teal loops, leaves, and orbit centers provide the principal recurring read; navy curves establish structure, while amber dots and pale-blue forms supply controlled secondary accents.",
+        "No single edge clone, corner hub, or seam-adjacent motif becomes an unintended focal line, and tile boundaries cannot be located from a discontinuity at normal viewing size.",
+        "At small scale the motifs merge into a balanced all-over texture without losing the teal/navy/amber hierarchy; at medium and large scale the same relative emphasis remains stable as individual forms become more legible.",
+        "The visible row-and-column cadence is somewhat mechanical but does not overwhelm the pattern or create a false edge hierarchy."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Independent full-resolution inspection finds no visible vertical or horizontal seam line, abrupt color step, clipped curve, doubled stroke, corner break, missing edge counterpart, or local antialiasing discontinuity in any repeated preview.",
+        "The small repeat retains closed capsules, orbit outlines, loops, leaves, dots, and connector strokes without high-severity collapse or moire; medium and large repeats remain crisp and free of repeated rendering blemishes.",
+        "Metrics independently support the visual finding: every scale has zero horizontal and vertical periodic pixel mismatch, and its maximum seam gradient remains at or below 0.208 of the corresponding internal 95th-percentile gradient.",
+        "All three fields are fully opaque and contain 811 to 1121 RGBA colors, so the corrected verifier is measuring rendered content rather than the transparent failure preserved in RUN-0007-001."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/run.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/failure-analysis.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/metrics.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "One semantic palette and one motif vocabulary remain stable across the source tile and all three scales, with solid fills, rounded geometry, clean navy strokes, and consistent relative proportions.",
+        "The mix of botanical sprig and loop forms with orbit, capsule, dot, and signal-hub forms gives the pattern a coherent signal-garden identity rather than a generic scatter of unrelated symbols.",
+        "Scale changes alter density and legibility as intended without changing color roles, stroke character, motif orientation, or overall visual tone.",
+        "The strict orthogonal repetition is visibly regular at medium and large scales; more varied production directions may need an alternate half-drop or multi-tile rhythm, but the declared single-tile geometric direction remains coherent."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/design-brief.md",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "editability",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "The handoff includes a normalized editable source tile and three editable SVG fields built from named groups, reusable internal motif definitions, use instances, paths, circles, and rounded rectangles.",
+        "The manifest exposes six semantic color tokens, seven components, three explicit wrap mappings, repeat dimensions, element inventories, unique IDs, hashes, and clean forbidden-element and external-reference checks.",
+        "Each repeated field changes only the pattern width, height, and identifier while referencing the same normalized tile art, enabling centralized motif or palette correction instead of separate scale-specific reconstruction.",
+        "The corrected xlink:href syntax and mandatory opaque-content sanity gate address the installed renderer failure while preserving the failed run separately and producing a reproducible, zero-manual-edit handoff."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/failure-analysis.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/run.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile.svg",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small.svg",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium.svg",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large.svg"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.99,
+    "summary": "RUN-0007-002 produces a visually and numerically seamless signal-garden pattern across 96, 192, and 256 pixel repeat sizes. Full-resolution inspection finds clean left/right, top/bottom, and corner wrapping without boundary lines, clipping, doubled strokes, or antialiasing breaks; exact-periodicity and seam-gradient metrics corroborate rather than replace that visual judgment. The three fields preserve one coherent motif, palette, hierarchy, and rhythm system, with a dense but legible small repeat and a sparse but balanced large repeat. The orthogonal lattice remains perceptible at medium and large scales, but it behaves as intentional geometric cadence rather than a seam or blocking grid artifact. Editable SVG primitives, shared definitions, explicit wrap mappings, semantic tokens, and the corrected render-sanity gate support production continuation. This advisory recommendation cannot set a human verdict or advance a capability or technique.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "The review inspected 256 and 768 pixel on-screen previews from one ImageMagick/librsvg environment; printed output, browser SVG engines, design applications, color-managed export, and downstream resampling may reveal behavior not represented here.",
+    "The exact-periodicity and seam-gradient checks test declared repeat offsets and adjacent boundary gradients; they do not measure every perceptual form of banding, moire, or long-range pattern fatigue.",
+    "The 96 pixel repeat was assessed at the supplied raster resolution only; smaller CSS display sizes or low-resolution print may collapse fine navy strokes and gaps differently.",
+    "The regular orthogonal grid is intentionally visible as rhythm in the medium and large fields; half-drop, rotation variants, multi-tile variation, and less mechanical production patterns remain untested.",
+    "No application mockup, print proof, measured conventional baseline, or user preference study was supplied, so production suitability, time savings, and aesthetic preference are not established."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/experiment.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/design-brief.md",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/run.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/failure-analysis.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/run.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/metrics.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile.svg",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small.svg",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium.svg",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large.svg",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile-preview.png",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T07:27:56Z"
+}

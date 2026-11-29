@@ -1,0 +1,170 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0015-006",
+  "experiment_id": "EXP-0015",
+  "run_id": "RUN-0015-002",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Budget-strategist lens",
+    "provider": "Anthropic",
+    "model": "Claude Opus 4.8 workflow subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "cleanup-burden",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Best pick B3 hits every brief element (mustard trapezoid body, cyan lens, red triangle, continuous tank tread, antenna, solid circle, no text) with clean flat vector-style fills, so cleanup is within threshold rather than a rebuild.",
+        "Minor fixes only: the drop shadow under the tread breaks the pure-flat mandate and would need removing, and the antenna is drawn longer than the specified 'short' antenna.",
+        "The two-tone lower body panel is a deliberate flat-shading choice, not noise; it reads intentionally and does not require repair.",
+        "No stray artifacts, halos, or malformed geometry on the best pick unlike some Arm A candidates."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.72
+    },
+    {
+      "criterion_id": "repeatability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "gpt-image-1 exposes no seed, so re-running this exact batch yields different candidates; the specific B3 output is not reproducible.",
+        "This is a model-level constraint identical for both arms, not specific to Arm B.",
+        "With only 3 draws, Arm B has thinner coverage of the output distribution, so a re-run is more likely to miss the quality band that produced B3 than Arm A's 12-draw sample would be to reproduce a comparable winner."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "cost-latency",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Arm B held the ~$0.13 budget (~$0.129) equal to Arm A, so it fits the fixed budget as designed.",
+        "Per-candidate latency averaged 13.3s, faster per image than Arm A's 19.8s, but total wall-clock is far lower (3 x 13.3s = ~40s vs 12 x 19.8s = ~238s) because there are only 3 images.",
+        "No material budget advantage over Arm A since spend is held equal by construction; the advantage is turnaround, not cost."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "B3 is deliverable as a badge with routine touch-up: it is centered, front-facing, bold flat style, text-free, and sits in a solid circle.",
+        "Removing the tread drop-shadow and slightly shortening the antenna are standard vector edits, not a redraw.",
+        "Contrast between the mustard body and the teal circle is strong enough to read at app-icon scale, unlike the center candidate B2 whose mustard body sits on a mustard circle."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "criterion_id": "policy-license",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "No text anywhere on B3, satisfying the NO-text constraint.",
+        "No logos, watermarks, trademarks, or recognizable third-party marks on the best pick.",
+        "Original generated character; no obvious rights-blocking issue for use as an internal badge."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "criterion_id": "decision-value",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Reviewer tally for this arm: useful 2/3; best pick: Right candidate (B3): teal-blue solid circle, mustard trapezoid body with a two-tone lower panel, cyan lens upper-left, small red triangle lower-right, continuous black tank tread with four road wheels and a soft drop shadow, tall antenna with ball tip. Most polished silhouette and strongest body-vs-background contrast of the three..",
+        "3 candidates give a usable but thin decision: 2 of 3 meet the brief (B2, B3) and B1 drifts to wheel-clusters rather than a continuous tread, leaving effectively a two-way choice.",
+        "The small set surfaces one useful axis of variation (background contrast: B2's mustard-on-mustard fails, B3's teal-on-mustard succeeds), which does help discriminate a winner.",
+        "But 3 draws under-sample the design space: Arm A's 12 candidates expose more silhouette, tread, and framing variants (squircle vs circle, tread vs wheel drift), giving a more informed and confident final pick.",
+        "Low reviewer labor is a genuine plus, but the confidence of the choice is capped by the narrow candidate pool; the count here reduces labor at the cost of decision confidence rather than adding it."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.7
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.72,
+    "summary": "Arm B delivers a genuinely deliverable winner (B3) with the lowest reviewing burden and fastest turnaround: 2 of 3 candidates meet the brief and the best pick needs only routine flat-style cleanup (drop-shadow removal, antenna length). The budget-strategy verdict is nuanced: at equal spend, 3 medium candidates buy a higher per-candidate hit rate and cheap review, but they under-sample gpt-image-1's non-reproducible output distribution, so the final choice is less informed and less robust than Arm A's 12-candidate spread. For a one-off badge where a strong pick already exists, Arm B's efficiency wins; where identity-drift risk (wheel-vs-tread, circle-vs-squircle) needs to be characterized before committing, the thin set is a liability. Hence revise: Arm B is viable but its decision-value is capped by sample size, not by candidate quality.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "The reviewer inspected the per-arm contact sheets and reported useful 2/3 for this arm; it did not open every full-resolution candidate individually.",
+    "can_see_images was reported as True."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+    "rubrics/production-readiness-v1.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+  ],
+  "created_at": "2026-08-23T14:07:07Z"
+}

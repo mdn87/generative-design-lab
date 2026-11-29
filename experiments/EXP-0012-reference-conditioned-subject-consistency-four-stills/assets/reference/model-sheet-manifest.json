@@ -1,0 +1,19 @@
+{
+  "record_type": "reference_render_manifest",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0012",
+  "source": {
+    "path": "assets/reference/mica-model-sheet.svg",
+    "sha256": "bd70672264cd3b4beb10ceef75d22820b5a95420a77418046a028d222354caf8",
+    "byte_size": 2713
+  },
+  "output": {
+    "path": "assets/reference/mica-model-sheet.png",
+    "sha256": "258210655b779386950cc5a71aeef02addd5db2a53b0c98807db99df45c00b0e",
+    "byte_size": 96129,
+    "width": 1600,
+    "height": 1000,
+    "channels": "srgba 4.0"
+  },
+  "transform": "ImageMagick SVG render with metadata stripped"
+}

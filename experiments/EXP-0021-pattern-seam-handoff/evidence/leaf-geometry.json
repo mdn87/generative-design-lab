@@ -1,0 +1,19 @@
+{
+  "source": "RUN-0021-001/output/source-tile.svg",
+  "instance": "interior-loop",
+  "component": "motif-loop",
+  "transformed_path_bounds": [
+    {
+      "fill": "#DDE9F4",
+      "bounds": [
+        238.3082,
+        134.5558,
+        264.7074,
+        153.3859
+      ]
+    }
+  ],
+  "right_edge": 256,
+  "overhang_in_tile_units": 8.7074,
+  "cross_check": "FontTools exact cubic extrema after the SVG instance transformation. The 4x padded raster found unmatched paint on the same right edge."
+}

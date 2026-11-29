@@ -1,0 +1,189 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0014-007",
+  "experiment_id": "EXP-0014",
+  "run_id": "RUN-0014-001",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Advisory cross-review consensus",
+    "provider": "codex-team",
+    "model": "deterministic review aggregation",
+    "version": "1.0.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "cleanup-burden",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "Cross-review inputs EVAL-0014-001, EVAL-0014-002, EVAL-0014-003 reported verdicts ['fail', 'fail', 'fail'] and scores [1, 1, 1]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-opaque-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-cutout.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-final.png"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "criterion_id": "repeatability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0014-001, EVAL-0014-002, EVAL-0014-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 4, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-opaque-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-cutout.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-final.png"
+      ],
+      "confidence": 0.87
+    },
+    {
+      "criterion_id": "cost-latency",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0014-001, EVAL-0014-002, EVAL-0014-003 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-opaque-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-cutout.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-final.png"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 2,
+      "verdict": "fail",
+      "observations": [
+        "Cross-review inputs EVAL-0014-001, EVAL-0014-002, EVAL-0014-003 reported verdicts ['fail', 'fail', 'fail'] and scores [2, 2, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-opaque-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-cutout.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-final.png"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "criterion_id": "policy-license",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0014-001, EVAL-0014-002, EVAL-0014-003 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-opaque-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-cutout.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-final.png"
+      ],
+      "confidence": 0.91
+    },
+    {
+      "criterion_id": "decision-value",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0014-001, EVAL-0014-002, EVAL-0014-003 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-opaque-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-cutout.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-final.png"
+      ],
+      "confidence": 0.89
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.87,
+    "summary": "Aggregated independent advisory reviews EVAL-0014-001, EVAL-0014-002, EVAL-0014-003. This is not a human verdict.",
+    "blocking_failures": [
+      "cleanup-burden: severe keying/shadow residue (large baked-in shadow blob, two dithered background trails, track/antenna fringe) requires near-full manual retouch, scored 1 of 4 versus required >=3.",
+      "handoff: residue streaks intrude into the reserved left-40% type-safe headline zone (luma std 18.3 vs 9.1 clean, 1.66% blown-out pixels) and the composite needs reconstruction before pipeline entry, scored 2 of 4 versus required >=3.",
+      "cleanup-burden: keyed cutout leaves a graduated shadow smear and edge speckle requiring manual pen-tool/shadow reconstruction; residual work approaches the retouch baseline it was meant to replace.",
+      "handoff: keying residue intrudes into the left-40% type-safe headline zone (measured bright-pixel intrusion in run1-final.png), so the composite requires reconstruction before type can be placed.",
+      "cleanup-burden: RUN-1 keyed cutout leaves heavy shadow/edge residue (sparkly white/grey smears across the dark plate); reaching hero quality requires the same manual re-masking the baseline describes, so cleanup does not remove meaningful work for this strategy.",
+      "handoff: run1-final.png cannot enter a premium pipeline without reconstruction - a designer must repaint out the residue base/shadow before type placement and ship."
+    ]
+  },
+  "limitations": [
+    "Agreement among advisory reviewers does not replace human final authority.",
+    "The aggregation preserves majority agreement and reports ties as inconclusive."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+    "rubrics/production-readiness-v1.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/run.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-001/prompt.txt",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-opaque-source.png",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-cutout.png",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-final.png"
+  ],
+  "created_at": "2026-08-23T13:48:08Z"
+}

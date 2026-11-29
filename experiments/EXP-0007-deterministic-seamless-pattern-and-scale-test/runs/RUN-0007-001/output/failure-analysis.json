@@ -1,0 +1,44 @@
+{
+  "record_type": "failure_analysis",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0007",
+  "run_id": "RUN-0007-001",
+  "classification": "renderer_compatibility",
+  "observed_behavior": "All SVG previews rendered as fully transparent single-color images. The original verifier incorrectly interpreted the zero-content fields as exact periodicity with zero seam gradients.",
+  "root_cause": "ImageMagick 7.1.2-0 delegated SVG rendering to librsvg 2.40.20, which did not resolve SVG2 href attributes on use elements. The same documents rendered when internal references used xlink:href and declared the xlink namespace.",
+  "reproduction": {
+    "command": "powershell -File native/run_pipeline.ps1",
+    "error": "ValueError: Render sanity failed for repeat-small.svg: opaque_pixels=0/589824, unique_rgba=1",
+    "reproduced_at": "2026-08-23T07:25:05.8694580Z",
+    "duration_seconds": 4.5668225
+  },
+  "diagnostic_evidence": {
+    "renderer": "ImageMagick 7.1.2-0 Q16-HDRI x64",
+    "svg_delegate": "RSVG 2.40.20",
+    "source_preview": {
+      "dimensions": "256x256",
+      "byte_size": 285,
+      "sha256": "7c9174a447ee1096c57961800458326760f69064bf35c070ee4e7a42bbdd8761",
+      "opaque_pixels": 0,
+      "unique_rgba_colors": 1
+    },
+    "repeat_previews": {
+      "dimensions": "768x768",
+      "byte_size_each": 1303,
+      "shared_sha256": "92e8ea17a3fa9b9f35ea409b9117eee8972058382a2fc1cd03993458a6533a75",
+      "opaque_pixels": 0,
+      "unique_rgba_colors": 1
+    },
+    "minimal_hypothesis_test": "Streaming the same source SVG through ImageMagick produced transparent output with href and rendered the expected palette after replacing internal references with xlink:href and adding xmlns:xlink."
+  },
+  "failed_output_hashes": {
+    "source-tile.svg": "fa2d36881a26c9bc92d2e88b8b12eed29b89ff9207b10df7c7e5a56d1399e46f",
+    "repeat-small.svg": "c273edb4bbbcdb8da88b2aaa337846072abbcae247a355b2d8dcfa803b499170",
+    "repeat-medium.svg": "dc7c323297e799cdae1401afdc32300c340044e1542438084f9ffbbc931c4062",
+    "repeat-large.svg": "4053a99fd11100417782b6828492a93f29df2bb9648063a566658543a286a417",
+    "component-manifest.json": "4e1d65f085cd48cf768d40f7bf517fbbe2d9d7e07fa9fe9423604733253f2492"
+  },
+  "superseded_by": "RUN-0007-002",
+  "corrective_action": "Use xlink:href for renderer compatibility and require every verification render to be fully opaque with at least four RGBA colors before computing periodicity or seam metrics.",
+  "evidence_limit": "The initial misleading metrics file was overwritten before the failure was separated into its own run. Its displayed all-zero values and the exact failed artifact hashes are preserved here; no missing hash is fabricated."
+}

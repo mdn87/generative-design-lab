@@ -1,0 +1,157 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0006-001",
+  "experiment_id": "EXP-0006",
+  "iteration": 1,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {
+    "provider": "Python standard library",
+    "model": "deterministic SVG component generator",
+    "model_revision": "1.0.0",
+    "deployment": "local"
+  },
+  "environment": {
+    "hardware": "",
+    "software": [
+      "Python 3.14.3",
+      "ImageMagick 7.1.2-0 Q16-HDRI x64"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "SVG generation uses only the Python standard library. ImageMagick renders deterministic PNG previews with date/time chunks excluded."
+  },
+  "workflow": {
+    "name": "Shared-token SVG component reconstruction",
+    "version": "1.0.0",
+    "hash": "fea179499801bc5915866ba01d8d4a4fd5a5743b56c2019293fd25d9a2cf278f",
+    "files": [
+      "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/generate_assets.py",
+      "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/render_previews.ps1"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "a4ae350df5ca1315992b8b659edf53c02e77a540746b5fc490c92e9274ed4171",
+    "notes": "This file is the run-specific implementation specification, not a canonical prompt library entry."
+  },
+  "parameters": {
+    "canvas_width": 1254,
+    "canvas_height": 1254,
+    "output_count": 2,
+    "solid_fills_only": true,
+    "named_groups": true,
+    "embedded_rasters": false,
+    "external_resources": false,
+    "preview_renderer": "ImageMagick",
+    "determinism_check_executions": 2
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "initial_conditions",
+    "from": null,
+    "to": "shared-token editable SVG component system",
+    "reason": "First deterministic reconstruction of the EXP-0005 asset family"
+  },
+  "input_assets": [
+    {
+      "role": "immutable-style-contract-snapshot",
+      "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/assets/reference/SD-0002-v0.2.1.snapshot.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "7a5a211cfd32fcd928c0ef89c8bf017a12a8b358c5704fb8e369eb1a12ffb4c5",
+      "external_location": null,
+      "byte_size": 2010,
+      "notes": "Source-authoritative style contract snapshot."
+    },
+    {
+      "role": "service-health-visual-baseline",
+      "path": "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "0f111b26bbd69557ef1f28dc02475bc855548a7d6bd20a9d0386604bcddb6cd6",
+      "external_location": "Local experiment workspace; generated synthetic asset is retained outside git by default.",
+      "byte_size": 903289,
+      "notes": "Visual subject and family baseline only; not embedded or traced."
+    },
+    {
+      "role": "coordinated-response-visual-baseline",
+      "path": "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "1297d31a9c4b333c25e1a4014914f2871c4c9dd3b656163d094547c87219c12e",
+      "external_location": "Local experiment workspace; generated synthetic asset is retained outside git by default.",
+      "byte_size": 975810,
+      "notes": "Visual subject and family baseline only; not embedded or traced."
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "editable-service-health-svg",
+      "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "5eb472c45cb6f1db6e63af19e097c9c1e287e0ee4ee806d80b863fff0ade52f1",
+      "external_location": null,
+      "byte_size": 6241,
+      "notes": "Editable 1254 x 1254 SVG with named groups and solid primitive fills."
+    },
+    {
+      "role": "editable-coordinated-response-svg",
+      "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "70da3dabd47d783fd8f273d52fdf52717fe2e7a7209ebd8c94bb0c8d32015bf3",
+      "external_location": null,
+      "byte_size": 6265,
+      "notes": "Editable 1254 x 1254 SVG with abstract nonhuman team nodes and solid primitive fills."
+    },
+    {
+      "role": "component-manifest",
+      "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "d66f61c7019afdbfea6cc5f46ddb4fd55bb549fb87d1da5363c399b0d48e533c",
+      "external_location": null,
+      "byte_size": 1751,
+      "notes": "Machine-readable tokens, geometry, reusable components, output hashes, constraints, and SVG validation inventories."
+    },
+    {
+      "role": "service-health-rendered-preview",
+      "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "ef25f5dd25ff1a0dc796158dedb2eac6dd19018ca2d02ea985a783952e1cc719",
+      "external_location": "Local experiment workspace; deterministic rendered preview is retained outside git by default.",
+      "byte_size": 84425,
+      "notes": "Opaque 1254 x 1254 visual-review rendering; date/time PNG chunks excluded."
+    },
+    {
+      "role": "coordinated-response-rendered-preview",
+      "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "9d6a91e27564ee2d19de5f899ed3d4f8414d1ac55941cbe0310778297148e6ee",
+      "external_location": "Local experiment workspace; deterministic rendered preview is retained outside git by default.",
+      "byte_size": 85109,
+      "notes": "Opaque 1254 x 1254 visual-review rendering; date/time PNG chunks excluded."
+    }
+  ],
+  "timing": {
+    "started_at": "2026-08-23T07:13:10.646Z",
+    "ended_at": "2026-08-23T07:13:11.153Z",
+    "duration_seconds": 0.5065228
+  },
+  "cost": {
+    "amount": 0,
+    "currency": "USD",
+    "basis": "Local Python standard-library generation and installed ImageMagick rendering; no metered service used.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "The complete generation-and-render pipeline was executed twice with identical hashes for both SVGs, the manifest, and both PNG previews. Generator validation found no text, image, gradient, filter, script, foreignObject, mask, pattern, or external-reference element. No post-generation artifact edits were performed."
+}

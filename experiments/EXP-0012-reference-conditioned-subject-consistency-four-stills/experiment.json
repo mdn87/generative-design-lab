@@ -1,0 +1,69 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0012",
+  "title": "Reference-Conditioned Subject Consistency Across Four Stills",
+  "slug": "reference-conditioned-subject-consistency-four-stills",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Can one deterministic Mica model sheet preserve subject identity across four independent equal-size stills with different view, crop, and action?",
+  "design_problem": "Generate four separately rendered stills of the same synthetic rover while changing view, crop, and action without changing its defining design features.",
+  "intended_deliverable": "Editable model sheet, four immutable equal-size renders, consistency contact sheet and manifest, timing and cost evidence, and advisory cross-review.",
+  "hypothesis": "Supplying the same source-authoritative model sheet to each independent generation will preserve Mica's body, lens, treads, decal, antenna, palette, and materials across four meaningful view and action changes.",
+  "baseline": {
+    "type": "existing_asset",
+    "description": "EXP-0011 generated three storyboard frames jointly on one canvas, preserving subject identity but failing screen direction, equal panel geometry, and no-writing constraints.",
+    "measured": true,
+    "metrics": {"active_time_minutes": null, "elapsed_time_minutes": 0.7167, "direct_cost": null, "revision_count": 0, "quality_notes": "Shared context produced strong identity and style coherence; independent-frame consistency remains untested."},
+    "artifact_refs": [],
+    "notes": "This follow-up changes generation grouping and adds a deterministic visual model sheet; it does not isolate those two factors from each other."
+  },
+  "constraints": [
+    "Use the same deterministic Mica model-sheet PNG as the only visual reference for all four hosted generations.",
+    "Preserve a low mustard-yellow trapezoid body, one large circular cyan front lens, exactly two black tank treads, one red triangular front-left decal, and one folded black top-right antenna.",
+    "Do not add arms, legs, a face, wheels, cargo, text, logos, extra lights, or a second subject.",
+    "Use the same neutral pale blue-gray industrial cyclorama, grounded cinematic product-concept style, material assignments, and lighting family.",
+    "Generate four independent square stills: front-left three-quarter hero, strict side profile, elevated rear three-quarter, and close low front scan action.",
+    "Use one generation per declared view with no aesthetic retry loop and no post-generation semantic retouch.",
+    "Preserve native outputs and create deterministic 1024 x 1024 review exports plus a four-up contact sheet."
+  ],
+  "variables": {
+    "independent": ["View, crop, and scan action across four independently generated reference-conditioned stills."],
+    "controlled": ["Model-sheet reference", "Subject invariants", "Background", "Palette", "Material", "Lighting family", "Square format", "Exclusions", "Evaluation rubric"],
+    "dependent": ["Identity drift", "Feature count and placement drift", "Material and palette drift", "View compliance", "Artifact severity", "Cross-image style coherence", "Timing and cost availability"]
+  },
+  "success_criteria": [
+    {"id": "C01", "description": "Mica remains one coherent subject across all four stills.", "category": "temporal", "required_gate": true, "method": "human_review", "threshold": "Every view preserves the body, cyan front lens, two-tread construction, red front-left triangle, folded top-right antenna, mustard/black/cyan palette, and nonhumanoid proportions whenever visible, with no contradictory feature.", "evidence_needed": "Model sheet, four native images, four review exports, contact sheet, and independent identity review.", "weight": null},
+    {"id": "C02", "description": "Each independent still follows its declared view, crop, and action.", "category": "composition", "required_gate": true, "method": "human_review", "threshold": "Review identifies front-left hero, strict side profile, elevated rear three-quarter, and close low front scan action without duplicated or substituted views.", "evidence_needed": "Prompts, ordered contact sheet, and independent composition review.", "weight": null},
+    {"id": "C03", "description": "The four images retain one rendering family.", "category": "style", "required_gate": true, "method": "human_review", "threshold": "Background, lighting family, material assignments, palette, rendering density, and subject scale remain coherent enough for one concept set; style control scores at least 3 out of 4.", "evidence_needed": "Four-up contact sheet and independent style review.", "weight": null},
+    {"id": "C04", "description": "No blocking defect or unwanted content appears.", "category": "defects", "required_gate": true, "method": "hybrid", "threshold": "No text, logo, extra light, limb, wheel, duplicate subject, malformed tread, or blocking geometry artifact; artifact severity scores at least 3 out of 4.", "evidence_needed": "Full-resolution native outputs and independent artifact review.", "weight": null},
+    {"id": "C05", "description": "Native and derived evidence is traceable and reproducible.", "category": "repeatability", "required_gate": true, "method": "measured", "threshold": "Reference, prompt, native, review, contact-sheet, and manifest hashes; dimensions; opacity; per-image timing; cost availability; and zero-retouch count are recorded, with two export executions byte-identical.", "evidence_needed": "Run records, model-sheet manifest, prompts, export script, output manifest, and hashes.", "weight": null}
+  ],
+  "linked_capability_ids": ["CAP-0003", "CAP-0009"],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {"role": "editable-mica-model-sheet", "path": "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/mica-model-sheet.svg", "media_type": "image/svg+xml", "status": "available", "sha256": "bd70672264cd3b4beb10ceef75d22820b5a95420a77418046a028d222354caf8", "external_location": null, "byte_size": 2713, "notes": "Editable synthetic multi-view reference."},
+    {"role": "rendered-mica-model-sheet", "path": "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/assets/reference/mica-model-sheet.png", "media_type": "image/png", "status": "external", "sha256": "258210655b779386950cc5a71aeef02addd5db2a53b0c98807db99df45c00b0e", "external_location": "Local experiment workspace; deterministic conditioning PNG is retained outside git by default.", "byte_size": 96129, "notes": "Fully opaque 1600 x 1000 reference supplied to every hosted generation."}
+  ],
+  "planned_runs": [
+    {"sequence": 1, "method": "Reference-conditioned front-left hero still", "changed_variable": "Front-left three-quarter full-body view", "purpose": "Establish the first independent rendering."},
+    {"sequence": 2, "method": "Reference-conditioned strict side still", "changed_variable": "Strict side full-body view", "purpose": "Test silhouette and visible-feature consistency."},
+    {"sequence": 3, "method": "Reference-conditioned elevated rear still", "changed_variable": "Elevated rear three-quarter view", "purpose": "Test identity when the front lens is not dominant."},
+    {"sequence": 4, "method": "Reference-conditioned close scan still", "changed_variable": "Close low front scan action", "purpose": "Test identity under crop and action change."}
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "The shared model sheet kept all four outputs recognizably within one Mica family, palette, material, background, and render style.",
+    "Exact identity still drifted: antenna construction changed from one bar to an articulated elbow, far tread construction changed, and RUN-0012-003 introduced a wheel-like undercarriage form.",
+    "RUN-0012-003 ignored the elevated rear-right request and returned another front-biased three-quarter view, so reference conditioning did not guarantee camera compliance.",
+    "Four equal native images and deterministic 1024 exports solved EXP-0011's panel-geometry handoff problem but did not solve subject geometry control.",
+    "All reviewers recommended revision; human_verdict remains null and no capability or technique is promoted."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills/conclusion.md",
+  "next_action": "Use source-authoritative 3D or composited Mica geometry for view changes, and test generation only for background, lighting, or surface treatment around that fixed subject.",
+  "tags": ["subject-consistency", "reference-conditioning", "model-sheet", "four-stills", "independent-generation", "autonomous-cross-review"]
+}

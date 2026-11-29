@@ -1,0 +1,74 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0003",
+  "name": "daisyUI",
+  "category": "ui-system",
+  "resource_type": "open-source-library",
+  "status": "planned-test",
+  "summary": "Tailwind CSS component system with semantic tokens and many switchable built-in themes suitable for controlled same-layout style comparisons.",
+  "roles": [
+    "style-direction-source",
+    "theme-system",
+    "implementation-source"
+  ],
+  "modalities": [
+    "ui",
+    "web"
+  ],
+  "access": {
+    "delivery": [
+      "npm",
+      "css"
+    ],
+    "commercial_model": "open-source",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "permissive-open-source",
+    "code_license": "MIT",
+    "model_license": null,
+    "asset_license": "Review demo assets separately",
+    "requires_review": false,
+    "notes": "Built-in theme names are references, not proof of production suitability."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://daisyui.com/",
+      "kind": "official"
+    },
+    {
+      "label": "Theme documentation",
+      "url": "https://daisyui.com/docs/themes/",
+      "kind": "docs"
+    }
+  ],
+  "candidate_use_cases": [
+    "Rapid theme A/B comparisons with fixed markup.",
+    "Semantic color-token study."
+  ],
+  "known_risks": [
+    "Fast theme switching can disguise weak information architecture.",
+    "Built-in themes may be too generic without further art direction."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0001",
+      "role": "Corporate and retro reference directions",
+      "status": "candidate"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "open-source-library",
+    "ui",
+    "ui-system",
+    "web"
+  ]
+}

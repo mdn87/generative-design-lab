@@ -1,0 +1,152 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0010-004",
+  "experiment_id": "EXP-0010",
+  "run_id": "RUN-0010-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Advisory cross-review consensus",
+    "provider": "codex-team",
+    "model": "deterministic review aggregation",
+    "version": "1.0.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0010-001, EVAL-0010-002, EVAL-0010-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/design-brief.md",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/prompt.txt",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/experiment.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0010-001, EVAL-0010-002, EVAL-0010-003 reported verdicts ['pass', 'pass', 'partial'] and scores [3, 3, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/experiment.json",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/design-brief.md",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/registered-side-by-side.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/source-edges.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/variant-edges.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/edge-difference.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/comparison-manifest.json",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/pixel-difference.png"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0010-001, EVAL-0010-002, EVAL-0010-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/registered-side-by-side.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0010-001, EVAL-0010-002, EVAL-0010-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/prompt.txt",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/edge-difference.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/pixel-difference.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/registered-side-by-side.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/comparison-manifest.json"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0010-001, EVAL-0010-002, EVAL-0010-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/design-brief.md",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/prompt.txt",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "editability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0010-001, EVAL-0010-002, EVAL-0010-003 reported verdicts ['pass', 'pass', 'partial'] and scores [3, 3, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/experiment.json",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/run.json",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/prompt.txt",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/native/build_comparison.py",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/comparison-manifest.json",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/registered-side-by-side.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png"
+      ],
+      "confidence": 0.66
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.66,
+    "summary": "Aggregated independent advisory reviews EVAL-0010-001, EVAL-0010-002, EVAL-0010-003. This is not a human verdict.",
+    "blocking_failures": [
+      "Registered comparison shows small but visible reconstruction of protected feature and contour edges; the variant is not an exact pixel-authoritative material-only edit even though macro geometry remains usable.",
+      "C01 and the exact-placement portion of C02 are not demonstrated: registered review shows reconstructed protected contours, so the variant is not an exact source-authoritative geometry, feature-edge, and camera-pixel derivative.",
+      "The fixed-geometry production handoff is a flattened whole-frame bitmap with no masks, layers, geometry, material passes, or camera data; repairing drift requires regeneration or reconstruction."
+    ]
+  },
+  "limitations": [
+    "Agreement among advisory reviewers does not replace human final authority.",
+    "The aggregation preserves majority agreement and reports ties as inconclusive."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/experiment.json",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/design-brief.md",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/prompt.txt",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/run.json",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/native/build_comparison.py",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/comparison-manifest.json",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/registered-side-by-side.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/source-edges.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/variant-edges.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/edge-difference.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/pixel-difference.png",
+    "rubrics/still-image-design-v1.json",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/notes.md"
+  ],
+  "created_at": "2026-08-23T08:33:04Z"
+}

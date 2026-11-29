@@ -1,0 +1,26 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0012",
+  "name": "Local and Rented Inference Operations",
+  "slug": "local-and-rented-inference-operations",
+  "track": "infrastructure",
+  "status": "unseen",
+  "description": "Run, reproduce, cost, and compare local, hosted, and rental GPU workflows.",
+  "success_definition": "The same benchmark is executed through at least two deployment paths with recorded cost, speed, setup burden, and control.",
+  "prerequisite_ids": [
+    "CAP-0001"
+  ],
+  "evidence": {
+    "experiment_ids": [],
+    "benchmark_ids": [],
+    "notes": ""
+  },
+  "confidence": 0.0,
+  "last_practiced": null,
+  "next_review": null,
+  "gaps": [],
+  "next_action": "Compare a hosted workflow with one rented NVIDIA GPU session after a benchmark exists.",
+  "notes_file": null,
+  "tags": []
+}

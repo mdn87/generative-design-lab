@@ -1,0 +1,160 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0015-007",
+  "experiment_id": "EXP-0015",
+  "run_id": "RUN-0015-001",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Advisory cross-review consensus",
+    "provider": "codex-team",
+    "model": "deterministic review aggregation",
+    "version": "1.0.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "cleanup-burden",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0015-001, EVAL-0015-002, EVAL-0015-003 reported verdicts ['pass', 'partial', 'pass'] and scores [3, 2, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.49
+    },
+    {
+      "criterion_id": "repeatability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "Cross-review inputs EVAL-0015-001, EVAL-0015-002, EVAL-0015-003 reported verdicts ['fail', 'fail', 'fail'] and scores [1, 1, 1]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "criterion_id": "cost-latency",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0015-001, EVAL-0015-002, EVAL-0015-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0015-001, EVAL-0015-002, EVAL-0015-003 reported verdicts ['pass', 'partial', 'pass'] and scores [3, 2, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.5
+    },
+    {
+      "criterion_id": "policy-license",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0015-001, EVAL-0015-002, EVAL-0015-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "criterion_id": "decision-value",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0015-001, EVAL-0015-002, EVAL-0015-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.72
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.48,
+    "summary": "Aggregated independent advisory reviews EVAL-0015-001, EVAL-0015-002, EVAL-0015-003. This is not a human verdict.",
+    "blocking_failures": [
+      "Not reproducible: gpt-image-1 exposes no seed, so the winning R2C3 pixels cannot be regenerated (affects both arms equally).",
+      "Low signal-to-noise: 9 of 12 candidates fail the brief (wheel-vs-tread swaps, squircle container, non-trapezoid body, 3/4 perspective), so the 12-count adds screening labor rather than proportional decision value.",
+      "Repeatability: no seed in gpt-image-1, so the batch and the chosen tile cannot be regenerated; only the saved raster is reproducible.",
+      "Best pick shows an orange dot instead of the specified red triangle, requiring cleanup before delivery.",
+      "No color-locked brand circle: background hue varies widely across the batch, so the delivered badge color is not fixed."
+    ]
+  },
+  "limitations": [
+    "Agreement among advisory reviewers does not replace human final authority.",
+    "The aggregation preserves majority agreement and reports ties as inconclusive."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+    "rubrics/production-readiness-v1.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+  ],
+  "created_at": "2026-08-23T14:07:08Z"
+}

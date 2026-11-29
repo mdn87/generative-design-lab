@@ -1,0 +1,4 @@
+{
+  "frozen_text": "# Motion rendering budget\n\nFreeze this qualification-dependent exception before the Mica video workers start. Both native editors author their motion plan concurrently under the same 30-minute worker limit. The evaluator runs the same qualified local video pipeline exactly once for each submitted plan and serializes GPU use. A plan, still image or animation mock alone is insufficient for a completed motion output. Record queue wait and inference time separately from worker duration. The deterministic evaluator has a 60-minute safety limit per submitted plan. A failed render remains a measured first-attempt failure.\n",
+  "sha256": "bd9c41be03bbb516699dd70a0ec91d46977bebe1fd649b8c8aa789c2b0e9f120"
+}

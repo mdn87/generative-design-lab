@@ -1,0 +1,156 @@
+{
+  "scope": "declared_parameters_only",
+  "passed": true,
+  "checks": [
+    {
+      "name": "lock:interface:host_silhouette:shade_blank.sections",
+      "expected": [
+        {
+          "z": 0.0,
+          "radius": 30.0,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 25.0,
+          "radius": 20.5,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 50.0,
+          "radius": 10.8,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 75.0,
+          "radius": 20.5,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 100.0,
+          "radius": 30.0,
+          "vertices": 64,
+          "rotation": 0
+        }
+      ],
+      "actual": [
+        {
+          "z": 0.0,
+          "radius": 30.0,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 25.0,
+          "radius": 20.5,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 50.0,
+          "radius": 10.8,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 75.0,
+          "radius": 20.5,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 100.0,
+          "radius": 30.0,
+          "vertices": 64,
+          "rotation": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "lock:interface:host_silhouette:fins.host_sections",
+      "expected": [
+        {
+          "z": 0.0,
+          "radius": 30.0
+        },
+        {
+          "z": 25.0,
+          "radius": 20.5
+        },
+        {
+          "z": 50.0,
+          "radius": 10.8
+        },
+        {
+          "z": 75.0,
+          "radius": 20.5
+        },
+        {
+          "z": 100.0,
+          "radius": 30.0
+        }
+      ],
+      "actual": [
+        {
+          "z": 0.0,
+          "radius": 30.0
+        },
+        {
+          "z": 25.0,
+          "radius": 20.5
+        },
+        {
+          "z": 50.0,
+          "radius": 10.8
+        },
+        {
+          "z": 75.0,
+          "radius": 20.5
+        },
+        {
+          "z": 100.0,
+          "radius": 30.0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "lock:param:wall_mm:shade.thickness",
+      "expected": 1.6,
+      "actual": 1.6,
+      "passed": true
+    },
+    {
+      "name": "parameter:param:fin_count",
+      "expected": 48,
+      "actual": 48,
+      "passed": true
+    },
+    {
+      "name": "printability:shade_shell_wall",
+      "expected": {
+        "minimum_mm": 0.8
+      },
+      "actual": 1.6,
+      "passed": true
+    },
+    {
+      "name": "printability:fin_profile_width",
+      "expected": {
+        "minimum_mm": 0.8
+      },
+      "actual": 2.4,
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "No Fusion replay, topology, measured wall thickness, visual verdict or print validation is inferred."
+  ],
+  "subject": "baseline",
+  "native_replay": "not_run",
+  "source_note": "Static declared-parameter checks only; visual candidates are unfrozen and require native calibration."
+}

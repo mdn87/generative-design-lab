@@ -1,0 +1,158 @@
+{
+  "record_type": "pattern_metrics",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0007",
+  "run_id": "RUN-0007-002",
+  "renderer": "ImageMagick",
+  "field_size_pixels": 768,
+  "wrap_validation": {
+    "complete": true,
+    "required_case_count": 3,
+    "validated_case_count": 3,
+    "missing_counterparts": {},
+    "cases": {
+      "horizontal-edge-orbit": [
+        {
+          "x": 0,
+          "y": 104
+        },
+        {
+          "x": 256,
+          "y": 104
+        }
+      ],
+      "vertical-edge-capsule": [
+        {
+          "x": 164,
+          "y": 0
+        },
+        {
+          "x": 164,
+          "y": 256
+        }
+      ],
+      "four-corner-signal": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 256,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 256
+        },
+        {
+          "x": 256,
+          "y": 256
+        }
+      ]
+    }
+  },
+  "scale_metrics": {
+    "small": {
+      "horizontal_mismatch_pixels": 0,
+      "horizontal_max_channel_delta": 0,
+      "vertical_mismatch_pixels": 0,
+      "vertical_max_channel_delta": 0,
+      "vertical_seam_gradient_max": 4.739583,
+      "vertical_internal_gradient_p95": 15.340278,
+      "vertical_seam_to_p95_ratio": 0.308963,
+      "horizontal_seam_gradient_max": 13.208333,
+      "horizontal_internal_gradient_p95": 19.173611,
+      "horizontal_seam_to_p95_ratio": 0.688881,
+      "passes_predeclared_threshold": true,
+      "opaque_pixels": 589824,
+      "unique_rgba_colors": 632,
+      "repeat_size_pixels": 96,
+      "exact_periodicity_pass": true
+    },
+    "medium": {
+      "horizontal_mismatch_pixels": 0,
+      "horizontal_max_channel_delta": 0,
+      "vertical_mismatch_pixels": 0,
+      "vertical_max_channel_delta": 0,
+      "vertical_seam_gradient_max": 3.378472,
+      "vertical_internal_gradient_p95": 10.946181,
+      "vertical_seam_to_p95_ratio": 0.308644,
+      "horizontal_seam_gradient_max": 7.920139,
+      "horizontal_internal_gradient_p95": 12.395833,
+      "horizontal_seam_to_p95_ratio": 0.638936,
+      "passes_predeclared_threshold": true,
+      "opaque_pixels": 589824,
+      "unique_rgba_colors": 904,
+      "repeat_size_pixels": 192,
+      "exact_periodicity_pass": true
+    },
+    "large": {
+      "horizontal_mismatch_pixels": 0,
+      "horizontal_max_channel_delta": 0,
+      "vertical_mismatch_pixels": 0,
+      "vertical_max_channel_delta": 0,
+      "vertical_seam_gradient_max": 2.867188,
+      "vertical_internal_gradient_p95": 8.954427,
+      "vertical_seam_to_p95_ratio": 0.320198,
+      "horizontal_seam_gradient_max": 5.996094,
+      "horizontal_internal_gradient_p95": 9.283854,
+      "horizontal_seam_to_p95_ratio": 0.645863,
+      "passes_predeclared_threshold": true,
+      "opaque_pixels": 589824,
+      "unique_rgba_colors": 1034,
+      "repeat_size_pixels": 256,
+      "exact_periodicity_pass": true
+    }
+  },
+  "all_exact_periodicity_pass": true,
+  "all_seam_prominence_pass": true,
+  "tracked_assets": [
+    {
+      "path": "output/source-tile.svg",
+      "sha256": "3b5b3b0ae52b827d6c3d476d244871fb5941687ad8dd8383e16f102be40f6519",
+      "byte_size": 4629
+    },
+    {
+      "path": "output/repeat-small.svg",
+      "sha256": "61d7fb2eb5880a130a001f792696210cb73b29f4546140a6d7bea908c7268602",
+      "byte_size": 4895
+    },
+    {
+      "path": "output/repeat-medium.svg",
+      "sha256": "578897b11a2574288b9583c472f745ae08a0b99a475c2f9a8d1164643645bc5d",
+      "byte_size": 4903
+    },
+    {
+      "path": "output/repeat-large.svg",
+      "sha256": "bd5cbe3e591f033b054107c6a7a6021ab07ba264c07075f18e9fc14321fea3e9",
+      "byte_size": 4898
+    },
+    {
+      "path": "output/component-manifest.json",
+      "sha256": "e3610b87ecb7a1461aad137c1e3cfb371f01920c02cc4c1b3bd0a167b10f2275",
+      "byte_size": 3843
+    }
+  ],
+  "preview_assets": [
+    {
+      "path": "output/source-tile-preview.png",
+      "sha256": "312a5e0b62b7b9d106ab720ad049859d22b64c8161f323f5658af4ed519a0e10",
+      "byte_size": 16492
+    },
+    {
+      "path": "output/repeat-small-preview.png",
+      "sha256": "5b3ac456cd50f4c2dee50f1eb14418f4d4cfbdc3e8a60e8db864d8240970e50f",
+      "byte_size": 57457
+    },
+    {
+      "path": "output/repeat-medium-preview.png",
+      "sha256": "341b61561c9f8c2c7f07dad4677d552f60c160d33b6bad3d32300faabb6d971e",
+      "byte_size": 61745
+    },
+    {
+      "path": "output/repeat-large-preview.png",
+      "sha256": "edb560246531b80fe975df822b48c2be68c217c08ce9d4b545be8089f85aba15",
+      "byte_size": 61358
+    }
+  ]
+}

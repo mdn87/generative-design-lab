@@ -1,0 +1,132 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0003-004",
+  "experiment_id": "EXP-0003",
+  "run_id": "RUN-0003-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Codex production-retouch review",
+    "provider": "OpenAI",
+    "model": "Codex session model (exact revision unknown)",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The preservation-first candidate removes the complete large center bust, necklace, pendant, base contact, and obvious cast shadow without inserting a substitute object.",
+        "The newly exposed enclosure and tabletop read as physically plausible at normal viewing size, but the preservation hierarchy does not achieve its main invariant because the complete frame was regenerated."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The original top-to-bottom composition and reading order remain recognizable: headline, blue divider, supporting copy, CNC machine, tabletop objects, and footer claims occupy their broad source regions.",
+        "The output changes the source from 680 x 870 to 1118 x 1407 and therefore fails the explicit crop, resolution, and aspect-ratio invariants.",
+        "Outside the removal patch, the remaining busts and jewelry, chess-piece lineup, loose tabletop objects, machine enclosure edges, screen UI, controls, background shelving, and footer rendering all show redraw or displacement."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/run.json",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The headline remains dominant, the CNC machine remains the primary product subject, and the supporting sentence and footer benefits retain subordinate roles.",
+        "The cleared space makes the CNC enclosure more prominent without introducing a new competing focal point."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The removal patch contains no clear jewelry fragment, necklace trace, bust silhouette, repeated wood tile, hard seam, or floating target shadow at full-output inspection.",
+        "The reconstructed white housing and table are visually credible in isolation, but nontrivial unrelated defects remain: small CNC controls and screen content drift, M5 microcopy is re-rendered, retained jewelry changes, and chess pieces and small table debris are altered or moved.",
+        "The large headline, supporting copy, and footer text remain readable, yet exact type edges, spacing, icon strokes, and tiny product labels were regenerated rather than preserved."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Warm directional product lighting, wood color, dark room staging, pale machine materials, and the white-and-blue graphic system remain coherent with the source.",
+        "The preservation-first wording avoids a visible global restyle, although it does not prevent source-detail regeneration."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The handoff is one flattened PNG without an edit mask, layers, editable text, native workflow export, or a source-sized reconstruction patch.",
+        "Because the frame and aspect ratio changed and unrelated source pixels were redrawn, a retoucher would need to align and resample the candidate, isolate the useful patch, rebuild its boundary, and composite it over the authoritative source before production use."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/run.json",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.98,
+    "summary": "The preservation-first instruction removes the target cleanly and reconstructs a plausible visible enclosure and tabletop, but it does not localize the edit. Full-frame redraw, changed aspect and resolution, altered CNC and prop details, re-rendered typography, and a flattened handoff violate the source-authoritative production requirements. The extra preservation language therefore does not make this result production-ready. This advisory finding cannot create the experiment's human verdict or advance a capability.",
+    "blocking_failures": [
+      "The preservation-first hierarchy did not keep composition, typography, product geometry, and foreground details unchanged outside the target patch.",
+      "The 1118 x 1407 output changes the source's 680 x 870 dimensions and exact portrait aspect ratio.",
+      "No mask, source-aligned patch, layers, editable typography, or native edit record supports a controlled production handoff."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict, promote a technique, or advance a capability.",
+    "No pixel-registered difference map or source-aligned overlay was available; unrelated redraw findings are based on original-detail visual comparison and recorded dimensions.",
+    "The true CNC geometry and tabletop content hidden by the bust are unknowable from the flattened source, so the reconstruction can be judged visually plausible but not verified as physically accurate.",
+    "No conventional retouch baseline, manual cleanup measurement, direct cost, print proof, or downstream production integration test was available."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/run.json",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/prompt.txt",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+  ],
+  "created_at": "2026-08-23T06:38:22Z"
+}

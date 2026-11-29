@@ -1,0 +1,64 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0017",
+  "name": "ShapeCast",
+  "category": "generative-3d",
+  "resource_type": "local-commercial-tool",
+  "status": "watchlist",
+  "summary": "Newly marketed offline text-to-3D application offering local generation under a one-time purchase model.",
+  "roles": [
+    "local-3d-generation",
+    "text-to-3d",
+    "3d-print-candidate"
+  ],
+  "modalities": [
+    "3d"
+  ],
+  "access": {
+    "delivery": [
+      "desktop"
+    ],
+    "commercial_model": "one-time-license",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "commercial-proprietary",
+    "code_license": null,
+    "model_license": "Vendor terms not independently verified",
+    "asset_license": "Output rights require verification",
+    "requires_review": true,
+    "notes": "Do not treat offline operation, lifetime access, or commercial output rights as verified until terms and installer behavior are reviewed."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://shapecast.io/",
+      "kind": "official"
+    },
+    {
+      "label": "Community due-diligence discussion",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1vdo5ol/shapecastio_offline_3d_asset_creator_like_meshy/",
+      "kind": "community"
+    }
+  ],
+  "candidate_use_cases": [
+    "Potential offline alternative to credit-based 3D services."
+  ],
+  "known_risks": [
+    "Very new vendor with limited independent history.",
+    "Model provenance, hardware requirements, update policy, telemetry, and license scope need verification."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "generative-3d",
+    "local-commercial-tool"
+  ]
+}

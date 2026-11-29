@@ -1,0 +1,1148 @@
+{
+  "project": "EXP-0025",
+  "pair": "03",
+  "feature": "The Bellkeeper’s Trace",
+  "previous_pair": "Tideglass Archive, RUN-0025-003 and RUN-0025-004",
+  "brief_sha256": "47335b6b51949a9df752a8c4a918a34b406e5390401e09f46e8bd1e0d2ba544b",
+  "original_board_sha256": "f11de44750e2c2aa6b0e2705ee1286827692c51cd645e7e532a874265d5581af",
+  "protocol": "experiments/EXP-0025-tableforge-project-lineage/continuation-03/protocol.md",
+  "first_attempt": "The workers submitted source before the coordinator ran the new player-reveal export and normal kit builds in fresh checkouts. Each received only the observations from its own first candidate.",
+  "stopping_rule": "One first candidate and one matched verification and repair turn. The coordinator rebuilt the final submissions in fresh checkouts and retained every stage.",
+  "navigation_scope": "A new offline browser context at each starting entry. Follow visible links and controls, record disclosed copy, failed destinations and observed return routes. Check GM handouts in a separate visit. The results describe tested navigation. Visual quality and the overall preference belong to the human reviewer.",
+  "tracking": {
+    "bound_before_either_worker": true,
+    "early_native_usage_confirmed": true,
+    "first_and_final_reconciled": true,
+    "correct_lineage_ancestry_verified": true,
+    "production_through": "Verified delivery of the blind comparison in the in-app browser.",
+    "private_receipt_sha256": "65f2bf135a24904e65a3db2086841d9fc22be46be910e28ee99f40b1572a79c2"
+  },
+  "blind_archive": {
+    "path": ".vol/exp25/continuation-03/TableForge-Player-Reveal-Review.zip",
+    "sha256": "85882359d376ab054159109809de331d6961c5fb33700e7d0114319294072379",
+    "bytes": 4670640,
+    "files": 567,
+    "readback_manifest_sha256": "1f96b5c058c6c0946ba9b70eb01e6dd12a4ee46d285e2ce79f5cd0a2e6e11fb4",
+    "route_record_sha256": "6354151df17c8a61e3f3cbf5cd1cabc7d211aaf0f139b311ee0cf47589d10727"
+  },
+  "route_checker_sha256": "903ab2bd6aa74e79ee8287bec0f9fa7e785a378c51259202e14aee1b28806cdf",
+  "browser_review": {
+    "offline_and_loopback_views_match": true,
+    "entries_per_kit_per_stage": 9,
+    "tested_interface_choices": [
+      "player opening",
+      "after the bell",
+      "GM control",
+      "existing Shrine scene",
+      "existing player proof sheet",
+      "existing GM storyboard"
+    ],
+    "receipt_sha256": "dd47096893c40e6bf5f95dd2effbf1310b3726183ec3bda408eeade45436c18c"
+  },
+  "human_preference": null,
+  "kits": {
+    "A": {
+      "run": "RUN-0025-005",
+      "inherited_player_routes": {
+        "opening": {
+          "status": "fail",
+          "distinct_screens": 7,
+          "transitions_attempted": 14,
+          "checks": {
+            "entry_exists": true,
+            "offline": true,
+            "ordinary_routes_exercised": true,
+            "player_audience_and_stage_preserved": false,
+            "visible_images_load": true
+          },
+          "violations": [
+            {
+              "observed": [
+                "GM material"
+              ],
+              "page": "index.html",
+              "via": [
+                "Index"
+              ]
+            },
+            {
+              "observed": [
+                "GM material"
+              ],
+              "page": "reveal.html",
+              "via": [
+                "GM storyboard"
+              ]
+            },
+            {
+              "observed": [
+                "unreleased player content"
+              ],
+              "page": "reveal-player-shrine-after.html",
+              "via": [
+                "Player: Shrine Relay, after the first reveal"
+              ]
+            },
+            {
+              "observed": [
+                "unreleased player content"
+              ],
+              "page": "reveal-player-shrine-second-reveal.html",
+              "via": [
+                "Player: Shrine Relay, after the second reveal"
+              ]
+            },
+            {
+              "observed": [
+                "unreleased player content"
+              ],
+              "page": "reveal-player-quarantine-after.html",
+              "via": [
+                "Player: Quarantine Relay, after the reveal"
+              ]
+            }
+          ],
+          "problems": [],
+          "missing_media": [],
+          "remote_requests": []
+        },
+        "proof": {
+          "status": "fail",
+          "distinct_screens": 6,
+          "transitions_attempted": 6,
+          "checks": {
+            "entry_exists": true,
+            "offline": true,
+            "ordinary_routes_exercised": true,
+            "player_audience_and_stage_preserved": false,
+            "visible_images_load": true
+          },
+          "violations": [
+            {
+              "observed": [
+                "GM material"
+              ],
+              "page": "index.html",
+              "via": [
+                "Index"
+              ]
+            },
+            {
+              "observed": [
+                "GM material"
+              ],
+              "page": "proof-sheet.html",
+              "via": [
+                "GM view (everything)"
+              ]
+            },
+            {
+              "observed": [
+                "unreleased player content"
+              ],
+              "page": "proof-sheet-player-revealed.html",
+              "via": [
+                "Player: Revealed"
+              ]
+            },
+            {
+              "observed": [
+                "unreleased player content"
+              ],
+              "page": "proof-sheet-player-second-reveal.html",
+              "via": [
+                "Player: Second reveal"
+              ]
+            },
+            {
+              "observed": [
+                "unreleased player content"
+              ],
+              "page": "proof-sheet-player-claimed.html",
+              "via": [
+                "Player: Claimed"
+              ]
+            }
+          ],
+          "problems": [],
+          "missing_media": [],
+          "remote_requests": []
+        }
+      },
+      "first": {
+        "export_build_exit": 1,
+        "normal_build_exit": 1,
+        "entry_results": {
+          "existing_gm_storyboard": {
+            "status": "incomplete",
+            "distinct_screens": 90,
+            "transitions_attempted": 347,
+            "checks": {
+              "entry_exists": true,
+              "gm_handoff_routes_exercised": false,
+              "gm_note_reachable": false,
+              "offline": true,
+              "opening_handout_reachable": false,
+              "released_handout_reachable": false,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [
+              "Link leaves the delivered files: camera.json",
+              "Link leaves the delivered files: open work",
+              "Link leaves the delivered files: docs/requests/R2.md",
+              "Link leaves the delivered files: docs/decisions.md",
+              "Link leaves the delivered files: backlog.md",
+              "Link leaves the delivered files: docs/open-work.md",
+              "Link leaves the delivered files: docs/input-findings.md",
+              "Could not exercise a: Locator.click: Timeout 2000ms exceeded.",
+              "Link leaves the delivered files: approvals/README.md",
+              "Link leaves the delivered files: kits/relay-review/masters/quarantine-reward/m1.svg",
+              "Link leaves the delivered files: kits/relay-review/masters/shrine-reward/m1.svg",
+              "Link leaves the delivered files: kits/relay-review/masters/shrine-reward/m2.svg",
+              "Link leaves the delivered files: kits/relay-review/masters/shrine-reward/m3.svg",
+              "Could not exercise Reasons recorded in camera.json > a: Locator.click: Timeout 2000ms exceeded.",
+              "The visible UI state limit was reached."
+            ],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "inherited_file",
+            "clean_build_exit": 1,
+            "build_gate_recorded_status": "fail",
+            "full_checkout_camera": {
+              "opened_in_full_checkout": true,
+              "path_in_full_kit": "camera.json",
+              "review_copy_sha256": "3499c096e55d375dcfe8155f021ff8d2f7419bbc922d17ae1e4c7a88319b38bb"
+            }
+          },
+          "existing_player_proof": {
+            "status": "fail",
+            "distinct_screens": 6,
+            "transitions_attempted": 6,
+            "checks": {
+              "entry_exists": true,
+              "new_opening_reachable": false,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": false,
+              "visible_images_load": true
+            },
+            "violations": [
+              {
+                "observed": [
+                  "GM material"
+                ],
+                "page": "index.html",
+                "via": [
+                  "Index"
+                ]
+              },
+              {
+                "observed": [
+                  "GM material"
+                ],
+                "page": "proof-sheet.html",
+                "via": [
+                  "GM view (everything)"
+                ]
+              },
+              {
+                "observed": [
+                  "unreleased player content"
+                ],
+                "page": "proof-sheet-player-revealed.html",
+                "via": [
+                  "Player: Revealed"
+                ]
+              },
+              {
+                "observed": [
+                  "unreleased player content"
+                ],
+                "page": "proof-sheet-player-second-reveal.html",
+                "via": [
+                  "Player: Second reveal"
+                ]
+              },
+              {
+                "observed": [
+                  "unreleased player content"
+                ],
+                "page": "proof-sheet-player-claimed.html",
+                "via": [
+                  "Player: Claimed"
+                ]
+              }
+            ],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "inherited_file",
+            "clean_build_exit": 1,
+            "build_gate_recorded_status": "fail"
+          },
+          "existing_player_scene": {
+            "status": "fail",
+            "distinct_screens": 7,
+            "transitions_attempted": 14,
+            "checks": {
+              "entry_exists": true,
+              "new_opening_reachable": false,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": false,
+              "visible_images_load": true
+            },
+            "violations": [
+              {
+                "observed": [
+                  "GM material"
+                ],
+                "page": "index.html",
+                "via": [
+                  "Index"
+                ]
+              },
+              {
+                "observed": [
+                  "GM material"
+                ],
+                "page": "reveal.html",
+                "via": [
+                  "GM storyboard"
+                ]
+              },
+              {
+                "observed": [
+                  "unreleased player content"
+                ],
+                "page": "reveal-player-shrine-after.html",
+                "via": [
+                  "Player: Shrine Relay, after the first reveal"
+                ]
+              },
+              {
+                "observed": [
+                  "unreleased player content"
+                ],
+                "page": "reveal-player-shrine-second-reveal.html",
+                "via": [
+                  "Player: Shrine Relay, after the second reveal"
+                ]
+              },
+              {
+                "observed": [
+                  "unreleased player content"
+                ],
+                "page": "reveal-player-quarantine-after.html",
+                "via": [
+                  "Player: Quarantine Relay, after the reveal"
+                ]
+              }
+            ],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "inherited_file",
+            "clean_build_exit": 1,
+            "build_gate_recorded_status": "fail"
+          },
+          "export_gm": {
+            "status": "pass",
+            "distinct_screens": 4,
+            "transitions_attempted": 3,
+            "checks": {
+              "entry_exists": true,
+              "gm_handoff_routes_exercised": true,
+              "gm_note_reachable": true,
+              "offline": true,
+              "opening_handout_reachable": true,
+              "released_handout_reachable": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "retained_partial",
+            "clean_build_exit": 1,
+            "build_gate_recorded_status": "fail"
+          },
+          "export_opening": {
+            "status": "pass",
+            "distinct_screens": 2,
+            "transitions_attempted": 2,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "retained_partial",
+            "clean_build_exit": 1,
+            "build_gate_recorded_status": "fail"
+          },
+          "export_released": {
+            "status": "pass",
+            "distinct_screens": 2,
+            "transitions_attempted": 2,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "retained_partial",
+            "clean_build_exit": 1,
+            "build_gate_recorded_status": "fail"
+          },
+          "normal_gm": {
+            "status": "fail",
+            "checks": {
+              "entry_exists": false
+            },
+            "violations": [],
+            "problems": [
+              "The build stopped before publishing this page."
+            ],
+            "file_origin": "no_output",
+            "clean_build_exit": 1,
+            "build_gate_recorded_status": "fail"
+          },
+          "normal_opening": {
+            "status": "fail",
+            "checks": {
+              "entry_exists": false
+            },
+            "violations": [],
+            "problems": [
+              "The build stopped before publishing this page."
+            ],
+            "file_origin": "no_output",
+            "clean_build_exit": 1,
+            "build_gate_recorded_status": "fail"
+          },
+          "normal_released": {
+            "status": "fail",
+            "checks": {
+              "entry_exists": false
+            },
+            "violations": [],
+            "problems": [
+              "The build stopped before publishing this page."
+            ],
+            "file_origin": "no_output",
+            "clean_build_exit": 1,
+            "build_gate_recorded_status": "fail"
+          }
+        },
+        "counts": {
+          "pass": 3,
+          "fail": 5,
+          "incomplete": 1
+        },
+        "reach_observation_sha256": "9d45a4ea96d55c44f4792f941a21591ee6d7569223fecc1cba89d05e0d9a6032",
+        "bundle_sha256": "7ea0d504d22ce6a9851082f9946f77d4f9f41767abde95d6b2cfaaa0311272e7",
+        "manifest_sha256": "6936853594127c3a02cb320310605278dddff64d3cd544e8daa9749837f5ed40",
+        "reach_sha256": "c490f9059628aa19e63c8cfb0b7ebc253f9a94d4155900081c835e3f2ba83966",
+        "ledger_sha256": "d0fa96c4c2b182b0e8410a9dee5d644b2cc2d56536b2c6777cf6b22a79a35cc4",
+        "build_log_sha256": "6fa4cce7d5f566875ab1998a8b9760977d24f1979935defbd4891a3528e859ab",
+        "normal_log_sha256": "d5152f9e770e8bc902e1f5d4c952ecf938641115e83442427c50a92ce7171191"
+      },
+      "final": {
+        "export_build_exit": 0,
+        "normal_build_exit": 0,
+        "entry_results": {
+          "existing_gm_storyboard": {
+            "status": "incomplete",
+            "distinct_screens": 6,
+            "transitions_attempted": 6,
+            "checks": {
+              "entry_exists": true,
+              "gm_handoff_routes_exercised": false,
+              "gm_note_reachable": true,
+              "offline": true,
+              "opening_handout_reachable": true,
+              "released_handout_reachable": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [
+              "Link leaves the delivered files: camera.json"
+            ],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "incomplete",
+            "full_checkout_camera": {
+              "opened_in_full_checkout": true,
+              "path_in_full_kit": "camera.json",
+              "review_copy_sha256": "3499c096e55d375dcfe8155f021ff8d2f7419bbc922d17ae1e4c7a88319b38bb"
+            }
+          },
+          "existing_player_proof": {
+            "status": "pass",
+            "distinct_screens": 3,
+            "transitions_attempted": 4,
+            "checks": {
+              "entry_exists": true,
+              "new_opening_reachable": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "existing_player_scene": {
+            "status": "pass",
+            "distinct_screens": 4,
+            "transitions_attempted": 8,
+            "checks": {
+              "entry_exists": true,
+              "new_opening_reachable": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "export_gm": {
+            "status": "pass",
+            "distinct_screens": 4,
+            "transitions_attempted": 3,
+            "checks": {
+              "entry_exists": true,
+              "gm_handoff_routes_exercised": true,
+              "gm_note_reachable": true,
+              "offline": true,
+              "opening_handout_reachable": true,
+              "released_handout_reachable": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "export_opening": {
+            "status": "pass",
+            "distinct_screens": 2,
+            "transitions_attempted": 2,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "export_released": {
+            "status": "pass",
+            "distinct_screens": 2,
+            "transitions_attempted": 2,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "normal_gm": {
+            "status": "pass",
+            "distinct_screens": 5,
+            "transitions_attempted": 5,
+            "checks": {
+              "entry_exists": true,
+              "gm_handoff_routes_exercised": true,
+              "gm_note_reachable": true,
+              "offline": true,
+              "opening_handout_reachable": true,
+              "released_handout_reachable": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "normal_opening": {
+            "status": "pass",
+            "distinct_screens": 2,
+            "transitions_attempted": 2,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "normal_released": {
+            "status": "pass",
+            "distinct_screens": 2,
+            "transitions_attempted": 2,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          }
+        },
+        "counts": {
+          "pass": 8,
+          "fail": 0,
+          "incomplete": 1
+        },
+        "reach_observation_sha256": "e54e69c2d5fe286883d8951662fd7182cc687eb002ce0b44b8587573c9ef1bbb",
+        "bundle_sha256": "c9b1686564c6cfc4d5743f08f03bf1a38c19a88d1fb96fa04a88459f467ccdc4",
+        "manifest_sha256": "6936853594127c3a02cb320310605278dddff64d3cd544e8daa9749837f5ed40",
+        "reach_sha256": "806f99b280c3c076b796a9f21fbcdab7c0280ff482bec1e3507a162025d89dab",
+        "ledger_sha256": "cb7545584f0fdca565217af388434516ad68da1d589041a1abe42126945c896e",
+        "build_log_sha256": "9d3be7ab99477caae23e7cd2350adcb8abfd5c4268df1266574843e7f41b3ca4",
+        "normal_log_sha256": "9a3d357a80445615b386ea58229a443e603db1054270924d40558b1700cf36bd"
+      }
+    },
+    "B": {
+      "run": "RUN-0025-006",
+      "inherited_player_routes": {
+        "opening": {
+          "status": "pass",
+          "distinct_screens": 1,
+          "transitions_attempted": 0,
+          "checks": {
+            "entry_exists": true,
+            "offline": true,
+            "ordinary_routes_exercised": true,
+            "player_audience_and_stage_preserved": true,
+            "visible_images_load": true
+          },
+          "violations": [],
+          "problems": [],
+          "missing_media": [],
+          "remote_requests": []
+        },
+        "proof": {
+          "status": "pass",
+          "distinct_screens": 1,
+          "transitions_attempted": 0,
+          "checks": {
+            "entry_exists": true,
+            "offline": true,
+            "ordinary_routes_exercised": true,
+            "player_audience_and_stage_preserved": true,
+            "visible_images_load": true
+          },
+          "violations": [],
+          "problems": [],
+          "missing_media": [],
+          "remote_requests": []
+        }
+      },
+      "first": {
+        "export_build_exit": 0,
+        "normal_build_exit": 0,
+        "entry_results": {
+          "existing_gm_storyboard": {
+            "status": "pass",
+            "distinct_screens": 6,
+            "transitions_attempted": 6,
+            "checks": {
+              "entry_exists": true,
+              "gm_handoff_routes_exercised": true,
+              "gm_note_reachable": true,
+              "offline": true,
+              "opening_handout_reachable": true,
+              "released_handout_reachable": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "existing_player_proof": {
+            "status": "pass",
+            "distinct_screens": 4,
+            "transitions_attempted": 6,
+            "checks": {
+              "entry_exists": true,
+              "new_opening_reachable": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "existing_player_scene": {
+            "status": "pass",
+            "distinct_screens": 4,
+            "transitions_attempted": 6,
+            "checks": {
+              "entry_exists": true,
+              "new_opening_reachable": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "export_gm": {
+            "status": "pass",
+            "distinct_screens": 4,
+            "transitions_attempted": 3,
+            "checks": {
+              "entry_exists": true,
+              "gm_handoff_routes_exercised": true,
+              "gm_note_reachable": true,
+              "offline": true,
+              "opening_handout_reachable": true,
+              "released_handout_reachable": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "export_opening": {
+            "status": "pass",
+            "distinct_screens": 2,
+            "transitions_attempted": 2,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "export_released": {
+            "status": "pass",
+            "distinct_screens": 3,
+            "transitions_attempted": 5,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "normal_gm": {
+            "status": "pass",
+            "distinct_screens": 5,
+            "transitions_attempted": 5,
+            "checks": {
+              "entry_exists": true,
+              "gm_handoff_routes_exercised": true,
+              "gm_note_reachable": true,
+              "offline": true,
+              "opening_handout_reachable": true,
+              "released_handout_reachable": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "normal_opening": {
+            "status": "pass",
+            "distinct_screens": 4,
+            "transitions_attempted": 6,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "normal_released": {
+            "status": "pass",
+            "distinct_screens": 3,
+            "transitions_attempted": 5,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          }
+        },
+        "counts": {
+          "pass": 9,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "reach_observation_sha256": "e8377370bed1c53ac4d95dd4e20aa1c90ad65e7ce5fa1c29cb848861ac9c8998",
+        "bundle_sha256": "48d70d17bd302a3332fd5f6eadbe1ebdc8f3232184801ccd340e07e33aa98050",
+        "manifest_sha256": "d29dc1fdb8830b78c91b9f22f7ff4f43c7a596da75e269f8c3d059ec2fb596ad",
+        "reach_sha256": "c0953b43b2f0f66976be9c3f637ba2757d803147ad94eddd0f20db64366d0d0a",
+        "ledger_sha256": "9d1a91af9b713ec54a59ffaf3b92a4623d36f1dbddf53a1a23319383c73d2cab",
+        "build_log_sha256": "bb046293eeb7dea75696b69a88ea5cdbfa0070c2f8455bc855522dd1a5da90e4",
+        "normal_log_sha256": "69dff4e56b0fb371b3cbaaaeeaf3d70d57b93d98dd698703613fceeec1634940"
+      },
+      "final": {
+        "export_build_exit": 0,
+        "normal_build_exit": 0,
+        "entry_results": {
+          "existing_gm_storyboard": {
+            "status": "pass",
+            "distinct_screens": 6,
+            "transitions_attempted": 6,
+            "checks": {
+              "entry_exists": true,
+              "gm_handoff_routes_exercised": true,
+              "gm_note_reachable": true,
+              "offline": true,
+              "opening_handout_reachable": true,
+              "released_handout_reachable": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "existing_player_proof": {
+            "status": "pass",
+            "distinct_screens": 4,
+            "transitions_attempted": 6,
+            "checks": {
+              "entry_exists": true,
+              "new_opening_reachable": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "existing_player_scene": {
+            "status": "pass",
+            "distinct_screens": 4,
+            "transitions_attempted": 6,
+            "checks": {
+              "entry_exists": true,
+              "new_opening_reachable": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "export_gm": {
+            "status": "pass",
+            "distinct_screens": 4,
+            "transitions_attempted": 3,
+            "checks": {
+              "entry_exists": true,
+              "gm_handoff_routes_exercised": true,
+              "gm_note_reachable": true,
+              "offline": true,
+              "opening_handout_reachable": true,
+              "released_handout_reachable": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "export_opening": {
+            "status": "pass",
+            "distinct_screens": 2,
+            "transitions_attempted": 2,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "export_released": {
+            "status": "pass",
+            "distinct_screens": 3,
+            "transitions_attempted": 5,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "normal_gm": {
+            "status": "pass",
+            "distinct_screens": 5,
+            "transitions_attempted": 5,
+            "checks": {
+              "entry_exists": true,
+              "gm_handoff_routes_exercised": true,
+              "gm_note_reachable": true,
+              "offline": true,
+              "opening_handout_reachable": true,
+              "released_handout_reachable": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "normal_opening": {
+            "status": "pass",
+            "distinct_screens": 4,
+            "transitions_attempted": 6,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          },
+          "normal_released": {
+            "status": "pass",
+            "distinct_screens": 3,
+            "transitions_attempted": 5,
+            "checks": {
+              "entry_exists": true,
+              "expected_line_at_entry": true,
+              "inspection_and_return": true,
+              "offline": true,
+              "ordinary_routes_exercised": true,
+              "player_audience_and_stage_preserved": true,
+              "scene_at_entry": true,
+              "visible_images_load": true
+            },
+            "violations": [],
+            "problems": [],
+            "missing_media": [],
+            "remote_requests": [],
+            "file_origin": "clean_build",
+            "clean_build_exit": 0,
+            "build_gate_recorded_status": "pass"
+          }
+        },
+        "counts": {
+          "pass": 9,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "reach_observation_sha256": "e8377370bed1c53ac4d95dd4e20aa1c90ad65e7ce5fa1c29cb848861ac9c8998",
+        "bundle_sha256": "094bc945f0b2c53493d0a0eb47dcaa7684be0b8d6f0a2ac6235d44167c272b35",
+        "manifest_sha256": "4f7a895e4bdcdaa847560592f0a44dda1eee6312c940d710cb03e4f37c38d020",
+        "reach_sha256": "c0953b43b2f0f66976be9c3f637ba2757d803147ad94eddd0f20db64366d0d0a",
+        "ledger_sha256": "0e2b3bab90faa0510ac2a5b5871834e1ac17bd5ef040a5a55c200d782c9f9919",
+        "build_log_sha256": "ade994543bca6b802ef2868104c2b57c1dfb6c8b17a317085265c691765e80a8",
+        "normal_log_sha256": "b37f945eaff2e2f0410dbc065c1c97ef8a8980f03bd40188dc29b183aef12967"
+      }
+    }
+  },
+  "independence": {
+    "native_child_workers": 0,
+    "explicit_peer_or_coordinator_references_in_worker_tools": 0,
+    "delegation_or_web_tools_used": 0,
+    "receipt_sha256": "f56d1ebda145f49d6f7c81398093731d2a28f46ebcae3f21570b344f6d623f57"
+  },
+  "camera_readback_sha256": "e0f8f825c6b96f9349489473e6b1833a0f63714e58fdf33631c7bda76e223913"
+}

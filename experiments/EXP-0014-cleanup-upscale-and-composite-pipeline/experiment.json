@@ -1,0 +1,74 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0014",
+  "title": "Cleanup, Upscale, and Composite Pipeline",
+  "slug": "cleanup-upscale-and-composite-pipeline",
+  "status": "concluded",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Does routing a generated product artifact through a real cleanup, upscale, and composite pipeline reduce finishing work versus conventional retouching, and does it hand off cleanly?",
+  "design_problem": "Take one generated Mica product artifact through actual finishing (subject cutout/mask, 2x upscale, composite onto a designed brand plate with a type-safe headline zone, color match, and grain) and measure cleanup burden, integration quality, reproducibility, cost, and handoff.",
+  "intended_deliverable": "A finished product-hero composite, the intermediate finishing layers as deterministic reproducible evidence, timing and cost, and advisory production-readiness cross-review.",
+  "hypothesis": "A generated subject plus a deterministic ImageMagick finishing pipeline will meet cleanup, handoff, and repeatability gates with meaningfully less manual masking than a conventional pen-tool retouch baseline; a transparent-background generation will further cut the cutout burden.",
+  "baseline": {
+    "type": "manual_workflow",
+    "description": "Conventional finishing of one studio product render: manual pen-tool or select-subject mask, edge and shadow cleanup, upscale, composite onto a designed plate, color match, and grain match. For a graduated studio backdrop with a soft contact shadow this is typically 20-40 minutes of skilled retouch for a clean cutout plus shadow reconstruction.",
+    "measured": false,
+    "metrics": {"active_time_minutes": null, "elapsed_time_minutes": null, "direct_cost": null, "revision_count": null, "quality_notes": "Industry-typical estimate; not stopwatch-measured. Used as a qualitative reference for cleanup burden, not a cost claim."},
+    "artifact_refs": [],
+    "notes": "The comparison of interest is masking/cleanup burden and handoff, holding the composite target constant across two source-masking strategies."
+  },
+  "constraints": [
+    "Use one generated Mica artifact as the finishing input; do not redesign the subject.",
+    "Composite onto the same editable brand plate with a type-safe headline zone in the left 40%.",
+    "Every finishing step is deterministic (fixed ImageMagick -seed, metadata stripped) so two executions reproduce byte-identical outputs.",
+    "Do not apply manual semantic retouch; document the automated result honestly, including any residue.",
+    "Record the finishing recipe, the intermediate layers, hashes, dimensions, and the upstream generation cost."
+  ],
+  "variables": {
+    "independent": ["Source masking strategy: generate-on-cyclorama then key vs generate with a transparent background."],
+    "controlled": ["Subject", "Brand plate", "Upscale method (2x Lanczos)", "Composite geometry", "Grain seed", "Delivery size 1600x1000", "Evaluation rubric"],
+    "dependent": ["Cleanup/masking burden", "Edge and shadow integration quality", "Reproducibility", "Direct cost", "Handoff readiness", "Decision value"]
+  },
+  "success_criteria": [
+    {"id": "C01", "description": "Cleanup burden is within threshold.", "category": "cleanup", "required_gate": true, "method": "human_review", "threshold": "The finished composite needs no more than minor cleanup; residual keying/edge/shadow artifacts do not exceed what a quick pass would fix. cleanup-burden scores at least 3 of 4.", "evidence_needed": "Source, cutout/upscaled layers, final composite, and independent production review.", "weight": null},
+    {"id": "C02", "description": "The pipeline is reproducible.", "category": "repeatability", "required_gate": true, "method": "measured", "threshold": "Two executions of the finishing script produce byte-identical finals for the same inputs.", "evidence_needed": "Two run executions with matching output hashes and the committed pipeline script.", "weight": null},
+    {"id": "C03", "description": "Cost and latency are viable.", "category": "cost_latency", "required_gate": true, "method": "measured", "threshold": "Total direct cost (upstream generation + finishing) is recorded and fits a routine budget; local finishing adds no direct cost.", "evidence_needed": "Recorded generation cost and finishing cost.", "weight": null},
+    {"id": "C04", "description": "The deliverable hands off cleanly.", "category": "handoff", "required_gate": true, "method": "hybrid", "threshold": "The final is a correctly sized, type-safe composite usable with routine handling; the type-safe zone stays clear of the subject. handoff scores at least 3 of 4.", "evidence_needed": "Final composite dimensions, type-safe-zone coordinates, and independent review.", "weight": null},
+    {"id": "C05", "description": "No policy or licensing conflict.", "category": "policy_licensing", "required_gate": true, "method": "human_review", "threshold": "The subject is synthetic and unbranded, the plate is original, and no third-party or restricted content is present; policy-license scores at least 3 of 4.", "evidence_needed": "Provenance of subject and plate, and independent review.", "weight": null},
+    {"id": "C06", "description": "The comparison informs a real decision.", "category": "process", "required_gate": false, "method": "human_review", "threshold": "The two strategies produce a clear, actionable difference in cleanup burden; decision-value scores at least 3 of 4.", "evidence_needed": "Comparison sheet and independent review.", "weight": null}
+  ],
+  "linked_capability_ids": ["CAP-0006", "CAP-0010"],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {"role": "generated-source-opaque", "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-opaque-source.png", "media_type": "image/png", "status": "external", "sha256": "a556e5a2dbfe87d23cdf6e4d5c8a6b75ef38e29493ddd35d41e1d979bf7371cf", "external_location": "Local experiment workspace; generated bitmap retained outside git by default.", "byte_size": 1842082, "notes": "gpt-image-1 medium render on a graduated cyclorama (the keyed path input)."},
+    {"role": "generated-source-transparent", "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png", "media_type": "image/png", "status": "external", "sha256": "e75cc1a5377555d332a0a747a7537a9bbca86b6031ceb6d89f981ed11930254a", "external_location": "Local experiment workspace; generated bitmap retained outside git by default.", "byte_size": 1526155, "notes": "gpt-image-1 medium render with background=transparent (native alpha)."},
+    {"role": "brand-plate-source", "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg", "media_type": "image/svg+xml", "status": "available", "sha256": "da8f51f7d35f88d25c1f9b6e52460623ba1fc973d36caf320a2190c61f7d0c3f", "external_location": null, "byte_size": null, "notes": "Editable committed brand plate; type-safe headline zone x96..600."},
+    {"role": "finishing-script", "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py", "media_type": "text/x-python", "status": "available", "sha256": "961e17f6383e5c351f51e2d1f9f050356862260ac60c1734b9a41bbb36ac5bde", "external_location": null, "byte_size": null, "notes": "Deterministic committed finishing pipeline."}
+  ],
+  "planned_runs": [
+    {"sequence": 1, "method": "Opaque source, key the studio cyclorama, upscale, composite, grain", "changed_variable": "Source masking strategy: opaque-source-keyed", "purpose": "Measure the cleanup burden of keying a graduated studio background."},
+    {"sequence": 2, "method": "Transparent source (native alpha), upscale, composite, grain", "changed_variable": "Source masking strategy: transparent-source-alpha", "purpose": "Measure the cleanup burden when generation hands off a clean cutout."}
+  ],
+  "human_verdict": {
+    "verdict": "conditionally_useful",
+    "decided_by": "Matthew Newman",
+    "decided_at": "2026-08-23",
+    "rationale": "Unanimous advisory consensus: the transparent-source finishing path (RUN-0014-002) passed every gate (cleanup 4, repeatability 4, cost 4, handoff 4, policy 3, decision 4) and produced a clean, reproducible, correctly sized, type-safe composite for a few cents; the keyed path (RUN-0014-001) failed cleanup-burden and handoff because keying a graduated studio backdrop leaves shadow/edge residue that intrudes the headline zone. Recorded under a standing autonomous 'assume approval, keep cross-reviews' instruction.",
+    "conditions": ["Use transparent-background generation, or budget manual masking.", "Do not rely on automated keying of a graduated studio backdrop."],
+    "confidence": 0.85
+  },
+  "lessons": [
+    "Requesting background=transparent at generation time removes the entire mask/clean step; the finishing pipeline then only upscales and composites, passing all production gates.",
+    "Automated fuzz-keying of a graduated studio cyclorama is inadequate: it preserves the subject but leaves a baked-in contact-shadow blob and dithered background streaks that read as artifacts and intrude the type-safe zone.",
+    "A deterministic ImageMagick finishing pipeline (fixed -seed, stripped metadata) is byte-reproducible across executions, satisfying the repeatability gate for both runs.",
+    "Where the cutout comes from decides the finishing cost more than any downstream step."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/conclusion.md",
+  "next_action": "Measure finishing time against a manual masking baseline and test a layered/editable handoff (separable subject + plate) rather than a flattened final.",
+  "tags": ["cleanup", "upscale", "composite", "transparent-background", "production-handoff", "reproducible-pipeline", "mica"]
+}

@@ -1,0 +1,21 @@
+{
+  "experiment_id": "EXP-0019",
+  "pair": 2,
+  "reviewer": "Matthew Newman",
+  "received_at": "2026-11-21T05:58:19.665Z",
+  "visual_verdict": "tie",
+  "opaque_ids": [
+    "W6F8BA",
+    "WF776C"
+  ],
+  "run_ids": [
+    "RUN-0019-004",
+    "RUN-0019-003"
+  ],
+  "statement": "they look the same to me again.",
+  "scope": "Visual comparison of the two submitted gryphons.",
+  "review_context": "The in-app preview and chat presented both outputs under anonymous labels. Matt gave this verdict before the pair 02 methods were revealed in chat.",
+  "frozen_scores_sha256": "885cd6bc5652ece07122d44f03aadcec5a799c01c0048f29152118b882a0e177",
+  "paired_accounting_sha256": "1d2ad0c6d1cca11eb74ce37bd79890416982da4f1a4b8f23b9bddb1663f074ee",
+  "next_action": "Reveal the pair 02 methods and report the end-to-end token totals across both pairs."
+}

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Signal garden seamless source tile</title>
+<desc id="desc">Editable geometric pattern tile with explicitly wrapped edge and corner motifs.</desc>
+<defs>
+<g id="motif-edge-orbit">
+  <circle cx="0" cy="0" r="29" fill="#DDE9F4" stroke="#17345F" stroke-width="4"/>
+  <circle cx="0" cy="0" r="13" fill="#159D91"/>
+  <path d="M -36 0 C -18 -22, 18 -22, 36 0 C 18 22, -18 22, -36 0 Z" fill="none" stroke="#17345F" stroke-width="3"/>
+  <circle cx="26" cy="-18" r="6" fill="#F3A712" stroke="#FCF9F4" stroke-width="3"/>
+</g>
+<g id="motif-edge-capsule">
+  <rect x="-38" y="-15" width="76" height="30" rx="15" fill="#FFFFFF" stroke="#17345F" stroke-width="4"/>
+  <circle cx="-20" cy="0" r="7" fill="#159D91"/>
+  <circle cx="0" cy="0" r="7" fill="#F3A712"/>
+  <circle cx="20" cy="0" r="7" fill="#DDE9F4" stroke="#17345F" stroke-width="2"/>
+</g>
+<g id="motif-corner-signal">
+  <circle cx="0" cy="0" r="31" fill="#DDE9F4"/>
+  <path d="M -27 0 H 27 M 0 -27 V 27" fill="none" stroke="#17345F" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="0" cy="0" r="9" fill="#F3A712" stroke="#FCF9F4" stroke-width="3"/>
+</g>
+<g id="motif-sprig">
+  <path d="M -3 35 C -8 8, 3 -17, 22 -35" fill="none" stroke="#17345F" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 1 9 C -30 8, -33 -15, -7 -21 C 7 -18, 10 -5, 1 9 Z" fill="#159D91" stroke="#17345F" stroke-width="3"/>
+  <path d="M 10 -12 C 13 -36, 37 -38, 42 -16 C 36 -3, 22 1, 10 -12 Z" fill="#DDE9F4" stroke="#17345F" stroke-width="3"/>
+  <circle cx="-3" cy="35" r="7" fill="#F3A712"/>
+</g>
+<g id="motif-loop">
+  <path d="M -35 5 C -28 -29, 18 -35, 35 -7 C 47 14, 19 35, -8 26 C -27 20, -28 -2, -12 -8 C 2 -13, 15 -2, 12 10" fill="none" stroke="#159D91" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="12" cy="10" r="8" fill="#F3A712" stroke="#FCF9F4" stroke-width="3"/>
+</g>
+<g id="motif-dot-cluster">
+  <circle cx="-12" cy="0" r="7" fill="#17345F"/>
+  <circle cx="8" cy="-10" r="7" fill="#159D91"/>
+  <circle cx="12" cy="12" r="7" fill="#F3A712"/>
+</g>
+<g id="tile-art">
+<rect id="tile-background" x="0" y="0" width="256" height="256" fill="#FCF9F4"/>
+<g id="wrap-horizontal-edge-orbit">
+<use id="horizontal-edge-orbit-left" href="#motif-edge-orbit" transform="translate(0 78)"/>
+<use id="horizontal-edge-orbit-right" href="#motif-edge-orbit" transform="translate(256 78)"/>
+</g>
+<g id="wrap-vertical-edge-capsule">
+<use id="vertical-edge-capsule-top" href="#motif-edge-capsule" transform="translate(142 0) rotate(-8)"/>
+<use id="vertical-edge-capsule-bottom" href="#motif-edge-capsule" transform="translate(142 256) rotate(-8)"/>
+</g>
+<g id="wrap-four-corner-signal">
+<use id="corner-signal-top-left" href="#motif-corner-signal" transform="translate(0 0)"/>
+<use id="corner-signal-top-right" href="#motif-corner-signal" transform="translate(256 0)"/>
+<use id="corner-signal-bottom-left" href="#motif-corner-signal" transform="translate(0 256)"/>
+<use id="corner-signal-bottom-right" href="#motif-corner-signal" transform="translate(256 256)"/>
+</g>
+<g id="interior-rhythm">
+<use id="interior-sprig" href="#motif-sprig" transform="translate(76 160) rotate(-12)"/>
+<use id="interior-loop" href="#motif-loop" transform="translate(188 177) rotate(18)"/>
+<use id="interior-dots-upper" href="#motif-dot-cluster" transform="translate(72 38)"/>
+<use id="interior-dots-lower" href="#motif-dot-cluster" transform="translate(214 229) rotate(90)"/>
+<path id="interior-connector" d="M 103 109 C 126 90, 164 92, 184 119" fill="none" stroke="#17345F" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"/>
+</g>
+</g>
+</defs>
+<g id="source-tile-preview"><use href="#tile-art"/></g>
+</svg>

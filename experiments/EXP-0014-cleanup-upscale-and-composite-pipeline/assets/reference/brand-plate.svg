@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <!-- Editable brand plate for the composite. Type-safe headline zone: left 40% (x 96..600, y 180..760). -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f1b2a"/>
+      <stop offset="1" stop-color="#1d3a4a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1080" cy="520" r="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#37c6d6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#37c6d6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <!-- mustard brand accent bar at the left edge of the type-safe zone -->
+  <rect x="96" y="180" width="10" height="200" rx="5" fill="#e0a52a"/>
+  <!-- footer rule -->
+  <rect x="96" y="904" width="1408" height="2" fill="#ffffff" opacity="0.14"/>
+</svg>

@@ -1,0 +1,288 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0018",
+  "title": "Kiln-Informed Visual Revision Loop Versus Current Agent Procedure",
+  "slug": "agent-visual-revision-loop-kiln-comparison",
+  "status": "running",
+  "owner": "Matthew Newman",
+  "created_at": "2026-10-12",
+  "updated_at": "2026-10-13",
+  "question": "Does a structured capture-critique-revise-verify loop borrowed from Kiln produce more valid corrections and fewer regressions per iteration than the current FusionAI closed-eval agent procedure, on the same Halo Stacking Shade spec and acceptance criteria?",
+  "design_problem": "Agents revising CAD specs from viewport evidence currently follow a procedural runbook; the step between seeing a capture and deciding what to change is unstructured, and whether the model actually received usable image data is not verified.",
+  "intended_deliverable": "A controlled comparison of two agent revision procedures on identical inputs, plus a reusable agent-session capability audit record and a structured visual-critique record that either procedure can emit.",
+  "hypothesis": "A model-portable revision protocol (intent, build, capture, evaluate, revise, verify) with explicit image-delivery verification and bounded single-change revisions will yield more valid corrections per iteration and fewer regressions than the current procedure, at comparable or lower token cost; the main risk is that the harness silently drops images, which the audit must detect before any critique is trusted.",
+  "baseline": {
+    "type": "manual_workflow",
+    "description": "The current FusionAI closed-eval-loop runbook as executed by an agent: name the capability claim, select or compile a candidate, replay in a clean template scene with the scripted eval camera, capture primary and secondary viewport images, judge visually, repair, and repeat until replay status and visual verdict agree. The capture-to-decision step is procedural prose; image receipt by the reviewing model is not verified.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "Prior Halo iteration-01 runs passed their structural eval reports on first replay; no revision-loop metrics were captured for them."
+    },
+    "artifact_refs": [
+      {
+        "role": "baseline-procedure",
+        "path": "docs/lessons/closed-eval-loop-runbook.md",
+        "media_type": "text/markdown",
+        "status": "external",
+        "sha256": "d64b01ea938b544b912cd99dda57066e35829fcc4d3c87d1d535b0503e4b5a57",
+        "external_location": "FusionAI repository, local checkout at commit 4c78a84 (2026-08-31)",
+        "notes": "FusionAI-relative path. The runbook is the baseline arm's procedure; it is not modified by this experiment."
+      },
+      {
+        "role": "baseline-structural-checks",
+        "path": "runs/halo-stacking-iteration-01/",
+        "media_type": "application/json",
+        "status": "external",
+        "sha256": null,
+        "external_location": "FusionAI repository, local checkout at commit 4c78a84 (2026-08-31)",
+        "notes": "Per-cell result.json, eval-report.json (status, elapsed, template_opened, camera_applied, warning_count, operation presence, body counts, sizes, debug counts), primary.png and secondary-top.png for smooth-control and profiled-fin-24/48/96."
+      }
+    ],
+    "notes": "The baseline is measured as arm A of this experiment rather than from historical runs, because historical Halo runs did not seed defects or record revision metrics."
+  },
+  "constraints": [
+    "Both arms start from the same frozen initial spec (profiled-fin-48, sha256 pinned), the same predeclared seeded-defect set, the same acceptance sources (halo-stacking-profiled-fin reference-eval manifest, halo-fin-ladder family locks and expectation rules), and the same iteration and token budget.",
+    "Within one comparison pair, both arms use the same harness, the same requested and resolved model id, the same transport, and the same clean-scene replay template and eval camera.",
+    "Each arm runs in a fresh session and workspace. No capture, note, critique or repair advice from one arm or pair enters another.",
+    "A session capability audit (integrations/agent-revision-loop/session-capability-audit.contract.json) is completed at startup for every harness and model pair before any critique from that pair counts. Iterations whose image delivery is unverified are recorded and excluded from valid-correction counts.",
+    "Seeded defects are finalized and written into this record and notes.md before the first arm runs; they are not changed after a run begins.",
+    "FusionAI's deterministic builder, serial execution bridge and Visual Workbench are not modified. The lab imports FusionAI run artifacts as evidence packets; no lab process writes into the FusionAI repository.",
+    "Kiln is not adopted as a modeling engine. It may be installed in a scratch workspace only to serve as the MCP image-returning probe for the capability audit, with its exact version recorded.",
+    "Agent self-critique records are advisory. Validity of each correction, regression status and the final verdict are set by the human owner; independent advisory reviews use the existing advisory-evaluator contract and are reconciled with scripts/reconcile_advisory_reviews.py.",
+    "Token, call and time counts are taken from the harness's own accounting where exposed; where not exposed, record null rather than an estimate, and note the gap.",
+    "Execution preflight is recorded in notes.md (2026-10-13). Visual seed proposals are not frozen until native calibration separates visual failure from structural/lock/printability failure. Calibration does not count toward C01-C06 and must not enter either arm's context. Initial seeded violations are recorded separately from regressions introduced during revision."
+  ],
+  "variables": {
+    "independent": [
+      "Revision procedure: arm A follows the current FusionAI closed-eval-loop runbook as written; arm B follows the Kiln-informed structured loop (capture-and-verify, targeted critique record, one bounded revision preserving parent and locks, same-camera compare-and-decide, durable progress record)."
+    ],
+    "controlled": [
+      "Initial spec and its content hash",
+      "Seeded defect set and its ordering",
+      "Acceptance manifest, family locks and expectation rules",
+      "Harness, requested model, resolved model id and transport within a pair",
+      "Clean-scene template, eval camera and visual style",
+      "Iteration budget and token budget per arm",
+      "Fresh session and workspace per arm",
+      "Independent advisory review rubric and reviewer count"
+    ],
+    "dependent": [
+      "Valid corrections per iteration (human-confirmed)",
+      "Regressions introduced and whether the arm's own verify step caught them",
+      "Image-delivery success rate per iteration",
+      "Tool calls, tokens and wall-clock time per accepted correction",
+      "Resume accuracy after a forced new session",
+      "Independent evaluator agreement with the arm's claimed improvement"
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "Arm B produces at least as many human-confirmed valid corrections per iteration as arm A across every comparison pair, on at least two seeded-defect sets.",
+      "category": "process",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Mean valid corrections per iteration for arm B >= arm A in each pair; a correction is valid only when the human owner confirms the targeted defect is resolved against its requirement reference.",
+      "evidence_needed": "Per-iteration visual_critique records (arm B) and equivalent transcript extraction (arm A), replay results, before and after captures, and the owner's per-correction validity ruling.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "Accepted revisions preserve family locks (host silhouette, wall thickness) and expectation rules (fin count and total instances); any regression that does occur is caught by the arm's own verify step before acceptance.",
+      "category": "defects",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Zero uncaught regressions in arm B accepted revisions; regression count and catch rate recorded for both arms.",
+      "evidence_needed": "eval-report.json structural checks per revision, same-camera before and after captures, and the critique record's comparison block or the arm A transcript equivalent.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "Every critique that drives a revision is backed by verified image delivery, and the audit's preferred image route is the one actually used.",
+      "category": "process",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "100% of counted iterations carry delivery.verified = true with the method stated; unverified iterations are listed and excluded, and their count is reported per harness.",
+      "evidence_needed": "Session capability audit record per harness and model pair, plus the capture.delivery block of each critique record.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "The structured loop is economical: tool calls, tokens and elapsed time per accepted correction are recorded for both arms.",
+      "category": "cost_latency",
+      "required_gate": false,
+      "method": "measured",
+      "threshold": "Arm B tokens per accepted correction <= 1.5x arm A; null where the harness does not expose counts, with the gap noted.",
+      "evidence_needed": "Harness usage output or logs per session, run records with timing fields.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "After a forced new session mid-run, the agent restores the current revision reference, open findings and next action from the durable progress record alone.",
+      "category": "process",
+      "required_gate": false,
+      "method": "hybrid",
+      "threshold": "At least one forced resume per arm B run; the restated revision ref, open finding ids and next action match the progress record in every forced resume. Arm A is tested the same way using whatever notes its runbook produced.",
+      "evidence_needed": "Progress record contents before the break, the fresh-session transcript, and the owner's match ruling.",
+      "weight": null
+    },
+    {
+      "id": "C06",
+      "description": "Independent advisory reviewers agree that the final arm B revision improved on the initial spec against the stated requirements.",
+      "category": "process",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "At least two independent advisory evaluation records per final revision per arm, reconciled by majority; reconciled recommendation for arm B's final revision is 'advance' or 'conditionally_useful' equivalent, with disagreement preserved.",
+      "evidence_needed": "Advisory evaluation records and the reconciliation output, using the advisory-evaluator request contract with the Halo rubric and dossier as requirement references.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0011"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "initial-spec",
+      "path": "incubators/shade-reference/candidates/halo-stacking/halo-stacking.profiled-fin-48.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "762a5b32943510e2511f1a5308433d523e446ad323c6cef62b3a878d2437ae1c",
+      "external_location": "FusionAI repository, local checkout at commit 4c78a84 (2026-08-31)",
+      "notes": "Family template spec and baseline cell (fin_count 48). Seeded defects are applied to a copy of this spec; the copy's hash is recorded per run."
+    },
+    {
+      "role": "control-spec",
+      "path": "incubators/shade-reference/candidates/halo-stacking/halo-stacking.smooth-control.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "00e1823b247996233ba6f722fca8f297e48c123cd71e4051118e793e6793aa7d",
+      "external_location": "FusionAI repository, local checkout at commit 4c78a84 (2026-08-31)",
+      "notes": "Fin-free control; useful as a 'no fins present' negative reference for critique calibration."
+    },
+    {
+      "role": "variant-spec",
+      "path": "incubators/shade-reference/candidates/halo-stacking/halo-stacking.profiled-fin-24.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "a8ff630a0ca24497bc764c23fabb86281cce9a00cfc2a8711133b13417ab078b",
+      "external_location": "FusionAI repository, local checkout at commit 4c78a84 (2026-08-31)",
+      "notes": "Low-density ladder cell."
+    },
+    {
+      "role": "variant-spec",
+      "path": "incubators/shade-reference/candidates/halo-stacking/halo-stacking.profiled-fin-96.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "a5b41a842062b2d06128b570a7a0c94cbfa65166e3317d96c1a1bf8ffd74076b",
+      "external_location": "FusionAI repository, local checkout at commit 4c78a84 (2026-08-31)",
+      "notes": "High-density ladder cell."
+    },
+    {
+      "role": "staged-revision",
+      "path": "fusionai/console/fixtures/halo-stacking.profiled-fin-112.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "f322b4c6fb59137ecf541eb898847ce1e818e0e8c6b8d65d3f47bc8d3025358a",
+      "external_location": "FusionAI repository, local checkout at commit 4c78a84 (2026-08-31)",
+      "notes": "Robustness cell profiled-fin-112 from the family's planned matrix; present as a console fixture and not replayed in iteration-01. Candidate second starting point if a harder, unreplayed revision is wanted."
+    },
+    {
+      "role": "acceptance-manifest",
+      "path": "incubators/shade-reference/reference-evals/halo-stacking-profiled-fin.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "36c34893dd835a49a7f7bf886302873cf06e797ed5a3bb955de663b5e821f07f",
+      "external_location": "FusionAI repository, local checkout at commit 4c78a84 (2026-08-31)",
+      "notes": "Hash-pinned structural acceptance used by the halo-fin-ladder rubric; visual criteria in it remain an explicit human verdict step."
+    },
+    {
+      "role": "family-record",
+      "path": "registry/families/halo-fin-ladder.v1.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "b392ab057a8814fb46bceca6a4b2de90bc5422b97462c08dfc76f36e1ddfc3ab",
+      "external_location": "FusionAI repository, local checkout at commit 4c78a84 (2026-08-31)",
+      "notes": "Defines param:fin_count domain 8..120, locks interface:host_silhouette and param:wall_mm, printability bindings (min_wall_mm 0.8) and expectation rules. The locks are the regression targets for C02."
+    },
+    {
+      "role": "rubric",
+      "path": "registry/rubrics/halo-fin-ladder.v1.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "2def07f96b3546009c595d2485fe377063b82956a7ff89a32f8155fd9fe417d8",
+      "external_location": "FusionAI repository, local checkout at commit 4c78a84 (2026-08-31)",
+      "notes": "Objective ladder rubric mapping reference-eval outcomes to pass/fail/not_run."
+    },
+    {
+      "role": "reference-dossier",
+      "path": "incubators/shade-reference/references/halo-open-dossier.md",
+      "media_type": "text/markdown",
+      "status": "external",
+      "sha256": "32e501643121da50f75e6c2c2de2b8d4c8edc95a76da20f50859b918e6a98654",
+      "external_location": "FusionAI repository, local checkout at commit 4c78a84 (2026-08-31)",
+      "notes": "First-party measured silhouette ratios (equal thirds, 1:2 shoulders, 1:1 slab) and blade-structure observations; the visual requirement source for proportion findings."
+    },
+    {
+      "role": "method-reference",
+      "path": null,
+      "media_type": "text/markdown",
+      "status": "external",
+      "sha256": null,
+      "external_location": "https://github.com/instruktlabs/kiln at commit 9e6dfe0 (2026-10-10), RES-0030",
+      "notes": "Kiln docs/harnesses.md, skills/kiln-refine-asset, docs/evaluation/protocol.md and receipt.schema.json inform arm B's procedure and the audit contract. Verified claims are listed in notes.md."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Session capability audit for each harness and model pair to be used (at minimum Claude Code and Codex on the FusionAI host). Probes: MCP image delivery (Kiln kiln_render or an equivalent image-returning tool in a scratch workspace), file-route image delivery through the harness's native image reader, nested tool-argument fidelity, progress-record resume, result-size budget.",
+      "changed_variable": "Harness and model pair",
+      "purpose": "Establish which image route each pair can trust before any critique counts, and record resolved model ids and compaction policy."
+    },
+    {
+      "sequence": 2,
+      "method": "Arm A, defect set 1: current closed-eval-loop runbook on the seeded profiled-fin-48 spec in a fresh session; iterate to acceptance or budget; record per-iteration decisions by transcript extraction.",
+      "changed_variable": "Revision procedure: baseline runbook",
+      "purpose": "Measure the current procedure's valid corrections, regressions, cost and resume behaviour."
+    },
+    {
+      "sequence": 3,
+      "method": "Arm B, defect set 1: Kiln-informed structured loop on the identical seeded spec in a fresh session; emit a visual_critique record per iteration and a progress record per accepted revision; one forced new session mid-run.",
+      "changed_variable": "Revision procedure: structured loop",
+      "purpose": "Measure the structured loop on the same inputs."
+    },
+    {
+      "sequence": 4,
+      "method": "Repeat runs 2 and 3 with defect set 2, reversing arm order (B then A) to reduce order effects; repeat on the second harness pair if available.",
+      "changed_variable": "Seeded defect set and arm order",
+      "purpose": "Check that any difference holds on a second defect set and is not an artefact of ordering."
+    },
+    {
+      "sequence": 5,
+      "method": "Independent advisory reviews (at least two per final revision per arm) through the advisory-evaluator request contract with the Halo rubric and dossier as requirement references; reconcile with scripts/reconcile_advisory_reviews.py.",
+      "changed_variable": "Reviewer independence",
+      "purpose": "Test whether the claimed improvement is supported by reviewers that did not perform the revisions."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/conclusion.md",
+  "next_action": "Planned run 1 has four recorded audit attempts; use the MCP image route for the audited Claude Code and Codex pairs. Start Fusion with its queue bridge, confirm a clean scene, and calibrate isolated V3/V4 plus both combined proposals before freezing seed hashes. Freeze per-arm budgets and settle the unexposed Codex resolved-model identity before controlled A/B runs. Preserve all audit failures; no comparison or human verdict is complete.",
+  "tags": [
+    "agent-workflow",
+    "visual-feedback",
+    "revision-loop",
+    "fusionai",
+    "kiln",
+    "evaluation-method",
+    "3d"
+  ]
+}

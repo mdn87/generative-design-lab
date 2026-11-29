@@ -1,0 +1,185 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0007-003",
+  "experiment_id": "EXP-0007",
+  "run_id": "RUN-0007-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "SVG Production Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The corrected source tile and all three fields present the requested calm geometric signal-garden vocabulary: rounded leaves, orbit forms, capsules, dots, curves, warm off-white ground, navy structure, teal motifs, amber accents, and pale-blue support marks.",
+        "The result reads as an intentional digital-product or packaging-liner pattern rather than a fabricated material texture, and it contains no visible words or branding.",
+        "RUN-0007-002 visibly resolves RUN-0007-001's renderer failure: the preserved first-run previews are fully transparent, while the corrected previews contain the intended opaque multicolor artwork."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/design-brief.md",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/failure-analysis.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/repeat-small-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The 96, 192, and 256 pixel repeats derive from one normalized 256 x 256 tile and preserve motif relationships, color roles, and negative-space rhythm without scale-specific rearrangement.",
+        "The small field remains legible despite its intentionally dense eight-by-eight repeat; the medium field balances texture and individual motifs; the large field exposes motif detail without creating sparse holes.",
+        "Source inspection confirms two left/right edge-orbit counterparts separated by exactly 256 units, two top/bottom capsule counterparts separated by 256 units with identical rotation, and four corner-signal counterparts at every 256-unit tile corner.",
+        "The exact tile grid is perceptible, particularly at the largest scale, but there is no boundary discontinuity or density collapse and the mechanical regularity remains within the declared geometric pattern direction."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/design-brief.md",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/generate_pattern.py",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile.svg",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Teal loops, leaves, and orbit centers provide the primary rhythmic read, while amber dots create controlled accents and navy curves organize the field.",
+        "Pale-blue corner and capsule surfaces remain subordinate, and the warm background preserves enough contrast and breathing room across all three scales.",
+        "No isolated motif, edge clone, or seam line dominates the pattern; attention circulates through the tile as intended for a supporting background."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Full-resolution inspection finds no visible vertical or horizontal boundary line, clipped unmatched motif, blank band, transparency defect, or antialiasing discontinuity at any of the three repeat intervals.",
+        "All three 768 x 768 fields are fully opaque at 589824 pixels and contain 811, 1059, and 1121 unique RGBA colors, so the corrected render-sanity gate rejects the blank single-color failure mode preserved from RUN-0007-001.",
+        "Each field has zero horizontal and vertical mismatch pixels and zero maximum RGBA channel delta when compared at its exact 96, 192, or 256 pixel repeat offset.",
+        "Seam-gradient prominence passes comfortably: maximum horizontal seam-to-internal-P95 ratios are 0.207106, 0.185626, and 0.180092; maximum vertical ratios are 0, 0, and 0.000418. Every value is below the predeclared 1.0 threshold.",
+        "The SVG inventories contain no image, visible text, gradient, filter, script, foreignObject, mask, external reference, or other raster/external dependency requiring cleanup."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/failure-analysis.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/verify_pattern.py",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/metrics.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "One six-color semantic token set and seven reusable component definitions control every output, preventing scale-specific palette or motif drift.",
+        "The restrained geometric language remains coherent and recognizable from 96 through 256 pixel repeats while preserving solid fills, consistent navy outlines, rounded forms, and the same abstraction level.",
+        "The generator makes palette, motif geometry, wrap positions, and repeat scales directly art-directable from tracked source, materially improving control over separate hand-tuned or raster-only variants."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/generate_pattern.py",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "The source tile contains 28 unique named elements, 12 groups, 13 internal uses, and editable circle, rect, and path primitives; each repeat field contains 30 unique named elements, the same component groups and primitives, an internal pattern definition, and no duplicate IDs.",
+        "All 13 references in each SVG are internal xlink:href fragment references with no external path. The xlink namespace and syntax render correctly through the installed librsvg 2.40.20 delegate that failed on RUN-0007-001's SVG2 href syntax.",
+        "The manifest exposes semantic tokens, seven components, repeat scales, explicit wrap mappings, output hashes, element inventories, and constraint results; production edits can be made once in generate_pattern.py and regenerated across the source tile and all fields.",
+        "Two independent review reruns of the corrected pipeline reproduced the four SVGs, manifest, metrics file, and four previews byte-identically. The observed hashes match run.json and metrics.json, including source tile 9995840c0d91d9d716cb4c66c9ca38ea88bc1f8400efd2e4b40d8cf47eb5f251, manifest d44c58a93781b6a8ede857a3c4a4aa78cfe313977f0193480fd15dff9a15fc79, and metrics f1912752ef9fb5dbe6e2c3d3f28efe1195e702dda4f55bf006679c522255cfe7.",
+        "The tracked local workflow completed at zero direct cost with no post-generation artifact edit, and the preserved failed run provides a credible compatibility history rather than hiding the renderer defect."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/run.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/failure-analysis.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/run.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/generate_pattern.py",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/verify_pattern.py",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/run_pipeline.ps1",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/metrics.json",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile.svg",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small.svg",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium.svg",
+        "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large.svg"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.99,
+    "summary": "RUN-0007-002 is a credible production handoff for the declared seamless-pattern scope. It visibly and numerically repeats without seams at 96, 192, and 256 pixels; contains complete left/right, top/bottom, and four-corner wrap counterparts; remains coherent across scale; and ships editable named SVG structures, internal reusable components, semantic tokens, manifests, metrics, and locally reproducible hashes without raster or external dependencies. The xlink correction and mandatory opacity/color sanity check directly address the preserved RUN-0007-001 blank-render failure. This advisory recommendation cannot set the human verdict, promote a technique, or advance a capability.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict, promote a technique, or advance a capability.",
+    "The corrected internal-reference syntax was verified with ImageMagick 7.1.2-0 and librsvg 2.40.20, but no browser matrix or import-and-edit test was performed in Illustrator, Figma, Inkscape, or a production packaging application.",
+    "The render-sanity assertion hard-fails blank or partially transparent repeat fields, but it is not applied to the source-tile preview; the source preview was instead verified by direct inspection and stable nonblank hash in this review.",
+    "verify_pattern.py records exact-periodicity and seam-threshold booleans but does not raise when those booleans are false; automation that relies only on process exit status must also inspect metrics.json or add explicit assertions.",
+    "Wrap validation compares declared WRAP_CASES metadata with expected coordinates rather than deriving coordinates from the parsed SVG; this review separately confirmed that the emitted use transforms match the declared two-edge, two-edge, and four-corner mappings.",
+    "All repeat fields are evaluated on a 768 x 768 canvas that contains an integer number of repeats. No arbitrary crop, noninteger scaling, color-profile conversion, print proof, substrate mockup, or downstream tiling-engine test was available.",
+    "No measured conventional construction baseline exists, so the 5.5707245-second local run supports reproducibility and latency evidence but not a labor-savings claim."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/experiment.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/design-brief.md",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/run.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/failure-analysis.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/component-manifest.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/source-tile.svg",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/repeat-small.svg",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/run.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/prompt.txt",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/generate_pattern.py",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/verify_pattern.py",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/run_pipeline.ps1",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/metrics.json",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile.svg",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small.svg",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium.svg",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large.svg",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile-preview.png",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+    "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T07:27:56Z"
+}

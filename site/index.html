@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Local dashboard for the Generative Design Lab evidence repository.">
+  <title>Generative Design Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="brand-lockup">
+      <span class="brand-mark" aria-hidden="true">GDL</span>
+      <div>
+        <p class="eyebrow">Evidence-first design research</p>
+        <h1 id="lab-name">Generative Design Lab</h1>
+      </div>
+    </div>
+    <div class="header-tools">
+      <label class="search-field">
+        <span class="visually-hidden">Filter dashboard records</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.4-4.4m2.4-5.1a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+        <input id="record-filter" type="search" placeholder="Filter experiments, resources, directions, capabilities">
+      </label>
+      <div class="phase-chip" id="lab-phase">Loading</div>
+    </div>
+  </header>
+
+  <nav class="section-nav" aria-label="Dashboard sections">
+    <a href="#overview">Overview</a>
+    <a href="#experiments">Experiments</a>
+    <a href="#capabilities">Capabilities</a>
+    <a href="#curriculum">Curriculum</a>
+    <a href="#resources">Resources</a>
+    <a href="#knowledge">Knowledge</a>
+  </nav>
+
+  <main id="main">
+    <section class="hero" id="overview">
+      <div class="hero-copy">
+        <p class="section-kicker">The operating question</p>
+        <h2>Does the method improve real design work?</h2>
+        <p>Track the baseline, changed variable, evidence, independent reviews, final human verdict, and durable lesson. Attractive output without control or production utility does not pass.</p>
+      </div>
+      <div class="authority-card">
+        <span class="authority-icon" aria-hidden="true">H</span>
+        <div>
+          <strong>Human final authority</strong>
+          <p>Automated findings remain advisory. Technique promotion and capability advancement require human evidence review.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="loop-panel" aria-labelledby="loop-heading">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Core record flow</p>
+          <h2 id="loop-heading">From design problem to reusable knowledge</h2>
+        </div>
+      </div>
+      <ol class="lab-loop">
+        <li><span>01</span><strong>Problem</strong><small>Brief and baseline</small></li>
+        <li><span>02</span><strong>Experiment</strong><small>Hypothesis and gates</small></li>
+        <li><span>03</span><strong>Run</strong><small>Settings and artifacts</small></li>
+        <li><span>04</span><strong>Evaluation</strong><small>Evidence by criterion</small></li>
+        <li><span>05</span><strong>Verdict</strong><small>Human decision</small></li>
+        <li><span>06</span><strong>Knowledge</strong><small>Technique and capability</small></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="scoreboard-heading">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Current state</p>
+          <h2 id="scoreboard-heading">Lab scoreboard</h2>
+        </div>
+        <p id="last-updated" class="section-meta"></p>
+      </div>
+      <div class="metric-grid" id="metric-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="experiments" aria-labelledby="experiments-heading">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Source of truth</p>
+          <h2 id="experiments-heading">Experiments</h2>
+        </div>
+        <span class="count-label" id="experiment-count"></span>
+      </div>
+      <div class="experiment-list" id="experiment-list"></div>
+    </section>
+
+    <section id="capabilities" aria-labelledby="capabilities-heading">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Evidence-based progression</p>
+          <h2 id="capabilities-heading">Capabilities</h2>
+        </div>
+        <div class="legend" aria-label="Capability state legend">
+          <span>0 unseen</span><span>20 learning</span><span>45 practiced</span><span>70 demonstrated</span><span>100 retained</span>
+        </div>
+      </div>
+      <div class="capability-grid" id="capability-grid"></div>
+    </section>
+
+    <section id="curriculum" aria-labelledby="curriculum-heading">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Practical discovery queue</p>
+          <h2 id="curriculum-heading">First 20 experiments</h2>
+        </div>
+        <p class="section-meta">Known work first, infrastructure later</p>
+      </div>
+      <div class="curriculum-list" id="curriculum-list"></div>
+    </section>
+
+    <section id="resources" aria-labelledby="resources-heading">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">External candidate layer</p>
+          <h2 id="resources-heading">Resources and style directions</h2>
+        </div>
+        <p class="section-meta">Cataloged is not tested</p>
+      </div>
+      <div class="resource-layout">
+        <div class="subpanel">
+          <div class="subpanel-heading"><h3>External resources</h3><span id="resource-count"></span></div>
+          <div class="resource-grid" id="resource-grid"></div>
+        </div>
+        <div class="subpanel">
+          <div class="subpanel-heading"><h3>Style direction packs</h3><span id="style-direction-count"></span></div>
+          <div class="direction-grid" id="style-direction-grid"></div>
+        </div>
+      </div>
+      <p class="resource-boundary">Official facts, licensing notes, and community signals remain upstream of experiments. Only controlled evidence can promote a candidate into durable knowledge.</p>
+    </section>
+
+    <section id="knowledge" class="knowledge-layout" aria-labelledby="knowledge-heading">
+      <div>
+        <div class="section-heading compact">
+          <div>
+            <p class="section-kicker">Durable layer</p>
+            <h2 id="knowledge-heading">Techniques and benchmarks</h2>
+          </div>
+        </div>
+        <div class="knowledge-stack">
+          <div class="subpanel">
+            <div class="subpanel-heading"><h3>Techniques</h3><span id="technique-count"></span></div>
+            <div id="technique-list"></div>
+          </div>
+          <div class="subpanel">
+            <div class="subpanel-heading"><h3>Benchmarks</h3><span id="benchmark-count"></span></div>
+            <div id="benchmark-list"></div>
+          </div>
+        </div>
+      </div>
+      <aside class="integration-panel">
+        <p class="section-kicker">Bounded interfaces</p>
+        <h2>Integration roles</h2>
+        <div id="integration-list"></div>
+        <div class="knowledge-counts" id="knowledge-counts"></div>
+      </aside>
+    </section>
+
+    <section class="empty-state" id="no-results" hidden>
+      <h2>No matching records</h2>
+      <p>Clear the filter or use a broader term.</p>
+    </section>
+
+    <section class="load-error" id="load-error" hidden>
+      <h2>Dashboard data could not be loaded</h2>
+      <p>Run <code>python scripts/build_index.py</code>, then serve the <code>site/</code> directory through a local HTTP server.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Repository records are authoritative. This dashboard is a generated view.</p>
+    <span id="footer-version"></span>
+  </footer>
+</body>
+</html>

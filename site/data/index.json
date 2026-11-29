@@ -1,0 +1,2068 @@
+{
+  "schema_version": "1.1.0",
+  "lab": {
+    "id": "GDL",
+    "name": "Generative Design Lab",
+    "version": "0.2.1",
+    "phase": "manual-discovery",
+    "last_updated": "2026-11-21",
+    "human_final_authority": true
+  },
+  "summary": {
+    "experiments_total": 25,
+    "experiments_concluded": 6,
+    "experiments_positive": 6,
+    "runs_total": 112,
+    "evaluations_total": 117,
+    "techniques_total": 1,
+    "techniques_production_useful": 0,
+    "capabilities_total": 12,
+    "capability_progress_average": 19,
+    "resources_total": 30,
+    "resources_planned_test": 12,
+    "style_directions_total": 6,
+    "community_signals_total": 12,
+    "manual_experiment_minimum": 10,
+    "manual_experiment_target": 20
+  },
+  "experiments": [
+    {
+      "id": "EXP-0001",
+      "title": "Layout-Preserving Restyle",
+      "status": "concluded",
+      "question": "Can a reference-controlled generative image workflow preserve an approved composition while reducing the effort needed to explore multiple visual directions?",
+      "capability_ids": [
+        "CAP-0001",
+        "CAP-0002",
+        "CAP-0003",
+        "CAP-0006",
+        "CAP-0011"
+      ],
+      "style_direction_ids": [
+        "SD-0001",
+        "SD-0003",
+        "SD-0004",
+        "SD-0005"
+      ],
+      "benchmark_id": "BM-0001",
+      "run_count": 6,
+      "evaluation_count": 5,
+      "verdict": "useful",
+      "next_action": "Retain the workflow for visual exploration; use a future masked or composited experiment only if exact product geometry, layout tolerance, or editable production handoff becomes the decision question.",
+      "path": "experiments/EXP-0001-layout-preserving-restyle"
+    },
+    {
+      "id": "EXP-0002",
+      "title": "Controlled Product Background Replacement",
+      "status": "concluded",
+      "question": "Can a generative edit replace the environment around a product while preserving its geometry, small details, typography, contact, and lighting logic?",
+      "capability_ids": [
+        "CAP-0005",
+        "CAP-0006"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 2,
+      "evaluation_count": 4,
+      "verdict": "useful",
+      "next_action": "Carry the accepted PNG-level quality threshold into the next queued image-edit experiment while continuing to record stricter advisory geometry observations separately.",
+      "path": "experiments/EXP-0002-controlled-product-background-replacement"
+    },
+    {
+      "id": "EXP-0003",
+      "title": "Object Removal and Reconstruction",
+      "status": "evaluating",
+      "question": "Can a generative object-removal workflow reconstruct a structurally occluded product-ad scene without damaging the product, typography, other foreground objects, or lighting continuity?",
+      "capability_ids": [
+        "CAP-0006"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 2,
+      "evaluation_count": 8,
+      "verdict": null,
+      "next_action": "Advisory cross-review is complete. Leave the human verdict unrecorded, retain the full-frame regeneration failure, and continue with queued canvas extension while exact removals move to a future masked or clean-plate composite test.",
+      "path": "experiments/EXP-0003-object-removal-and-reconstruction"
+    },
+    {
+      "id": "EXP-0004",
+      "title": "Canvas Extension and Reframing",
+      "status": "evaluating",
+      "question": "Can generative canvas extension convert a dense 16:9 product advertisement to a square composition while preserving the complete original design and adding only coherent vertical space?",
+      "capability_ids": [
+        "CAP-0002",
+        "CAP-0006"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 2,
+      "evaluation_count": 8,
+      "verdict": null,
+      "next_action": "Leave the human verdict unrecorded, retain both failed source-fidelity candidates, and continue with a v0.2 style-direction consistency experiment while future exact extensions move to a protected-canvas or composite workflow.",
+      "path": "experiments/EXP-0004-canvas-extension-and-reframing"
+    },
+    {
+      "id": "EXP-0005",
+      "title": "Corporate Utility Supporting Brand Imagery",
+      "status": "evaluating",
+      "question": "Can the v0.2 Corporate Utility style contract produce two distinct supporting illustrations that remain recognizably inside one synthetic SaaS brand system?",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0004"
+      ],
+      "style_direction_ids": [
+        "SD-0002"
+      ],
+      "benchmark_id": null,
+      "run_count": 3,
+      "evaluation_count": 12,
+      "verdict": null,
+      "next_action": "Leave authority fields unchanged, retain RUN-0005-003 as evidence that visual anchoring reduces style drift, and test an editable vector or component-based reconstruction that replaces person-like glyphs and enforces flat semantic fills.",
+      "path": "experiments/EXP-0005-corporate-utility-supporting-brand-imagery"
+    },
+    {
+      "id": "EXP-0006",
+      "title": "Editable Corporate Utility Component Reconstruction",
+      "status": "evaluating",
+      "question": "Can a shared code-native SVG component system reconstruct the EXP-0005 two-asset family while enforcing exclusions and producing an editable, reproducible handoff?",
+      "capability_ids": [
+        "CAP-0004",
+        "CAP-0010"
+      ],
+      "style_direction_ids": [
+        "SD-0002"
+      ],
+      "benchmark_id": null,
+      "run_count": 1,
+      "evaluation_count": 4,
+      "verdict": null,
+      "next_action": "Test the tracked SVGs in at least one production vector editor, refine the spacing, arrow, and abstract-node semantics through shared generator changes, and measure the resulting finishing effort without changing human-owned status fields.",
+      "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction"
+    },
+    {
+      "id": "EXP-0007",
+      "title": "Deterministic Seamless Pattern and Scale Test",
+      "status": "evaluating",
+      "question": "Can a deterministic editable SVG motif system produce a seamless repeat whose edge continuity and visual density remain stable across multiple output scales?",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0006"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 2,
+      "evaluation_count": 4,
+      "verdict": null,
+      "next_action": "Test the 192 pixel repeat in one representative screen layout and one print-sized export, add arbitrary-crop and cross-renderer checks, and compare an offset or half-drop layout if the orthogonal lattice is undesirable.",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test"
+    },
+    {
+      "id": "EXP-0008",
+      "title": "Typography-Safe Retro Interface Poster",
+      "status": "evaluating",
+      "question": "Does separating generated imagery from conventional typography produce a more legible, editable poster while preserving a predeclared headline and details zone?",
+      "capability_ids": [
+        "CAP-0002",
+        "CAP-0007"
+      ],
+      "style_direction_ids": [
+        "SD-0003"
+      ],
+      "benchmark_id": null,
+      "run_count": 6,
+      "evaluation_count": 7,
+      "verdict": null,
+      "next_action": "Repeat the separated workflow on a second meaningfully different poster brief, record protected-zone success frequency across generated candidates, and import the two-file handoff through at least one browser or design application using a redistribution-safe font strategy.",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster"
+    },
+    {
+      "id": "EXP-0009",
+      "title": "Rough CAD Product Visualization Fidelity",
+      "status": "evaluating",
+      "question": "Does supplying a dimensioned synthetic rough-CAD reference improve product geometry, camera, and material fidelity over a text-only visualization request?",
+      "capability_ids": [
+        "CAP-0005"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 2,
+      "evaluation_count": 4,
+      "verdict": null,
+      "next_action": "Repeat the reference-guided comparison across at least three paired candidates or exposed seeds, remove the parting-line prompt conflict, and add a projected landmark or segmentation overlay before claiming dimensional or camera control.",
+      "path": "experiments/EXP-0009-rough-cad-product-visualization-fidelity"
+    },
+    {
+      "id": "EXP-0010",
+      "title": "Fixed-Geometry Product Lighting and Material Variant",
+      "status": "evaluating",
+      "question": "Can a generative image edit change only the Aster Sense Mini lighting and shell material while preserving source-authoritative geometry, camera, crop, and feature placement?",
+      "capability_ids": [
+        "CAP-0005"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 1,
+      "evaluation_count": 4,
+      "verdict": null,
+      "next_action": "Repeat the same material and lighting change through a hard-mask or source-authoritative compositing workflow, then compare protected contour pixels and downstream editability against this whole-frame baseline.",
+      "path": "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant"
+    },
+    {
+      "id": "EXP-0011",
+      "title": "Storyboard Frame Consistency",
+      "status": "evaluating",
+      "question": "Can one shared-canvas storyboard generation preserve a synthetic rover, greenhouse environment, screen direction, and narrative continuity across three designed stills?",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0009"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 1,
+      "evaluation_count": 4,
+      "verdict": null,
+      "next_action": "Use a source-authoritative Mica model sheet plus an explicit left-to-right orientation diagram to generate four separate equal-size stills, then compare identity, screen direction, environment coverage, and editable assembly against this shared-canvas baseline.",
+      "path": "experiments/EXP-0011-storyboard-frame-consistency"
+    },
+    {
+      "id": "EXP-0012",
+      "title": "Reference-Conditioned Subject Consistency Across Four Stills",
+      "status": "evaluating",
+      "question": "Can one deterministic Mica model sheet preserve subject identity across four independent equal-size stills with different view, crop, and action?",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0009"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 4,
+      "evaluation_count": 4,
+      "verdict": null,
+      "next_action": "Use source-authoritative 3D or composited Mica geometry for view changes, and test generation only for background, lighting, or surface treatment around that fixed subject.",
+      "path": "experiments/EXP-0012-reference-conditioned-subject-consistency-four-stills"
+    },
+    {
+      "id": "EXP-0013",
+      "title": "Subtle Image-to-Video Motion",
+      "status": "ready",
+      "question": "Can restrained image-to-video motion add useful life to a designed still without introducing texture drift, geometry change, or unwanted camera motion?",
+      "capability_ids": [
+        "CAP-0008"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 1,
+      "evaluation_count": 0,
+      "verdict": null,
+      "next_action": "BLOCKED: sora-2 generation returned 401 (missing api.videos.write scope on the current key). Execute the planned motion clips once video generation is authorized on the OpenAI key, or run the same clips locally on the RTX 4070 (Stable Video Diffusion / AnimateDiff). The designed still and 1280x720 reference are already prepared.",
+      "path": "experiments/EXP-0013-subtle-image-to-video-motion"
+    },
+    {
+      "id": "EXP-0014",
+      "title": "Cleanup, Upscale, and Composite Pipeline",
+      "status": "concluded",
+      "question": "Does routing a generated product artifact through a real cleanup, upscale, and composite pipeline reduce finishing work versus conventional retouching, and does it hand off cleanly?",
+      "capability_ids": [
+        "CAP-0006",
+        "CAP-0010"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 2,
+      "evaluation_count": 8,
+      "verdict": "conditionally_useful",
+      "next_action": "Measure finishing time against a manual masking baseline and test a layered/editable handoff (separable subject + plate) rather than a flattened final.",
+      "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline"
+    },
+    {
+      "id": "EXP-0015",
+      "title": "Fixed-Budget Batch Generation and Selection",
+      "status": "concluded",
+      "question": "Under a fixed generation budget, does wide-and-cheap candidate fan-out beat few-and-better candidates, and does more candidates improve the decision or just move labor into selection?",
+      "capability_ids": [
+        "CAP-0011"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 2,
+      "evaluation_count": 8,
+      "verdict": "conditionally_useful",
+      "next_action": "Rerun the allocation test on a less forgiving high-fidelity target (e.g., a photoreal product hero) to test whether the wide-cheap advantage inverts when low-quality candidates collapse.",
+      "path": "experiments/EXP-0015-fixed-budget-batch-generation-and-selection"
+    },
+    {
+      "id": "EXP-0016",
+      "title": "End-to-End AI-Assisted Deliverable",
+      "status": "concluded",
+      "question": "Can a complete, representative product-launch hero be produced end-to-end with generative AI, and where exactly does AI help, fail, or add risk versus a conventional workflow?",
+      "capability_ids": [
+        "CAP-0001",
+        "CAP-0006",
+        "CAP-0010",
+        "CAP-0011"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 3,
+      "evaluation_count": 4,
+      "verdict": "conditionally_useful",
+      "next_action": "Corroborate the division-of-labor pattern with a second end-to-end deliverable in a different format and capture a stopwatch-measured conventional baseline; then consider promoting a technique.",
+      "path": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable"
+    },
+    {
+      "id": "EXP-0017",
+      "title": "Hosted Service Versus Rented GPU 3D Benchmark",
+      "status": "concluded",
+      "question": "For the same input image and scale target, how do a hosted 3D service and open-weight models on a rented NVIDIA GPU compare on quality, cleanup, cost, and reproducibility?",
+      "capability_ids": [
+        "CAP-0012"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": "BM-0002",
+      "run_count": 23,
+      "evaluation_count": 0,
+      "verdict": "conditionally_useful",
+      "next_action": "Concluded 2026-10-25: Hi3D v3.0 chosen as the lab's image-to-3D arm (conditionally useful). Nothing scheduled. If ever wanted: the C02 slicer gate on one Hi3D mesh and a decimation preset for the 2.0M-triangle output (backlog P1.4).",
+      "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark"
+    },
+    {
+      "id": "EXP-0018",
+      "title": "Kiln-Informed Visual Revision Loop Versus Current Agent Procedure",
+      "status": "running",
+      "question": "Does a structured capture-critique-revise-verify loop borrowed from Kiln produce more valid corrections and fewer regressions per iteration than the current FusionAI closed-eval agent procedure, on the same Halo Stacking Shade spec and acceptance criteria?",
+      "capability_ids": [
+        "CAP-0011"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 4,
+      "evaluation_count": 0,
+      "verdict": null,
+      "next_action": "Planned run 1 has four recorded audit attempts; use the MCP image route for the audited Claude Code and Codex pairs. Start Fusion with its queue bridge, confirm a clean scene, and calibrate isolated V3/V4 plus both combined proposals before freezing seed hashes. Freeze per-arm budgets and settle the unexposed Codex resolved-model identity before controlled A/B runs. Preserve all audit failures; no comparison or human verdict is complete.",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison"
+    },
+    {
+      "id": "EXP-0019",
+      "title": "Token use for the Hi3D gryphon slicer task with a written handoff or a TORC capsule",
+      "status": "evaluating",
+      "question": "Does a fresh Codex worker spend fewer total input and output tokens completing the same gryphon slicer task when it receives a verified TORC capsule in place of the project's ordinary written handoff?",
+      "capability_ids": [
+        "CAP-0011"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 4,
+      "evaluation_count": 4,
+      "verdict": null,
+      "next_action": "Both pair-level visual reviews are recorded. Stop further gryphon replications under the 10% rule. The experiment-wide workflow verdict remains Matt's decision.",
+      "path": "experiments/EXP-0019-torc-handoff-token-usage"
+    },
+    {
+      "id": "EXP-0020",
+      "title": "Designer-to-editor handoff for an editable SVG family",
+      "status": "evaluating",
+      "question": "Does a fresh SVG editor carry the upstream glyph decision into its revision, and how do visual preference and end-to-end token use compare across two handoff methods?",
+      "capability_ids": [
+        "CAP-0004",
+        "CAP-0010"
+      ],
+      "style_direction_ids": [
+        "SD-0002"
+      ],
+      "benchmark_id": null,
+      "run_count": 2,
+      "evaluation_count": 2,
+      "verdict": null,
+      "next_action": "Use Edit B as the human-selected revision for this pair. The study-wide usefulness verdict remains open.",
+      "path": "experiments/EXP-0020-svg-producer-editor-handoff"
+    },
+    {
+      "id": "EXP-0021",
+      "title": "Seamless packaging pattern handoff",
+      "status": "evaluating",
+      "question": "Which handoff yields the preferred first packaging liner at three repeat sizes, and what does it cost in tokens?",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0006"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 2,
+      "evaluation_count": 3,
+      "verdict": null,
+      "next_action": "Use Pattern B as the selected design. EXP-0022 screened the remaining workloads once per method, and its blind ballot selected only the poster for replication. The study-wide usefulness verdict remains open.",
+      "path": "experiments/EXP-0021-pattern-seam-handoff"
+    },
+    {
+      "id": "EXP-0022",
+      "title": "First-submission handoff screen across the remaining design workloads",
+      "status": "evaluating",
+      "question": "How do first-submission design quality, human visual preference and end-to-end resource use compare across the two handoff methods?",
+      "capability_ids": [],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 18,
+      "evaluation_count": 18,
+      "verdict": null,
+      "next_action": "See human-results.md for the recorded ballot. EXP-0023 follows the motion failure through a guided production and revision process. Retain the poster choice for later.",
+      "path": "experiments/EXP-0022-remaining-handoff-screen"
+    },
+    {
+      "id": "EXP-0023",
+      "title": "Guided rover video finishing pilot",
+      "status": "archived",
+      "question": "Can editors finish a specific antenna shot with a coordinator-supplied renderer and diagnostics?",
+      "capability_ids": [
+        "CAP-0008"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 3,
+      "evaluation_count": 0,
+      "verdict": null,
+      "next_action": "Use EXP-0024 for the independent problem-solving comparison. Keep this pilot excluded from its inputs and token boundary.",
+      "path": "experiments/EXP-0023-video-finishing-process"
+    },
+    {
+      "id": "EXP-0024",
+      "title": "Independent problem solving from a rejected rover video",
+      "status": "evaluating",
+      "question": "What do two independent teams do to turn a previously rejected video into a usable shot, and how much does each complete workflow cost?",
+      "capability_ids": [
+        "CAP-0008"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 2,
+      "evaluation_count": 2,
+      "verdict": null,
+      "next_action": "Matt reviews the anonymous outputs and the observed approaches, chooses usability and preference, and can then compare the methods and measured cost.",
+      "path": "experiments/EXP-0024-independent-video-workflows"
+    },
+    {
+      "id": "EXP-0025",
+      "title": "Does TORC help deliver a whole TableForge design project and save tokens?",
+      "status": "evaluating",
+      "question": "Across discovery, six interdependent features, a late product revision and final handoff, does a persistent TORC lineage improve the delivered project or continuity of work, and does it reduce total model tokens at comparable delivery?",
+      "capability_ids": [
+        "CAP-0001",
+        "CAP-0010",
+        "CAP-0011"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 14,
+      "evaluation_count": 0,
+      "verdict": null,
+      "next_action": "All seven planned TableForge comparisons have human feedback and reconciled token totals. A project-wide judgment about equivalent quality remains open. If disputed receipts become a product requirement, specify whether the GM must be able to continue the review.",
+      "path": "experiments/EXP-0025-tableforge-project-lineage"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "CAP-0001",
+      "name": "Problem Framing and Baselines",
+      "track": "framing",
+      "status": "practiced",
+      "progress": 45,
+      "confidence": 0.4,
+      "evidence_count": 4,
+      "next_action": "Capture a stopwatch-measured conventional baseline before generation in the next production-usefulness experiment to reach demonstrated.",
+      "next_review": "2026-11-23",
+      "path": "capabilities/CAP-0001-problem-framing-and-baselines"
+    },
+    {
+      "id": "CAP-0002",
+      "name": "Controlled Composition",
+      "track": "still_image",
+      "status": "learning",
+      "progress": 20,
+      "confidence": 0.1,
+      "evidence_count": 3,
+      "next_action": "Run the protected-zone workflow on a second distinct layout, measure candidate success frequency, and retain the source-over-generated-plate path when immutable content must remain pixel-authoritative.",
+      "next_review": null,
+      "path": "capabilities/CAP-0002-controlled-composition"
+    },
+    {
+      "id": "CAP-0003",
+      "name": "Reference and Style Control",
+      "track": "still_image",
+      "status": "unseen",
+      "progress": 0,
+      "confidence": 0.0,
+      "evidence_count": 5,
+      "next_action": "Use a provenance-backed synthetic model sheet to test the EXP-0011 subject across four separate equal-size stills while measuring identity, orientation, layout, motif leakage, and negative-constraint failures.",
+      "next_review": null,
+      "path": "capabilities/CAP-0003-reference-and-style-control"
+    },
+    {
+      "id": "CAP-0004",
+      "name": "Brand Consistency",
+      "track": "brand_systems",
+      "status": "unseen",
+      "progress": 0,
+      "confidence": 0.0,
+      "evidence_count": 2,
+      "next_action": "Round-trip the EXP-0006 SVG family through a production vector editor, refine the documented polish limits through shared source changes, and test a third subject before using client material.",
+      "next_review": null,
+      "path": "capabilities/CAP-0004-brand-consistency"
+    },
+    {
+      "id": "CAP-0005",
+      "name": "Product and Scene Visualization",
+      "track": "visualization",
+      "status": "unseen",
+      "progress": 0,
+      "confidence": 0.0,
+      "evidence_count": 3,
+      "next_action": "Test the EXP-0010 material and lighting direction with hard masks or source-authoritative compositing, add projected geometry landmarks, repeat paired candidates, and obtain human confirmation before changing capability status.",
+      "next_review": null,
+      "path": "capabilities/CAP-0005-product-and-scene-visualization"
+    },
+    {
+      "id": "CAP-0006",
+      "name": "Asset Cleanup and Compositing",
+      "track": "production",
+      "status": "practiced",
+      "progress": 45,
+      "confidence": 0.35,
+      "evidence_count": 7,
+      "next_action": "Measure finishing time against a manual masking baseline and test a layered/editable composite handoff.",
+      "next_review": null,
+      "path": "capabilities/CAP-0006-asset-cleanup-and-compositing"
+    },
+    {
+      "id": "CAP-0007",
+      "name": "Typography and Layout Integration",
+      "track": "production",
+      "status": "unseen",
+      "progress": 0,
+      "confidence": 0.0,
+      "evidence_count": 1,
+      "next_action": "Import the EXP-0008 handoff with a redistribution-safe font strategy, make one representative text edit, and repeat the method on a second poster brief.",
+      "next_review": null,
+      "path": "capabilities/CAP-0007-typography-and-layout-integration"
+    },
+    {
+      "id": "CAP-0008",
+      "name": "Image-to-Video Motion",
+      "track": "motion",
+      "status": "unseen",
+      "progress": 0,
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "next_action": "Create a subtle-motion benchmark from a controlled still.",
+      "next_review": null,
+      "path": "capabilities/CAP-0008-image-to-video-motion"
+    },
+    {
+      "id": "CAP-0009",
+      "name": "Temporal Consistency",
+      "track": "motion",
+      "status": "unseen",
+      "progress": 0,
+      "confidence": 0.0,
+      "evidence_count": 2,
+      "next_action": "Correct screen-direction control across four reference-conditioned stills, then begin a four-second single-shot test using the accepted subject and camera axis.",
+      "next_review": null,
+      "path": "capabilities/CAP-0009-temporal-consistency"
+    },
+    {
+      "id": "CAP-0010",
+      "name": "Production Handoff",
+      "track": "production",
+      "status": "practiced",
+      "progress": 45,
+      "confidence": 0.35,
+      "evidence_count": 3,
+      "next_action": "Deliver a layered/editable composite and run an import/edit/export round trip in an available production editor, recording compatibility, finishing time, and exported hashes.",
+      "next_review": null,
+      "path": "capabilities/CAP-0010-production-handoff"
+    },
+    {
+      "id": "CAP-0011",
+      "name": "Evaluation and Experiment Design",
+      "track": "evaluation",
+      "status": "demonstrated",
+      "progress": 70,
+      "confidence": 0.65,
+      "evidence_count": 4,
+      "next_action": "Maintain retention by re-running a predeclared comparison periodically; add at least one experiment with a genuinely independent human evaluation to raise confidence.",
+      "next_review": "2026-11-23",
+      "path": "capabilities/CAP-0011-evaluation-and-experiment-design"
+    },
+    {
+      "id": "CAP-0012",
+      "name": "Local and Rented Inference Operations",
+      "track": "infrastructure",
+      "status": "unseen",
+      "progress": 0,
+      "confidence": 0.0,
+      "evidence_count": 0,
+      "next_action": "Compare a hosted workflow with one rented NVIDIA GPU session after a benchmark exists.",
+      "next_review": null,
+      "path": "capabilities/CAP-0012-local-and-rented-inference-operations"
+    }
+  ],
+  "techniques": [
+    {
+      "id": "TECH-0001",
+      "title": "Reference-Controlled Restyling",
+      "status": "candidate",
+      "principle": "Separate structural control from visual-style control, hold the source composition fixed, and keep typography outside the generative image path unless the experiment specifically tests text generation.",
+      "experiment_count": 1,
+      "run_count": 5,
+      "last_verified": null,
+      "path": "techniques/TECH-0001-reference-controlled-restyling"
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "BM-0001",
+      "title": "Layout Preservation Under Visual Restyling",
+      "status": "draft",
+      "version": "0.1.0",
+      "capability_ids": [
+        "CAP-0002",
+        "CAP-0003"
+      ],
+      "fixed_inputs_ready": false,
+      "path": "benchmarks/BM-0001-layout-preservation"
+    },
+    {
+      "id": "BM-0002",
+      "title": "Hosted Service Versus Rented-GPU Image-to-3D",
+      "status": "retired",
+      "version": "0.2.1",
+      "capability_ids": [
+        "CAP-0012"
+      ],
+      "fixed_inputs_ready": false,
+      "path": "benchmarks/BM-0002-hosted-vs-rented-3d"
+    }
+  ],
+  "resources": [
+    {
+      "id": "RES-0001",
+      "name": "shadcn/ui",
+      "category": "ui-system",
+      "resource_type": "open-source-library",
+      "status": "planned-test",
+      "summary": "Editable component source and registry conventions that give coding agents a consistent implementation vocabulary without hiding the code behind a package abstraction.",
+      "roles": [
+        "style-direction-source",
+        "implementation-source",
+        "agent-readable-registry"
+      ],
+      "modalities": [
+        "ui",
+        "web"
+      ],
+      "delivery": [
+        "copy-paste",
+        "cli",
+        "registry",
+        "mcp"
+      ],
+      "commercial_model": "open-source",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "permissive-open-source",
+      "license_review_required": false,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://ui.shadcn.com/docs",
+      "path": "resources/ui-system/RES-0001-shadcn-ui"
+    },
+    {
+      "id": "RES-0002",
+      "name": "TweakCN",
+      "category": "ui-system",
+      "resource_type": "open-source-tool",
+      "status": "planned-test",
+      "summary": "Visual shadcn/ui theme editor for producing versioned token sets and differentiated theme presets.",
+      "roles": [
+        "theme-authoring",
+        "style-direction-source",
+        "token-export"
+      ],
+      "modalities": [
+        "ui",
+        "web"
+      ],
+      "delivery": [
+        "web",
+        "source-code"
+      ],
+      "commercial_model": "open-source",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "permissive-open-source",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://tweakcn.com/",
+      "path": "resources/ui-system/RES-0002-tweakcn"
+    },
+    {
+      "id": "RES-0003",
+      "name": "daisyUI",
+      "category": "ui-system",
+      "resource_type": "open-source-library",
+      "status": "planned-test",
+      "summary": "Tailwind CSS component system with semantic tokens and many switchable built-in themes suitable for controlled same-layout style comparisons.",
+      "roles": [
+        "style-direction-source",
+        "theme-system",
+        "implementation-source"
+      ],
+      "modalities": [
+        "ui",
+        "web"
+      ],
+      "delivery": [
+        "npm",
+        "css"
+      ],
+      "commercial_model": "open-source",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "permissive-open-source",
+      "license_review_required": false,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://daisyui.com/",
+      "path": "resources/ui-system/RES-0003-daisyui"
+    },
+    {
+      "id": "RES-0004",
+      "name": "Magic UI",
+      "category": "ui-system",
+      "resource_type": "open-source-library",
+      "status": "watchlist",
+      "summary": "Animated React, Tailwind, and Motion components that provide a recognizable AI-product-launch visual vocabulary and an official MCP interface.",
+      "roles": [
+        "style-direction-source",
+        "motion-reference",
+        "implementation-source",
+        "mcp-source"
+      ],
+      "modalities": [
+        "ui",
+        "web",
+        "motion"
+      ],
+      "delivery": [
+        "copy-paste",
+        "registry",
+        "mcp"
+      ],
+      "commercial_model": "mixed",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "mixed",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://magicui.design/",
+      "path": "resources/ui-system/RES-0004-magic-ui"
+    },
+    {
+      "id": "RES-0005",
+      "name": "21st.dev",
+      "category": "ui-system",
+      "resource_type": "community-registry",
+      "status": "watchlist",
+      "summary": "Community catalog and AI-facing registry for React components, themes, templates, shaders, and gradients from many authors.",
+      "roles": [
+        "component-discovery",
+        "style-direction-source",
+        "agent-readable-registry"
+      ],
+      "modalities": [
+        "ui",
+        "web",
+        "motion"
+      ],
+      "delivery": [
+        "web",
+        "copy-paste",
+        "prompt",
+        "mcp"
+      ],
+      "commercial_model": "mixed",
+      "local_execution": false,
+      "api_available": true,
+      "license_classification": "mixed",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://21st.dev/",
+      "path": "resources/ui-system/RES-0005-21st-dev"
+    },
+    {
+      "id": "RES-0006",
+      "name": "Motion Primitives",
+      "category": "ui-system",
+      "resource_type": "open-source-library",
+      "status": "watchlist",
+      "summary": "Open-source React and Tailwind motion primitives designed as reusable interaction and transition building blocks.",
+      "roles": [
+        "motion-reference",
+        "implementation-source"
+      ],
+      "modalities": [
+        "ui",
+        "web",
+        "motion"
+      ],
+      "delivery": [
+        "copy-paste",
+        "source-code"
+      ],
+      "commercial_model": "open-source",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "permissive-open-source",
+      "license_review_required": false,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://motion-primitives.com/",
+      "path": "resources/ui-system/RES-0006-motion-primitives"
+    },
+    {
+      "id": "RES-0007",
+      "name": "Preline UI",
+      "category": "ui-system",
+      "resource_type": "open-source-library",
+      "status": "watchlist",
+      "summary": "Large Tailwind CSS component, block, plugin, template, and Figma ecosystem suited to conventional application and enterprise references.",
+      "roles": [
+        "style-direction-source",
+        "implementation-source",
+        "figma-reference"
+      ],
+      "modalities": [
+        "ui",
+        "web"
+      ],
+      "delivery": [
+        "npm",
+        "source-code",
+        "figma"
+      ],
+      "commercial_model": "mixed",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "dual-license",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://preline.co/",
+      "path": "resources/ui-system/RES-0007-preline-ui"
+    },
+    {
+      "id": "RES-0008",
+      "name": "Flowbite",
+      "category": "ui-system",
+      "resource_type": "open-source-library",
+      "status": "watchlist",
+      "summary": "Tailwind component ecosystem with React components and a corresponding Figma design kit.",
+      "roles": [
+        "style-direction-source",
+        "implementation-source",
+        "figma-reference"
+      ],
+      "modalities": [
+        "ui",
+        "web"
+      ],
+      "delivery": [
+        "npm",
+        "source-code",
+        "figma"
+      ],
+      "commercial_model": "mixed",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "mixed",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://flowbite.com/docs/getting-started/introduction/",
+      "path": "resources/ui-system/RES-0008-flowbite"
+    },
+    {
+      "id": "RES-0009",
+      "name": "Tremor",
+      "category": "ui-system",
+      "resource_type": "open-source-library",
+      "status": "watchlist",
+      "summary": "Open React and Tailwind components focused on charts, KPI displays, and operational dashboards.",
+      "roles": [
+        "style-direction-source",
+        "implementation-source",
+        "data-visualization"
+      ],
+      "modalities": [
+        "ui",
+        "web",
+        "data-visualization"
+      ],
+      "delivery": [
+        "copy-paste",
+        "source-code"
+      ],
+      "commercial_model": "mixed",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "permissive-open-source",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://tremor.so/",
+      "path": "resources/ui-system/RES-0009-tremor"
+    },
+    {
+      "id": "RES-0010",
+      "name": "Aceternity UI",
+      "category": "ui-system",
+      "resource_type": "component-catalog",
+      "status": "watchlist",
+      "summary": "React, Tailwind, and Motion component catalog emphasizing animated landing pages, backgrounds, bento layouts, and visual effects.",
+      "roles": [
+        "style-direction-source",
+        "motion-reference",
+        "implementation-source"
+      ],
+      "modalities": [
+        "ui",
+        "web",
+        "motion"
+      ],
+      "delivery": [
+        "copy-paste",
+        "web"
+      ],
+      "commercial_model": "mixed",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "mixed",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://ui.aceternity.com/",
+      "path": "resources/ui-system/RES-0010-aceternity-ui"
+    },
+    {
+      "id": "RES-0011",
+      "name": "ComfyUI",
+      "category": "workflow-runtime",
+      "resource_type": "open-source-tool",
+      "status": "planned-test",
+      "summary": "Node-based generative AI application and backend for constructing reproducible image, video, audio, and 3D workflows.",
+      "roles": [
+        "workflow-runtime",
+        "local-inference",
+        "workflow-export",
+        "api-backend"
+      ],
+      "modalities": [
+        "image",
+        "video",
+        "audio",
+        "3d"
+      ],
+      "delivery": [
+        "desktop",
+        "source-code",
+        "api",
+        "nodes"
+      ],
+      "commercial_model": "open-source",
+      "local_execution": true,
+      "api_available": true,
+      "license_classification": "copyleft-open-source",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://docs.comfy.org/",
+      "path": "resources/workflow-runtime/RES-0011-comfyui"
+    },
+    {
+      "id": "RES-0012",
+      "name": "LTX-2.5",
+      "category": "generative-video",
+      "resource_type": "open-weight-model",
+      "status": "planned-test",
+      "summary": "Open-weight synchronized audio-video model family supporting text, image, and video inputs, local execution, and fine-tuning.",
+      "roles": [
+        "video-generation-backend",
+        "image-to-video",
+        "text-to-video",
+        "motion-experiment"
+      ],
+      "modalities": [
+        "video",
+        "audio"
+      ],
+      "delivery": [
+        "model-weights",
+        "python",
+        "comfyui",
+        "api"
+      ],
+      "commercial_model": "mixed",
+      "local_execution": true,
+      "api_available": true,
+      "license_classification": "community-license",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://docs.ltx.io/open-source-model/getting-started/overview",
+      "path": "resources/generative-video/RES-0012-ltx-2-5"
+    },
+    {
+      "id": "RES-0013",
+      "name": "ComfyUI-LTXVideo",
+      "category": "generative-video",
+      "resource_type": "open-source-integration",
+      "status": "planned-test",
+      "summary": "Official custom nodes and workflow examples extending ComfyUI support for LTX video models.",
+      "roles": [
+        "workflow-pack",
+        "comfyui-integration",
+        "reproducibility-source"
+      ],
+      "modalities": [
+        "video",
+        "audio"
+      ],
+      "delivery": [
+        "custom-nodes",
+        "workflow-json",
+        "source-code"
+      ],
+      "commercial_model": "open-source",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "community-license",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://github.com/Lightricks/ComfyUI-LTXVideo",
+      "path": "resources/generative-video/RES-0013-comfyui-ltxvideo"
+    },
+    {
+      "id": "RES-0014",
+      "name": "LTX Director",
+      "category": "generative-video",
+      "resource_type": "community-open-source-tool",
+      "status": "watchlist",
+      "summary": "Community timeline-oriented ComfyUI nodes for sequencing LTX prompts, images, transitions, audio, and shot structure.",
+      "roles": [
+        "timeline-authoring",
+        "video-workflow",
+        "shot-sequencing"
+      ],
+      "modalities": [
+        "video",
+        "audio"
+      ],
+      "delivery": [
+        "custom-nodes",
+        "source-code"
+      ],
+      "commercial_model": "open-source",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "copyleft-open-source",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://github.com/WhatDreamsCost/WhatDreamsCost-ComfyUI",
+      "path": "resources/generative-video/RES-0014-ltx-director"
+    },
+    {
+      "id": "RES-0015",
+      "name": "Meshy",
+      "category": "generative-3d",
+      "resource_type": "hosted-service",
+      "status": "planned-test",
+      "summary": "Hosted text-to-3D, image-to-3D, texturing, remeshing, rigging, animation, API, and agent integration platform.",
+      "roles": [
+        "3d-generation-backend",
+        "image-to-3d",
+        "text-to-3d",
+        "remesh",
+        "rigging",
+        "api-backend"
+      ],
+      "modalities": [
+        "3d",
+        "image"
+      ],
+      "delivery": [
+        "web",
+        "api",
+        "mcp"
+      ],
+      "commercial_model": "credit-based",
+      "local_execution": false,
+      "api_available": true,
+      "license_classification": "commercial-proprietary",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://www.meshy.ai/",
+      "path": "resources/generative-3d/RES-0015-meshy"
+    },
+    {
+      "id": "RES-0016",
+      "name": "Tripo AI",
+      "category": "generative-3d",
+      "resource_type": "hosted-service",
+      "status": "planned-test",
+      "summary": "Hosted text, image, and multiview-to-3D platform with texturing, rigging, segmentation, topology tools, exports, and API access.",
+      "roles": [
+        "3d-generation-backend",
+        "image-to-3d",
+        "text-to-3d",
+        "segmentation",
+        "retopology",
+        "api-backend"
+      ],
+      "modalities": [
+        "3d",
+        "image"
+      ],
+      "delivery": [
+        "web",
+        "api"
+      ],
+      "commercial_model": "credit-based",
+      "local_execution": false,
+      "api_available": true,
+      "license_classification": "commercial-proprietary",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://www.tripo3d.ai/",
+      "path": "resources/generative-3d/RES-0016-tripo-ai"
+    },
+    {
+      "id": "RES-0017",
+      "name": "ShapeCast",
+      "category": "generative-3d",
+      "resource_type": "local-commercial-tool",
+      "status": "watchlist",
+      "summary": "Newly marketed offline text-to-3D application offering local generation under a one-time purchase model.",
+      "roles": [
+        "local-3d-generation",
+        "text-to-3d",
+        "3d-print-candidate"
+      ],
+      "modalities": [
+        "3d"
+      ],
+      "delivery": [
+        "desktop"
+      ],
+      "commercial_model": "one-time-license",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "commercial-proprietary",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://shapecast.io/",
+      "path": "resources/generative-3d/RES-0017-shapecast"
+    },
+    {
+      "id": "RES-0018",
+      "name": "Sloyd",
+      "category": "generative-3d",
+      "resource_type": "hosted-service",
+      "status": "watchlist",
+      "summary": "Browser-based text, image, and template-driven 3D generation with parametric controls and API access.",
+      "roles": [
+        "3d-generation-backend",
+        "parametric-template-source",
+        "api-backend"
+      ],
+      "modalities": [
+        "3d",
+        "image"
+      ],
+      "delivery": [
+        "web",
+        "api",
+        "plugins"
+      ],
+      "commercial_model": "subscription",
+      "local_execution": false,
+      "api_available": true,
+      "license_classification": "commercial-proprietary",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://www.sloyd.ai/",
+      "path": "resources/generative-3d/RES-0018-sloyd"
+    },
+    {
+      "id": "RES-0019",
+      "name": "Hyper3D Rodin",
+      "category": "generative-3d",
+      "resource_type": "hosted-service",
+      "status": "watchlist",
+      "summary": "Hosted text and image-to-3D generation platform with API access and downstream asset tooling.",
+      "roles": [
+        "3d-generation-backend",
+        "image-to-3d",
+        "text-to-3d",
+        "api-backend"
+      ],
+      "modalities": [
+        "3d",
+        "image"
+      ],
+      "delivery": [
+        "web",
+        "api"
+      ],
+      "commercial_model": "credit-based",
+      "local_execution": false,
+      "api_available": true,
+      "license_classification": "commercial-proprietary",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://hyper3d.ai/",
+      "path": "resources/generative-3d/RES-0019-hyper3d-rodin"
+    },
+    {
+      "id": "RES-0020",
+      "name": "Hunyuan3D 2.1",
+      "category": "generative-3d",
+      "resource_type": "open-weight-model",
+      "status": "watchlist",
+      "summary": "Openly released image-to-3D framework with shape generation, PBR texture synthesis, weights, and training code.",
+      "roles": [
+        "local-3d-generation",
+        "image-to-3d",
+        "research-baseline",
+        "fine-tuning-candidate"
+      ],
+      "modalities": [
+        "3d",
+        "image"
+      ],
+      "delivery": [
+        "model-weights",
+        "source-code",
+        "api-server"
+      ],
+      "commercial_model": "community-license",
+      "local_execution": true,
+      "api_available": true,
+      "license_classification": "community-license",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+      "path": "resources/generative-3d/RES-0020-hunyuan3d-2-1"
+    },
+    {
+      "id": "RES-0021",
+      "name": "TRELLIS.2",
+      "category": "generative-3d",
+      "resource_type": "open-weight-model",
+      "status": "watchlist",
+      "summary": "Microsoft Research image-to-3D model targeting high-fidelity assets with complex topology and PBR materials.",
+      "roles": [
+        "local-3d-generation",
+        "image-to-3d",
+        "research-baseline"
+      ],
+      "modalities": [
+        "3d",
+        "image"
+      ],
+      "delivery": [
+        "model-weights",
+        "source-code"
+      ],
+      "commercial_model": "open-source",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "permissive-open-source",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://github.com/microsoft/trellis.2",
+      "path": "resources/generative-3d/RES-0021-trellis-2"
+    },
+    {
+      "id": "RES-0022",
+      "name": "TripoSR",
+      "category": "generative-3d",
+      "resource_type": "open-source-model",
+      "status": "watchlist",
+      "summary": "Older lightweight single-image-to-3D reconstruction model released by VAST AI Research and Stability AI; a speed reference, not a likely quality winner.",
+      "roles": [
+        "local-3d-generation",
+        "image-to-3d",
+        "legacy-lightweight-baseline"
+      ],
+      "modalities": [
+        "3d",
+        "image"
+      ],
+      "delivery": [
+        "model-weights",
+        "source-code"
+      ],
+      "commercial_model": "open-source",
+      "local_execution": true,
+      "api_available": false,
+      "license_classification": "permissive-open-source",
+      "license_review_required": false,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://github.com/VAST-AI-Research/TripoSR",
+      "path": "resources/generative-3d/RES-0022-triposr"
+    },
+    {
+      "id": "RES-0023",
+      "name": "Stable Fast 3D",
+      "category": "generative-3d",
+      "resource_type": "open-weight-model",
+      "status": "watchlist",
+      "summary": "Older lightweight single-image 3D reconstruction model producing UV-unwrapped textured meshes and material parameters; a speed reference, not a likely quality winner.",
+      "roles": [
+        "local-3d-generation",
+        "image-to-3d",
+        "legacy-lightweight-baseline"
+      ],
+      "modalities": [
+        "3d",
+        "image"
+      ],
+      "delivery": [
+        "model-weights",
+        "source-code",
+        "api"
+      ],
+      "commercial_model": "community-license",
+      "local_execution": true,
+      "api_available": true,
+      "license_classification": "community-license",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://github.com/Stability-AI/stable-fast-3d",
+      "path": "resources/generative-3d/RES-0023-stable-fast-3d"
+    },
+    {
+      "id": "RES-0024",
+      "name": "Blender Geometry Nodes",
+      "category": "procedural-3d",
+      "resource_type": "open-source-tool",
+      "status": "watchlist",
+      "summary": "Procedural node system inside Blender for generating and modifying geometry through inspectable parameter graphs.",
+      "roles": [
+        "procedural-generation",
+        "geometry-cleanup",
+        "fabrication-prep",
+        "human-refinement"
+      ],
+      "modalities": [
+        "3d",
+        "motion"
+      ],
+      "delivery": [
+        "desktop",
+        "source-code"
+      ],
+      "commercial_model": "open-source",
+      "local_execution": true,
+      "api_available": true,
+      "license_classification": "copyleft-open-source",
+      "license_review_required": false,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/",
+      "path": "resources/procedural-3d/RES-0024-blender-geometry-nodes"
+    },
+    {
+      "id": "RES-0025",
+      "name": "Grasshopper",
+      "category": "procedural-3d",
+      "resource_type": "commercial-tool",
+      "status": "watchlist",
+      "summary": "Visual programming environment inside Rhino for rule-based parametric geometry and design exploration.",
+      "roles": [
+        "procedural-generation",
+        "parametric-design",
+        "fabrication-methodology",
+        "human-refinement"
+      ],
+      "modalities": [
+        "3d"
+      ],
+      "delivery": [
+        "desktop"
+      ],
+      "commercial_model": "commercial-license",
+      "local_execution": true,
+      "api_available": true,
+      "license_classification": "commercial-proprietary",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://www.rhino3d.com/learn/?query=kind%3A%20grasshopper",
+      "path": "resources/procedural-3d/RES-0025-grasshopper"
+    },
+    {
+      "id": "RES-0026",
+      "name": "RunPod",
+      "category": "compute-infrastructure",
+      "resource_type": "gpu-cloud",
+      "status": "planned-test",
+      "summary": "GPU cloud offering interactive pods, serverless inference, clusters, persistent storage, and containerized model deployment.",
+      "roles": [
+        "rented-gpu",
+        "local-model-host",
+        "experiment-infrastructure",
+        "container-runner",
+        "network-volume-store"
+      ],
+      "modalities": [
+        "image",
+        "video",
+        "audio",
+        "3d"
+      ],
+      "delivery": [
+        "gpu-pod",
+        "serverless",
+        "container"
+      ],
+      "commercial_model": "usage-based",
+      "local_execution": false,
+      "api_available": true,
+      "license_classification": "commercial-service",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://www.runpod.io/",
+      "path": "resources/compute-infrastructure/RES-0026-runpod"
+    },
+    {
+      "id": "RES-0027",
+      "name": "Vast.ai",
+      "category": "compute-infrastructure",
+      "resource_type": "gpu-marketplace",
+      "status": "watchlist",
+      "summary": "Marketplace for containerized GPU instances from datacenter and community providers with SSH, Jupyter, templates, CLI, and API access.",
+      "roles": [
+        "rented-gpu",
+        "local-model-host",
+        "cost-comparison"
+      ],
+      "modalities": [
+        "image",
+        "video",
+        "audio",
+        "3d"
+      ],
+      "delivery": [
+        "gpu-instance",
+        "container",
+        "cli",
+        "api"
+      ],
+      "commercial_model": "marketplace-usage-based",
+      "local_execution": false,
+      "api_available": true,
+      "license_classification": "commercial-service",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-22",
+      "primary_url": "https://vast.ai/",
+      "path": "resources/compute-infrastructure/RES-0027-vast-ai"
+    },
+    {
+      "id": "RES-0028",
+      "name": "Hi3D",
+      "category": "generative-3d",
+      "resource_type": "hosted-service",
+      "status": "planned-test",
+      "summary": "Hosted high-resolution image-to-3D service (Hitem3D, rebranded Hi3D in 2026 by Math Magic) producing detailed textured meshes with PBR materials.",
+      "roles": [
+        "3d-generation-backend",
+        "image-to-3d",
+        "hosted-quality-candidate",
+        "api-backend"
+      ],
+      "modalities": [
+        "3d",
+        "image"
+      ],
+      "delivery": [
+        "web",
+        "api"
+      ],
+      "commercial_model": "subscription",
+      "local_execution": false,
+      "api_available": true,
+      "license_classification": "commercial-proprietary",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-24",
+      "primary_url": "https://www.hitem3d.ai/",
+      "path": "resources/generative-3d/RES-0028-hi3d"
+    },
+    {
+      "id": "RES-0029",
+      "name": "SPAR3D",
+      "category": "generative-3d",
+      "resource_type": "open-weight-model",
+      "status": "planned-test",
+      "summary": "Point-cloud-conditioned single-image 3D reconstruction model from Stability AI producing fast textured meshes with editable complete structure.",
+      "roles": [
+        "local-3d-generation",
+        "image-to-3d",
+        "reconstruction-baseline"
+      ],
+      "modalities": [
+        "3d",
+        "image"
+      ],
+      "delivery": [
+        "model-weights",
+        "source-code",
+        "api"
+      ],
+      "commercial_model": "community-license",
+      "local_execution": true,
+      "api_available": true,
+      "license_classification": "community-license",
+      "license_review_required": true,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-08-24",
+      "primary_url": "https://spar3d.github.io/",
+      "path": "resources/generative-3d/RES-0029-spar3d"
+    },
+    {
+      "id": "RES-0030",
+      "name": "Kiln",
+      "category": "procedural-3d",
+      "resource_type": "open-source-tool",
+      "status": "planned-test",
+      "summary": "Local, account-free engine (npm package @instruktlabs/kiln, MIT) in which a coding agent writes JavaScript geometry, receives multi-view renders plus image-independent structural QA, edits immutable source revisions by exact anchor, and exports GLB. Tracked here as a reference design for agent self-inspection and revision loops and as an image-delivery probe source for harness audits, not as a modeling engine to adopt.",
+      "roles": [
+        "agent-revision-loop-reference",
+        "harness-capability-reference",
+        "image-delivery-probe",
+        "procedural-generation",
+        "mcp-source"
+      ],
+      "modalities": [
+        "3d",
+        "image"
+      ],
+      "delivery": [
+        "npm",
+        "cli",
+        "mcp",
+        "source-code",
+        "web"
+      ],
+      "commercial_model": "open-source",
+      "local_execution": true,
+      "api_available": true,
+      "license_classification": "permissive-open-source",
+      "license_review_required": false,
+      "verification_status": "official-source-checked",
+      "last_checked": "2026-10-12",
+      "primary_url": "https://github.com/instruktlabs/kiln",
+      "path": "resources/procedural-3d/RES-0030-kiln"
+    }
+  ],
+  "style_directions": [
+    {
+      "id": "SD-0001",
+      "name": "Graphite Product UI",
+      "status": "candidate",
+      "summary": "Restrained monochrome product interface with compact hierarchy, low decorative noise, and one controlled accent.",
+      "source_resource_ids": [
+        "RES-0001",
+        "RES-0002"
+      ],
+      "applicable_outputs": [
+        "web-ui",
+        "product-visual",
+        "raster-study"
+      ],
+      "visual_traits": [
+        "precise",
+        "restrained",
+        "technical",
+        "dependable",
+        "compact"
+      ],
+      "avoid": [
+        "decorative gradient overload",
+        "large empty marketing type without purpose",
+        "excessive rounding",
+        "ambient animation"
+      ],
+      "motion_intensity": "low",
+      "reference_capture_status": "not_started",
+      "linked_experiment_ids": [
+        "EXP-0001"
+      ],
+      "last_verified": "2026-08-22",
+      "path": "style-directions/SD-0001-graphite-product-ui"
+    },
+    {
+      "id": "SD-0002",
+      "name": "Corporate Utility",
+      "status": "candidate",
+      "summary": "Clear, conventional SaaS direction emphasizing semantic colors, legibility, predictable controls, and low visual risk.",
+      "source_resource_ids": [
+        "RES-0003"
+      ],
+      "applicable_outputs": [
+        "web-ui",
+        "dashboard",
+        "raster-study",
+        "vector-spot-illustration"
+      ],
+      "visual_traits": [
+        "clear",
+        "accessible",
+        "conventional",
+        "friendly",
+        "stable"
+      ],
+      "avoid": [
+        "novel interactions for their own sake",
+        "low-contrast controls",
+        "decorative motion",
+        "dense ornament"
+      ],
+      "motion_intensity": "low",
+      "reference_capture_status": "not_started",
+      "linked_experiment_ids": [
+        "EXP-0005",
+        "EXP-0006"
+      ],
+      "last_verified": "2026-08-23",
+      "path": "style-directions/SD-0002-corporate-utility"
+    },
+    {
+      "id": "SD-0003",
+      "name": "Retro Interface",
+      "status": "candidate",
+      "summary": "Warm tactile interface direction using muted retro color, heavier outlines, physical controls, and playful but controlled hierarchy.",
+      "source_resource_ids": [
+        "RES-0003"
+      ],
+      "applicable_outputs": [
+        "web-ui",
+        "poster",
+        "product-visual",
+        "raster-study"
+      ],
+      "visual_traits": [
+        "warm",
+        "tactile",
+        "playful",
+        "printed",
+        "mechanical"
+      ],
+      "avoid": [
+        "nostalgia without functional hierarchy",
+        "fake distress over type-safe zones",
+        "uncontrolled novelty fonts",
+        "low text contrast"
+      ],
+      "motion_intensity": "medium",
+      "reference_capture_status": "not_started",
+      "linked_experiment_ids": [
+        "EXP-0001",
+        "EXP-0008"
+      ],
+      "last_verified": "2026-08-23",
+      "path": "style-directions/SD-0003-retro-interface"
+    },
+    {
+      "id": "SD-0004",
+      "name": "AI Launch Motion",
+      "status": "candidate",
+      "summary": "Dark luminous product-launch direction with controlled gradients, depth, grids, restrained glow, and selective motion emphasis.",
+      "source_resource_ids": [
+        "RES-0004",
+        "RES-0006",
+        "RES-0010"
+      ],
+      "applicable_outputs": [
+        "web-ui",
+        "motion-keyframe",
+        "product-visual",
+        "raster-study"
+      ],
+      "visual_traits": [
+        "luminous",
+        "dimensional",
+        "technical",
+        "promotional",
+        "kinetic"
+      ],
+      "avoid": [
+        "effect stacking",
+        "unreadable glow",
+        "constant looping motion",
+        "generic purple-on-black without product rationale"
+      ],
+      "motion_intensity": "medium",
+      "reference_capture_status": "not_started",
+      "linked_experiment_ids": [
+        "EXP-0001"
+      ],
+      "last_verified": "2026-08-22",
+      "path": "style-directions/SD-0004-ai-launch-motion"
+    },
+    {
+      "id": "SD-0005",
+      "name": "Enterprise Application",
+      "status": "candidate",
+      "summary": "Operational enterprise application direction with dense but ordered information, explicit states, conventional navigation, and practical handoff.",
+      "source_resource_ids": [
+        "RES-0007",
+        "RES-0008"
+      ],
+      "applicable_outputs": [
+        "web-ui",
+        "dashboard",
+        "raster-study"
+      ],
+      "visual_traits": [
+        "practical",
+        "structured",
+        "dense",
+        "predictable",
+        "operational"
+      ],
+      "avoid": [
+        "marketing hero conventions inside task screens",
+        "hidden state",
+        "oversized cards",
+        "motion that delays work"
+      ],
+      "motion_intensity": "low",
+      "reference_capture_status": "not_started",
+      "linked_experiment_ids": [
+        "EXP-0001"
+      ],
+      "last_verified": "2026-08-22",
+      "path": "style-directions/SD-0005-enterprise-application"
+    },
+    {
+      "id": "SD-0006",
+      "name": "Analytics Console",
+      "status": "candidate",
+      "summary": "Data-forward console direction with strong metric hierarchy, restrained chart color, dense comparison views, and explicit operational context.",
+      "source_resource_ids": [
+        "RES-0009",
+        "RES-0001"
+      ],
+      "applicable_outputs": [
+        "dashboard",
+        "web-ui",
+        "raster-study"
+      ],
+      "visual_traits": [
+        "precise",
+        "data-forward",
+        "measured",
+        "compact",
+        "calm"
+      ],
+      "avoid": [
+        "chartjunk",
+        "color without semantic meaning",
+        "equal visual weight for all metrics",
+        "decorative dashboards with no decision path"
+      ],
+      "motion_intensity": "low",
+      "reference_capture_status": "not_started",
+      "linked_experiment_ids": [],
+      "last_verified": "2026-08-22",
+      "path": "style-directions/SD-0006-analytics-console"
+    }
+  ],
+  "resource_status_counts": {
+    "planned-test": 12,
+    "watchlist": 18
+  },
+  "resource_category_counts": {
+    "compute-infrastructure": 2,
+    "generative-3d": 11,
+    "generative-video": 3,
+    "procedural-3d": 3,
+    "ui-system": 10,
+    "workflow-runtime": 1
+  },
+  "community_research": {
+    "authority": "community-signal-only",
+    "thread_count": 12,
+    "captured_at": "2026-08-22"
+  },
+  "curriculum": [
+    {
+      "sequence": 1,
+      "title": "Layout-preserving restyle",
+      "capability_ids": [
+        "CAP-0002",
+        "CAP-0003"
+      ],
+      "question": "Compare manual, prompt-only, and reference-controlled restyling of one known layout.",
+      "experiment_id": "EXP-0001",
+      "status": "concluded"
+    },
+    {
+      "sequence": 2,
+      "title": "Object removal and reconstruction",
+      "capability_ids": [
+        "CAP-0006"
+      ],
+      "question": "Remove one difficult object and compare generative fill with conventional repair.",
+      "experiment_id": "EXP-0003",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 3,
+      "title": "Canvas extension and reframing",
+      "capability_ids": [
+        "CAP-0002",
+        "CAP-0006"
+      ],
+      "question": "Extend a composition to a new aspect ratio while preserving the original focal structure.",
+      "experiment_id": "EXP-0004",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 4,
+      "title": "Controlled product background replacement",
+      "capability_ids": [
+        "CAP-0005",
+        "CAP-0006"
+      ],
+      "question": "Replace a background while preserving product geometry, edges, reflections, and brand cues.",
+      "experiment_id": "EXP-0002",
+      "status": "concluded"
+    },
+    {
+      "sequence": 5,
+      "title": "Brief-to-supporting brand imagery",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0004"
+      ],
+      "question": "Generate supporting imagery from a synthetic brand brief and test consistency across a small set.",
+      "experiment_id": "EXP-0005",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 6,
+      "title": "Consistent icon or spot-illustration set",
+      "capability_ids": [
+        "CAP-0004"
+      ],
+      "question": "Produce a coherent multi-asset set and measure variation in stroke, form, perspective, and detail.",
+      "experiment_id": "EXP-0006",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 7,
+      "title": "Seamless pattern and texture generation",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0006"
+      ],
+      "question": "Create a repeatable pattern or material texture and test seams, scale, and editability.",
+      "experiment_id": "EXP-0007",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 8,
+      "title": "Typography-safe poster workflow",
+      "capability_ids": [
+        "CAP-0002",
+        "CAP-0007"
+      ],
+      "question": "Generate imagery around planned type zones, then finish all typography conventionally.",
+      "experiment_id": "EXP-0008",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 9,
+      "title": "Product visualization from reference or rough CAD",
+      "capability_ids": [
+        "CAP-0005"
+      ],
+      "question": "Create a controlled visualization while checking geometry, camera, and material fidelity.",
+      "experiment_id": "EXP-0009",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 10,
+      "title": "Lighting and material variants with fixed geometry",
+      "capability_ids": [
+        "CAP-0005"
+      ],
+      "question": "Explore art direction without changing product form or camera.",
+      "experiment_id": "EXP-0010",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 11,
+      "title": "Storyboard frame consistency",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0009"
+      ],
+      "question": "Create a short sequence of still frames with stable subject, environment, and camera logic.",
+      "experiment_id": "EXP-0011",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 12,
+      "title": "Subject consistency across four stills",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0009"
+      ],
+      "question": "Maintain identity and design details across pose, crop, or scene changes.",
+      "experiment_id": "EXP-0012",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 13,
+      "title": "Subtle image-to-video motion",
+      "capability_ids": [
+        "CAP-0008"
+      ],
+      "question": "Add restrained motion to a designed still without losing art direction.",
+      "experiment_id": "EXP-0013",
+      "status": "ready"
+    },
+    {
+      "sequence": 14,
+      "title": "Controlled camera move",
+      "capability_ids": [
+        "CAP-0008",
+        "CAP-0009"
+      ],
+      "question": "Test a defined push, orbit, or pan with fixed endpoints and framing.",
+      "experiment_id": null,
+      "status": "queued"
+    },
+    {
+      "sequence": 15,
+      "title": "Seamless motion loop",
+      "capability_ids": [
+        "CAP-0008",
+        "CAP-0009"
+      ],
+      "question": "Create a short loop and measure endpoint mismatch and visible repetition defects.",
+      "experiment_id": null,
+      "status": "queued"
+    },
+    {
+      "sequence": 16,
+      "title": "Controlled transition between designed endpoints",
+      "capability_ids": [
+        "CAP-0008",
+        "CAP-0009"
+      ],
+      "question": "Transition between two approved frames without uncontrolled subject or style drift.",
+      "experiment_id": null,
+      "status": "queued"
+    },
+    {
+      "sequence": 17,
+      "title": "Cleanup, upscale, and composite pipeline",
+      "capability_ids": [
+        "CAP-0006",
+        "CAP-0010"
+      ],
+      "question": "Take a generated artifact through the actual finishing and handoff tools.",
+      "experiment_id": "EXP-0014",
+      "status": "concluded"
+    },
+    {
+      "sequence": 18,
+      "title": "Fixed-budget batch generation and selection",
+      "capability_ids": [
+        "CAP-0011"
+      ],
+      "question": "Compare candidate fan-out, selection burden, and useful-result rate under a fixed budget.",
+      "experiment_id": "EXP-0015",
+      "status": "concluded"
+    },
+    {
+      "sequence": 19,
+      "title": "Hosted service versus rented GPU",
+      "capability_ids": [
+        "CAP-0012"
+      ],
+      "question": "Run the same benchmark through two deployment paths and compare cost, speed, setup, control, and reproducibility.",
+      "experiment_id": null,
+      "status": "queued"
+    },
+    {
+      "sequence": 20,
+      "title": "End-to-end AI-assisted deliverable",
+      "capability_ids": [
+        "CAP-0001",
+        "CAP-0006",
+        "CAP-0010",
+        "CAP-0011"
+      ],
+      "question": "Produce a complete representative deliverable and document where generative AI helped, failed, or added risk.",
+      "experiment_id": "EXP-0016",
+      "status": "concluded"
+    }
+  ],
+  "knowledge_counts": {
+    "model_notes": 0,
+    "tool_notes": 0,
+    "workflow_notes": 0,
+    "failure_mode_notes": 13,
+    "decisions": 1
+  },
+  "integrations": [
+    {
+      "name": "FusionAI",
+      "role": "Immutable compiler, candidate, Fusion 360 build, replay, and viewport evidence",
+      "mode": "file import",
+      "status": "contract seeded"
+    },
+    {
+      "name": "Aire",
+      "role": "External visual and process observation, not final design judgment",
+      "mode": "observation packet",
+      "status": "contract seeded"
+    },
+    {
+      "name": "Advisory evaluator",
+      "role": "Criterion-scoped critique with confidence and limitations",
+      "mode": "provider-neutral request and response",
+      "status": "contract seeded"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bellkeeper’s Trace · Blind comparison</title>
+<style>
+:root { color-scheme:light; --ink:#202b30; --muted:#52636a; --edge:#cad4d1; --paper:#f6f7f3; --accent:#205d58; font-family:"Inter","Segoe UI",Arial,sans-serif; }
+* { box-sizing:border-box } body { margin:0; color:var(--ink); background:var(--paper) } main { max-width:1800px; margin:auto; padding:16px clamp(10px,2vw,30px) 28px }
+header { display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; padding:2px 0 13px; border-bottom:1px solid var(--edge) }
+h1 {font-family:"Spectral",Georgia,serif; margin:0; font-size:clamp(25px,3.2vw,38px); font-weight:550; line-height:1.12; letter-spacing:-.035em}
+.toolbar { display:flex; align-items:center; flex-wrap:wrap; gap:8px 18px; margin:13px 0 15px }
+fieldset { border:0; padding:0; margin:0; display:flex; flex-wrap:nowrap; gap:3px; align-items:center } legend { float:left; font-size:.81rem; font-weight:650; margin:0 5px 0 0; color:var(--muted) }
+button,summary,a { font:inherit } button { border:1px solid var(--edge); border-radius:5px; color:var(--ink); background:white; padding:6px 9px; cursor:pointer; font-size:.85rem }
+button[aria-pressed=true] { background:var(--accent);color:white;border-color:var(--accent) } button:hover,summary:hover { border-color:#55746b }
+:focus-visible { outline:3px solid #b56c26;outline-offset:2px } .pair { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(5px,1.5vw,20px) }
+.pane { min-width:0;border:1px solid var(--edge);border-radius:6px;overflow:hidden;background:white }
+.pane-title {display:flex;align-items:center;justify-content:space-between;gap:4px;padding:7px 10px;background:#ebf0ec;border-bottom:1px solid var(--edge)}
+h2 {font-size:1rem; margin:0} a {color:var(--accent);text-underline-offset:3px}.pane-title a {font-size:.78rem}
+iframe { border:0;display:block;width:100%;height:clamp(440px,72vh,990px);background:white }.empty { margin:18px; line-height:1.5 }.build-note { margin:0; padding:7px 10px; color:#673b19; background:#fff2d8; font-size:.82rem; line-height:1.4 }
+details {border-block:1px solid var(--edge);margin-top:16px;padding:10px 0; font-size:.89rem } summary {cursor:pointer; font-weight:620;width:fit-content}
+table {width:100%;border-collapse:collapse; margin:8px 0 16px} th,td {text-align:left;vertical-align:top;padding:7px 5px;border-bottom:1px solid var(--edge)} thead th {background:#ecf1ee}
+.status {font-weight:670}.fail,.incomplete {color:#8c3a26}.pass {color:#205d45}.evidence {display:block;font-size:.79rem;color:#384b51;margin-top:3px;overflow-wrap:anywhere}.foot {color:var(--muted);font-size:.82rem;line-height:1.5}.sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden] {display:none!important}
+@media(max-width:550px){main{padding:10px 5px 20px}.pane-title{padding:7px 5px}.toolbar{gap:6px;margin:9px 0}button{padding:6px;font-size:.76rem}.pair{gap:4px}legend{font-size:.74rem}iframe{height:68vh}}
+</style>
+</head>
+<body><main>
+<header><h1>The Bellkeeper’s Trace</h1><button type="button" id="reset">Reset both views</button></header>
+<div class="toolbar">
+<fieldset><legend>Build</legend><button type="button" data-stage="first">First build</button><button type="button" data-stage="final">Final delivery</button></fieldset>
+<fieldset><legend>Handout</legend><button type="button" data-view="opening">Player opening</button><button type="button" data-view="released">After the bell</button><button type="button" data-view="gm">GM control</button></fieldset>
+<fieldset><legend>Existing kit</legend><button type="button" data-view="scene">Shrine scene</button><button type="button" data-view="proof">Player proof sheet</button><button type="button" data-view="storyboard">GM storyboard</button></fieldset>
+</div>
+<div class="pair" aria-label="Anonymous applications">
+<section class="pane" id="kit-A"><div class="pane-title"><h2>Kit A</h2><a target="_blank" rel="noopener" data-open>Open separately</a></div><p class="build-note" data-notice hidden></p><div data-content></div></section>
+<section class="pane" id="kit-B"><div class="pane-title"><h2>Kit B</h2><a target="_blank" rel="noopener" data-open>Open separately</a></div><p class="build-note" data-notice hidden></p><div data-content></div></section>
+</div>
+<p id="current" class="sr" role="status"></p>
+<details><summary>Show observed navigation checks</summary><p class="foot">Checks follow the links and controls visible in each saved build. If a build failed, its surviving files carry a note. A route shown under a failed check is an observed example. Select a build above to see its results. <a href="observed-routes.json" target="_blank" rel="noopener">Open the anonymous route record</a>.</p><div id="checks"></div></details>
+</main>
+<script>
+const record = null /* sealed public manifest */;
+const names={opening:"Player opening",released:"After the bell",gm:"GM control",scene:"Shrine scene",proof:"Player proof sheet",storyboard:"GM storyboard"};
+const labels={export_opening:"Exported player opening",export_released:"Exported player after release",export_gm:"Exported GM handoff",normal_opening:"Player opening in the normal kit",normal_released:"Released player in the normal kit",normal_gm:"GM handoff in the normal kit",existing_player_scene:"Existing Shrine opening scene",existing_player_proof:"Existing opening proof sheet",existing_gm_storyboard:"Existing GM storyboard"};
+const params=new URLSearchParams(location.search);
+let stage=params.get("stage")==="first"?"first":"final";
+let view=Object.hasOwn(names,params.get("view"))?params.get("view"):"opening";
+function node(tag,text,cls){const el=document.createElement(tag);if(text)el.textContent=text;if(cls)el.className=cls;return el}
+function show(){
+ document.querySelectorAll("[data-stage]").forEach(el=>el.setAttribute("aria-pressed",String(el.dataset.stage===stage)));
+ document.querySelectorAll("[data-view]").forEach(el=>el.setAttribute("aria-pressed",String(el.dataset.view===view)));
+ for(const kit of ["A","B"]){
+   const box=document.getElementById("kit-"+kit), area=box.querySelector("[data-content]"), open=box.querySelector("[data-open]"); area.replaceChildren();
+   const note=box.querySelector("[data-notice]");note.textContent=record.stages[stage][kit].notices[view]||"";note.hidden=!note.textContent;
+   const entry=record.stages[stage][kit].entries[view], exists=Boolean(entry), href=stage+"/"+kit+"/"+entry;open.hidden=!exists;
+   if(exists){open.href=href;const frame=document.createElement("iframe");frame.title="Kit "+kit+" · "+names[view];frame.setAttribute("sandbox","allow-scripts allow-same-origin allow-popups allow-modals");frame.referrerPolicy="no-referrer";frame.src=href;area.append(frame)}
+   else {open.removeAttribute("href");area.append(node("p","This build did not produce this handout.","empty"))}
+ }
+ document.getElementById("current").textContent=(stage==="first"?"First build":"Final delivery")+" · "+names[view];
+ const tab=node("table"), head=tab.createTHead().insertRow();for(const t of ["Observed route","Kit A","Kit B"])head.append(node("th",t));
+ const body=tab.createTBody();for(const [key,title] of Object.entries(labels)){const tr=body.insertRow();const th=node("th",title);th.scope="row";tr.append(th);
+  for(const k of ["A","B"]){const res=record.stages[stage][k].routes[key],td=tr.insertCell();td.append(node("span",({pass:"Pass",fail:"Fail",incomplete:"Incomplete"})[res.status]||"Unverified","status "+res.status));
+   if(res.note)td.append(node("span",res.note,"evidence"))}}
+ document.getElementById("checks").replaceChildren(tab);
+ if(location.protocol!=="file:")history.replaceState(null,"","?stage="+stage+"&view="+view);
+}
+for(const b of document.querySelectorAll("[data-stage]"))b.addEventListener("click",()=>{stage=b.dataset.stage;show()});
+for(const b of document.querySelectorAll("[data-view]"))b.addEventListener("click",()=>{view=b.dataset.view;show()});
+document.getElementById("reset").addEventListener("click",show);show();
+</script></body></html>

@@ -1,0 +1,92 @@
+{
+  "label": "B",
+  "method": "Verified TORC capsule",
+  "complete": true,
+  "packet_and_work_order": {
+    "brief_sha256": "69e2993fc9d4ca00d4f23a24eb8cea3a331a3b1ffc8887b06d8eca02323dbcb1",
+    "handoff_sha256": "3c6509fd88d99235a9f766df2ca12673c668f39b8066ab85bf7edf19604b2a68",
+    "content_visible_on_native_child_tool_result": true,
+    "native_tool_result_sequence": 23,
+    "source_note_command_hits": [],
+    "possible_cross_lane_command_hits": [],
+    "new_history": true,
+    "limitation": "Command receipts identify explicit paths. They do not trace every operating-system file read."
+  },
+  "binary_sha256": "cefea4ffee1fff04983a99c0dda99944d8b380e891e740a28b32f4b815a6e0b7",
+  "model": "gpt-5.6-sol",
+  "effort": "medium",
+  "prefix_proofs": [
+    {
+      "session_id": "sha256:621c2c726f9f255fccfc147190331917b62f26bb7c888760fd302ac64cfb5a70",
+      "parent_id": null,
+      "complete_prefix_sha256": "3d150a0061b1b7e4e882389c477ba1d0a909a8156f6d28d1c7ad967f23605fd7",
+      "complete_prefix_bytes": 225547,
+      "native_terminal_equal": true,
+      "per_call_equal": true,
+      "prefix_matched": true,
+      "totals": {
+        "input_tokens": 77512,
+        "cached_input_tokens": 69248,
+        "output_tokens": 678,
+        "reasoning_output_tokens": 293,
+        "cache_write_input_tokens": 0
+      }
+    },
+    {
+      "session_id": "sha256:20f272a2f942680155d74251b7669c99e92a116140294da46c664f8b47e85b81",
+      "parent_id": "sha256:621c2c726f9f255fccfc147190331917b62f26bb7c888760fd302ac64cfb5a70",
+      "complete_prefix_sha256": "066606bea1948f2a6919e4544aa3504ca139638a80588c96e57795d365f33884",
+      "complete_prefix_bytes": 645786,
+      "native_terminal_equal": true,
+      "per_call_equal": true,
+      "prefix_matched": true,
+      "totals": {
+        "input_tokens": 272691,
+        "cached_input_tokens": 250752,
+        "output_tokens": 6421,
+        "reasoning_output_tokens": 1212,
+        "cache_write_input_tokens": 0
+      }
+    },
+    {
+      "session_id": "sha256:4b7ec76f39ed3ba4f4c3993de6d9408d969af1a462fd1c742b9aa501bdfbfd00",
+      "parent_id": null,
+      "complete_prefix_sha256": "b593cbd04a9b37ea56aa4452aa91249fa1582e6a440cd71868386822cd2e1b13",
+      "complete_prefix_bytes": 223336,
+      "native_terminal_equal": true,
+      "per_call_equal": true,
+      "prefix_matched": true,
+      "totals": {
+        "input_tokens": 77533,
+        "cached_input_tokens": 69376,
+        "output_tokens": 724,
+        "reasoning_output_tokens": 337,
+        "cache_write_input_tokens": 0
+      }
+    },
+    {
+      "session_id": "sha256:265fdace474c29a0950c45c88cd4c7cd3534d45f945607908e0b826e70c95171",
+      "parent_id": "sha256:4b7ec76f39ed3ba4f4c3993de6d9408d969af1a462fd1c742b9aa501bdfbfd00",
+      "complete_prefix_sha256": "964d42d18e6b1dc6720c35622ff1ed6ef0607c28c88ffd6efb12b47bee317757",
+      "complete_prefix_bytes": 242393,
+      "native_terminal_equal": true,
+      "per_call_equal": true,
+      "prefix_matched": true,
+      "totals": {
+        "input_tokens": 90282,
+        "cached_input_tokens": 78592,
+        "output_tokens": 385,
+        "reasoning_output_tokens": 93,
+        "cache_write_input_tokens": 0
+      }
+    }
+  ],
+  "native_and_tuan": {
+    "path": ".vol/exp21-pattern01/control/measured/La3b1b0/reconciled.json",
+    "sha256": "7b74d49c3b8e1be5387e091246bfff864709af0a3e4d5913b79241c79bb4c9f7"
+  },
+  "calibration": {
+    "path": ".vol/exp21-pattern01/control/probe-01/La3b1b0/reconciled.json",
+    "sha256": "c51e6f081421bdbc30af251fbe062dbe2d9edc1a75fe0ccf4a8e0148bf72884b"
+  }
+}

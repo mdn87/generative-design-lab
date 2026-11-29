@@ -1,0 +1,125 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0022-003",
+  "experiment_id": "EXP-0022",
+  "iteration": 3,
+  "status": "completed",
+  "source_system": "other",
+  "source_record": {
+    "repository": "Private native reconciliation",
+    "commit": null,
+    "path": null,
+    "schema_version": null,
+    "sha256": "2e10c9732e697ea2378f940279b3458dab668b5226b237abc70022b38606bf6c",
+    "immutable": true
+  },
+  "generator": {
+    "provider": "OpenAI",
+    "model": "gpt-5.6-sol",
+    "model_revision": null,
+    "deployment": "desktop_app"
+  },
+  "environment": {
+    "hardware": "Local registered workstation",
+    "software": [
+      "Codex CLI",
+      "case-specific local design tools"
+    ],
+    "operating_system": "Windows",
+    "instance_type": null,
+    "notes": "The private lifecycle receipts retain the full native execution details."
+  },
+  "workflow": {
+    "name": "Blinded producer and fresh-editor first submission",
+    "version": "1",
+    "hash": "f07e3e03e918e014363804657cd7e8b071abc747b7d1df3b313c4da6e01ec4fb",
+    "files": [
+      "experiments/EXP-0022-remaining-handoff-screen/protocol.md",
+      "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-003.json"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": null,
+    "negative_prompt_path": null,
+    "prompt_sha256": "4448547f533ae0329ef2213a8544df033ea5c50d5daafe32526b2f22502ee1a0",
+    "notes": "The checksum identifies the shared native producer prompt. The case qualification records the common brief and fresh-editor prompt checksums. Each method-specific startup packet remains private."
+  },
+  "parameters": {
+    "source_experiment_id": "EXP-0003",
+    "blind_label": "A",
+    "submission_ordinal": 1,
+    "qualified_workload": true,
+    "human_preference": null
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "startup_handoff",
+    "from": null,
+    "to": "anonymous submission A",
+    "reason": "Matched first submissions use the two preassigned handoff methods."
+  },
+  "input_assets": [
+    {
+      "role": "case-qualification-and-common-inputs",
+      "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/qualification.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "f02991cb413a051e63ed3624009a4fdcaa5b79d6cc355d403a5a604436316fe2",
+      "byte_size": 69910,
+      "external_location": null
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "submitted-deliverable",
+      "path": ".vol/exp22-batch/control/publish-scratch/assets/eb0c4afddc5fcf40aa92a853cdd2cc4c8f972064ed7c5601a37212d886d718a9.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "eb0c4afddc5fcf40aa92a853cdd2cc4c8f972064ed7c5601a37212d886d718a9",
+      "byte_size": 427796,
+      "external_location": ".vol/exp22-batch/control/publish-scratch/assets/eb0c4afddc5fcf40aa92a853cdd2cc4c8f972064ed7c5601a37212d886d718a9.png"
+    },
+    {
+      "role": "submitted-deliverable",
+      "path": ".vol/exp22-batch/control/publish-scratch/assets/b7835844e8d8f7fee24e592321f5d43fc2091bfc5b1dcf1a780b4a437cd74b32.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "b7835844e8d8f7fee24e592321f5d43fc2091bfc5b1dcf1a780b4a437cd74b32",
+      "byte_size": 387377,
+      "external_location": ".vol/exp22-batch/control/publish-scratch/assets/b7835844e8d8f7fee24e592321f5d43fc2091bfc5b1dcf1a780b4a437cd74b32.png"
+    },
+    {
+      "role": "blind-review-full",
+      "path": ".vol/exp22-batch/control/publish-scratch/assets/b7835844e8d8f7fee24e592321f5d43fc2091bfc5b1dcf1a780b4a437cd74b32.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "b7835844e8d8f7fee24e592321f5d43fc2091bfc5b1dcf1a780b4a437cd74b32",
+      "byte_size": 387377,
+      "external_location": ".vol/exp22-batch/control/publish-scratch/assets/b7835844e8d8f7fee24e592321f5d43fc2091bfc5b1dcf1a780b4a437cd74b32.png"
+    },
+    {
+      "role": "blind-review-image",
+      "path": ".vol/exp22-batch/control/publish-scratch/assets/87f3eb95a5b5825f1c19f84e92c86c9353936f5a5c9a27658b34eb778459d11d.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "87f3eb95a5b5825f1c19f84e92c86c9353936f5a5c9a27658b34eb778459d11d",
+      "byte_size": 316203,
+      "external_location": ".vol/exp22-batch/control/publish-scratch/assets/87f3eb95a5b5825f1c19f84e92c86c9353936f5a5c9a27658b34eb778459d11d.png"
+    }
+  ],
+  "timing": {
+    "started_at": null,
+    "ended_at": null,
+    "duration_seconds": null
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "No per-run currency charge was captured. Native usage remains sealed for the ballot.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "This is the first submitted workspace. The case receipt records its file evidence, failed or unscored checks and private lifecycle checksums. Per-lane timing remains in the private receipts."
+}

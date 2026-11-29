@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "projectId": "generative-design-lab",
+  "projectLabel": "Generative Design Lab",
+  "assessmentState": "scored",
+  "assessmentScope": "current-milestone",
+  "percentComplete": 40,
+  "milestonePhase": "operational-proof",
+  "portfolioGroup": "generative-design",
+  "displayPriority": 30,
+  "assessedAt": "2026-11-22T08:25:14.754Z",
+  "confidence": "reported",
+  "currentMilestone": "Whole-project TORC comparison (EXP-0025): frozen inputs, a qualified two-team harness with private Tuan meters, two measured team runs with checkpoints, a late change, fresh-integrator replay, reconciled tokens and Matt's blind verdict.",
+  "remainingSummary": "Harness, frozen inputs and preflight are done (PR #9, 5bc491b, bd1c13b); they hold the smaller share of the work. Remaining: both measured runs from cli start at Matt's scheduled session, the late change, fresh-integrator replay, reconciled tokens and Matt's blind verdict. Also open: Matt's verdicts on EXP-0019 to EXP-0021 and the EXP-0024 ballot. EXP-0013 video is blocked on key scope; the EXP-0017 follow-ups stay deferred.",
+  "nextChipId": "generative-design-lab:exp25-measured-runs",
+  "source": {
+    "label": "EXP-0025 harness landed 2026-11-22 (PR #9, bd1c13b)",
+    "updatedAt": "2026-11-22"
+  }
+}

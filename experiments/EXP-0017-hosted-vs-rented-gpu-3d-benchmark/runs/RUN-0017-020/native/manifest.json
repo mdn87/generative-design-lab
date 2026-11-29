@@ -1,0 +1,99 @@
+{
+  "manifest_type": "gpu_runner_manifest",
+  "manifest_version": "1.0.0",
+  "runner": "hi3d-webapp",
+  "source_system": "hosted_service",
+  "experiment_id": "EXP-0017",
+  "run_purpose": "Hi3D hosted quality arm: explorer (web app, v3.0 Quality, Geometry + Stylized Texture, Private; generated 2026-10-10 for the EXP-0017 report)",
+  "status": "completed",
+  "generator": {
+    "provider": "hi3d (hitem3d.ai)",
+    "model": "Hi3D v3.0 Quality / Geometry + Stylized Texture",
+    "model_revision": "webapp:v3.0/Quality",
+    "deployment": "hosted_api"
+  },
+  "container": {
+    "image": null,
+    "digest": null,
+    "cuda": null,
+    "python": null
+  },
+  "gpu": {
+    "name": "hosted (Hi3D cloud, hardware undisclosed)",
+    "vram_gb": null,
+    "provider": "hi3d",
+    "instance_type": "hosted",
+    "region": null,
+    "driver": null
+  },
+  "os": "",
+  "software": [],
+  "workflow": {
+    "name": "hi3d-webapp",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt": {
+    "text_path": null,
+    "negative_path": null,
+    "sha256": null,
+    "notes": ""
+  },
+  "parameters": {
+    "ui": {
+      "version": "v3.0",
+      "model_type": "Quality",
+      "generate_type": "Geometry + Stylized Texture",
+      "license": "Private",
+      "multi_view": false
+    },
+    "credits": 65,
+    "download_filename": "Hi3D_explorer_GLB0_20261010.glb"
+  },
+  "seed": null,
+  "inputs": [
+    {
+      "role": "reference-image",
+      "media_type": "image/png",
+      "sha256": "4ab0f24307fb84b5e846a1cdaf3c3739fd4624cbe8dc46c5b5392a6a492f24cc",
+      "byte_size": 868765,
+      "external_location": ".vol/out/hi3d/explorer/mesh.glb (direct fetch of the record's model3DGlbUrl GLB0.glb, saved as 'Hi3D_explorer_GLB0_20261010.glb'; the web 'allparts' exporter hung)",
+      "path": null,
+      "status": "external",
+      "notes": "explorer-render.png"
+    }
+  ],
+  "outputs": [
+    {
+      "role": "mesh-glb",
+      "media_type": "model/gltf-binary",
+      "sha256": "1ee87e35c606a4ae82facd84a0893512f64158d688d2b8d57c5b6abf9512be10",
+      "byte_size": 47142964,
+      "external_location": ".vol/out/hi3d/explorer/mesh.glb (direct fetch of the record's model3DGlbUrl GLB0.glb, saved as 'Hi3D_explorer_GLB0_20261010.glb'; the web 'allparts' exporter hung)",
+      "path": null,
+      "status": "external",
+      "notes": "mesh.glb"
+    }
+  ],
+  "timing": {
+    "started_at": "2026-10-10T06:16:00Z",
+    "ended_at": "2026-10-10T06:27:30Z",
+    "duration_seconds": 690.0
+  },
+  "cost": {
+    "amount": 0.0,
+    "currency": "USD",
+    "basis": "65 Hi3D credits per generation; USD equivalent depends on plan",
+    "estimated": true
+  },
+  "manual_interventions": [
+    {
+      "action": "Fetched the GLB in-page from the record's pre-signed model3DGlbUrl (saved as 'Hi3D_explorer_GLB0_20261010.glb') instead of the web exporter",
+      "active_minutes": 8,
+      "reason": "The web app's single-file 'allparts' export stayed in 'Downloading...' with no network activity across four attempts (two page reloads). Same mesh: 1,017,127 vertices / 1,992,180 faces, 8192x8192 texture, matching the Model info panel."
+    }
+  ],
+  "error": null,
+  "notes": "Timing is approximate: UI start/finish observed from screenshots at ~1 min granularity (queue + generation ~9-12 min); record createTime 2026-10-10 06:21:14. Driven through the web app by browser automation because the API returned 30010000 (insufficient balance: API needs a separately purchased resource package)."
+}

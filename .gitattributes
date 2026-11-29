@@ -1,0 +1,5 @@
+# Shell and Python sources are copied into Linux container images and injected into pod
+# commands verbatim; a CRLF checkout (core.autocrlf=true on Windows) breaks bash at runtime.
+*.sh text eol=lf
+*.py text eol=lf
+Dockerfile text eol=lf

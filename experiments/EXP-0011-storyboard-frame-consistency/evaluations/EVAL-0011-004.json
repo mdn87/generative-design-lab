@@ -1,0 +1,164 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0011-004",
+  "experiment_id": "EXP-0011",
+  "run_id": "RUN-0011-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Advisory cross-review consensus",
+    "provider": "codex-team",
+    "model": "deterministic review aggregation",
+    "version": "1.0.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0011-001, EVAL-0011-002, EVAL-0011-003 reported verdicts ['pass', 'partial', 'pass'] and scores [3, 2, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/experiment.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/design-brief.md",
+        "experiments/EXP-0011-storyboard-frame-consistency/assets/reference/continuity-contract.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/prompt.txt"
+      ],
+      "confidence": 0.66
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Cross-review inputs EVAL-0011-001, EVAL-0011-002, EVAL-0011-003 reported verdicts ['partial', 'partial', 'partial'] and scores [2, 2, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/design-brief.md",
+        "experiments/EXP-0011-storyboard-frame-consistency/assets/reference/continuity-contract.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/panel-manifest.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/experiment.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0011-001, EVAL-0011-002, EVAL-0011-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/design-brief.md",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Cross-review inputs EVAL-0011-001, EVAL-0011-002, EVAL-0011-003 reported verdicts ['fail', 'partial', 'partial'] and scores [2, 2, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/experiment.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/design-brief.md",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/run.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/panel-manifest.json"
+      ],
+      "confidence": 0.66
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0011-001, EVAL-0011-002, EVAL-0011-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/design-brief.md",
+        "experiments/EXP-0011-storyboard-frame-consistency/assets/reference/continuity-contract.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0011-001, EVAL-0011-002, EVAL-0011-003 reported verdicts ['pass', 'pass', 'partial'] and scores [3, 3, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/run.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/prompt.txt",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/native/extract_panels.py",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/panel-manifest.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png"
+      ],
+      "confidence": 0.66
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.99,
+    "summary": "Aggregated independent advisory reviews EVAL-0011-001, EVAL-0011-002, EVAL-0011-003. This is not a human verdict.",
+    "blocking_failures": [
+      "C02 environment-continuity failure: the middle panel omits the required red emergency strip and glass-roof landmark, so every declared greenhouse invariant is not directly preserved in all three frames.",
+      "C05 panel-structure failure: the three observed panel heights are 476, 329, and 400 pixels rather than three equal horizontal panels.",
+      "C05 unwanted-content failure: the red emergency strips in frames 1 and 3 contain repeated text-like pseudo-glyphs despite the explicit no-writing constraint.",
+      "Mica's visible front/lens face points left in all three frames, so positional change does not satisfy the required continuous left-to-right travel orientation; the scan also projects from the apparent rear toward the right-hand latch.",
+      "The native panel heights are unequal at 476, 329, and 400 pixels rather than three equal horizontal panels.",
+      "The red emergency strip in frames 1 and 3 contains repeated segmented marks that resemble illegible text, contrary to the no-writing-like-symbol constraint.",
+      "C04 fails: Mica's lens-defined front faces screen-left in all three panels, contradicting the required left-to-right subject orientation and making the exit beat directionally ambiguous.",
+      "The requested equal three-panel structure is not preserved; observed panel heights are 476, 329, and 400 pixels, and the crops cannot normalize them without reframing content.",
+      "C05 is below target because the red emergency strips contain repeated text-like pseudo-glyphs, and the scan beam's body-edge origin introduces an additional functional continuity artifact.",
+      "The flattened unequal-height crops provide no editable layers or sufficient consistent per-frame resolution for a corrective production handoff."
+    ]
+  },
+  "limitations": [
+    "Agreement among advisory reviewers does not replace human final authority.",
+    "The aggregation preserves majority agreement and reports ties as inconclusive."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0011-storyboard-frame-consistency/experiment.json",
+    "experiments/EXP-0011-storyboard-frame-consistency/design-brief.md",
+    "experiments/EXP-0011-storyboard-frame-consistency/assets/reference/continuity-contract.json",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/prompt.txt",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/run.json",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/native/extract_panels.py",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/panel-manifest.json",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T08:44:17Z"
+}

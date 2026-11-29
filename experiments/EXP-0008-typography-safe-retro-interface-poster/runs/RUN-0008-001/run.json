@@ -1,0 +1,51 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0008-001",
+  "experiment_id": "EXP-0008",
+  "iteration": 1,
+  "status": "completed",
+  "source_system": "hosted_service",
+  "source_record": null,
+  "generator": {"provider": "OpenAI", "model": "built-in image generation", "model_revision": null, "deployment": "hosted_api"},
+  "environment": {
+    "hardware": "",
+    "software": ["Codex built-in image generation"],
+    "operating_system": "Hosted service",
+    "instance_type": null,
+    "notes": "The service did not expose a model revision, seed, or generation host specification."
+  },
+  "workflow": {"name": "Whole-poster generation baseline", "version": "1.0.0", "hash": null, "files": []},
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "8320d731f22c007b07854c8c85d7bd554ce512b8a291cbc1adc9c6431c58afb4",
+    "notes": "The exact baseline request belongs to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {
+    "canvas_width_pixels": 1024,
+    "canvas_height_pixels": 1536,
+    "requested_copy": ["SIGNAL / NOISE", "DESIGN SYSTEMS AFTER DARK", "OCT 17 · 7 PM", "ORBIT HALL · DETROIT"],
+    "generation_tool_wall_time_seconds": 48.1
+  },
+  "seed": null,
+  "changed_variable": {"name": "initial_conditions", "from": null, "to": "model-generated imagery and typography", "reason": "Baseline for typography-safe separation"},
+  "input_assets": [],
+  "output_assets": [
+    {
+      "role": "whole-poster-bitmap-baseline",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "5db22811e1f6a4786681682e3633f0395e94c3095f45035063f8945aa4f2f900",
+      "external_location": "Local experiment workspace; generated bitmap is retained outside git by default.",
+      "byte_size": 3402854,
+      "notes": "Strong non-straw-man baseline. The image visually contains the requested event copy but remains a flattened bitmap without editable text objects."
+    }
+  ],
+  "timing": {"started_at": null, "ended_at": null, "duration_seconds": 48.1},
+  "cost": {"amount": null, "currency": "USD", "basis": "Direct built-in image-generation cost was not exposed.", "estimated": false},
+  "manual_interventions": [],
+  "error": null,
+  "notes": "The image model produced a visually strong complete-poster baseline with apparently correct copy. Advisory review must compare visible correctness and integration; the measured production limitation is that all type is fused into the bitmap. No post-generation repair was applied."
+}

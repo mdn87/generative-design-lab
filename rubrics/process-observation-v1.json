@@ -1,0 +1,64 @@
+{
+  "record_type": "rubric",
+  "schema_version": "1.0.0",
+  "id": "RUBRIC-PROCESS-OBSERVATION",
+  "title": "Process Observation",
+  "version": "1.0.0",
+  "scope": "process_observation",
+  "score_scale": {
+    "minimum": 0,
+    "maximum": 4,
+    "anchors": {
+      "0": "Critical failure. The criterion is not meaningfully satisfied.",
+      "1": "Major failure. Extensive repair or a different method is required.",
+      "2": "Partial. Useful material exists, but the criterion is below target.",
+      "3": "Meets the defined production threshold.",
+      "4": "Exceeds the threshold in a way that materially improves the workflow."
+    }
+  },
+  "criteria": [
+    {
+      "id": "frame-freshness",
+      "name": "Frame freshness",
+      "category": "process",
+      "description": "The observation uses a fresh frame captured after the relevant event.",
+      "default_gate": true,
+      "evidence_guidance": "Use capture timestamps and frame hashes.",
+      "score_guidance": {
+        "0": "Frame is stale or unrelated.",
+        "2": "Freshness is uncertain.",
+        "3": "Fresh frame is verified.",
+        "4": "Freshness and transition are independently confirmed."
+      }
+    },
+    {
+      "id": "state-confidence",
+      "name": "State confidence",
+      "category": "process",
+      "description": "The observed application state is supported by visible evidence.",
+      "default_gate": true,
+      "evidence_guidance": "Retain the full frame or relevant crop and classification evidence.",
+      "score_guidance": {
+        "0": "State claim is contradicted.",
+        "2": "State is plausible but ambiguous.",
+        "3": "State is clearly supported.",
+        "4": "Multiple independent signals support the state."
+      }
+    },
+    {
+      "id": "action-verification",
+      "name": "Action verification",
+      "category": "process",
+      "description": "A claimed action outcome is visible in a later frame.",
+      "default_gate": false,
+      "evidence_guidance": "Compare before and after frames and action log.",
+      "score_guidance": {
+        "0": "No evidence the action occurred.",
+        "2": "A change occurred but outcome is ambiguous.",
+        "3": "Expected outcome is visibly confirmed.",
+        "4": "Outcome and absence of side effects are confirmed."
+      }
+    }
+  ],
+  "notes": "This rubric verifies process facts, not aesthetic quality."
+}

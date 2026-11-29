@@ -1,0 +1,155 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0006-001",
+  "experiment_id": "EXP-0006",
+  "run_id": "RUN-0006-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Visual Family Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The service-health preview clearly presents three service cards, two teal success states, one amber attention state, and a central pulse signal without visible text.",
+        "The coordinated-response preview clearly presents an amber attention workflow, three connected abstract network nodes, one directional transition, and a teal success workflow without relying on words or people.",
+        "Both subjects remain recognizable at thumbnail scale and retain the friendly, stable, conventional SaaS communication goal established in EXP-0005."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/design-brief.md",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/prompt.txt",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The service-health reconstruction preserves the established top-card, central-pulse, attention-card, and lower-success-card reading order with generous square-canvas margins.",
+        "The coordinated-response reconstruction preserves two state panels, three supporting nodes, and a single attention-to-success path while keeping the nodes visually subordinate and away from the safe-area boundary.",
+        "The SVGs reuse family-level layout logic but redraw it as regular card, ring, track, pulse, arrow, and abstract-node primitives; altered internal tracks, solid status construction, node symbols, spacing, and transition geometry show reconstruction rather than literal raster-outline tracing."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "In service health, the central navy pulse establishes the system context, while the amber card interrupts the repeated teal success pattern as the intended attention state.",
+        "In coordinated response, the amber upper card leads into the navy directional path and resolves at the teal lower card; the three small network nodes remain supporting context rather than competing subjects.",
+        "Consistent card scale, simple placeholder details, solid semantic colors, and comfortable whitespace maintain clear hierarchy across the pair at full and reduced size."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Both original-resolution previews have crisp continuous outlines, clean rounded corners, aligned state tracks, consistent offset shadows, and no visible malformed joins, clipped elements, text-like marks, or edge contamination.",
+        "The coordinated-response nodes use three equal teal dots connected as an abstract network motif; they contain no head, torso, face, body, portrait, or other recognizable person silhouette.",
+        "All visible color regions are solid semantic fills with no decorative gradient, glass, texture, photorealism, device, logo, watermark, or visible text.",
+        "The manifest and SVG inventory report no image, text, linearGradient, radialGradient, filter, script, foreignObject, mask, pattern, or external-reference element, leaving no observed exclusion cleanup burden."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Both assets use the same manifest-defined warm off-white canvas, white surfaces, deep navy stroke, teal success, amber attention, pale and muted blue support colors, 38-pixel card radius, 7-pixel card stroke, and 14-by-16-pixel shadow offset.",
+        "The pair shares card shells, status rings, placeholder bars, state tracks, stroke behavior, spacing rhythm, solid-fill abstraction, and restrained density while allowing each communication subject to remain distinct.",
+        "The deterministic component system preserves the strongest EXP-0005 family cues without reproducing its gradients or person glyphs, and semantic tokens make the resulting art direction directly and consistently adjustable."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/assets/reference/SD-0002-v0.2.1.snapshot.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Both deliverables are native 1254 x 1254 SVGs composed of named groups and editable rect, circle, and path primitives rather than flattened rasters.",
+        "The manifest exposes one semantic token set, shared geometry, reusable components, output hashes, constraints, and element inventories, while each SVG contains 18 or 19 named groups for direct selection and reconstruction.",
+        "A single tracked standard-library generator produces both outputs deterministically, so palette, stroke, radius, shadow, components, exclusions, and subject-specific geometry can be changed centrally and regenerated without manual artifact editing.",
+        "This handoff materially simplifies production compared with the flattened EXP-0005 PNG baselines and satisfies the intended structural-editability threshold without observed cleanup."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/run.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.99,
+    "summary": "The deterministic reconstruction produces a coherent, legible two-asset Corporate Utility family and resolves the visual and handoff failures of the EXP-0005 raster baselines. Service health and coordinated response remain distinct and immediately readable; both use the same semantic palette, component construction, spacing, radii, strokes, shadows, abstraction, and density. The coordinated-response nodes are abstract three-dot networks rather than people, all visible fills are solid, and source inspection finds no embedded raster or prohibited rendering element. Named SVG primitives, shared tokens, reusable groups, a manifest, and deterministic local generation provide a materially better production handoff without literal raster tracing. This is advisory evidence only and cannot set a human verdict, promote a style direction or technique, or advance a capability.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote SD-0002 or a technique, or advance a capability.",
+    "The visual review uses deterministic PNG previews plus static SVG and manifest inspection; the files were not opened and edited in a dedicated vector-authoring application during this review.",
+    "No numeric contrast, perceptual palette-distance, or thumbnail-recognition study was captured, so accessibility and subject-legibility judgments remain visual.",
+    "Source inspection can establish primitive reconstruction and absence of embedded raster data, but it cannot independently prove every authoring decision or the absence of manual visual measurement from the baselines.",
+    "The component system is demonstrated on two related square illustrations only; consistency across additional subjects, responsive sizes, export toolchains, and downstream applications is untested."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/experiment.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/design-brief.md",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/assets/reference/SD-0002-v0.2.1.snapshot.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/run.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/prompt.txt",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T07:13:58Z"
+}

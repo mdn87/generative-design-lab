@@ -1,0 +1,126 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0002-002",
+  "experiment_id": "EXP-0002",
+  "run_id": "RUN-0002-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Codex visual review",
+    "provider": "OpenAI",
+    "model": "Codex session model (exact revision unknown)",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The studio track is fully replaced by a moonlike basalt landscape and dark star field.",
+        "The requested rust-orange mineral accents are subdued, but the environment remains clearly distinct and appropriate."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0002-controlled-product-background-replacement/design-brief.md",
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/output/preservation-first-background-replacement.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Robot placement, left-side negative space, copy alignment, and reading order closely track the source at proportional scale.",
+        "The text and robot are still slightly resized, but the broad approved composition survives better than in RUN-0002-001."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-004.jpg",
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/output/preservation-first-background-replacement.png"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The source reading order is retained: robot and Beni name dominate, followed by the subtitle.",
+        "The darker, quieter environment supports the product rather than competing with it."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/output/preservation-first-background-replacement.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The exact copy remains legible with no spurious text, and wheel contact, cast shadow, and boundary integration are convincing.",
+        "The robot is still regenerated: wheel hubs and tires, body panels, seams, right-side arm, lower-front details, and fin proportions do not match the source.",
+        "Explicit preservation language reduced layout drift but did not prevent product redesign."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-004.jpg",
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/prompt.txt",
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/output/preservation-first-background-replacement.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The lunar basalt environment and cool neutral palette are coherent and keep attention on the white/orange product.",
+        "The result is less visually rich than RUN-0002-001 but better aligned with a restrained background-only intent."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0002-controlled-product-background-replacement/design-brief.md",
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/output/preservation-first-background-replacement.png"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The output is a flattened PNG with no product mask, layers, editable typography, or independent background plate.",
+        "Product-fidelity repair would require compositing the original robot and type back over the generated environment."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/run.json",
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/output/preservation-first-background-replacement.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "reject",
+    "confidence": 0.97,
+    "summary": "The preservation-first prompt improves composition and restraint, but it still redraws the product. The run therefore fails the experiment's defining geometry gate despite succeeding as a polished art-direction comp. A masked generation or conventional source-product composite is required for trustworthy background replacement. This advisory recommendation is not the human verdict.",
+    "blocking_failures": [
+      "The robot's geometry, surface details, wheel construction, and right-side arm are regenerated rather than preserved.",
+      "The output is flattened and provides no mask or independent background plate for fidelity repair."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict.",
+    "No source mask, product specification, or automated feature correspondence measurement was available.",
+    "Direct cost and conventional cleanup time were not exposed or measured."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0002-controlled-product-background-replacement/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-004.jpg",
+    "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/run.json",
+    "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/prompt.txt",
+    "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/output/preservation-first-background-replacement.png"
+  ],
+  "created_at": "2026-08-23T04:12:59Z"
+}

@@ -1,0 +1,30 @@
+{
+  "analysis_scale": 4,
+  "padding_in_tile_units": 64,
+  "unmatched_ink": {
+    "unmatched_subpixels": 1571,
+    "outside_tile_bounds": [
+      256.0,
+      135.75,
+      264.5,
+      153.0
+    ],
+    "sides": [
+      "right"
+    ]
+  },
+  "interior_elements_with_unmatched_ink": {
+    "interior-loop": {
+      "unmatched_subpixels": 1571,
+      "outside_tile_bounds": [
+        256.0,
+        135.75,
+        264.5,
+        153.0
+      ],
+      "sides": [
+        "right"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0004",
+  "name": "Brand Consistency",
+  "slug": "brand-consistency",
+  "track": "brand_systems",
+  "status": "unseen",
+  "description": "Generate or transform assets that remain inside a defined visual system.",
+  "success_definition": "A small asset set passes palette, form-language, hierarchy, and usage constraints across multiple outputs.",
+  "prerequisite_ids": [
+    "CAP-0002",
+    "CAP-0003"
+  ],
+  "evidence": {
+    "experiment_ids": [
+      "EXP-0005",
+      "EXP-0006"
+    ],
+    "benchmark_ids": [],
+    "notes": "EXP-0005 created a synthetic two-asset set from SD-0002. The text-only second asset drifted; reference conditioning restored family coherence but retained person-like glyphs, gradients, and flattened raster output. EXP-0006 reconstructed the pair from shared semantic tokens and reusable SVG components. Three advisory reviewers passed family consistency and exclusions, while noting minor mechanical polish limits. Capability status remains unchanged because human confirmation is required."
+  },
+  "confidence": 0.0,
+  "last_practiced": null,
+  "next_review": null,
+  "gaps": [
+    "The code-native pair passed advisory family and exclusion review, but no human has confirmed the visual judgment.",
+    "The SVG family has not been round-tripped through a production vector editor or tested on a third meaningfully different subject."
+  ],
+  "next_action": "Round-trip the EXP-0006 SVG family through a production vector editor, refine the documented polish limits through shared source changes, and test a third subject before using client material.",
+  "notes_file": null,
+  "tags": []
+}

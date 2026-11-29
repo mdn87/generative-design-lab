@@ -1,0 +1,149 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0005-010",
+  "experiment_id": "EXP-0005",
+  "run_id": "RUN-0005-003",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Brand System Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The illustration clearly communicates coordinated response without text: an amber attention panel flows through one directional path into a teal resolved panel while three connected nodes indicate shared participation.",
+        "The assigned subject remains distinct from RUN-0005-001's service-health stack, so the family anchor influenced rendering rather than causing a copy of the anchor composition.",
+        "The three nodes contain person-shaped head-and-shoulder glyphs; these are semantically effective but violate the explicit no-people, no-faces, and no-bodies constraint and require correction under artifact severity."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/prompt.txt",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The output contains the requested two rounded workflow panels, a single readable top-to-bottom response path, three circular team nodes, and an amber-to-teal state transition.",
+        "The main structure is centered with generous outer margins; panel widths, connector spacing, node distribution, and overall density are close enough to RUN-0005-001 to support paired card placement.",
+        "Compared with RUN-0005-002, the reference-conditioned result removes the oversized curved arrow, full portrait medallions, transparent field, and dense looping composition that made the original companion feel like a separate illustration system."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The amber attention card is the first read, the navy directional path guides attention to the teal resolution card, and the three smaller nodes remain supporting context.",
+        "Semantic colors, scale contrast, whitespace, and predictable top-to-bottom flow preserve legibility at thumbnail size without decorative competition."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Panel edges, outlines, connector joints, arrow, status marks, and shadows are clean at full resolution, with no words, letters, numbers, logo, watermark, device, or obvious malformed geometry.",
+        "All three circular nodes contain recognizable head-and-shoulder person glyphs. The predeclared no-people gate therefore fails even though these glyphs are simpler than the portraits in RUN-0005-002.",
+        "Visible tonal gradients remain in amber and teal fills despite the flat/no-decorative-gradient instruction, broadly matching the anchor's own unresolved gradient drift rather than correcting it.",
+        "For a one-off raster release, the bounded mandatory repair is three glyph-interior replacements, one per circular node, followed by edge and color inspection; the main composition does not require rearrangement."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "RUN-0005-003 restores RUN-0005-001's opaque warm off-white canvas, deep navy outline weight, teal and amber semantic roles, pale-blue surfaces, medium radii, comfortable spacing, restrained down-right shadows, and flat component-card abstraction.",
+        "The two assets now read as one SaaS illustration family in palette, material treatment, density, safe-area behavior, and visual vocabulary while communicating different subjects.",
+        "Reference conditioning materially improves family consistency over text-only RUN-0005-002, whose transparency, portraits, glossy gradients, dimensionality, and density caused the prior set-level failure.",
+        "The remaining person glyphs and shared gradient tendency are compliance defects within an otherwise coherent family rather than a blocking shift in rendering mode."
+      ],
+      "evidence_refs": [
+        "style-directions/SD-0002-corporate-utility/style-direction.json",
+        "style-directions/SD-0002-corporate-utility/DESIGN.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-007.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-008.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The opaque 1254 x 1254 PNG is large enough for moderate raster card use, and the three prohibited glyphs are isolated inside separate circular medallions, making a localized raster correction feasible.",
+        "The file has no layers, vector paths, editable semantic fills, replaceable node symbols, or reusable panel and connector components. Even the bounded three-glyph correction requires destructive pixel editing rather than a token or symbol swap.",
+        "A durable brand-system master requires reconstruction of the full asset as native vector components; the current raster can serve as the visual target but cannot efficiently support resizing, recoloring, responsive variants, or systematic gradient removal."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.99,
+    "summary": "Reference conditioning solved the major set-level drift: RUN-0005-003 and RUN-0005-001 now read as one Corporate Utility SaaS family, and RUN-0005-003 communicates coordinated response with appropriate hierarchy, palette, density, background, outlines, radii, and shadow language. It is not releasable unchanged because all three node medallions contain prohibited person-shaped glyphs and the family still uses gradients despite the flat constraint. For one-off raster use, replace exactly three glyph interiors and verify the edits; for a reusable brand-system master, rebuild the entire flattened composition as native vector components. This advisory recommendation cannot set the human verdict, promote SD-0002 or a technique, or advance a capability.",
+    "blocking_failures": [
+      "Three person-shaped head-and-shoulder glyphs violate the explicit no-people, no-faces, and no-bodies constraint.",
+      "Tonal gradients remain despite the flat/no-decorative-gradient requirement and should be normalized if that constraint is retained.",
+      "The flattened raster has no editable symbols, layers, semantic fills, or vector components; a durable master requires full reconstruction even though the immediate prohibited-content repair is localized to three nodes."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict, promote the style direction or a technique, or advance a capability.",
+    "SD-0002 has no completed reference capture, so the review measures consistency with the structured contract and RUN-0005-001 family anchor rather than third-party reference-image fidelity.",
+    "No native vector source, component library, color-token readout, editable-symbol test, small-size export, responsive crop, or downstream product placement was available.",
+    "The three-glyph repair scope is a visual component count, not a measured labor estimate; no timed retouch or vector-rebuild baseline was performed.",
+    "No stakeholder brand approval, accessibility contrast measurement, direct cost, or production deployment test was available."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/experiment.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+    "style-directions/SD-0002-corporate-utility/style-direction.json",
+    "style-directions/SD-0002-corporate-utility/DESIGN.md",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/prompt.txt",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-007.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-008.json",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T07:04:18Z"
+}

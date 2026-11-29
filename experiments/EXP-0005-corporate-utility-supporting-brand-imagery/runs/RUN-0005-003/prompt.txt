@@ -1,0 +1,7 @@
+Use case: style-transfer
+Asset type: square supporting illustration for a SaaS product card
+Input image: Image 1 is a visual family anchor only; create a new coordinated-response subject rather than copying its service-health arrangement.
+Primary request: Create a square 1:1 flat vector-style supporting illustration for Northstar Relay, a fictional incident-response SaaS product. Show coordinated response as two rounded workflow panels connected by one clear directional path, three simple abstract circular team nodes, and an amber attention state resolving into a teal success state.
+Style/medium: Match Image 1's exact visual family: flat vector-like geometry, warm off-white background, deep navy outlines, teal success, amber attention, pale-blue supporting surfaces, medium corner radii, comfortable whitespace, subtle single-direction shadows, crisp consistent stroke weight, clear predictable geometry, and the same friendly stable conventional SaaS abstraction level.
+Composition/framing: Center one legible concept within the same generous safe margins and comparable visual density as Image 1.
+Constraints: Use Image 1 only to lock palette roles, background, stroke, radii, shadow, spacing, abstraction, and rendering mode. Keep the coordinated-response subject distinct. No words, letters, numbers, logos, watermarks, people, faces, bodies, devices, photorealism, 3D rendering, glass effects, transparency, texture noise, dense ornament, or decorative gradients. Do not reproduce Image 1's service-health pulse or three-card stack.

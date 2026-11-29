@@ -1,0 +1,23 @@
+# Keep the build context small: images only need docker/common + the Dockerfile.
+.git
+.github
+.Codex
+.lugos-wip
+_seeds
+artifacts
+benchmarks
+capabilities
+curriculum
+experiments
+knowledge
+research
+resources
+rubrics
+schemas
+scripts
+site
+style-directions
+techniques
+templates
+tests
+*.md

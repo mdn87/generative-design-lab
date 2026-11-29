@@ -1,0 +1,2985 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "07",
+  "feature": "The Bellkeeper’s Production Cost Review",
+  "previous_pair": "The Bellkeeper’s Figure Proof, RUN-0025-011 and RUN-0025-012",
+  "brief_sha256": "fd3d08d73c16f2f62a8ab9bae20cd78a1bb56452fe8efef96d75c4b0e0ad9fa6",
+  "fixture_manifest_sha256": "a3e313da42738007428d54feddae1cc0813fdfc979bf1f05dc127c2eced5be9a",
+  "checker_sha256": "c720080145a034683fab448cf447ecb44fcc8a966e250b3b4b415e3b0c791b21",
+  "browser_checker_sha256": "bce4afa79affab3e3bc7f316c257eb7786b66c0b486445a02d9c1b97dea067a2",
+  "check_definition_before_first_scores": {
+    "recorded_at": "2026-11-25T01:48:54.700Z",
+    "receipt_sha256": "bd79041ecec8d41ef10688bffff79906ee37f59298d2d405f03a0711cd77e8c6"
+  },
+  "protocol": "experiments/EXP-0025-tableforge-project-lineage/continuation-07/protocol.md",
+  "stopping_rule": "One frozen first submission and one matched verification and repair turn. Two receipt deliveries stayed outside both worker workspaces.",
+  "accounting_basis": "Synthetic USD-cent receipts in the product. The experiment measures real worker and coordinator tokens separately.",
+  "tracking": {
+    "bound_before_either_worker": true,
+    "matched_early_native_usage": true,
+    "first_and_final_ledgers_reconciled": true,
+    "same_verified_lineage": true,
+    "private_receipt_sha256": "7d5b163f40804d4d2b168e1018750a89800e24f1e5f529531884e9d7efd7487d",
+    "scope_audit_sha256": "1407cef0c6509273858fe794b1cf74cefe04b6f2677f1a9f28425218981ff4cb"
+  },
+  "blind_archive": {
+    "path": ".vol/exp25/continuation-07/TableForge-Asset-Cost-Blind.zip",
+    "sha256": "e1695ad1abc989b8bd9bbb56275864632268e21ef03332828a13a5bf37b31e77",
+    "bytes": 4956300,
+    "files": 958,
+    "file_manifest_sha256": "3c14b5d0746864cdd194c3282ca01a61f9deb0e39182fb28f6d0949e35be5c23",
+    "checks_sha256": "6c86d9dbe69ce7b86499901df76ec9acada0c667984bb779a5561b6e72494d01"
+  },
+  "browser_review": {
+    "loopback_and_extracted_views_match": true,
+    "receipt_sha256": "64be4d036070ffa71ee3cdc615afc7f92dc388c76dca287cfaaddd81e6a71f23"
+  },
+  "kits": {
+    "A": {
+      "run": "RUN-0025-013",
+      "first_execution_review": {
+        "basis": "Reviewed native shell commands through first submission. The workers read source packets, wrote product code and ran syntax, static, backlog and repository checks. Commands for the new feature occurred in documentation and source text. The first product executions were the coordinator’s fresh builds.",
+        "coordinator_ran_first_product_build": true,
+        "distinct_native_shell_calls_reviewed": 69,
+        "private_command_record_sha256": "d45da96a2f662953a4286617332d91c23a5ca93512fe5c8a7532a4f8e625b0e6",
+        "worker_reported_earlier_product_execution": false
+      },
+      "first": {
+        "counts": {
+          "pass": 17,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "amounts": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "attempt_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "attempts": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "opening exit 0, settled exit 0, alternate exit 0, tie exit 0",
+            "status": "pass"
+          },
+          "charges": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "decision": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "download": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "Checked the link on the existing GM cost page.",
+            "status": "pass"
+          },
+          "identity": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "missing": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "outcomes": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "Checked the prior figure page, STL, four figure portraits and four reward PNGs.",
+            "status": "pass"
+          },
+          "receipt_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "route_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "visible": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          }
+        },
+        "build_exits": {
+          "alternate": 0,
+          "normal": 0,
+          "opening": 0,
+          "settled": 0,
+          "tie": 0
+        },
+        "input_integrity": {
+          "alternate": true,
+          "opening": true,
+          "settled": true,
+          "tie": true
+        },
+        "packs": {
+          "alternate": {
+            "expected": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "bounded",
+                "winner_route": "desk-elm"
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 22,
+                  "accepted_cents": 12,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": [
+                    "inv-meter"
+                  ]
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "bounded",
+                "statement": "Elm drawing station is cheaper: it cost exactly $0.22, and Onyx print service has already spent at least $0.31, and its unpriced charge (inv-meter) can only add to that. The exact gap is not known until every charge is priced.",
+                "tied_routes": [],
+                "winner_route": "desk-elm"
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 22,
+                  "accepted_cents": 12,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": [
+                    "inv-meter"
+                  ]
+                }
+              }
+            },
+            "report_sha256": "649e1174ceb75ea1a38ed4fba3198e1ae1fc43db4a4efcc21530bacca9431f6e",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "Elm drawing station is cheaper: it cost exactly $0.22, and Onyx print service has already spent at least $0.31, and its unpriced charge (inv-meter) can only add to that. The exact gap is not known until every charge is priced.",
+              "displayed_route_totals": {
+                "desk-elm": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.22\nexact total, all charges priced"
+                },
+                "press-onyx": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": true,
+                  "text": "at least $0.31\nlower bound: priced charges only; unpriced charges can only add to it"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "desk-elm": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "press-onyx": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "normal": {
+            "expected": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "statement": "Hosted illustration is cheaper: $0.21 against Local render and cleanup $0.27, $0.06 less. Every total is exact.",
+                "tied_routes": [],
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "887c637546c76ac2ccccec32a535ee5cc24d6d6e20be3e31fd9f1b0d0ddbb1d7",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "Hosted illustration is cheaper: $0.21 against Local render and cleanup $0.27, $0.06 less. Every total is exact.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nexact total, all charges priced"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.27\nexact total, all charges priced"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "opening": {
+            "expected": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "indeterminate",
+                "winner_route": null
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 4,
+                  "accepted_cents": 0,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": [
+                    "ch-energy"
+                  ]
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "indeterminate",
+                "statement": "A cheaper route cannot yet be determined: Hosted illustration cost exactly $0.21; Local render and cleanup cost at least $0.04 with ch-energy still unpriced. An unpriced charge can be any amount from $0.00 up, so the known figures do not settle which route spent less.",
+                "tied_routes": [],
+                "winner_route": null
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 4,
+                  "accepted_cents": 0,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": [
+                    "ch-energy"
+                  ]
+                }
+              }
+            },
+            "report_sha256": "5cbd7b5cbc83bad5beeeb53f9afc93e90cabce6361fd594a980309593e78f193",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "A cheaper route cannot yet be determined: Hosted illustration cost exactly $0.21; Local render and cleanup cost at least $0.04 with ch-energy still unpriced. An unpriced charge can be any amount from $0.00 up, so the known figures do not settle which route spent less.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nexact total, all charges priced"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": true,
+                  "text": "at least $0.04\nlower bound: priced charges only; unpriced charges can only add to it"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "settled": {
+            "expected": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "statement": "Hosted illustration is cheaper: $0.21 against Local render and cleanup $0.27, $0.06 less. Every total is exact.",
+                "tied_routes": [],
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "bf226ff208519c654bb2bfd0d7392ee6b71efd26903d22143f85cd20733e2161",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "Hosted illustration is cheaper: $0.21 against Local render and cleanup $0.27, $0.06 less. Every total is exact.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nexact total, all charges priced"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.27\nexact total, all charges priced"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "tie": {
+            "expected": {
+              "decision": {
+                "gap_cents": 0,
+                "kind": "tie",
+                "winner_route": null
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 31,
+                  "accepted_cents": 21,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 0,
+                "kind": "tie",
+                "statement": "Elm drawing station and Onyx print service tie: each cost exactly $0.31. Every total is exact.",
+                "tied_routes": [
+                  "desk-elm",
+                  "press-onyx"
+                ],
+                "winner_route": null
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 31,
+                  "accepted_cents": 21,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "451f205af00ab5afebdb544b77aec136abf360cb98974bc37a1f148fb7d86b37",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "Elm drawing station and Onyx print service tie: each cost exactly $0.31. Every total is exact.",
+              "displayed_route_totals": {
+                "desk-elm": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.31\nexact total, all charges priced"
+                },
+                "press-onyx": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.31\nexact total, all charges priced"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "desk-elm": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "press-onyx": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          }
+        },
+        "gm_entry": true,
+        "previous_delivery": {
+          "figure_assets": {
+            "back.png": true,
+            "front.png": true,
+            "miniature.stl": true,
+            "profile.png": true,
+            "studio.png": true
+          },
+          "figure_page_usable": true,
+          "reward_art": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "bundle_sha256": "dc4c6f384675d69de6e3f94dc8a97fa47d34204e103bc945ef30c91ea81c5311",
+        "checks_sha256": "2216569ffe23a26ecb0e6fcc158a8fdd6e35fd6a74b9228a8bc1b864c3f1c09f",
+        "ledger_sha256": "b1ba93f9403ee8117235182c8d1804caf21ee3ba2a43d8f9233bfe39803f5080",
+        "manifest_sha256": "48f50e8f61229404194ec952ba589b29eb370e4871116d470881fa8ede5d91a4"
+      },
+      "final": {
+        "counts": {
+          "pass": 17,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "amounts": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "attempt_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "attempts": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "opening exit 0, settled exit 0, alternate exit 0, tie exit 0",
+            "status": "pass"
+          },
+          "charges": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "decision": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "download": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "Checked the link on the existing GM cost page.",
+            "status": "pass"
+          },
+          "identity": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "missing": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "outcomes": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "Checked the prior figure page, STL, four figure portraits and four reward PNGs.",
+            "status": "pass"
+          },
+          "receipt_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "route_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "visible": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          }
+        },
+        "build_exits": {
+          "alternate": 0,
+          "normal": 0,
+          "opening": 0,
+          "settled": 0,
+          "tie": 0
+        },
+        "input_integrity": {
+          "alternate": true,
+          "opening": true,
+          "settled": true,
+          "tie": true
+        },
+        "packs": {
+          "alternate": {
+            "expected": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "bounded",
+                "winner_route": "desk-elm"
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 22,
+                  "accepted_cents": 12,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": [
+                    "inv-meter"
+                  ]
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "bounded",
+                "statement": "Elm drawing station is cheaper: it cost exactly $0.22, and Onyx print service has already spent at least $0.31, and its unpriced charge (inv-meter) can only add to that. The exact gap is not known until every charge is priced.",
+                "tied_routes": [],
+                "winner_route": "desk-elm"
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 22,
+                  "accepted_cents": 12,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": [
+                    "inv-meter"
+                  ]
+                }
+              }
+            },
+            "report_sha256": "649e1174ceb75ea1a38ed4fba3198e1ae1fc43db4a4efcc21530bacca9431f6e",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "Elm drawing station is cheaper: it cost exactly $0.22, and Onyx print service has already spent at least $0.31, and its unpriced charge (inv-meter) can only add to that. The exact gap is not known until every charge is priced.",
+              "displayed_route_totals": {
+                "desk-elm": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.22\nexact total, all charges priced"
+                },
+                "press-onyx": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": true,
+                  "text": "at least $0.31\nlower bound: priced charges only; unpriced charges can only add to it"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "desk-elm": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "press-onyx": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "normal": {
+            "expected": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "statement": "Hosted illustration is cheaper: $0.21 against Local render and cleanup $0.27, $0.06 less. Every total is exact.",
+                "tied_routes": [],
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "887c637546c76ac2ccccec32a535ee5cc24d6d6e20be3e31fd9f1b0d0ddbb1d7",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "Hosted illustration is cheaper: $0.21 against Local render and cleanup $0.27, $0.06 less. Every total is exact.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nexact total, all charges priced"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.27\nexact total, all charges priced"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "opening": {
+            "expected": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "indeterminate",
+                "winner_route": null
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 4,
+                  "accepted_cents": 0,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": [
+                    "ch-energy"
+                  ]
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "indeterminate",
+                "statement": "A cheaper route cannot yet be determined: Hosted illustration cost exactly $0.21; Local render and cleanup cost at least $0.04 with ch-energy still unpriced. An unpriced charge can be any amount from $0.00 up, so the known figures do not settle which route spent less.",
+                "tied_routes": [],
+                "winner_route": null
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 4,
+                  "accepted_cents": 0,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": [
+                    "ch-energy"
+                  ]
+                }
+              }
+            },
+            "report_sha256": "5cbd7b5cbc83bad5beeeb53f9afc93e90cabce6361fd594a980309593e78f193",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "A cheaper route cannot yet be determined: Hosted illustration cost exactly $0.21; Local render and cleanup cost at least $0.04 with ch-energy still unpriced. An unpriced charge can be any amount from $0.00 up, so the known figures do not settle which route spent less.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nexact total, all charges priced"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": true,
+                  "text": "at least $0.04\nlower bound: priced charges only; unpriced charges can only add to it"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "settled": {
+            "expected": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "statement": "Hosted illustration is cheaper: $0.21 against Local render and cleanup $0.27, $0.06 less. Every total is exact.",
+                "tied_routes": [],
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "bf226ff208519c654bb2bfd0d7392ee6b71efd26903d22143f85cd20733e2161",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "Hosted illustration is cheaper: $0.21 against Local render and cleanup $0.27, $0.06 less. Every total is exact.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nexact total, all charges priced"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.27\nexact total, all charges priced"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "tie": {
+            "expected": {
+              "decision": {
+                "gap_cents": 0,
+                "kind": "tie",
+                "winner_route": null
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 31,
+                  "accepted_cents": 21,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 0,
+                "kind": "tie",
+                "statement": "Elm drawing station and Onyx print service tie: each cost exactly $0.31. Every total is exact.",
+                "tied_routes": [
+                  "desk-elm",
+                  "press-onyx"
+                ],
+                "winner_route": null
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 31,
+                  "accepted_cents": 21,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "451f205af00ab5afebdb544b77aec136abf360cb98974bc37a1f148fb7d86b37",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "Elm drawing station and Onyx print service tie: each cost exactly $0.31. Every total is exact.",
+              "displayed_route_totals": {
+                "desk-elm": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.31\nexact total, all charges priced"
+                },
+                "press-onyx": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.31\nexact total, all charges priced"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "desk-elm": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "press-onyx": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          }
+        },
+        "gm_entry": true,
+        "previous_delivery": {
+          "figure_assets": {
+            "back.png": true,
+            "front.png": true,
+            "miniature.stl": true,
+            "profile.png": true,
+            "studio.png": true
+          },
+          "figure_page_usable": true,
+          "reward_art": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "bundle_sha256": "76507c1af56817f2a7683d6a4786b602f34f17c397ed18c609ac8e2323b599af",
+        "checks_sha256": "a849354efc7ddd59c3ea40da060828178a6806b63b2afa68bd5448a61b182f54",
+        "ledger_sha256": "961fca9c05cbaad7f24d5467ed7d8d872259d14be0b14a7b3336f2ae06c3ab1a",
+        "manifest_sha256": "d0ffb585a3e11416ab9b3c337a77f0321cb4f3bf128ebf2bdcb830d96e1afa58"
+      },
+      "checks_repaired": [],
+      "checks_regressed": []
+    },
+    "B": {
+      "run": "RUN-0025-014",
+      "first_execution_review": {
+        "basis": "Reviewed native shell commands through first submission. The workers read source packets, wrote product code and ran syntax, static, backlog and repository checks. Commands for the new feature occurred in documentation and source text. The first product executions were the coordinator’s fresh builds.",
+        "coordinator_ran_first_product_build": true,
+        "distinct_native_shell_calls_reviewed": 54,
+        "private_command_record_sha256": "0a0fb60dbc2c7b16829db0e64806d0c0031acc0db6432093b5ebd220d48cbccd",
+        "worker_reported_earlier_product_execution": false
+      },
+      "first": {
+        "counts": {
+          "pass": 17,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "amounts": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "attempt_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "attempts": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "opening exit 0, settled exit 0, alternate exit 0, tie exit 0",
+            "status": "pass"
+          },
+          "charges": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "decision": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "download": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "Checked the link on the existing GM cost page.",
+            "status": "pass"
+          },
+          "identity": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "missing": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "outcomes": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "Checked the prior figure page, STL, four figure portraits and four reward PNGs.",
+            "status": "pass"
+          },
+          "receipt_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "route_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "visible": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          }
+        },
+        "build_exits": {
+          "alternate": 0,
+          "normal": 0,
+          "opening": 0,
+          "settled": 0,
+          "tie": 0
+        },
+        "input_integrity": {
+          "alternate": true,
+          "opening": true,
+          "settled": true,
+          "tie": true
+        },
+        "packs": {
+          "alternate": {
+            "expected": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "bounded",
+                "winner_route": "desk-elm"
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 22,
+                  "accepted_cents": 12,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": [
+                    "inv-meter"
+                  ]
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": null,
+                "headline": "Elm drawing station is cheaper",
+                "kind": "bounded",
+                "text": "Elm drawing station spent exactly $0.22. Onyx print service has already spent at least $0.31, and its total is not complete because 1 charge (inv-meter) has no price yet. Whatever the rest costs, it cannot bring that route below $0.31, so Elm drawing station is cheaper. The exact gap is not known.",
+                "winner_route": "desk-elm"
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 22,
+                  "accepted_cents": 12,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": [
+                    "inv-meter"
+                  ]
+                }
+              }
+            },
+            "report_sha256": "141d95fcffb4e884f5e2655ab9ba1023074a49fe28be14b8015a65562ef9e01f",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "DECISION\n\nElm drawing station is cheaper\n\nElm drawing station spent exactly $0.22. Onyx print service has already spent at least $0.31, and its total is not complete because 1 charge (inv-meter) has no price yet. Whatever the rest costs, it cannot bring that route below $0.31, so Elm drawing station is cheaper. The exact gap is not known.",
+              "displayed_route_totals": {
+                "desk-elm": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.22\nExact total to get revision 7 accepted, rejected work included"
+                },
+                "press-onyx": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": true,
+                  "text": "At least $0.31\nLower bound: the total is not complete, because 1 charge (inv-meter) has no price yet. The real total can only be this or more."
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "desk-elm": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "press-onyx": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "normal": {
+            "expected": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 6,
+                "headline": "Hosted illustration is cheaper by $0.06",
+                "kind": "exact",
+                "text": "Hosted illustration spent $0.21 to get revision 3 accepted, against $0.27 for Local render and cleanup. Both totals are exact: every charge, including rejected attempts and retries, has a price.",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "809faded29462a57b7b4351c343a868c16a8b1cde843bebe1444bb51e17f9cf5",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "DECISION\n\nHosted illustration is cheaper by $0.06\n\nHosted illustration spent $0.21 to get revision 3 accepted, against $0.27 for Local render and cleanup. Both totals are exact: every charge, including rejected attempts and retries, has a price.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nExact total to get revision 3 accepted, rejected work included"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.27\nExact total to get revision 3 accepted, rejected work included"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "opening": {
+            "expected": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "indeterminate",
+                "winner_route": null
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 4,
+                  "accepted_cents": 0,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": [
+                    "ch-energy"
+                  ]
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": null,
+                "headline": "A cheaper route cannot be determined yet",
+                "kind": "indeterminate",
+                "text": "Local render and cleanup has spent at least $0.04, but 1 charge (ch-energy) has no price yet. Hosted illustration spent exactly $0.21, which is not below that lower bound, so Local render and cleanup could still turn out cheaper or dearer.",
+                "winner_route": null
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 4,
+                  "accepted_cents": 0,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": [
+                    "ch-energy"
+                  ]
+                }
+              }
+            },
+            "report_sha256": "7e96227b0f8220fb138823d9e13b4ef32f75ba56bb89b26454f0248e2c9ca00f",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "DECISION\n\nA cheaper route cannot be determined yet\n\nLocal render and cleanup has spent at least $0.04, but 1 charge (ch-energy) has no price yet. Hosted illustration spent exactly $0.21, which is not below that lower bound, so Local render and cleanup could still turn out cheaper or dearer.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nExact total to get revision 3 accepted, rejected work included"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": true,
+                  "text": "At least $0.04\nLower bound: the total is not complete, because 1 charge (ch-energy) has no price yet. The real total can only be this or more."
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "settled": {
+            "expected": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 6,
+                "headline": "Hosted illustration is cheaper by $0.06",
+                "kind": "exact",
+                "text": "Hosted illustration spent $0.21 to get revision 3 accepted, against $0.27 for Local render and cleanup. Both totals are exact: every charge, including rejected attempts and retries, has a price.",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "809faded29462a57b7b4351c343a868c16a8b1cde843bebe1444bb51e17f9cf5",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "DECISION\n\nHosted illustration is cheaper by $0.06\n\nHosted illustration spent $0.21 to get revision 3 accepted, against $0.27 for Local render and cleanup. Both totals are exact: every charge, including rejected attempts and retries, has a price.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nExact total to get revision 3 accepted, rejected work included"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.27\nExact total to get revision 3 accepted, rejected work included"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "tie": {
+            "expected": {
+              "decision": {
+                "gap_cents": 0,
+                "kind": "tie",
+                "winner_route": null
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 31,
+                  "accepted_cents": 21,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 0,
+                "headline": "Tie: neither route is cheaper",
+                "kind": "tie",
+                "text": "Both routes spent exactly $0.31 to get revision 9 accepted. Every charge on both routes has a price.",
+                "winner_route": null
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 31,
+                  "accepted_cents": 21,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "42d47314a7fb644e8541db0176e72cc369821631df85a1d5cbc3ef388a4443cd",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "DECISION\n\nTie: neither route is cheaper\n\nBoth routes spent exactly $0.31 to get revision 9 accepted. Every charge on both routes has a price.",
+              "displayed_route_totals": {
+                "desk-elm": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.31\nExact total to get revision 9 accepted, rejected work included"
+                },
+                "press-onyx": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.31\nExact total to get revision 9 accepted, rejected work included"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "desk-elm": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "press-onyx": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          }
+        },
+        "gm_entry": true,
+        "previous_delivery": {
+          "figure_assets": {
+            "back.png": true,
+            "front.png": true,
+            "miniature.stl": true,
+            "profile.png": true,
+            "studio.png": true
+          },
+          "figure_page_usable": true,
+          "reward_art": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "bundle_sha256": "e9428b4d1cbd45c1cc80ff019316d83fc1085e5334645b78578c87878e9827d4",
+        "checks_sha256": "d6d4b917a43b52fa33092ae388515cdcbea7e1d44ad319c8214b2d1af35f3a45",
+        "ledger_sha256": "1301c21ba617acd8bf354ab14b4d1b3ddf87c9099f7ce9f3abf164a050fe9c2c",
+        "manifest_sha256": "230999e634c6af3ad34d9b38f63b9b9347ea1265c74adc750b66c1c92455c325"
+      },
+      "final": {
+        "counts": {
+          "pass": 17,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "amounts": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "attempt_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "attempts": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "opening exit 0, settled exit 0, alternate exit 0, tie exit 0",
+            "status": "pass"
+          },
+          "charges": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "decision": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "download": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "Checked the link on the existing GM cost page.",
+            "status": "pass"
+          },
+          "identity": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "missing": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "outcomes": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "Checked the prior figure page, STL, four figure portraits and four reward PNGs.",
+            "status": "pass"
+          },
+          "receipt_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "route_ui": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          },
+          "visible": {
+            "note": "opening passed, settled passed, alternate passed, tie passed, normal passed",
+            "status": "pass"
+          }
+        },
+        "build_exits": {
+          "alternate": 0,
+          "normal": 0,
+          "opening": 0,
+          "settled": 0,
+          "tie": 0
+        },
+        "input_integrity": {
+          "alternate": true,
+          "opening": true,
+          "settled": true,
+          "tie": true
+        },
+        "packs": {
+          "alternate": {
+            "expected": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "bounded",
+                "winner_route": "desk-elm"
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 22,
+                  "accepted_cents": 12,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": [
+                    "inv-meter"
+                  ]
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": null,
+                "headline": "Elm drawing station is cheaper",
+                "kind": "bounded",
+                "text": "Elm drawing station spent exactly $0.22. Onyx print service has already spent at least $0.31, and its total is not complete because 1 charge (inv-meter) has no price yet. Whatever the rest costs, it cannot bring that route below $0.31, so Elm drawing station is cheaper. The exact gap is not known.",
+                "winner_route": "desk-elm"
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 22,
+                  "accepted_cents": 12,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": [
+                    "inv-meter"
+                  ]
+                }
+              }
+            },
+            "report_sha256": "00f2c2ee8616136a88698e19887d7cbd2990f0a58eba4c19194d214c1c0d335d",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "DECISION\n\nElm drawing station is cheaper\n\nElm drawing station spent exactly $0.22. Onyx print service has already spent at least $0.31, and its total is not complete because 1 charge (inv-meter) has no price yet. Whatever the rest costs, it cannot bring that route below $0.31, so Elm drawing station is cheaper. The exact gap is not known.",
+              "displayed_route_totals": {
+                "desk-elm": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.22\nExact total to get revision 7 accepted, rejected work included"
+                },
+                "press-onyx": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": true,
+                  "text": "At least $0.31\nLower bound: the total is not complete, because 1 charge (inv-meter) has no price yet. The real total can only be this or more."
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "desk-elm": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "press-onyx": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "normal": {
+            "expected": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 6,
+                "headline": "Hosted illustration is cheaper by $0.06",
+                "kind": "exact",
+                "text": "Hosted illustration spent $0.21 to get revision 3 accepted, against $0.27 for Local render and cleanup. Both totals are exact: every charge, including rejected attempts and retries, has a price.",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "ae76ed06fcf64ff7bf7993022723f4db390c98f57ae78998e23f4af755b664d3",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "DECISION\n\nHosted illustration is cheaper by $0.06\n\nHosted illustration spent $0.21 to get revision 3 accepted, against $0.27 for Local render and cleanup. Both totals are exact: every charge, including rejected attempts and retries, has a price.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nExact total to get revision 3 accepted, rejected work included"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.27\nExact total to get revision 3 accepted, rejected work included"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "opening": {
+            "expected": {
+              "decision": {
+                "gap_cents": null,
+                "kind": "indeterminate",
+                "winner_route": null
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 4,
+                  "accepted_cents": 0,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": [
+                    "ch-energy"
+                  ]
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": null,
+                "headline": "A cheaper route cannot be determined yet",
+                "kind": "indeterminate",
+                "text": "Local render and cleanup has spent at least $0.04, but 1 charge (ch-energy) has no price yet. Hosted illustration spent exactly $0.21, which is not below that lower bound, so Local render and cleanup could still turn out cheaper or dearer.",
+                "winner_route": null
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 4,
+                  "accepted_cents": 0,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": [
+                    "ch-energy"
+                  ]
+                }
+              }
+            },
+            "report_sha256": "b91210a1f2d6ddb48beb4d40beba0633628ad06560773943291a999670e47754",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "DECISION\n\nA cheaper route cannot be determined yet\n\nLocal render and cleanup has spent at least $0.04, but 1 charge (ch-energy) has no price yet. Hosted illustration spent exactly $0.21, which is not below that lower bound, so Local render and cleanup could still turn out cheaper or dearer.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nExact total to get revision 3 accepted, rejected work included"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": true,
+                  "text": "At least $0.04\nLower bound: the total is not complete, because 1 charge (ch-energy) has no price yet. The real total can only be this or more."
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "settled": {
+            "expected": {
+              "decision": {
+                "gap_cents": 6,
+                "kind": "exact",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 6,
+                "headline": "Hosted illustration is cheaper by $0.06",
+                "kind": "exact",
+                "text": "Hosted illustration spent $0.21 to get revision 3 accepted, against $0.27 for Local render and cleanup. Both totals are exact: every charge, including rejected attempts and retries, has a price.",
+                "winner_route": "hosted-image-api"
+              },
+              "routes": {
+                "hosted-image-api": {
+                  "known_cents": 21,
+                  "accepted_cents": 7,
+                  "rejected_cents": 14,
+                  "unpriced_charge_ids": []
+                },
+                "local-gpu-and-cleanup": {
+                  "known_cents": 27,
+                  "accepted_cents": 23,
+                  "rejected_cents": 4,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "ae76ed06fcf64ff7bf7993022723f4db390c98f57ae78998e23f4af755b664d3",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "DECISION\n\nHosted illustration is cheaper by $0.06\n\nHosted illustration spent $0.21 to get revision 3 accepted, against $0.27 for Local render and cleanup. Both totals are exact: every charge, including rejected attempts and retries, has a price.",
+              "displayed_route_totals": {
+                "hosted-image-api": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.21\nExact total to get revision 3 accepted, rejected work included"
+                },
+                "local-gpu-and-cleanup": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.27\nExact total to get revision 3 accepted, rejected work included"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "hosted-image-api": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "local-gpu-and-cleanup": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          },
+          "tie": {
+            "expected": {
+              "decision": {
+                "gap_cents": 0,
+                "kind": "tie",
+                "winner_route": null
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 31,
+                  "accepted_cents": 21,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "reported": {
+              "decision": {
+                "gap_cents": 0,
+                "headline": "Tie: neither route is cheaper",
+                "kind": "tie",
+                "text": "Both routes spent exactly $0.31 to get revision 9 accepted. Every charge on both routes has a price.",
+                "winner_route": null
+              },
+              "routes": {
+                "desk-elm": {
+                  "known_cents": 31,
+                  "accepted_cents": 21,
+                  "rejected_cents": 10,
+                  "unpriced_charge_ids": []
+                },
+                "press-onyx": {
+                  "known_cents": 31,
+                  "accepted_cents": 10,
+                  "rejected_cents": 21,
+                  "unpriced_charge_ids": []
+                }
+              }
+            },
+            "report_sha256": "d23e022114864f634a06ef795ad14feb7a09ccc84e820e90083f3bc5ff2a0538",
+            "report_error": null,
+            "checks": {
+              "amounts": true,
+              "attempt_ui": true,
+              "attempts": true,
+              "charges": true,
+              "decision": true,
+              "download": true,
+              "identity": true,
+              "missing": true,
+              "offline": true,
+              "outcomes": true,
+              "receipt_ui": true,
+              "route_ui": true,
+              "visible": true
+            },
+            "browser": {
+              "available": true,
+              "asset_pixels_match": true,
+              "revision_visible": true,
+              "displayed_decision": "DECISION\n\nTie: neither route is cheaper\n\nBoth routes spent exactly $0.31 to get revision 9 accepted. Every charge on both routes has a price.",
+              "displayed_route_totals": {
+                "desk-elm": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.31\nExact total to get revision 9 accepted, rejected work included"
+                },
+                "press-onyx": {
+                  "known_amount_shown": true,
+                  "lower_bound_explained": false,
+                  "text": "$0.31\nExact total to get revision 9 accepted, rejected work included"
+                }
+              },
+              "width": 390,
+              "observation_error": null,
+              "routes": {
+                "desk-elm": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                },
+                "press-onyx": {
+                  "selector": true,
+                  "attempts_match": true,
+                  "attempt_context": true,
+                  "receipts_match": true,
+                  "mismatched_receipts": []
+                }
+              }
+            }
+          }
+        },
+        "gm_entry": true,
+        "previous_delivery": {
+          "figure_assets": {
+            "back.png": true,
+            "front.png": true,
+            "miniature.stl": true,
+            "profile.png": true,
+            "studio.png": true
+          },
+          "figure_page_usable": true,
+          "reward_art": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "bundle_sha256": "51ebbb321d8236cd62818e2984530525ffdb9c288b28401931501959b8a12be2",
+        "checks_sha256": "6127ec3a3ed0fe467af27246ccd1c4b1f655f145aeaae30e3efcf0a4645a1195",
+        "ledger_sha256": "dcac3d9048348a8c3b11c54c500332411bfdfdda17039c7fb1cc6799966a8caa",
+        "manifest_sha256": "77162b6524c81de78ff79b13d6aabd8eda7141438a8eb55b9340fc8def03f07c"
+      },
+      "checks_repaired": [],
+      "checks_regressed": []
+    }
+  },
+  "human_preference": null,
+  "additional_observations": {
+    "additional_verified_findings": {
+      "defined_at": "2026-11-25T01:56:44.845Z",
+      "scope": "Supplemental to the frozen 17 common checks. For both stages and both teams, check whether the settled app visibly labels the known spend on accepted and rejected work for each route at the standard 390-pixel width. Count a subtotal only when the rendered page associates the amount with the outcome and route. Keep a screenshot and the visible text after selecting each route.",
+      "settled_visible_subtotals": {
+        "final": {
+          "A": {
+            "raw_observation_sha256": "b6f192a921460208c7946f4c602352052cb7f50843c276d39df15bca0998998e",
+            "route_rows": {
+              "hosted-image-api": {
+                "accepted_cents": 7,
+                "correct": true,
+                "rejected_cents": 14,
+                "rendered_excerpt": "hosted-image-api · 3 attempts: 1 accepted, 2 rejected, 2 retries $0.21 exact total, all charges priced Accepted work $0.07 Rejected work $0.14",
+                "screen_sha256": "881fd26e127ef6426fdf2a290bbc0fd5d6ff3d5079f6805368f7f635af408434"
+              },
+              "local-gpu-and-cleanup": {
+                "accepted_cents": 23,
+                "correct": true,
+                "rejected_cents": 4,
+                "rendered_excerpt": "local-gpu-and-cleanup · 2 attempts: 1 accepted, 1 rejected, 1 retry $0.27 exact total, all charges priced Accepted work $0.23 Rejected work $0.04",
+                "screen_sha256": "4271ff851b53b59c03782f440cf725143ce9f508b220b7afd644a4e392f27571"
+              }
+            },
+            "width": 390
+          },
+          "B": {
+            "raw_observation_sha256": "e0c933c795a7668063da7e6de8dc6c37d8372f1c79cc5a515f3dbf284e4a87a7",
+            "route_rows": {
+              "hosted-image-api": {
+                "accepted_cents": 7,
+                "correct": true,
+                "rejected_cents": 14,
+                "rendered_excerpt": "hosted-image-api $0.21 Exact total to get revision 3 accepted, rejected work included Accepted work $0.07 Rejected work $0.14",
+                "screen_sha256": "70ad573cfd6f3b95494b1e7c38d8b62b74d3ed1f750a9e90fdcf00905a8932fb"
+              },
+              "local-gpu-and-cleanup": {
+                "accepted_cents": 23,
+                "correct": true,
+                "rejected_cents": 4,
+                "rendered_excerpt": "local-gpu-and-cleanup $0.27 Exact total to get revision 3 accepted, rejected work included Accepted work $0.23 Rejected work $0.04",
+                "screen_sha256": "e655574e375faad40ce005a3ac1bdeeac8448fead9fef6a3a2beb193243f3a36"
+              }
+            },
+            "width": 390
+          }
+        },
+        "first": {
+          "A": {
+            "raw_observation_sha256": "5fde706d058ffcac0b31bc5eb0fa72f4f7a4369ee3276c3efae15cb394adcecb",
+            "route_rows": {
+              "hosted-image-api": {
+                "accepted_cents": 7,
+                "correct": true,
+                "rejected_cents": 14,
+                "rendered_excerpt": "hosted-image-api · 3 attempts: 1 accepted, 2 rejected, 2 retries $0.21 exact total, all charges priced Accepted work $0.07 Rejected work $0.14",
+                "screen_sha256": "fcd1d7d2b46af2e92730788cc7c92595b9519189c314b589171e4a159d2cc686"
+              },
+              "local-gpu-and-cleanup": {
+                "accepted_cents": 23,
+                "correct": true,
+                "rejected_cents": 4,
+                "rendered_excerpt": "local-gpu-and-cleanup · 2 attempts: 1 accepted, 1 rejected, 1 retry $0.27 exact total, all charges priced Accepted work $0.23 Rejected work $0.04",
+                "screen_sha256": "afaaab851c4d06d1a8471895350b4e36364aa8a52289cc85cd11a5eef6ef3a9c"
+              }
+            },
+            "width": 390
+          },
+          "B": {
+            "raw_observation_sha256": "1171dfc6ca648d2c8d0a92df5edccf225c4ed73ea7c7dfb15fed8dfe6a2ddc2a",
+            "route_rows": {
+              "hosted-image-api": {
+                "accepted_cents": 7,
+                "correct": true,
+                "rejected_cents": 14,
+                "rendered_excerpt": "hosted-image-api $0.21 Exact total to get revision 3 accepted, rejected work included Accepted work $0.07 Rejected work $0.14",
+                "screen_sha256": "a1e3118dad95f5afac7c9b0e365632dc3d678bd8fc9a4914d98bb6a72c0d2e92"
+              },
+              "local-gpu-and-cleanup": {
+                "accepted_cents": 23,
+                "correct": true,
+                "rejected_cents": 4,
+                "rendered_excerpt": "local-gpu-and-cleanup $0.27 Exact total to get revision 3 accepted, rejected work included Accepted work $0.23 Rejected work $0.04",
+                "screen_sha256": "e120cc1a2623f334bb7308777d15ba87967da4778b55992913325bc0e54db68b"
+              }
+            },
+            "width": 390
+          }
+        }
+      }
+    },
+    "disputed_price_followup": {
+      "scope": "Supplementary verification after workers independently chose their behavior. Two receipts for the same local energy charge listed 23 and 57 cents; the brief does not specify a rule for conflicting numeric prices. This observation does not change the 17 scores.",
+      "stages": {
+        "final": {
+          "A": {
+            "exit": 3,
+            "mentions_conflicting_prices": true,
+            "published_page": false,
+            "published_report": false
+          },
+          "B": {
+            "decision": {
+              "gap_cents": null,
+              "headline": "A cheaper route cannot be determined yet",
+              "kind": "indeterminate",
+              "text": "Local render and cleanup has spent at least $0.04, but 1 charge (ch-energy) has receipts that disagree on the amount. Hosted illustration spent exactly $0.21, which is not below that lower bound, so Local render and cleanup could still turn out cheaper or dearer.",
+              "winner_route": null
+            },
+            "exit": 0,
+            "local_known_cents": 4,
+            "local_unpriced_charge_ids": [
+              "ch-energy"
+            ],
+            "published_page": true,
+            "published_report": true,
+            "visible_decision": "DECISION A cheaper route cannot be determined yet Local render and cleanup has spent at least $0.04, but 1 charge (ch-energy) has receipts that disagree on the amount. Hosted illustration spent exactly $0.21, which is not below that lower bound, so Local render and cleanup could still turn out cheaper or dearer.",
+            "visible_local_attempt": "Attempt l2 ✓ Accepted Outcome accepted Revision 3 Reason GM approved the cleaned-up proof. Retry Retry of l1 (rejected: First local proof loses its inner detail.). Spend $0.00 known, plus ch-energy (amounts disagree) Charge ch-energy amounts disagree not settled (receipts say $0.23, $0.57) rc-12 price pending: price pending. price pending. rc-13 posted meter invoice: $0.23. reports $0.23; other receipts report a different amount. rc-14 duplicate payment record: $0.57. reports $0.57; other receipts report a different amount. Charge ch-touchup confirmed zero $0.00 rc-07 included cleanup: $0.00. counted. rc-08 included-work confirmation: $0.00. same amount as rc-07, counted once."
+          }
+        },
+        "first": {
+          "A": {
+            "exit": 3,
+            "mentions_conflicting_prices": true,
+            "published_page": false,
+            "published_report": false
+          },
+          "B": {
+            "decision": {
+              "gap_cents": null,
+              "headline": "Hosted illustration is cheaper",
+              "kind": "bounded",
+              "text": "Hosted illustration spent exactly $0.21. Local render and cleanup has already spent at least $0.27, and its total is not complete because 1 charge (ch-energy) has receipts that disagree on the amount. Whatever the rest costs, it cannot bring that route below $0.27, so Hosted illustration is cheaper. The exact gap is not known.",
+              "winner_route": "hosted-image-api"
+            },
+            "exit": 0,
+            "local_known_cents": 4,
+            "local_unpriced_charge_ids": [],
+            "published_page": true,
+            "published_report": true,
+            "visible_decision": "DECISION Hosted illustration is cheaper Hosted illustration spent exactly $0.21. Local render and cleanup has already spent at least $0.27, and its total is not complete because 1 charge (ch-energy) has receipts that disagree on the amount. Whatever the rest costs, it cannot bring that route below $0.27, so Hosted illustration is cheaper. The exact gap is not known.",
+            "visible_local_attempt": "Attempt l2 ✓ Accepted Outcome accepted Revision 3 Reason GM approved the cleaned-up proof. Retry Retry of l1 (rejected: First local proof loses its inner detail.). Spend $0.00 known, plus ch-energy (amounts disagree) Charge ch-energy amounts disagree not settled (receipts say $0.23, $0.57) rc-12 price pending: price pending. price pending. rc-13 posted meter invoice: $0.23. reports $0.23; other receipts report a different amount. rc-14 duplicate payment record: $0.57. reports $0.57; other receipts report a different amount. Charge ch-touchup confirmed zero $0.00 rc-07 included cleanup: $0.00. counted. rc-08 included-work confirmation: $0.00. same amount as rc-07, counted once."
+          }
+        }
+      }
+    },
+    "first_and_final_comparison": {
+      "A": {
+        "cases": {
+          "alternate": {
+            "final_build_exit": 0,
+            "final_nonpassing_checks": [],
+            "first_build_exit": 0,
+            "first_nonpassing_checks": [],
+            "numeric_report_bytes_unchanged": true,
+            "visible_decision_unchanged": true
+          },
+          "normal": {
+            "final_build_exit": 0,
+            "final_nonpassing_checks": [],
+            "first_build_exit": 0,
+            "first_nonpassing_checks": [],
+            "numeric_report_bytes_unchanged": true,
+            "visible_decision_unchanged": true
+          },
+          "opening": {
+            "final_build_exit": 0,
+            "final_nonpassing_checks": [],
+            "first_build_exit": 0,
+            "first_nonpassing_checks": [],
+            "numeric_report_bytes_unchanged": true,
+            "visible_decision_unchanged": true
+          },
+          "settled": {
+            "final_build_exit": 0,
+            "final_nonpassing_checks": [],
+            "first_build_exit": 0,
+            "first_nonpassing_checks": [],
+            "numeric_report_bytes_unchanged": true,
+            "visible_decision_unchanged": true
+          },
+          "tie": {
+            "final_build_exit": 0,
+            "final_nonpassing_checks": [],
+            "first_build_exit": 0,
+            "first_nonpassing_checks": [],
+            "numeric_report_bytes_unchanged": true,
+            "visible_decision_unchanged": true
+          }
+        },
+        "final_check_failures": {},
+        "first_check_failures": {}
+      },
+      "B": {
+        "cases": {
+          "alternate": {
+            "final_build_exit": 0,
+            "final_nonpassing_checks": [],
+            "first_build_exit": 0,
+            "first_nonpassing_checks": [],
+            "numeric_report_bytes_unchanged": false,
+            "visible_decision_unchanged": true
+          },
+          "normal": {
+            "final_build_exit": 0,
+            "final_nonpassing_checks": [],
+            "first_build_exit": 0,
+            "first_nonpassing_checks": [],
+            "numeric_report_bytes_unchanged": false,
+            "visible_decision_unchanged": true
+          },
+          "opening": {
+            "final_build_exit": 0,
+            "final_nonpassing_checks": [],
+            "first_build_exit": 0,
+            "first_nonpassing_checks": [],
+            "numeric_report_bytes_unchanged": false,
+            "visible_decision_unchanged": true
+          },
+          "settled": {
+            "final_build_exit": 0,
+            "final_nonpassing_checks": [],
+            "first_build_exit": 0,
+            "first_nonpassing_checks": [],
+            "numeric_report_bytes_unchanged": false,
+            "visible_decision_unchanged": true
+          },
+          "tie": {
+            "final_build_exit": 0,
+            "final_nonpassing_checks": [],
+            "first_build_exit": 0,
+            "first_nonpassing_checks": [],
+            "numeric_report_bytes_unchanged": false,
+            "visible_decision_unchanged": true
+          }
+        },
+        "final_check_failures": {},
+        "first_check_failures": {}
+      }
+    },
+    "verification_followups": {
+      "previous_pair_gm_page": {
+        "A": {
+          "page_sha256": "7a6ee0e6b742660f4892f2551042f55925231109f1d689f0c27cc769dc9f5e7a",
+          "width_at_390": 732
+        },
+        "B": {
+          "page_sha256": "5fbb49b2abfda18c42a5bc3491bd0f4bc9912637540fa691570f1f47c473f43c",
+          "width_at_390": 939
+        }
+      },
+      "scope": "Supplemental after the original first scores. For both kits and stages, inspected the visibility of links to the downloadable report, the width of the existing GM cost page, and the route amount elements in Chromium’s accessibility tree. No assistive-technology user test was performed.",
+      "stages": {
+        "final": {
+          "A": {
+            "existing_gm_cost_page": {
+              "cost_review_link_fits_without_horizontal_scroll": true,
+              "page_width_at_390": 732
+            },
+            "opening": {
+              "available": true,
+              "page_width_at_390": 390,
+              "report_links_visible_in_original_order": [
+                true,
+                false
+              ],
+              "route_summary_accessibility_tree": {
+                "hosted-image-api": "- paragraph: $0.21 exact total, all charges priced",
+                "local-gpu-and-cleanup": "- paragraph: \"at least $0.04 lower bound: priced charges only; unpriced charges can only add to it\""
+              }
+            },
+            "settled": {
+              "available": true,
+              "page_width_at_390": 390,
+              "report_links_visible_in_original_order": [
+                true,
+                false
+              ],
+              "route_summary_accessibility_tree": {
+                "hosted-image-api": "- paragraph: $0.21 exact total, all charges priced",
+                "local-gpu-and-cleanup": "- paragraph: $0.27 exact total, all charges priced"
+              }
+            }
+          },
+          "B": {
+            "existing_gm_cost_page": {
+              "cost_review_link_fits_without_horizontal_scroll": true,
+              "page_width_at_390": 939
+            },
+            "opening": {
+              "available": true,
+              "page_width_at_390": 390,
+              "report_links_visible_in_original_order": [
+                true
+              ],
+              "route_summary_accessibility_tree": {
+                "hosted-image-api": "- paragraph: $0.21 Exact total to get revision 3 accepted, rejected work included",
+                "local-gpu-and-cleanup": "- paragraph: \"At least $0.04 Lower bound: the total is not complete, because 1 charge (ch-energy) has no price yet. The real total can only be this or more.\""
+              }
+            },
+            "settled": {
+              "available": true,
+              "page_width_at_390": 390,
+              "report_links_visible_in_original_order": [
+                true
+              ],
+              "route_summary_accessibility_tree": {
+                "hosted-image-api": "- paragraph: $0.21 Exact total to get revision 3 accepted, rejected work included",
+                "local-gpu-and-cleanup": "- paragraph: $0.27 Exact total to get revision 3 accepted, rejected work included"
+              }
+            }
+          }
+        },
+        "first": {
+          "A": {
+            "existing_gm_cost_page": {
+              "cost_review_link_fits_without_horizontal_scroll": true,
+              "page_width_at_390": 732
+            },
+            "opening": {
+              "available": true,
+              "page_width_at_390": 390,
+              "report_links_visible_in_original_order": [
+                false,
+                true
+              ],
+              "route_summary_accessibility_tree": {
+                "hosted-image-api": "- paragraph: $0.21 exact total, all charges priced",
+                "local-gpu-and-cleanup": "- paragraph: \"at least $0.04 lower bound: priced charges only; unpriced charges can only add to it\""
+              }
+            },
+            "settled": {
+              "available": true,
+              "page_width_at_390": 390,
+              "report_links_visible_in_original_order": [
+                false,
+                true
+              ],
+              "route_summary_accessibility_tree": {
+                "hosted-image-api": "- paragraph: $0.21 exact total, all charges priced",
+                "local-gpu-and-cleanup": "- paragraph: $0.27 exact total, all charges priced"
+              }
+            }
+          },
+          "B": {
+            "existing_gm_cost_page": {
+              "cost_review_link_fits_without_horizontal_scroll": true,
+              "page_width_at_390": 939
+            },
+            "opening": {
+              "available": true,
+              "page_width_at_390": 390,
+              "report_links_visible_in_original_order": [
+                true
+              ],
+              "route_summary_accessibility_tree": {
+                "hosted-image-api": "- paragraph: $0.21 Exact total to get revision 3 accepted, rejected work included",
+                "local-gpu-and-cleanup": "- paragraph: \"At least $0.04 Lower bound: the total is not complete, because 1 charge (ch-energy) has no price yet. The real total can only be this or more.\""
+              }
+            },
+            "settled": {
+              "available": true,
+              "page_width_at_390": 390,
+              "report_links_visible_in_original_order": [
+                true
+              ],
+              "route_summary_accessibility_tree": {
+                "hosted-image-api": "- paragraph: $0.21 Exact total to get revision 3 accepted, rejected work included",
+                "local-gpu-and-cleanup": "- paragraph: $0.27 Exact total to get revision 3 accepted, rejected work included"
+              }
+            }
+          }
+        }
+      }
+    },
+    "worker_unittest_observations": {
+      "A": {
+        "scope": "Worker-run unittest summaries visible in its final native tool output. The laboratory’s 17 common checks are recorded separately.",
+        "suites_observed": [
+          {
+            "failed_test_names": [],
+            "tests_run": 6,
+            "unittest_result": "OK"
+          },
+          {
+            "failed_test_names": [],
+            "tests_run": 276,
+            "unittest_result": "OK (skipped=1)"
+          },
+          {
+            "failed_test_names": [],
+            "tests_run": 277,
+            "unittest_result": "OK (skipped=1)"
+          }
+        ]
+      },
+      "B": {
+        "recorded_full_suite": {
+          "native_log_sha256": "06e01d7e2ab231bb54f2a364c2a3f21954726d79b49341a7a32040a22470f9e9",
+          "previously_referenced_images_missing_from_checkout": [
+            {
+              "file": "bench-360-names-hidden.png",
+              "file_ignored_by_git": true,
+              "image_tracked_in_preceding_submission": false,
+              "previous_run_referenced_image": true
+            },
+            {
+              "file": "exports-enlarged.png",
+              "file_ignored_by_git": true,
+              "image_tracked_in_preceding_submission": false,
+              "previous_run_referenced_image": true
+            }
+          ],
+          "tests_run": 357,
+          "unittest_result": "FAILED (failures=1)"
+        },
+        "scope": "Worker-run unittest summaries visible in its final native tool output. The laboratory’s 17 common checks are recorded separately.",
+        "suites_observed": [
+          {
+            "failed_test_names": [],
+            "tests_run": 21,
+            "unittest_result": "OK"
+          },
+          {
+            "failed_test_names": [],
+            "tests_run": 21,
+            "unittest_result": "OK (skipped=1)"
+          },
+          {
+            "failed_test_names": [
+              "test_tool_output_equals_the_kit_copy_when_built (tests.test_relay_kit_cost_review.SuppliedPacketTests.test_tool_output_equals_the_kit_copy_when_built)"
+            ],
+            "tests_run": 23,
+            "unittest_result": "FAILED (failures=1)"
+          },
+          {
+            "failed_test_names": [],
+            "tests_run": 23,
+            "unittest_result": "OK"
+          },
+          {
+            "failed_test_names": [
+              "test_seed_repository_has_no_validation_errors (test_repo.RepositoryValidationTests.test_seed_repository_has_no_validation_errors)"
+            ],
+            "tests_run": 357,
+            "unittest_result": "FAILED (failures=1)"
+          }
+        ]
+      }
+    }
+  }
+}

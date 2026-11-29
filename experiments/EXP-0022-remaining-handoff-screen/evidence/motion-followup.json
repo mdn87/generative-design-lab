@@ -1,0 +1,17 @@
+{
+  "prior_workload": "EXP-0013",
+  "same_settings_and_encoded_bytes": {
+    "motion_bucket_id": 32,
+    "noise_aug_strength": 0.008,
+    "seed": 2213001,
+    "mp4_sha256": "381c69b743cb6f5f5d32a26a1658cd0bda04b9af9c1c091351408218d156f4fa"
+  },
+  "all_25_generated_frame_digests_match": true,
+  "independent_gpu_seconds": [
+    900.672,
+    896.984
+  ],
+  "human_usability": "neither",
+  "reason": "Matt described blur instead of movement.",
+  "subsequent_question": "Can independent teams diagnose this failure and finish a usable video?"
+}

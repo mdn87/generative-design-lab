@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal Garden · Pattern comparison</title>
+<style>
+:root{color-scheme:light;--ink:#24332e;--sub:#52635a;--line:#d0d5cb;--paper:#f8f8f2;--accent:#244b3e}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif}
+main{max-width:1360px;margin:auto;padding:clamp(16px,3.2vw,44px)}
+h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(32px,5.1vw,61px);line-height:1.04;letter-spacing:-.035em;margin:0}
+p{margin:.55rem 0 0;color:var(--sub);text-wrap:pretty}
+.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 15px}
+.controls>span{font-size:14px;font-weight:600}
+#scales{display:inline-flex;flex-wrap:wrap;gap:4px}
+button{font:inherit;font-size:14px;padding:6px 13px;background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:4px;cursor:pointer}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}
+button:focus-visible{outline:3px solid #b16f18;outline-offset:2px}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2vw,26px)}
+figure{margin:0;min-width:0}
+figcaption{font-size:clamp(15px,1.5vw,20px);font-weight:600;margin:0 0 7px}
+img{display:block;border:1px solid var(--line);width:100%;aspect-ratio:1;object-fit:contain;background:white}
+footer{font-size:14px;margin-top:14px;color:var(--sub)}
+@media(max-width:530px){.controls{margin:16px 0 12px;gap:6px}.controls>span{width:100%}button{font-size:13px;padding:5px 7px}}
+</style>
+</head>
+<body><main>
+<h1>Signal Garden</h1>
+<p>Which pattern would you use inside a stationery box? Compare the flow of the leaves and look for joins or rows that draw your eye.</p>
+<div class="controls"><span id="scale-label">Repeat size</span><div id="scales" role="group" aria-labelledby="scale-label">
+<button type="button" data-view="repeat-small" aria-pressed="false">96 px</button>
+<button type="button" data-view="repeat-medium" aria-pressed="true">192 px</button>
+<button type="button" data-view="repeat-large" aria-pressed="false">256 px</button>
+<button type="button" data-view="source-tile" aria-pressed="false">Single tile</button>
+</div></div>
+<section aria-label="Anonymous pattern proofs">
+<figure><figcaption>Pattern A</figcaption><img id="A" src="evidence/previews/A-repeat-medium.png" alt="Pattern A at a 192 pixel repeat" width="768" height="768"></figure>
+<figure><figcaption>Pattern B</figcaption><img id="B" src="evidence/previews/B-repeat-medium.png" alt="Pattern B at a 192 pixel repeat" width="768" height="768"></figure>
+</section><footer>Reply in chat with A, B, or tie.</footer>
+</main>
+<script>
+const buttons = Array.from(document.querySelectorAll('[data-view]'));
+for (const button of buttons) {
+  button.addEventListener('click', () => {
+    for (const choice of buttons) choice.setAttribute('aria-pressed', String(choice === button));
+    for (const label of ['A','B']) {
+      const proof = document.getElementById(label);
+      proof.src = 'evidence/previews/' + label + '-' + button.dataset.view + '.png';
+      proof.alt = 'Pattern ' + label + ', ' + button.textContent.trim();
+    }
+  });
+}
+</script>
+</body></html>

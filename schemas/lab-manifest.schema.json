@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "lab-manifest.schema.json",
+  "title": "Generative Design Lab Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "schema_version",
+    "lab_id",
+    "name",
+    "version",
+    "description",
+    "created_at",
+    "last_updated",
+    "human_final_authority",
+    "default_currency",
+    "repository_phase",
+    "minimum_manual_experiments_before_platforming",
+    "target_manual_experiments_before_platforming"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "lab_manifest"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "lab_id": {
+      "const": "GDL"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "human_final_authority": {
+      "const": true
+    },
+    "default_currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "repository_phase": {
+      "enum": [
+        "manual-discovery",
+        "adapter-pilot",
+        "benchmarking",
+        "platformed"
+      ]
+    },
+    "minimum_manual_experiments_before_platforming": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "target_manual_experiments_before_platforming": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}

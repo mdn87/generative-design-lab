@@ -1,0 +1,46 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0022-002",
+  "experiment_id": "EXP-0022",
+  "run_id": "RUN-0022-002",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Frozen case evaluator",
+    "provider": null,
+    "model": null,
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "handoff",
+      "score": null,
+      "verdict": "pass",
+      "observations": [
+        "Checks that passed include opaque_full_size_png, portable_original_bitmap, four_exact_editable_strings, visible_ink_in_declared_zones, each_string_at_least_4_5_contrast, registered_machine_pixels, preview_corresponds_to_master, font_and_edit_handoff.",
+        "The evaluator left these checks unscored — hierarchy_and_visual_integration."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-002.json"
+      ],
+      "confidence": 1
+    }
+  ],
+  "overall": {
+    "recommendation": "inconclusive",
+    "confidence": 0,
+    "summary": "The automated check results describe the first submitted artifacts. Only the reviewer can judge visual preference.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "One attempt per method. The frozen evaluator cannot establish repeatability or human preference.",
+    "A null case check is unscored. Confidence in the criterion refers only to the reported gate states."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-002.json"
+  ],
+  "created_at": "2026-11-21T07:12:45.101425Z"
+}

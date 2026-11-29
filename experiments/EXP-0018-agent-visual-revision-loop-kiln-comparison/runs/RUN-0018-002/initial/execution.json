@@ -1,0 +1,32 @@
+{
+  "started_at": "2026-10-13T06:15:08.714729+00:00",
+  "ended_at": "2026-10-13T06:15:38.210408+00:00",
+  "duration_seconds": 29.495684800000163,
+  "exit_code": 0,
+  "timed_out": false,
+  "command": [
+    "C:\\Users\\user\\AppData\\Roaming\\npm\\node_modules\\@anthropic-ai\\claude-code\\bin\\claude.exe",
+    "-p",
+    "--model",
+    "opus",
+    "--effort",
+    "high",
+    "--output-format",
+    "stream-json",
+    "--verbose",
+    "--no-session-persistence",
+    "--strict-mcp-config",
+    "--mcp-config",
+    "C:\\Users\\user\\Desktop\\MyDocs\\FusionAI\\.worktrees\\exp0018-audit\\experiments\\EXP-0018-agent-visual-revision-loop-kiln-comparison\\runs\\RUN-0018-002\\mcp.json",
+    "--setting-sources",
+    "",
+    "--tools",
+    "Read",
+    "--allowedTools",
+    "Read",
+    "mcp__revisionprobe__*",
+    "--permission-mode",
+    "dontAsk",
+    "--disable-slash-commands"
+  ]
+}

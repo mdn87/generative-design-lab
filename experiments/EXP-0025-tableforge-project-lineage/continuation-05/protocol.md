@@ -1,0 +1,7 @@
+# Print proof comparison protocol
+
+Each team continues its own frozen final reward-bench source, written handoff and native history. Match the model, effort, product brief, training deliveries and stage prompts. Verify the TORC capsule from the same 21-revision lineage and bind both new native sessions to Tuan before launching either. Assign fresh anonymous labels independently of launch order. Preserve the original input PNG provenance and the byte hashes of all delivery packs.
+
+Freeze the first submitted source, usage and rebuilds before returning its findings to that team. Allow one matched verification and repair turn. Rebuild the clean, incoming and previously unseen alternate deliveries from the first and final snapshots and exercise the normal kit. Verify the status for each asset from decoded pixels, the actual images displayed at each size, missing-file placeholders, text status, filtering, the clean empty state, narrow layout, the inherited GM link, the previous reward images and the player opening. Record partial outputs and nonzero exits. Keep the alternate pack outside the worker inputs and return only the observed check outcome for that pack at the first checkpoint.
+
+Open both final apps on the incoming delivery side by side, with the earlier submissions and other packs available. Matt judges the proof sheets blind. Release method identities and production tokens after his judgment.

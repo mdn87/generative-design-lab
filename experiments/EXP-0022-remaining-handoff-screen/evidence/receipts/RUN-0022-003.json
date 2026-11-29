@@ -1,0 +1,40 @@
+{
+  "run_id": "RUN-0022-003",
+  "source_experiment_id": "EXP-0003",
+  "blind_label": "A",
+  "status": "completed",
+  "first_results_at": "2026-11-21T07:12:26.320179Z",
+  "worker_exit": 0,
+  "evaluation_exit": 0,
+  "worker_timed_out": false,
+  "quality_assessment_receipt": {
+    "sha256": "e6565288b83dbd458fc6c455c65f00f8863fa5da663d350c836c301fc8dda7f6",
+    "byte_size": 1053
+  },
+  "native_start_receipt": {
+    "sha256": "7e5154201e49f81a24b6736c71928670309ed61013c77acfd707e1e3dc6241fc",
+    "byte_size": 334
+  },
+  "native_end_receipt": {
+    "sha256": "3f66435c9cc61a66dbb4e28da222539a623b2e1db75428c2a1ee4db6226bb3f3",
+    "byte_size": 105
+  },
+  "native_reconciliation_receipt": {
+    "sha256": "2e10c9732e697ea2378f940279b3458dab668b5226b237abc70022b38606bf6c",
+    "byte_size": 4609
+  },
+  "native_reconciliation_qualified": true,
+  "frozen_checks": {
+    "registered_opaque_image": true,
+    "every_protected_pixel_unchanged": true,
+    "compositable_local_patch": true,
+    "original_bust_pixels_replaced": true,
+    "plausible_surface_continuation_and_complete_removal": null
+  },
+  "failed_checks": [],
+  "unscored_checks": [
+    "plausible_surface_continuation_and_complete_removal"
+  ],
+  "submitted_deliverables": 2,
+  "retained_working_artifacts": 0
+}

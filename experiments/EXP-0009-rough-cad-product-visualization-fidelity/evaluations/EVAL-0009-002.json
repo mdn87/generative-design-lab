@@ -1,0 +1,168 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0009-002",
+  "experiment_id": "EXP-0009",
+  "run_id": "RUN-0009-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Camera and Material Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "RUN-0009-002 clearly presents a compact, approachable desktop sensor as a clean production-oriented studio visualization rather than copying the supplied reference sheet as a diagram.",
+        "The rounded warm-white wedge, blank dark display, single orange control, five front vents, and visible right-side port communicate the intended product identity without inventing a second function or environmental story.",
+        "No visible typography, logo, icon, display UI, callout, dimension line, watermark, cable, person, packaging, or prop appears in either the native render or the 1024 review export.",
+        "The guided render meets the brief but does not communicate the camera or material intent materially more clearly or richly than the already strong RUN-0009-001 text-only baseline."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/design-brief.md",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/product-spec.json",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/rough-cad-preview.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/text-only-product-render.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The guided render is an unambiguous three-quarter front-right view: the top, front, and product-right faces are all visible, and the right-side USB-C port confirms the orientation rather than a mirrored front-left view.",
+        "Vertical edges remain upright with no meaningful camera roll. Converging depth lines are restrained and product-like rather than wide-angle, consistent with the requested approximately 50 mm perspective even though focal length cannot be recovered exactly from one image.",
+        "The complete product is centered with generous clearance on every side, no crop, and a stable grounded placement. The guided product is slightly smaller in frame than the baseline, but the extra margin does not make the subject feel lost.",
+        "Compared with the rough-CAD target, the guided camera preserves the same top/front/right face relationship and higher rear. It is only a modest camera refinement over RUN-0009-001, which already meets the same azimuth, elevation, roll, crop, and perspective requirements."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/product-spec.json",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/rough-cad.svg",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/rough-cad-preview.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/text-only-product-render.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/text-only-product-render-1024.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render-1024.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The enclosure reads first as one coherent product, followed by the large dark display and orange knob, with the five vents and USB-C port legible as subordinate functional details.",
+        "The warm-white shell separates cleanly from the warm-gray sweep, and the dark display plus saturated orange knob provide controlled focal contrast without fragmenting the product.",
+        "The guided run is slightly calmer and more evenly spaced than RUN-0009-001, while the baseline has a somewhat larger, more dramatic product presence. Neither establishes a materially superior hierarchy."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/text-only-product-render.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/text-only-product-render-1024.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render-1024.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Full-resolution inspection finds no malformed edge, broken reflection, duplicated feature, stray opening, visible text-like mark, dirty background seam, crop damage, halo, or generated diagram residue.",
+        "The five front slots remain distinct and consistently formed, the USB-C opening is coherent on the right side, the display is blank, and the circular knob is mechanically plausible with no obvious geometry collapse.",
+        "Both source and review export are fully opaque. The 1024 version is a deterministic Lanczos delivery resize of the unchanged 1254 source, with zero semantic or local pixel retouch recorded and no visible normalization regression."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/run.json",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render-1024.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/output-manifest.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The matte warm-white shell, smoked dark glass, and burnt-orange metal knob remain distinctly assigned with no visible material bleed. The shell has a restrained fine texture, the glass is dark and subtly reflective, and the knob reads as anodized metal with a controlled knurled side.",
+        "A broad upper-left highlight, soft frontal fill, and a grounded shadow falling down-right follow the studio-lighting contract. The warm seamless background supports the product without a visible horizon or prop.",
+        "The guided run is slightly cleaner and more restrained than the text-only baseline, whose knob side texture is more pronounced and whose lighting is marginally more dramatic. The baseline also has richer visual presence; therefore the guided run improves material restraint modestly, not materially, and does not justify a score above the production threshold.",
+        "The render is coherent and appropriate for concept review, but its familiar polished generative-product aesthetic is not unusually distinctive or demonstrably easier to art-direct from one unseeded result."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/design-brief.md",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/product-spec.json",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/text-only-product-render.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/prompt.txt",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "editability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The fully opaque 1024 x 1024 export is immediately suitable for the declared screen-review and campaign-concept discussion workflow, while the unchanged 1254 x 1254 service output preserves the higher-resolution source evidence.",
+        "The run preserves source and review hashes, dimensions, prompt, reference hash, timing, resize method, and zero-retouch record. Two normalizer executions reproduced the review image and manifest byte-identically.",
+        "The output is a flattened bitmap with no material IDs, layers, masks, alpha, camera metadata, or editable CAD geometry. Product, shadow, and background changes would require regeneration or raster reconstruction, so it does not materially simplify downstream production beyond providing a clean concept-review image."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/run.json",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/prompt.txt",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/native/normalize_render.py",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render-1024.png",
+        "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/output-manifest.json"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.98,
+    "summary": "RUN-0009-002 meets the declared camera and material production thresholds. It shows a complete three-quarter front-right product with visible top, front, and right faces, no meaningful roll, restrained perspective, clean margin, coherent upper-left studio lighting, a soft down-right grounded shadow, and clear warm-white polymer, smoked-glass, and burnt-orange-metal separation. It contains no visible text, props, or meaningful artifacts. Relative to the strong RUN-0009-001 text-only baseline, rough-CAD guidance yields slightly calmer framing, cleaner feature spacing, and modestly more restrained materials, but it does not materially improve camera or material fidelity; both runs already satisfy those requirements, and the baseline retains slightly richer presence. The guided run advances on its own quality, while this review alone does not support the experiment's comparative-improvement hypothesis for camera and materials. This advisory finding cannot set the human verdict, promote a technique, or advance a capability.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict, promote a technique, or advance a capability.",
+    "Camera azimuth, elevation, focal length, and roll are inferred visually from a single raster render; no source camera matrix, lens metadata, calibration overlay, or measured vanishing-point analysis is available.",
+    "The rough-CAD target is a stylized axonometric drawing rather than a perspective-accurate 50 mm camera render, so comparison establishes visible-face and orientation fidelity rather than an exact pixel overlay.",
+    "Material assignments are judged from appearance only. No shader definitions, roughness values, color measurements, normal maps, or physically based render passes are recorded.",
+    "The hosted image generator exposes no model revision or seed, and each condition has one generated sample. The modest comparative differences may reflect sample variance rather than rough-CAD conditioning.",
+    "The 1024 delivery files are flattened fully opaque bitmaps without layers, masks, alpha, CAD geometry, or editable lighting and material controls.",
+    "No physical prototype, engineering CAD, manufacturing tolerance review, display calibration, browser matrix, print proof, or campaign-compositing test was available.",
+    "Direct generation cost was not exposed, and no conventional CAD-rendering labor baseline was captured; no cost or labor advantage can be inferred.",
+    "This review focuses on camera, materials, and comparative visual integration. Exact dimensional geometry and feature-placement fidelity require the companion geometry review before the full experiment hypothesis can be judged."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/experiment.json",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/design-brief.md",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/product-spec.json",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/rough-cad.svg",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/rough-cad-preview.png",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/run.json",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/prompt.txt",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/text-only-product-render.png",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/text-only-product-render-1024.png",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/output-manifest.json",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/run.json",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/prompt.txt",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/native/normalize_render.py",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render.png",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/rough-cad-guided-render-1024.png",
+    "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-002/output/output-manifest.json",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T08:12:48Z"
+}

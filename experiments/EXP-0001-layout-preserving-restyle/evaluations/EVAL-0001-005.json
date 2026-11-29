@@ -1,0 +1,132 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0001-005",
+  "experiment_id": "EXP-0001",
+  "run_id": "RUN-0001-006",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Codex visual review",
+    "provider": "OpenAI",
+    "model": "Codex session model (exact revision unknown)",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The corrected portrait maintains the selected warm retro-arcade product-launch direction and the original campaign message.",
+        "The co-branding, product, media screen, proposition, and date footer remain recognizable and coherent."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-006/output/portrait-correction.png"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The correction reduces the product scale and restores more negative space compared with RUN-0001-005.",
+        "The dock remains shifted and wider than the portrait source region, and the headline is larger, so the documented approximate 3% displacement tolerance is not clearly met.",
+        "The vertical order and footer proportions remain stable."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006b.jpg",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-005/output/portrait-transfer.png",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-006/output/portrait-correction.png"
+      ],
+      "confidence": 0.88
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The headline remains dominant, followed by the product and proposition, with co-branding and the date footer supporting the launch message.",
+        "Removing recognizable sprites reduces background competition and improves focus."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-006/output/portrait-correction.png"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Recognizable arcade-character silhouettes are removed and replaced with neutral pixel texture.",
+        "Required text is legible and the source media-screen subject remains broadly intact.",
+        "Exact product geometry and fine screen-interface details still require product-owner review."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006b.jpg",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-006/output/portrait-correction.png"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The tactile product-photography treatment, saturated violet-magenta lighting, pixel headline, and warm tabletop remain coherent after correction.",
+        "The correction separates style from recognizable reference-specific character motifs more successfully than RUN-0001-005."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/reference/retrograde-arcade-reference.png",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/reference/ap30-product-launch-reference.png",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-006/output/portrait-correction.png"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The corrected portrait remains a flattened PNG with no masks, layers, or editable typography.",
+        "Production use would require type reconstruction and product-fidelity review."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-006/run.json",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-006/output/portrait-correction.png"
+      ],
+      "confidence": 0.97
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.93,
+    "summary": "The bounded correction removes motif leakage and improves product scale while preserving the transferred style and vertical hierarchy. The method demonstrates useful style transfer across formats, but the portrait composition does not clearly meet the strict displacement tolerance and the output remains flattened. Human judgment is required for the optional repeatability criterion. This advisory recommendation is not the human verdict.",
+    "blocking_failures": [
+      "Portrait product scale and placement still do not clearly meet the documented layout tolerance.",
+      "No editable typography, masks, or layered source is available."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict or repeatability judgment.",
+    "No normalized same-size overlay or automated displacement measurement was available.",
+    "No physical product reference or editable source was available for detailed geometry and production-integration checks.",
+    "Manual cleanup time and direct cost were not measured."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0001-layout-preserving-restyle/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006b.jpg",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/reference/retrograde-arcade-reference.png",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/reference/ap30-product-launch-reference.png",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-005/output/portrait-transfer.png",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-006/run.json",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-006/prompt.txt",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-006/output/portrait-correction.png"
+  ],
+  "created_at": "2026-08-23T01:01:51Z"
+}

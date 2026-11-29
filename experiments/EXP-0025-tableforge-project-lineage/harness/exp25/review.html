@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relay Kit Review</title>
+<style>
+:root { --bg: #f7f7f5; --panel: #ffffff; --ink: #1d1d1b; --muted: #5f5f5a; --line: #d9d9d4; --accent: #1f6f78; --warn: #9a3412; }
+@media (prefers-color-scheme: dark) { :root { --bg: #161615; --panel: #20201e; --ink: #ecece8; --muted: #a5a59e; --line: #3a3a36; --accent: #5fb3bd; --warn: #fb923c; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, sans-serif; }
+main { margin: 0 auto; padding: 20px clamp(8px, 2vw, 28px) 64px; }
+form, #sealed { max-width: 1100px; margin-inline: auto; }
+h1 { font-size: 22px; margin: 0 0 4px; }
+p.lead { color: var(--muted); margin: 0 0 20px; }
+section { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.kits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(4px, 1vw, 14px); padding: 0; border: 0; background: transparent; }
+.kit { overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+.kit header { display: flex; justify-content: space-between; align-items: center; gap: 4px; padding: 8px clamp(5px, 1vw, 14px); border-bottom: 1px solid var(--line); }
+.kit h2 { margin: 0; font-size: 16px; }
+.kit iframe { display: block; width: 100%; height: clamp(420px, 72vh, 900px); border: 0; background: white; }
+.kit [hidden] { display: none; }
+.missing { padding: 0 14px; }
+.inputs { margin: 0 0 12px; }
+.inputs select { padding: 4px 8px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 4px; font: inherit; }
+.kit a { color: var(--accent); font-weight: 600; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; color: var(--muted); font-size: 13px; }
+td.choice { white-space: nowrap; }
+label { margin-right: 10px; }
+textarea { width: 100%; min-height: 70px; background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 8px; font: inherit; }
+button { background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: 10px 18px; font: inherit; font-weight: 600; cursor: pointer; }
+.error { color: var(--warn); margin-top: 10px; }
+pre { white-space: pre-wrap; word-break: break-word; background: var(--bg); padding: 12px; border-radius: 6px; border: 1px solid var(--line); }
+@media (max-width: 640px) { td.choice { white-space: normal; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Relay artwork review kits</h1>
+<p class="lead">Try the same tasks in both kits. Save your judgment to reveal the methods and token totals.</p>
+<div class="inputs" id="inputs" hidden><label for="package">Compare on</label><select id="package"><option value="entry">Submitted encounters</option><option value="replay_entry">Changed encounters (fresh developer replay)</option></select></div>
+<section class="kits" aria-label="Side-by-side kit comparison"><!-- kit previews --></section>
+<form id="ballot">
+<section><h2>Tasks</h2><table id="tasks"></table></section>
+<section><h2>Fit for the intended use</h2><table id="fitness"></table></section>
+<section><h2>Preference</h2>
+<div id="preference"></div>
+<p><label for="interventions">Help or interventions you needed</label></p><textarea id="interventions" maxlength="2000"></textarea>
+<p><label for="note">Reasons and notes</label></p><textarea id="note" maxlength="4000"></textarea>
+<p><button type="submit">Save ballot</button></p><div class="error" id="error"></div>
+</section>
+</form>
+<section id="sealed" hidden><h2>Methods and token use</h2><pre id="reveal"></pre><details><summary>Your saved ballot</summary><pre id="vote"></pre></details></section>
+</main>
+<script>
+const RESULTS = [["pass", "Pass"], ["fail", "Fail"], ["unclear", "Unclear"]];
+const FITNESS = [["fit", "Fit"], ["fit_with_revisions", "Fit with revisions"], ["not_fit", "Not fit"]];
+const PREFS = [["A", "Prefer A"], ["B", "Prefer B"], ["tie", "Tie"], ["neither", "Neither"]];
+let manifest;
+function radios(name, options) {
+  return options.map(([value, text]) => `<label><input type="radio" name="${name}" value="${value}" required> ${text}</label>`).join("");
+}
+function picked(name) { const el = document.querySelector(`input[name="${name}"]:checked`); return el ? el.value : null; }
+function show(state) {
+  if (!state.recorded) return;
+  document.getElementById("ballot").hidden = true;
+  document.getElementById("sealed").hidden = false;
+  document.getElementById("vote").textContent = JSON.stringify(state.vote, null, 2);
+  document.getElementById("reveal").textContent = state.reveal.summary_text || JSON.stringify(state.reveal, null, 2);
+}
+async function load() {
+  manifest = await (await fetch("manifest.json", {cache: "no-store"})).json();
+  if (Object.values(manifest.kits).some(kit => kit.replay_entry)) {
+    document.getElementById("inputs").hidden = false;
+    document.getElementById("package").addEventListener("change", event => {
+      for (const panel of document.querySelectorAll("article.kit")) {
+        const path = manifest.kits[panel.dataset.kit][event.target.value];
+        const frame = panel.querySelector("iframe"), link = panel.querySelector("a");
+        frame.hidden = link.hidden = !path;
+        panel.querySelector(".missing").hidden = Boolean(path);
+        if (path) {
+          const url = path.split("/").map(encodeURIComponent).join("/");
+          frame.src = url;
+          link.href = url;
+        }
+      }
+    });
+  }
+  document.getElementById("tasks").innerHTML = `<tr><th>Task</th>${manifest.order.map(k => `<th>Kit ${k}</th>`).join("")}</tr>` +
+    manifest.tasks.map(t => `<tr><td>${t.prompt}</td>${manifest.order.map(k => `<td class="choice">${radios(`task-${k}-${t.id}`, RESULTS)}</td>`).join("")}</tr>`).join("");
+  document.getElementById("fitness").innerHTML = manifest.order.map(k => `<tr><td>Kit ${k}</td><td class="choice">${radios(`fit-${k}`, FITNESS)}</td></tr>`).join("");
+  document.getElementById("preference").innerHTML = radios("preference", PREFS);
+  show(await (await fetch("state", {cache: "no-store"})).json());
+}
+document.getElementById("ballot").addEventListener("submit", async event => {
+  event.preventDefault();
+  const tasks = {}, fitness = {};
+  for (const k of ["A", "B"]) {
+    tasks[k] = Object.fromEntries(manifest.tasks.map(t => [t.id, picked(`task-${k}-${t.id}`)]));
+    fitness[k] = picked(`fit-${k}`);
+  }
+  const body = {freeze: manifest.freeze, tasks, fitness, preference: picked("preference"),
+                interventions: document.getElementById("interventions").value, note: document.getElementById("note").value};
+  const response = await fetch("vote", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+  const data = await response.json();
+  if (!response.ok) { document.getElementById("error").textContent = data.error || "The ballot was not saved."; return; }
+  show(data);
+});
+load();
+</script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+  "run_id": "RUN-0022-018",
+  "source_experiment_id": "EXP-0018",
+  "blind_label": "B",
+  "status": "completed",
+  "first_results_at": "2026-11-21T07:41:32.398755Z",
+  "worker_exit": 0,
+  "evaluation_exit": 0,
+  "worker_timed_out": false,
+  "quality_assessment_receipt": {
+    "sha256": "1e5efb3e695611551859ef07f4f0c5c6518111214d2c747171aba6024de9dd02",
+    "byte_size": 1720
+  },
+  "native_start_receipt": {
+    "sha256": "d0171118e1519b4c23fc0a9bc2c2091dd398370644ecc129842ec4ed17d1aecf",
+    "byte_size": 334
+  },
+  "native_end_receipt": {
+    "sha256": "a06572b616e445dea0e2f17d7543df323b7081f0a54a45f583198cd1604883c1",
+    "byte_size": 104
+  },
+  "native_reconciliation_receipt": {
+    "sha256": "8bdf0a50c4c7a6aa80ad757ee376a7768c529f9cce7062edbcc0aced66251c8c",
+    "byte_size": 3798
+  },
+  "native_reconciliation_qualified": true,
+  "frozen_checks": {
+    "frozen_check_01": true,
+    "frozen_check_02": true,
+    "frozen_check_03": true,
+    "frozen_check_04": true,
+    "frozen_check_05": true,
+    "frozen_check_06": true,
+    "frozen_check_07": true,
+    "frozen_check_08": null,
+    "frozen_check_09": null,
+    "frozen_check_10": true
+  },
+  "failed_checks": [],
+  "unscored_checks": [
+    "frozen_check_08",
+    "frozen_check_09"
+  ],
+  "submitted_deliverables": 3,
+  "retained_working_artifacts": 3
+}

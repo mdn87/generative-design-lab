@@ -1,0 +1,88 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0017-023",
+  "experiment_id": "EXP-0017",
+  "iteration": 23,
+  "status": "completed",
+  "source_system": "hosted_service",
+  "source_record": {
+    "repository": null,
+    "commit": null,
+    "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/runs/RUN-0017-023/native/manifest.json",
+    "schema_version": "1.0.0",
+    "sha256": "11fcc58357c9062694f1f9a0109c9a7c38b5d2cd2183c538dfb54e7bde797af6",
+    "immutable": true
+  },
+  "generator": {
+    "provider": "hi3d (hitem3d.ai)",
+    "model": "Hi3D v3.0 Quality / Geometry + Stylized Texture",
+    "model_revision": "webapp:v3.0/Quality",
+    "deployment": "hosted_api"
+  },
+  "environment": {
+    "hardware": "hosted (Hi3D cloud, hardware undisclosed)",
+    "software": [],
+    "operating_system": "",
+    "instance_type": "hosted",
+    "notes": "provider=hi3d"
+  },
+  "workflow": {
+    "name": "hi3d-webapp",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt_evidence": {
+    "prompt_path": null,
+    "negative_prompt_path": null,
+    "prompt_sha256": null,
+    "notes": ""
+  },
+  "parameters": {},
+  "seed": null,
+  "changed_variable": {
+    "name": "generation_path",
+    "from": null,
+    "to": "Hi3D hosted quality arm: ranger (generated 2026-10-09 in the Hi3D web app during the FusionAI character trials; raw provider GLB reused)",
+    "reason": "Hi3D hosted quality arm: ranger (generated 2026-10-09 in the Hi3D web app during the FusionAI character trials; raw provider GLB reused)"
+  },
+  "input_assets": [
+    {
+      "role": "reference-image",
+      "path": null,
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "be93c53fecfe24953e98d77b9ebeb1483b82903ca4310db9bab8ac4373da9097",
+      "external_location": "FusionAI/ranger-shared-image-20261009/hi3d-original.glb (copy at .vol/out/hi3d/ranger/mesh.glb)",
+      "byte_size": 1036916,
+      "notes": "ranger-lowpoly.png"
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "mesh-glb",
+      "path": null,
+      "media_type": "model/gltf-binary",
+      "status": "external",
+      "sha256": "9120b3a6b126d977c4bac702282a08079af734abf2c7055dad90e8a0c9cf30e2",
+      "external_location": "FusionAI/ranger-shared-image-20261009/hi3d-original.glb (copy at .vol/out/hi3d/ranger/mesh.glb)",
+      "byte_size": 58826164,
+      "notes": "mesh.glb"
+    }
+  ],
+  "timing": {
+    "started_at": null,
+    "ended_at": null,
+    "duration_seconds": null
+  },
+  "cost": {
+    "amount": 0.0,
+    "currency": "USD",
+    "basis": "65 Hi3D credits (USD equivalent not recorded)",
+    "estimated": true
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Provider generation observed in the web UI on 2026-10-09: settings {'category': 'General', 'multiview': False, 'version': 'v3.0', 'model_type': 'Quality', 'generate_type': 'Geometry + Stylized Texture', 'license': 'Private', 'advanced': False}, credits_used=65, original download Hi3D_Untitled_allparts_20261009_025529.glb (58826164 bytes). End-to-end timing not measured. Input to Hi3D was the pre-cutout RGB reference (reference-lowpoly.png sha256 77f8570811d887c3e1e5b836f72b9c4f606031824bd1497a2fb29b7b2716d80c); EXP-0017's cutout derives from the same art. Reconciliation note 2026-10-25: input_assets records the EXP-0017 cutout hash be93c53fecfe... (byte_size 1036916) but the provider-side input was not captured; input_assets.external_location also points at the output .glb rather than an image. Left as imported (hashes unchanged); treat this run's input as not strictly matched to the other arms until resolved."
+}

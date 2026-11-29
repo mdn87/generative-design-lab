@@ -1,0 +1,150 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0005-009",
+  "experiment_id": "EXP-0005",
+  "run_id": "RUN-0005-003",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Style Contract Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Two rounded workflow panels, three connected circular team nodes, and one clear downward path communicate coordinated response without embedded words, letters, or numbers.",
+        "The upper amber attention state resolves visibly into the lower teal success state, so the intended incident-response progression remains legible at full size and thumbnail scale.",
+        "The node interiors use recognizable head-and-torso person icons rather than purely abstract marks; this is a hard exclusion failure recorded separately under artifact severity, but it does not obscure the assigned communication subject."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/prompt.txt",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The requested two-panel structure, three circular nodes, and single directional path are all present in a clear top-to-bottom relationship, while the service-health anchor's pulse and three-card arrangement are not copied.",
+        "The square concept remains centered with comfortable margins around every card and node, and the visual density is substantially closer to the sparse anchor than the crowded text-only coordinated-response output.",
+        "The dotted node connectors and main solid arrow separate supporting coordination from the primary resolution path without disrupting the reading order."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The amber attention card is the initial focal point, the navy arrow establishes the transition, and the teal success card provides the terminal read.",
+        "The three small node medallions remain secondary to the two large state panels, avoiding the competing portrait emphasis and circular-ring density present in RUN-0005-002.",
+        "Placeholder bars and state-track details stay subordinate, preserving the clear, predictable SaaS hierarchy requested by the contract."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The 1254 x 1254 output has clean card edges, connectors, status symbols, safe margins, and an opaque warm off-white background; no text, logo, watermark, device, photorealism, glass effect, or unrelated object is visible.",
+        "Each of the three circular node medallions contains an unmistakable circle-head and rounded-torso human silhouette. These are person glyphs and therefore violate the explicit no-people, no-faces, and no-bodies exclusion even though they are simplified icons rather than portraits.",
+        "Amber and teal rings, bars, check fields, and person glyphs contain visible tonal gradients and highlight shading despite the no-decorative-gradient constraint.",
+        "The violations are localized and the underlying composition is clean, but all three nodes and several colored fills require replacement or flattening before the asset meets the gate."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The reference-conditioned output closely matches the service-health anchor's warm off-white background, deep navy outlines, teal and amber semantic roles, pale-blue surfaces, medium radii, light lower-right shadows, consistent strokes, spacing, and simplified system-diagram abstraction.",
+        "Compared with RUN-0005-002, visual anchoring removes the transparent field, literal character portraits, glossy beveled panels, heavy dimensional shadows, and crowded circular composition, materially reducing rendering-mode and detail-density drift.",
+        "The asset pair now reads as one visual family at the level of palette, card construction, stroke, radius, shadow, spacing, and abstraction, although the inherited gradients and new person glyphs keep the result from exceeding or fully satisfying every written exclusion."
+      ],
+      "evidence_refs": [
+        "style-directions/SD-0002-corporate-utility/style-direction.json",
+        "style-directions/SD-0002-corporate-utility/DESIGN.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The opaque 1254 x 1254 PNG has sufficient resolution, clean edges, and safe margins for the intended raster support-card use.",
+        "The deliverable is flattened with no vector paths, layers, semantic color tokens, or independently editable nodes and fills, so replacing the three human glyphs and flattening gradients requires masking, tracing, or regeneration.",
+        "The simpler forms make correction more reconstructable than RUN-0005-002, but the handoff still lacks the component separation expected for efficient contract enforcement."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.99,
+    "summary": "Visual anchoring materially improves the coordinated-response result: RUN-0005-003 restores the anchor's opaque warm off-white background, restrained rounded-card construction, navy stroke, semantic palette, light shadows, sparse density, and system-diagram abstraction while preserving a distinct coordinated-response subject. It therefore demonstrates reduced rendering-mode drift versus the text-only RUN-0005-002. The candidate still misses the strict exclusion gate because all three circular nodes contain recognizable head-and-torso person glyphs and several colored elements retain decorative gradients. Those localized but explicit violations require revision, and this advisory finding cannot promote SD-0002 or create a human verdict.",
+    "blocking_failures": [
+      "All three team nodes use recognizable head-and-torso person glyphs, violating the explicit no-people, no-faces, and no-bodies constraint.",
+      "Amber and teal status elements and node glyphs retain visible decorative gradients and highlight shading despite the flat/no-gradient constraint.",
+      "The flattened PNG provides no vector components or layers for efficiently replacing the glyphs and enforcing flat semantic fills."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote SD-0002, or advance a capability.",
+    "SD-0002 has no completed reference capture; RUN-0005-001 is a generated sibling anchor, so this comparison measures within-experiment visual anchoring rather than fidelity to an external reference system.",
+    "The anchor itself contains gradients that conflict with the written contract, so closer visual matching can reproduce an existing contract violation.",
+    "Only one reference-conditioned candidate was generated with no exposed seed, and no quantitative palette-distance, gradient-area, or edge-density measurement was captured.",
+    "No editable vector source, layered file, or conventional illustration baseline was supplied."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/experiment.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+    "style-directions/SD-0002-corporate-utility/style-direction.json",
+    "style-directions/SD-0002-corporate-utility/DESIGN.md",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-007.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-008.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/prompt.txt",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T07:04:18Z"
+}

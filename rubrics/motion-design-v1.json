@@ -1,0 +1,106 @@
+{
+  "record_type": "rubric",
+  "schema_version": "1.0.0",
+  "id": "RUBRIC-MOTION",
+  "title": "Motion Design Review",
+  "version": "1.0.0",
+  "scope": "motion",
+  "score_scale": {
+    "minimum": 0,
+    "maximum": 4,
+    "anchors": {
+      "0": "Critical failure. The criterion is not meaningfully satisfied.",
+      "1": "Major failure. Extensive repair or a different method is required.",
+      "2": "Partial. Useful material exists, but the criterion is below target.",
+      "3": "Meets the defined production threshold.",
+      "4": "Exceeds the threshold in a way that materially improves the workflow."
+    }
+  },
+  "criteria": [
+    {
+      "id": "motion-intent",
+      "name": "Motion intent",
+      "category": "intent_match",
+      "description": "Movement supports the requested communication and emotional goal.",
+      "default_gate": true,
+      "evidence_guidance": "Review the full clip at normal speed and without sound.",
+      "score_guidance": {
+        "0": "Movement contradicts the brief.",
+        "2": "Some requested motion exists but feels arbitrary.",
+        "3": "Motion supports the intended message.",
+        "4": "Motion adds a controlled expressive benefit beyond the baseline."
+      }
+    },
+    {
+      "id": "temporal-consistency",
+      "name": "Temporal consistency",
+      "category": "temporal",
+      "description": "Subject, texture, lighting, and geometry remain coherent over time.",
+      "default_gate": true,
+      "evidence_guidance": "Inspect frame-by-frame and at normal speed.",
+      "score_guidance": {
+        "0": "Persistent warping, flicker, or identity loss.",
+        "2": "Several noticeable temporal defects.",
+        "3": "No blocking temporal defects within intended use.",
+        "4": "Stable enough for direct production use with negligible cleanup."
+      }
+    },
+    {
+      "id": "camera-control",
+      "name": "Camera control",
+      "category": "temporal",
+      "description": "Camera movement follows the requested path, speed, and framing.",
+      "default_gate": false,
+      "evidence_guidance": "Compare start, midpoint, and endpoint frames with the motion brief.",
+      "score_guidance": {
+        "0": "Uncontrolled camera or framing failure.",
+        "2": "Direction is broadly correct but drifts.",
+        "3": "Requested move and framing are maintained.",
+        "4": "Move is precise and offers useful editable handles or variants."
+      }
+    },
+    {
+      "id": "endpoint-control",
+      "name": "Endpoint control",
+      "category": "composition",
+      "description": "Required start and end compositions are preserved.",
+      "default_gate": true,
+      "evidence_guidance": "Overlay endpoint frames with supplied references.",
+      "score_guidance": {
+        "0": "Endpoints do not match.",
+        "2": "One endpoint or key relationship drifts.",
+        "3": "Both endpoints meet tolerance.",
+        "4": "Endpoints meet tolerance and transition cleanly."
+      }
+    },
+    {
+      "id": "loop-quality",
+      "name": "Loop quality",
+      "category": "temporal",
+      "description": "A requested loop is visually seamless.",
+      "default_gate": false,
+      "evidence_guidance": "Compare first and last frames and review repeated playback.",
+      "score_guidance": {
+        "0": "Loop break is obvious.",
+        "2": "Loop is usable only with hiding or editing.",
+        "3": "Loop is not distracting in repeated playback.",
+        "4": "Loop is effectively seamless."
+      }
+    },
+    {
+      "id": "production-format",
+      "name": "Production format",
+      "category": "handoff",
+      "description": "Resolution, duration, frame rate, codec, alpha, and color needs are met.",
+      "default_gate": true,
+      "evidence_guidance": "Inspect file metadata and import into the target application.",
+      "score_guidance": {
+        "0": "Format prevents use.",
+        "2": "Conversion or repair is substantial.",
+        "3": "Format is usable with routine handling.",
+        "4": "Format and metadata reduce handoff work."
+      }
+    }
+  ],
+  "notes": "Evaluate audio separately when it is part of the experiment."
+}

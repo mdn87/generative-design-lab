@@ -1,0 +1,80 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0002-004",
+  "experiment_id": "EXP-0002",
+  "run_id": "RUN-0002-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "human",
+    "name": "Matthew Newman",
+    "provider": null,
+    "model": null,
+    "version": null
+  },
+  "advisory_only": false,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": null,
+      "verdict": "unknown",
+      "observations": [],
+      "evidence_refs": [],
+      "confidence": 0
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": null,
+      "verdict": "unknown",
+      "observations": [],
+      "evidence_refs": [],
+      "confidence": 0
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": null,
+      "verdict": "unknown",
+      "observations": [],
+      "evidence_refs": [],
+      "confidence": 0
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": null,
+      "verdict": "unknown",
+      "observations": [],
+      "evidence_refs": [],
+      "confidence": 0
+    },
+    {
+      "criterion_id": "style-control",
+      "score": null,
+      "verdict": "unknown",
+      "observations": [],
+      "evidence_refs": [],
+      "confidence": 0
+    },
+    {
+      "criterion_id": "editability",
+      "score": null,
+      "verdict": "unknown",
+      "observations": [],
+      "evidence_refs": [],
+      "confidence": 0
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.8,
+    "summary": "Matthew Newman reviewed the output PNG and called it passing. The 0.8 confidence value is a documented conservative estimate because no numerical confidence was supplied.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "The reviewer supplied an overall pass judgment but did not provide criterion-level scores; those fields remain unknown rather than inferred."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/output/preservation-first-background-replacement.png"
+  ],
+  "created_at": "2026-08-23T04:47:11Z"
+}

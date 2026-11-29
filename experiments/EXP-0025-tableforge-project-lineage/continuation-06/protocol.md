@@ -1,0 +1,9 @@
+# Miniature and portrait comparison
+
+Continue both frozen print-proof projects with fresh independent worker sessions, the same model, effort, product brief, two example character packages and stage prompts. Register both sessions with Tuan before launching either. Verify the previous 23-revision TORC lineage and the exact capsule for its new receiver. Randomize the anonymous labels and launch order separately.
+
+Freeze each first submitted source and worker token boundary before returning the observed builds. Allow one matched verification and repair turn. From the first and final snapshots, independently rebuild the approved, revised and unseen alternate packages and the normal kit. The alternate changes the asymmetric geometry, revision, asset filename and requested height. Keep it outside both worker inputs. The normal build must regenerate its submitted proof in a clean checkout. Retain failures and partial artifacts.
+
+Open each delivered STL in the pinned OrcaSlicer CLI and record its measured X, Y and Z dimensions. Compare geometry and orientation to the supplied mesh at the requested scale, silhouettes of the three fixed transparent portraits to orthographic projections of that mesh, actual browser images to the PNG files, the reported revision, the visible height and the STL download. Inspect the narrow offline pages, GM entry point, prior print proof and reward art. The studio portrait receives a human quality judgment. Slicer import measures the digital artifact. No physical print is scheduled.
+
+Publish both apps side by side under anonymous labels. Include both stages, the revised and alternate packages, an approved reference, and an independent view of the actual delivered meshes. Reconcile native usage with Tuan and seal the methods and production totals through blind delivery. Release them after Matt’s judgment.

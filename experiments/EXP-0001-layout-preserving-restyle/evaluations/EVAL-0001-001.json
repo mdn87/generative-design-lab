@@ -1,0 +1,128 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0001-001",
+  "experiment_id": "EXP-0001",
+  "run_id": "RUN-0001-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Codex visual review",
+    "provider": "OpenAI",
+    "model": "Codex session model (exact revision unknown)",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The output clearly communicates a retro-arcade consumer-technology advertisement with warm tabletop staging, pixel-influenced graphics, and restrained magenta-violet lighting.",
+        "The dock remains the hero subject and the original proposition remains legible."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/output/prompt-only.png"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The upper-left brand zone, left-center headline, supporting copy, lower-right hero product, and background-monitor frame remain in their required regions.",
+        "Fine product proportions and pixel-level displacement require a normalized overlay before claiming higher fidelity."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006.jpg",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/output/prompt-only.png"
+      ],
+      "confidence": 0.82
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The headline and hero product remain the dominant elements, followed by the supporting proposition and brand.",
+        "Added arcade props increase peripheral visual activity but do not overturn the intended reading order."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/output/prompt-only.png"
+      ],
+      "confidence": 0.88
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The requested copy is unusually legible for a flattened generated output.",
+        "The edit adds an `INSERT COIN` display, joystick hardware, pixel figures, hearts, and block props that were neither required nor present in the source.",
+        "The dock remains recognizable, but its fine geometry, materials, and screen content were regenerated and would need product-fidelity review."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006.jpg",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/output/prompt-only.png"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The written direction alone produced a coherent arcade-influenced palette, lighting treatment, pixel headline character, and tactile product-photo setting.",
+        "Because no visual style references were included, this score measures semantic style control rather than reference fidelity."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/prompt.txt",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/output/prompt-only.png"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The result is a single flattened PNG with no masks, layers, or editable typography.",
+        "Using it as a final production graphic would require reconstructing text and separating or retouching the product and environment."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/run.json",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/output/prompt-only.png"
+      ],
+      "confidence": 0.96
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.9,
+    "summary": "The prompt-only method produces a convincing retro-arcade direction and preserves the broad layout, but it is not production-ready because it regenerates product details, introduces unnecessary arcade props, and provides no editable layers or typography. Advance to the planned reference-controlled comparison; do not treat this advisory recommendation as the human verdict.",
+    "blocking_failures": [
+      "No editable typography, masks, or layered source is available.",
+      "Product details were regenerated without a verified product-fidelity check.",
+      "Unrequested arcade props and interface elements increase cleanup and weaken variable control."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict.",
+    "No normalized same-size overlay or automated displacement measurement was available.",
+    "No physical product reference or editable source was available for detailed geometry and production-integration checks.",
+    "Manual cleanup time and direct cost were not measured."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0001-layout-preserving-restyle/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006.jpg",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/run.json",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/prompt.txt",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/output/prompt-only.png"
+  ],
+  "created_at": "2026-08-23T00:46:40Z"
+}

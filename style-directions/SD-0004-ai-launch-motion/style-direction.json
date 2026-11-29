@@ -1,0 +1,87 @@
+{
+  "record_type": "style_direction",
+  "schema_version": "1.0.0",
+  "id": "SD-0004",
+  "name": "AI Launch Motion",
+  "slug": "ai-launch-motion",
+  "status": "candidate",
+  "summary": "Dark luminous product-launch direction with controlled gradients, depth, grids, restrained glow, and selective motion emphasis.",
+  "source_resource_ids": [
+    "RES-0004",
+    "RES-0006",
+    "RES-0010"
+  ],
+  "applicable_outputs": [
+    "web-ui",
+    "motion-keyframe",
+    "product-visual",
+    "raster-study"
+  ],
+  "visual_traits": [
+    "luminous",
+    "dimensional",
+    "technical",
+    "promotional",
+    "kinetic"
+  ],
+  "avoid": [
+    "effect stacking",
+    "unreadable glow",
+    "constant looping motion",
+    "generic purple-on-black without product rationale"
+  ],
+  "layout_contract": {
+    "fixed": [
+      "primary message",
+      "CTA position",
+      "product silhouette",
+      "safe areas",
+      "reading order"
+    ],
+    "changeable": [
+      "lighting",
+      "background field",
+      "accent gradient",
+      "depth cues",
+      "motion emphasis"
+    ]
+  },
+  "token_guidance": {
+    "color": "dark neutral field with one or two luminous accents",
+    "type": "high-contrast modern sans",
+    "radius": "medium",
+    "shadow": "glow used as hierarchy rather than decoration",
+    "spacing": "generous around focal content",
+    "border": "subtle illuminated separators"
+  },
+  "motion_guidance": {
+    "intensity": "medium",
+    "rules": [
+      "one dominant animated motif",
+      "support product explanation",
+      "supply reduced-motion equivalent",
+      "freeze a representative keyframe for EXP-0001"
+    ]
+  },
+  "reference_capture": {
+    "status": "not_started",
+    "required_files": [
+      "references/full-view.png",
+      "references/components.png",
+      "references/typography.png",
+      "references/provenance.json"
+    ],
+    "notes": "Capture only what is needed to communicate the direction. Record source URL, date, license, and the specific property taken from each reference."
+  },
+  "linked_experiment_ids": [
+    "EXP-0001"
+  ],
+  "last_verified": "2026-08-22",
+  "tags": [
+    "style-direction",
+    "web-ui",
+    "motion-keyframe",
+    "product-visual",
+    "raster-study"
+  ]
+}

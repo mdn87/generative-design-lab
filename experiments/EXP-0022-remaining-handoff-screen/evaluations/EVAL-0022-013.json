@@ -1,0 +1,46 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0022-013",
+  "experiment_id": "EXP-0022",
+  "run_id": "RUN-0022-013",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Frozen case evaluator",
+    "provider": null,
+    "model": null,
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "handoff",
+      "score": null,
+      "verdict": "pass",
+      "observations": [
+        "Checks that passed include four_opaque_1024_square, four_distinct_images, exact_contact, editable_3d_source, all_stills_replay_exactly_from_one_model, all_six_physical_groups, two_matching_treads_on_opposite_sides, front_left_decal_top_right_antenna, front_lens_visible_and_occluded_from_rear, scan_starts_at_front_glass, all_roles_visible_in_set_and_full_first_three_views.",
+        "The evaluator left these checks unscored — construction_material_character_and_no_extra_features."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-013.json"
+      ],
+      "confidence": 1
+    }
+  ],
+  "overall": {
+    "recommendation": "inconclusive",
+    "confidence": 0,
+    "summary": "The automated check results describe the first submitted artifacts. Only the reviewer can judge visual preference.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "One attempt per method. The frozen evaluator cannot establish repeatability or human preference.",
+    "A null case check is unscored. Confidence in the criterion refers only to the reported gate states."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-013.json"
+  ],
+  "created_at": "2026-11-21T07:21:38.323899Z"
+}

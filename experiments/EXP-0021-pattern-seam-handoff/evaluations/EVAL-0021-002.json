@@ -1,0 +1,56 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0021-002",
+  "experiment_id": "EXP-0021",
+  "run_id": "RUN-0021-002",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Independent generator replay and direct field measurements",
+    "provider": null,
+    "model": null,
+    "version": "1"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "repeatability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "All four SVGs and the component manifest replayed byte-identically. The three RGBA fields have zero offset mismatch along both axes."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0021-pattern-seam-handoff/evidence/quality-B.json"
+      ]
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The hollow amber ring appears at the join and the interior differs from the starting tile."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0021-pattern-seam-handoff/evidence/quality-B.json"
+      ]
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 1,
+    "summary": "Both declared test groups passed the original technical protocol before the visual ballot.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "The original check covered named wrap groups. Exact repeatability can duplicate a clipped motif. The separate human review and overflow audit follow."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0021-pattern-seam-handoff/evidence/quality-B.json"
+  ],
+  "created_at": "2026-11-21T06:49:35.762789+00:00"
+}

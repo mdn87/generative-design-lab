@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "projectId": "generative-design-lab",
+  "projectLabel": "Generative Design Lab",
+  "chips": [
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:manual-discovery-set",
+      "projectId": "generative-design-lab",
+      "title": "Run the manual discovery experiment set",
+      "summary": "Sixteen curriculum experiments carried through baseline, controlled runs, evaluation, and human verdict; the video items were recorded as blocked rather than skipped.",
+      "stage": "done",
+      "sequence": 10,
+      "prereqs": [],
+      "linkedRunIds": [],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-09-27T21:20:21.164Z",
+        "updatedAt": "2026-09-27T21:20:21.164Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:gdl-mds-created",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "created",
+          "message": "Backfilled from the 2026-09-27 repo review: experiment folders EXP-0001 through EXP-0016 exist with concluding commits dated 2026-08-22 to 2026-08-23."
+        },
+        {
+          "entryId": "ev:gdl-mds-done",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "stage-change",
+          "message": "Marked done. Changelog 0.2.1 and the roadmap record the seed set as concluded; Phase 1 manual discovery stays open for the rented-GPU item."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:rented-gpu-scaffold",
+      "projectId": "generative-design-lab",
+      "title": "Build the deploy-ready rented-GPU benchmark scaffold",
+      "summary": "Architecture, compat matrix, four build-verified containers, rental template and cost scripts, import adapter, mesh QA, ground-truth scoring, 3D rubric, and the runbook.",
+      "stage": "done",
+      "sequence": 20,
+      "prereqs": [
+        "generative-design-lab:manual-discovery-set"
+      ],
+      "linkedRunIds": [],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-09-27T21:20:21.164Z",
+        "updatedAt": "2026-09-27T21:20:21.164Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:gdl-scaffold-created",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "created",
+          "message": "Backfilled from commits dated 2026-08-24 to 2026-09-01 covering the scaffold, container fixes, scoring spine, and runbook."
+        },
+        {
+          "entryId": "ev:gdl-scaffold-done",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "stage-change",
+          "message": "Marked done. TripoSR and SPAR3D generation-verified on a local 12GB GPU; two 48GB-class images pushed public. 35 tests pass and repo validation is clean as of 2026-09-27."
+        },
+        {
+          "entryId": "ev:gdl-scaffold-arch",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "note",
+          "message": "Last commit 2026-09-01 made the CUDA arch list a build argument in all four images. Pushed images remain compiled for sm_80 only, so the rental must be an A100."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:freeze-benchmark-input",
+      "projectId": "generative-design-lab",
+      "title": "Freeze the benchmark input and ground truth",
+      "summary": "Copy the gryphon render and its ground-truth mesh into the experiment, state the scale target, hash both, and move the benchmark record from pending to frozen.",
+      "stage": "done",
+      "sequence": 30,
+      "prereqs": [
+        "generative-design-lab:rented-gpu-scaffold"
+      ],
+      "linkedRunIds": [],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-09-27T21:20:21.164Z",
+        "updatedAt": "2026-10-26T02:35:00.000Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:gdl-freeze-created",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "created",
+          "message": "Backlog item P0.1. The runbook and the 2026-08-26 handoff both name this as the pre-deploy blocker that must not be improvised on rental day."
+        },
+        {
+          "entryId": "ev:gdl-freeze-active",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "stage-change",
+          "message": "Active: the subject is chosen and a render plus ground-truth mesh sit in the local examples folder, but the benchmark record still lists both fixed inputs as pending with no hash."
+        },
+        {
+          "entryId": "ev:gdl-freeze-benchmark-input-2026-10-25",
+          "at": "2026-10-26T02:35:00.000Z",
+          "kind": "stage-change",
+          "message": "Done: BM-0002 v0.2.0 frozen 2026-10-09 (gryphon cutout abc33b63..., 55.3 mm scale target, ground-truth STL hashed); every 2026-10-10 run used it."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:provision-rented-gpu",
+      "projectId": "generative-design-lab",
+      "title": "Provision the rented GPU environment",
+      "summary": "Confirm the roughly two-dollar spend, create the network volume and an 80GB A100 pod from the pushed image, and pre-stage weights so the pod is not billed idle.",
+      "stage": "done",
+      "sequence": 40,
+      "prereqs": [
+        "generative-design-lab:freeze-benchmark-input"
+      ],
+      "linkedRunIds": [],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-08-27T07:12:00.000Z",
+        "updatedAt": "2026-10-26T02:35:00.000Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:19239d4598d7",
+          "at": "2026-08-27T07:12:00.000Z",
+          "kind": "created",
+          "message": "Derived from the 2026-08-27 milestone report; operator review required before commit."
+        },
+        {
+          "entryId": "ev:gdl-provision-review",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "note",
+          "message": "2026-09-27 review: rental control plane connected. Still ready, not started; no pod or volume has been created."
+        },
+        {
+          "entryId": "ev:gdl-provision-rented-gpu-2026-10-25",
+          "at": "2026-10-26T02:35:00.000Z",
+          "kind": "stage-change",
+          "message": "Done 2026-10-10: network volume and A100 pod ran the Hunyuan3D arm; RunPod billed $1.26 for the session including an aborted first pod."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:run-first-comparison",
+      "projectId": "generative-design-lab",
+      "title": "Run the four-arm comparison",
+      "summary": "Run Hunyuan3D and TRELLIS back-to-back on the pod, the hosted arm through its API, and the SPAR3D baseline locally; every arm emits an immutable manifest.",
+      "stage": "done",
+      "sequence": 50,
+      "prereqs": [
+        "generative-design-lab:provision-rented-gpu"
+      ],
+      "linkedRunIds": [],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-08-27T07:12:00.000Z",
+        "updatedAt": "2026-10-26T02:35:00.000Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:f0d0f7d3e971",
+          "at": "2026-08-27T07:12:00.000Z",
+          "kind": "created",
+          "message": "Derived from the 2026-08-27 milestone report; operator review required before commit."
+        },
+        {
+          "entryId": "ev:gdl-run-review",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "note",
+          "message": "2026-09-27 review: EXP-0017 is still proposed with empty runs and evaluations folders. Hunyuan outputs require a pod region outside the EU, UK, and South Korea."
+        },
+        {
+          "entryId": "ev:gdl-run-first-comparison-2026-10-25",
+          "at": "2026-10-26T02:35:00.000Z",
+          "kind": "stage-change",
+          "message": "By 2026-10-10, 23 runs used local 4070 (TripoSR/SPAR3D), rented A100 (Hunyuan3D 2.1) or Hi3D web (paid API). Lab token couldn't read gated DINOv3/RMBG-2.0 weights to run TRELLIS.2."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:capture-cost-and-artifacts",
+      "projectId": "generative-design-lab",
+      "title": "Import, score, and reconcile cost",
+      "summary": "Import each manifest as a run, run deterministic mesh QA and measured fidelity against the ground-truth mesh, then apportion the real rental bill across runs.",
+      "stage": "done",
+      "sequence": 60,
+      "prereqs": [
+        "generative-design-lab:run-first-comparison"
+      ],
+      "linkedRunIds": [],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-08-27T07:12:00.000Z",
+        "updatedAt": "2026-10-26T02:35:00.000Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:c8618cb609e6",
+          "at": "2026-08-27T07:12:00.000Z",
+          "kind": "created",
+          "message": "Derived from the 2026-08-27 milestone report; operator review required before commit."
+        },
+        {
+          "entryId": "ev:gdl-capture-review",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "note",
+          "message": "2026-09-27 review: folded the separate ground-truth scoring chip into this one; the import, QA, comparison, and cost tools all exist and are unit-tested."
+        },
+        {
+          "entryId": "ev:gdl-capture-cost-and-artifacts-2026-10-25",
+          "at": "2026-10-26T02:35:00.000Z",
+          "kind": "stage-change",
+          "message": "Manifests became runs 2026-10-10 (mesh QA/fidelity, evaluations/EXP-0017-report-2026-10-10.html). 8 RunPod runs split $1.26 by 2026-10-25. Hi3D 022/023 input hashes still differ."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:record-human-verdict",
+      "projectId": "generative-design-lab",
+      "title": "Record the human verdict",
+      "summary": "Score each arm against the 3D rubric, check the slicer gate, write the EXP-0017 conclusion, and decide whether the benchmark activates and which arm advances.",
+      "stage": "done",
+      "sequence": 70,
+      "prereqs": [
+        "generative-design-lab:capture-cost-and-artifacts"
+      ],
+      "linkedRunIds": [],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-08-27T07:12:00.000Z",
+        "updatedAt": "2026-10-26T03:48:20.000Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:81182d9cbe33",
+          "at": "2026-08-27T07:12:00.000Z",
+          "kind": "created",
+          "message": "Derived from the 2026-08-27 milestone report; operator review required before commit."
+        },
+        {
+          "entryId": "ev:gdl-verdict-review",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "note",
+          "message": "2026-09-27 review: the conclusion file is still the empty template and the human verdict field is null. Measured fidelity is a faithful-geometry metric only."
+        },
+        {
+          "entryId": "ev:gdl-record-human-verdict-2026-10-25",
+          "at": "2026-10-26T02:35:00.000Z",
+          "kind": "stage-change",
+          "message": "Active. Runs and measured report exist. Awaiting Matt's RUBRIC-3D-RECON scores on matched views of 5 arms and the C02 slicer gate (PrusaSlicer CLI), then conclusion.md and verdict."
+        },
+        {
+          "entryId": "ev:gdl-record-human-verdict-2026-10-25-done",
+          "at": "2026-10-26T03:48:20.000Z",
+          "kind": "stage-change",
+          "message": "Concluded 2026-10-25. Matt chose Hi3D, conditionally_useful (0.6) pending C01 rubric and C02 slicer half. conclusion.md cites Hi3D Chamfer 0.059-0.075 vs Hunyuan3D 0.080-0.149."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:post-benchmark-followups",
+      "projectId": "generative-design-lab",
+      "title": "Video experiment, second-provider cost check, parametric handoff",
+      "summary": "After the first recorded benchmark: unblock the image-to-video experiment with the video image, compare a second GPU rental provider, and design the mesh-to-FusionAI handoff.",
+      "stage": "vague",
+      "sequence": 80,
+      "prereqs": [
+        "generative-design-lab:record-human-verdict"
+      ],
+      "linkedRunIds": [],
+      "confidence": "unknown",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-09-27T21:20:21.164Z",
+        "updatedAt": "2026-09-27T21:20:21.164Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:gdl-followups-created",
+          "at": "2026-09-27T21:20:21.164Z",
+          "kind": "created",
+          "message": "From the P3 section of the pre-deploy backlog. Intentionally vague; the roadmap gates all of it on a clean first benchmark."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:exp25-harness",
+      "projectId": "generative-design-lab",
+      "title": "Build and qualify the EXP-0025 coordinator harness",
+      "summary": "Freeze the shared and private inputs, build two isolated Claude Code team workspaces with private Tuan meters, and qualify transfer, resume and accounting.",
+      "stage": "done",
+      "sequence": 90,
+      "prereqs": [],
+      "linkedRunIds": [],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-11-22T08:25:14.754Z",
+        "updatedAt": "2026-11-22T08:25:14.754Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:gdl-exp25-harness-created",
+          "at": "2026-11-22T08:25:14.754Z",
+          "kind": "created",
+          "message": "Added 2026-11-22 when the harness landed; the board had stopped at the EXP-0017 follow-ups."
+        },
+        {
+          "entryId": "ev:gdl-exp25-harness-done",
+          "at": "2026-11-22T08:25:14.754Z",
+          "kind": "stage-change",
+          "message": "Done 2026-11-22 in PR #9, 5bc491b and bd1c13b. Preflight 20261122T072051 passed both setups; Tuan matched native usage."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:exp25-measured-runs",
+      "projectId": "generative-design-lab",
+      "title": "Run both EXP-0025 teams through Matt's blind review",
+      "summary": "Open both team histories with cli start, checkpoint each turn through the late change and fresh-integrator replay, reconcile tokens, and take Matt's blind verdict.",
+      "stage": "ready",
+      "sequence": 100,
+      "prereqs": [
+        "generative-design-lab:exp25-harness"
+      ],
+      "linkedRunIds": [],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-11-22T08:25:14.754Z",
+        "updatedAt": "2026-11-22T08:25:14.754Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:gdl-exp25-runs-created",
+          "at": "2026-11-22T08:25:14.754Z",
+          "kind": "created",
+          "message": "Ready for Matt's scheduled session. harness.md lists the commands and the three launch choices he can overturn."
+        }
+      ]
+    }
+  ]
+}

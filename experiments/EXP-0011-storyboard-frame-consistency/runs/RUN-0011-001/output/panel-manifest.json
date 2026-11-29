@@ -1,0 +1,71 @@
+{
+  "record_type": "storyboard_panel_manifest",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0011",
+  "run_id": "RUN-0011-001",
+  "source": {
+    "path": "output/storyboard-sheet.png",
+    "sha256": "e1bafb223f9526ed9774341166736a8f7a12e2ca78749fc2cd4417e24891e86a",
+    "byte_size": 2517585,
+    "width": 1254,
+    "height": 1254,
+    "channels": "srgb  3.0",
+    "fully_opaque": true
+  },
+  "panel_order": "top_to_bottom",
+  "panel_count": 3,
+  "equal_panel_dimensions": false,
+  "panel_structure_note": "The generator produced three horizontal panels with unequal observed heights. Crop boxes preserve the complete visible panel content and exclude outer borders and gutters.",
+  "outputs": [
+    {
+      "frame": 1,
+      "path": "output/frame-01-approach.png",
+      "crop_box": {
+        "x": 14,
+        "y": 14,
+        "width": 1226,
+        "height": 476
+      },
+      "sha256": "5efa4c1b9c683eef83d51176c08818f6c945d84e45e68fa4546f32259584d1f9",
+      "byte_size": 1002885,
+      "width": 1226,
+      "height": 476,
+      "channels": "srgb  3.0",
+      "fully_opaque": true
+    },
+    {
+      "frame": 2,
+      "path": "output/frame-02-scan.png",
+      "crop_box": {
+        "x": 14,
+        "y": 500,
+        "width": 1226,
+        "height": 329
+      },
+      "sha256": "285588699ecd5232d1ec9d3389ca61e77fba86dce5b4b73d6104efb86fba8118",
+      "byte_size": 627531,
+      "width": 1226,
+      "height": 329,
+      "channels": "srgb  3.0",
+      "fully_opaque": true
+    },
+    {
+      "frame": 3,
+      "path": "output/frame-03-exit.png",
+      "crop_box": {
+        "x": 14,
+        "y": 840,
+        "width": 1226,
+        "height": 400
+      },
+      "sha256": "7e4b63e7a99b28c061b395a75f46635a80c8e6491cd63cdbe0045abcd5420850",
+      "byte_size": 803238,
+      "width": 1226,
+      "height": 400,
+      "channels": "srgb  3.0",
+      "fully_opaque": true
+    }
+  ],
+  "transform": "crop observed panel bounds and strip derived metadata",
+  "post_generation_semantic_retouch_operations": 0
+}

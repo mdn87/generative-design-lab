@@ -1,0 +1,3 @@
+gpt-image-1, size 1024x1024, quality high, background=transparent, output_format=png. Prompt:
+
+Exactly one small tracked rover, premium product concept render, three-quarter front-left hero angle, on a fully transparent background (no floor, no shadow, no backdrop). The rover: a low matte mustard-yellow trapezoid body; one large circular cyan glass lens centered on the front face; exactly two black rubber tank treads; one small red triangular warning decal on the front-left body panel; one slim folded black antenna along the top-right edge. Nonhumanoid, blank unbranded body. Absolutely no text, letters, numbers, logo, or watermark. Crisp clean edges for cutout, dramatic studio product lighting with a cool key and warm rim, high detail. Full body in frame with margin.

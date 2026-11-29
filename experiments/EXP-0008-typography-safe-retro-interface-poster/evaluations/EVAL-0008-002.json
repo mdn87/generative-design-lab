@@ -1,0 +1,170 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0008-002",
+  "experiment_id": "EXP-0008",
+  "run_id": "RUN-0008-004",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Protected-Zone Composition Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The final poster immediately communicates the SIGNAL / NOISE event, its design-systems-after-dark theme, date, and venue around one central abstract control machine.",
+        "The generated machine uses dials, sliders, signal rings, perforated panels, hard-edged shapes, and no people, preserving the brief's warm, tactile, mechanical, playful poster intent.",
+        "Compared with the whole-poster bitmap baseline, the separated composition retains the same broad communication and atmosphere while making all required copy conventionally rendered and editable."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/design-brief.md",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/text-free-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The generated background genuinely preserves the headline zone: the area from y=80 through y=480 remains warm paper with restrained tooth and no dominant subject, control, label, or high-salience form.",
+        "The details zone is not genuinely preserved by the generated background. The machine's lower control bank, slider stems, colored circular controls, panel edges, and horizontal baseline extend through approximately the upper portion of y=1240..1456.",
+        "The final SVG compensates by placing a large details surface over the intrusion, but that surface uses fill-opacity 0.96 rather than an opaque fill, leaving lower-machine shapes faintly visible behind the event details.",
+        "Both text surfaces and all measured text ink remain inside their declared zones, and the final subject still occupies the intended central band, but masking the details-zone drift does not satisfy the experiment's requirement that generated imagery itself preserve both zones.",
+        "The reported details edge density of 0.0138675 passes the numeric threshold but does not detect the semantic subject intrusion; the manifest correctly leaves visual_subject_intrusion for advisory review."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/experiment.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/design-brief.md",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/text-free-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "SIGNAL / NOISE is the unambiguous first read at full and thumbnail size, followed by the descriptor and the large central machine; date and venue remain clear in the lower information surface.",
+        "The 11.4273:1 navy-on-paper contrast, condensed headline, generous line spacing, and strong framed surfaces keep all four copy strings legible despite the detailed central imagery.",
+        "The details surface suppresses most underlying machine contrast enough to keep OCT 17 · 7 PM and ORBIT HALL · DETROIT readable, although faint controls behind the translucent fill add unnecessary local activity.",
+        "The hierarchy is more conventionally reliable and editable than the flattened baseline, but the baseline's image-model typography is somewhat more organically integrated with the illustration."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The final 1024 x 1536 render is fully opaque and contains no clipped headline, missing background, unexpected visible generated word, watermark, malformed conventional glyph, or broken image link.",
+        "All four required text strings render exactly once with clean edges and remain inside their zones; RUN-0008-004 resolves the headline clipping preserved in RUN-0008-002 and the missing-background failure preserved in RUN-0008-003.",
+        "The generated background contains dense interface marks and distressed linework but no clearly readable generated letters or numbers at full resolution.",
+        "Faint machine controls remain visible through the 96%-opaque details surface, creating minor ghosted competition behind the copy; this requires a surface-opacity or background-layout correction but does not make the finished poster unusable."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/failure-analysis.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/failure-analysis.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/run.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The generated machine closely follows SD-0003's warm paper neutral, deep ink navy, burnt orange, mustard, muted teal, and pale-blue palette with tactile grain, heavy outlines, physical controls, and graphic hard shadows.",
+        "The conventional headline and details surfaces reuse the background's paper, navy, orange, and teal roles; their heavy borders, accent bars, colored dots, condensed sans typography, and generous contrast fit the retro-interface direction rather than appearing as unrelated modern UI cards.",
+        "The surfaces are visually more rigid and less organically integrated than the whole-poster baseline, and the large paper panels suppress some of the generated poster's tactile continuity, but the overall family remains coherent and controlled.",
+        "The conventional layer avoids uncontrolled novelty fonts, low contrast, and fake distress over type, matching the style snapshot's explicit exclusions."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/assets/reference/SD-0003-v0.2.1.snapshot.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/text-free-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "editability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The final SVG exposes four named editable text nodes, separate named headline and details surfaces, explicit coordinates, colors, font families, sizes, weights, and spacing rather than fusing all type into the poster bitmap.",
+        "The text inventory exactly matches the four declared strings with no unexpected text node, materially simplifying copy correction and localization compared with RUN-0008-001's flattened whole-poster baseline.",
+        "The handoff is reproducible as an SVG plus byte-identical same-directory background snapshot, and three executions reproduced the layout, background, manifest, and final preview hashes with no bitmap edits.",
+        "The generated machine remains a non-editable linked PNG and output appearance depends on installed Arial Narrow and Arial Black; those disclosed dependencies prevent a fully self-contained or fully editable score."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/run.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/run.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.99,
+    "summary": "RUN-0008-004 successfully separates generated imagery from exact, high-contrast, editable typography and produces a clean, deterministic final poster with coherent Retro Interface styling. The headline zone is genuinely preserved, the conventional surfaces integrate reasonably with the machine imagery, and the handoff materially improves text ownership over the flattened whole-poster baseline. The experiment's central protected-zone gate is still only partially met: the generated machine extends into the details zone, and the 96%-opaque lower surface masks rather than removes that semantic intrusion while allowing faint controls to show through. Regenerate or reframe the background so the machine ends above y=1240, then rerun the same deterministic compositor; merely making the panel fully opaque would improve the poster but would not prove protected-zone generation. This advisory finding cannot set human_verdict, promote any record, or advance a capability.",
+    "blocking_failures": [
+      "The generated background does not preserve the declared details zone: lower machine panels, controls, sliders, and the baseline occupy part of y=1240..1456.",
+      "The details surface uses fill-opacity 0.96, so subject detail remains faintly visible behind the conventional copy instead of presenting a fully clean protected region.",
+      "The passing details-zone edge-density metric does not capture the visually obvious semantic subject intrusion and therefore cannot satisfy C02 without a corrected background and advisory reinspection."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a style direction or technique, or advance a capability.",
+    "SD-0003 has no completed reference capture, so this review measures compliance with the structured snapshot and design brief rather than fidelity to a captured external visual reference.",
+    "Only one text-free generated background was reviewed; the hosted image service exposed no exact model revision or seed, so protected-zone compliance and failure frequency are not reproducible from generation metadata alone.",
+    "Protected-zone edge density is not a semantic segmentation measure and averages activity across each zone; the visual intrusion judgment relies on full-resolution inspection of the underlying background rather than the passing scalar alone.",
+    "Thumbnail hierarchy was judged from scaled screen previews, not from a deployed campaign placement, accessibility study, print proof, or future print adaptation.",
+    "The final SVG depends on locally installed Arial Narrow and Arial Black plus a linked same-directory PNG; another renderer or font environment may change line fit, bounds, antialiasing, or asset resolution.",
+    "The conventional surfaces are semi-opaque, so full-resolution inspection can reveal background detail that is less apparent in a reduced preview.",
+    "No measured conventional poster-design baseline or exposed generation cost was captured, so the evidence supports typography correctness and editability but not labor, cost, or productivity claims."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/experiment.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/design-brief.md",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/assets/reference/SD-0003-v0.2.1.snapshot.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/failure-analysis.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/text-free-background.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/failure-analysis.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T07:48:11Z"
+}

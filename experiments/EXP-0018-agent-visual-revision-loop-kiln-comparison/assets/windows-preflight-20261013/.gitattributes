@@ -1,0 +1,3 @@
+# Preserve the bytes named in import-receipt.json on every host.
+* -text
+** -text

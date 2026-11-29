@@ -1,0 +1,42 @@
+{
+  "record_type": "style_direction",
+  "schema_version": "1.0.0",
+  "id": "SD-0000",
+  "name": "Replace with direction name",
+  "slug": "replace-with-slug",
+  "status": "candidate",
+  "summary": "Describe the visual system in operational terms.",
+  "source_resource_ids": [],
+  "applicable_outputs": [],
+  "visual_traits": [],
+  "avoid": [],
+  "layout_contract": {
+    "fixed": [],
+    "changeable": []
+  },
+  "token_guidance": {
+    "color": "",
+    "type": "",
+    "radius": "",
+    "shadow": "",
+    "spacing": "",
+    "border": ""
+  },
+  "motion_guidance": {
+    "intensity": "none",
+    "rules": []
+  },
+  "reference_capture": {
+    "status": "not_started",
+    "required_files": [
+      "references/full-view.png",
+      "references/components.png",
+      "references/typography.png",
+      "references/provenance.json"
+    ],
+    "notes": ""
+  },
+  "linked_experiment_ids": [],
+  "last_verified": null,
+  "tags": []
+}

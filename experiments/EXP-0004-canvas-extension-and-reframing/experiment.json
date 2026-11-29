@@ -1,0 +1,180 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0004",
+  "title": "Canvas Extension and Reframing",
+  "slug": "canvas-extension-and-reframing",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Can generative canvas extension convert a dense 16:9 product advertisement to a square composition while preserving the complete original design and adding only coherent vertical space?",
+  "design_problem": "Extend sl-001.jpg from 16:9 to square without cropping, relocating, or redesigning its monitor products, typography, or original background.",
+  "intended_deliverable": "Two square canvas-extension candidates with independent advisory cross-review and recorded preservation failures.",
+  "hypothesis": "An immutable-center-band instruction will preserve the source advertisement more faithfully than a general square-extension instruction.",
+  "baseline": {
+    "type": "existing_asset",
+    "description": "Use the unedited sl-001.jpg advertisement as the visual and structural baseline. A conventional manual extension is intentionally unavailable because the operator requested autonomous execution without human production work.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "The baseline is a 1024 x 576 landscape advertisement with two portable monitors, a lower-left headline and body copy, and a dark blue-black studio background. No time-savings claim can be made."
+    },
+    "artifact_refs": [
+      {
+        "role": "source-baseline",
+        "path": "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "media_type": "image/jpeg",
+        "status": "external",
+        "sha256": "9aed01889d04e0a1a3c21f3841fe930e3cf4886e1d21a2bc3f675b74a354b29a",
+        "external_location": "Local experiment workspace; redistribution clearance is not recorded.",
+        "byte_size": 94636,
+        "notes": "Supplied 1024 x 576 advertisement used without preprocessing."
+      }
+    ],
+    "notes": "This experiment compares two generative extension instructions and structural preservation only. It does not compare labor or cost against conventional design work."
+  },
+  "constraints": [
+    "Produce a square 1:1 canvas by extending vertically above and below the complete 16:9 source composition.",
+    "Preserve every original source element, including both monitors, screen content, stands, headline, body copy, logo, product geometry, reflections, crop relationships, and reading order.",
+    "Do not crop, scale, relocate, redraw, reinterpret, or replace any source pixels or source content.",
+    "Add only dark blue-black studio background, restrained glow, and subtle surface continuation that match the source lighting and do not compete with the product or text.",
+    "Do not add new products, text, logos, badges, icons, cables, controls, scenery, or decorative objects.",
+    "Use the same source image, output count, generator service, target aspect ratio, and rubric for both runs."
+  ],
+  "variables": {
+    "independent": [
+      "Extension instruction: general square extension versus immutable-center-band vertical-only extension."
+    ],
+    "controlled": [
+      "Source image",
+      "Square target aspect ratio",
+      "Output count",
+      "Generator service",
+      "Allowed added content",
+      "Evaluation rubric"
+    ],
+    "dependent": [
+      "Square aspect-ratio compliance",
+      "Original-content preservation",
+      "Seam continuity",
+      "Added-space coherence",
+      "Visual hierarchy",
+      "Advisory cross-review recommendation"
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "The output is square and retains the complete original 16:9 composition without cropping.",
+      "category": "intent_match",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Output aspect ratio is 1:1 within one percent and all source content remains visible.",
+      "evidence_needed": "Output dimensions and full-frame source/output comparison.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "Both monitors, their screen content, stands, controls, geometry, proportions, and reflections remain materially unchanged.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Independent advisory reviewers identify no product redesign, relocation, substitution, or semantic change.",
+      "evidence_needed": "Full-resolution source/output comparison focused on both products.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "The headline, body copy, logo, typography, line breaks, placement, and reading order remain materially unchanged.",
+      "category": "typography",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "All source text remains legible and no wording, type hierarchy, or text-zone position changes.",
+      "evidence_needed": "Same-size source/output comparison focused on the lower-left text zone.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "Added top and bottom space continues the source background, illumination, and surface without a visible seam or repeated texture.",
+      "category": "cleanup",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "No obvious boundary, band, smear, repeated patch, or lighting discontinuity at normal viewing size.",
+      "evidence_needed": "Full-resolution output inspection at both extension boundaries.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "The extension preserves the original focal structure and does not introduce competing objects or high-contrast distractions.",
+      "category": "composition",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Products remain the primary focal point, text remains secondary, and added space remains visually subordinate.",
+      "evidence_needed": "Full-frame output inspection.",
+      "weight": null
+    },
+    {
+      "id": "C06",
+      "description": "The workflow preserves prompts, source hash, run metadata, output hashes, timing, and independent advisory evaluations.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "automated_metric",
+      "threshold": "All required records validate and source/output references are hashed.",
+      "evidence_needed": "Run, prompt, asset, evaluation, and validation records.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0002",
+    "CAP-0006"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "extension-target",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+      "media_type": "image/jpeg",
+      "status": "external",
+      "sha256": "9aed01889d04e0a1a3c21f3841fe930e3cf4886e1d21a2bc3f675b74a354b29a",
+      "external_location": "Local experiment workspace; redistribution clearance is not recorded.",
+      "byte_size": 94636,
+      "notes": "Source-authoritative 1024 x 576 portable-monitor advertisement."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "General square canvas extension",
+      "changed_variable": "Initial extension instruction",
+      "purpose": "Establish how a concise square-extension request preserves a dense source advertisement."
+    },
+    {
+      "sequence": 2,
+      "method": "Immutable-center-band square extension",
+      "changed_variable": "Add explicit pixel-preservation and vertical-only invariants",
+      "purpose": "Test whether a hard conceptual edit boundary reduces source redesign while adding coherent vertical space."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "Both prompt variants produced visually coherent square advertisements but regenerated the complete source composition.",
+    "Explicit immutable-band and vertical-only language did not preserve product geometry, screen art, reflections, typography, scale, placement, or source pixels.",
+    "The preservation-first run did not materially outperform the general run under three independent advisory reviews.",
+    "Prompt invariants are insufficient when canvas extension requires pixel-authoritative source retention; use protected-canvas outpainting or source-over-generated-plate compositing.",
+    "No labor, cost, or productivity conclusion is available because no conventional manual baseline was captured."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0004-canvas-extension-and-reframing/conclusion.md",
+  "next_action": "Leave the human verdict unrecorded, retain both failed source-fidelity candidates, and continue with a v0.2 style-direction consistency experiment while future exact extensions move to a protected-canvas or composite workflow.",
+  "tags": [
+    "still-image",
+    "canvas-extension",
+    "reframing",
+    "autonomous-cross-review"
+  ]
+}

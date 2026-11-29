@@ -1,0 +1,80 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0007",
+  "name": "Preline UI",
+  "category": "ui-system",
+  "resource_type": "open-source-library",
+  "status": "watchlist",
+  "summary": "Large Tailwind CSS component, block, plugin, template, and Figma ecosystem suited to conventional application and enterprise references.",
+  "roles": [
+    "style-direction-source",
+    "implementation-source",
+    "figma-reference"
+  ],
+  "modalities": [
+    "ui",
+    "web"
+  ],
+  "access": {
+    "delivery": [
+      "npm",
+      "source-code",
+      "figma"
+    ],
+    "commercial_model": "mixed",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "dual-license",
+    "code_license": "MIT plus Preline UI Fair Use License",
+    "model_license": null,
+    "asset_license": "Figma and brand assets require term review",
+    "requires_review": true,
+    "notes": "Both license layers must be reviewed for the intended use."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://preline.co/",
+      "kind": "official"
+    },
+    {
+      "label": "About and documentation",
+      "url": "https://preline.co/docs/about.html",
+      "kind": "docs"
+    },
+    {
+      "label": "Source repository",
+      "url": "https://github.com/htmlstreamofficial/preline",
+      "kind": "repository"
+    }
+  ],
+  "candidate_use_cases": [
+    "Enterprise application style references.",
+    "Figma-to-code parity study."
+  ],
+  "known_risks": [
+    "Free and Pro materials must not be conflated.",
+    "Dual-license obligations need explicit review."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0001",
+      "role": "Enterprise Application reference direction",
+      "status": "candidate"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "open-source-library",
+    "ui",
+    "ui-system",
+    "web"
+  ]
+}

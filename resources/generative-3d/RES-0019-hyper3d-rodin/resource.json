@@ -1,0 +1,69 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0019",
+  "name": "Hyper3D Rodin",
+  "category": "generative-3d",
+  "resource_type": "hosted-service",
+  "status": "watchlist",
+  "summary": "Hosted text and image-to-3D generation platform with API access and downstream asset tooling.",
+  "roles": [
+    "3d-generation-backend",
+    "image-to-3d",
+    "text-to-3d",
+    "api-backend"
+  ],
+  "modalities": [
+    "3d",
+    "image"
+  ],
+  "access": {
+    "delivery": [
+      "web",
+      "api"
+    ],
+    "commercial_model": "credit-based",
+    "local_execution": false,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "commercial-proprietary",
+    "code_license": null,
+    "model_license": "Hosted service terms",
+    "asset_license": "Output rights depend on plan and current terms",
+    "requires_review": true,
+    "notes": "Record the exact Rodin model and plan used."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://hyper3d.ai/",
+      "kind": "official"
+    },
+    {
+      "label": "Pricing and plan matrix",
+      "url": "https://hyper3d.ai/pricing",
+      "kind": "official"
+    }
+  ],
+  "candidate_use_cases": [
+    "Matched comparison against Meshy and Tripo.",
+    "Multi-image asset reconstruction study."
+  ],
+  "known_risks": [
+    "Results and controls may vary by model tier.",
+    "Third-party API hosts can add another license and privacy layer."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "generative-3d",
+    "hosted-service",
+    "image"
+  ]
+}

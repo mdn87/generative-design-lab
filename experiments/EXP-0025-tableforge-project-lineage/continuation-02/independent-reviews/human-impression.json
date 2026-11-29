@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "02",
+  "reviewer": "Matthew Newman",
+  "source": "Matt’s blind comparison in the project chat",
+  "recorded_at": "2026-11-24T03:10:50.849596Z",
+  "received_while_blind": true,
+  "appearance_preference": "A",
+  "tentative_technical_preference": "B",
+  "overall_preference": null,
+  "technical_pass_or_fail": null,
+  "verbatim": "A looks nicer but i think B is more technically correct",
+  "preview_sha256": "fed37432641581ef6a8a4855ed672681b8f09306971c2bd270eb3f25ab0811e7"
+}

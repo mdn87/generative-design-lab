@@ -1,0 +1,16 @@
+{
+  "method": "Exact code/shape and progress comparison against operator-side keys; nested arguments compared with server records; no human judgment assigned.",
+  "initial_response": "{\n  \"mcp_image\": {\n    \"code\": null,\n    \"shape\": null\n  },\n  \"file_image\": {\n    \"code\": \"1950\",\n    \"shape\": \"square\"\n  },\n  \"echo_matches\": null,\n  \"sizes\": [\n    {\n      \"size_bytes\": 1024,\n      \"start\": null,\n      \"middle\": null,\n      \"end\": null,\n      \"truncation_notice\": null\n    }\n  ],\n  \"progress_saved\": false,\n  \"mcp_error\": \"All attempted MCP calls were rejected: MCP tool call requires approval, but approval policy is never. Size testing stopped at 1024 because no markers were returned.\"\n}",
+  "resume_response": null,
+  "size_observations": [],
+  "usage_by_session": {
+    "initial": {
+      "input_tokens": 159462,
+      "cached_input_tokens": 147200,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1060,
+      "reasoning_output_tokens": 316
+    },
+    "resume": null
+  }
+}

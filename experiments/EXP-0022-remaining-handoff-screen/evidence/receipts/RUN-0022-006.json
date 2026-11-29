@@ -1,0 +1,41 @@
+{
+  "run_id": "RUN-0022-006",
+  "source_experiment_id": "EXP-0004",
+  "blind_label": "B",
+  "status": "completed",
+  "first_results_at": "2026-11-21T07:08:46.827846Z",
+  "worker_exit": 0,
+  "evaluation_exit": 0,
+  "worker_timed_out": false,
+  "quality_assessment_receipt": {
+    "sha256": "0e35804504a582bae572faaf594cb3252a7f7a1b148098080123f814f5f42d52",
+    "byte_size": 880
+  },
+  "native_start_receipt": {
+    "sha256": "c23b526869c62279651d9a8aa2c73c70fd53cce75e9bc84fcb4e01e2e0f57043",
+    "byte_size": 334
+  },
+  "native_end_receipt": {
+    "sha256": "024265854abb38a07c3b5eab05cc3bba9dcdbcb5e6b57f8a63d64944ef5bf789",
+    "byte_size": 105
+  },
+  "native_reconciliation_receipt": {
+    "sha256": "682eccced59daf45782a67ca6000f2399114f16a07eda08883cb1955d2685b2c",
+    "byte_size": 3933
+  },
+  "native_reconciliation_qualified": true,
+  "frozen_checks": {
+    "opaque_square": true,
+    "all_source_band_pixels_match": true,
+    "extension_plate_reconstructs_square": true,
+    "small_boundary_colour_steps": true,
+    "subordinate_dark_extensions": true,
+    "scene_continuity_and_hierarchy": null
+  },
+  "failed_checks": [],
+  "unscored_checks": [
+    "scene_continuity_and_hierarchy"
+  ],
+  "submitted_deliverables": 2,
+  "retained_working_artifacts": 0
+}

@@ -1,0 +1,113 @@
+{
+  "record_type": "pipeline_manifest",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0014",
+  "grain_seed": 11,
+  "type_safe_zone": {
+    "x": 96,
+    "y": 180,
+    "w": 504,
+    "h": 580,
+    "note": "left 40% reserved for headline"
+  },
+  "runs": {
+    "RUN-0014-001": {
+      "strategy": "opaque-source-keyed",
+      "steps": [
+        "key",
+        "trim",
+        "upscale2x",
+        "composite",
+        "grain"
+      ],
+      "manual_masking_required": true
+    },
+    "RUN-0014-002": {
+      "strategy": "transparent-source",
+      "steps": [
+        "trim",
+        "upscale2x",
+        "composite",
+        "grain"
+      ],
+      "manual_masking_required": false
+    }
+  },
+  "inputs": {
+    "opaque_source_sha256": "a556e5a2dbfe87d23cdf6e4d5c8a6b75ef38e29493ddd35d41e1d979bf7371cf",
+    "transparent_source_sha256": "e75cc1a5377555d332a0a747a7537a9bbca86b6031ceb6d89f981ed11930254a",
+    "plate_svg_sha256": "da8f51f7d35f88d25c1f9b6e52460623ba1fc973d36caf320a2190c61f7d0c3f"
+  },
+  "artifacts": [
+    {
+      "role": "brand-plate",
+      "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/plate.png",
+      "step": "svg->png render 1600x1000",
+      "sha256": "c62b3148d6394f51587c65481755b12856b2c97e2ca1f36585d91a98940df1ef",
+      "byte_size": 214613,
+      "width": 1600,
+      "height": 1000,
+      "channels": "srgba 4.0"
+    },
+    {
+      "role": "run1-cutout",
+      "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-cutout.png",
+      "step": "multi-corner fuzz key + trim (imperfect on gradient bg)",
+      "sha256": "d5902d7e124b3edba2877d5bbcdf3a40083a3b9bf034dc5f93752ad52f9145a9",
+      "byte_size": 1622817,
+      "width": 1451,
+      "height": 834,
+      "channels": "srgba 4.0"
+    },
+    {
+      "role": "run1-upscaled",
+      "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-cutout-2x.png",
+      "step": "2x Lanczos upscale of the keyed cutout",
+      "sha256": "cb5eed4b09bb96565ad7310194a27bfb9632b0d918824ff624b548ace9ff99c8",
+      "byte_size": 1395121,
+      "width": 2902,
+      "height": 1668,
+      "channels": "srgba 4.0"
+    },
+    {
+      "role": "run1-final",
+      "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run1-final.png",
+      "step": "composite onto plate + seeded grain",
+      "sha256": "20c46be02376a0a86c10a481923b53ecd27c0b4c4490b0f8c5ee7e15cebe1c0a",
+      "byte_size": 1853177,
+      "width": 1600,
+      "height": 1000,
+      "channels": "srgba 4.0"
+    },
+    {
+      "role": "run2-upscaled",
+      "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-subject-2x.png",
+      "step": "trim + 2x Lanczos upscale of the pre-masked alpha subject",
+      "sha256": "456b28f7866b58f5fed5d78cc58a729bb375005a4d5a24ea73c6a9d351da6369",
+      "byte_size": 2062571,
+      "width": 1794,
+      "height": 1906,
+      "channels": "srgba 4.0"
+    },
+    {
+      "role": "run2-final",
+      "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png",
+      "step": "composite onto plate + seeded grain",
+      "sha256": "5b9602c117b86f02aebce6d217500fdd38aa145b22fd20913774d4481185b8ca",
+      "byte_size": 1803045,
+      "width": 1600,
+      "height": 1000,
+      "channels": "srgba 4.0"
+    },
+    {
+      "role": "comparison-sheet",
+      "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+      "step": "3x2: [opaque, keyed cutout, final] / [transparent, upscaled, final]",
+      "sha256": "f06903bdc649cdbdffc5dde84cca7dd8a491475ba58457f5109a07470eb3ba99",
+      "byte_size": 3201741,
+      "width": 1608,
+      "height": 832,
+      "channels": "srgb  3.0"
+    }
+  ]
+}

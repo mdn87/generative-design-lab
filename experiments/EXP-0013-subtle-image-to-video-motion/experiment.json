@@ -1,0 +1,64 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0013",
+  "title": "Subtle Image-to-Video Motion",
+  "slug": "subtle-image-to-video-motion",
+  "status": "ready",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Can restrained image-to-video motion add useful life to a designed still without introducing texture drift, geometry change, or unwanted camera motion?",
+  "design_problem": "Animate an approved designed still (the Mica rover hero) with subtle motion suitable for a landing hero or social loop, without redesigning the subject.",
+  "intended_deliverable": "One approved designed still, two to three short reference-conditioned motion clips, extracted frame evidence and contact strips, timing and cost evidence, and advisory motion cross-review.",
+  "hypothesis": "A tightly scoped motion prompt plus a first-frame image reference will produce restrained, on-brief motion while preserving Mica identity, materials, and framing.",
+  "baseline": {
+    "type": "existing_asset",
+    "description": "The approved designed still is a static gpt-image-1 render of the Mica rover on a neutral cyclorama. A static hero has zero motion life; the conventional alternative is a hand-keyframed After Effects animation of a still, which typically costs meaningful setup time for subtle idle motion.",
+    "measured": true,
+    "metrics": {"active_time_minutes": null, "elapsed_time_minutes": 0.33, "direct_cost": 0.0637, "revision_count": 1, "quality_notes": "gpt-image-1 medium 1536x1024; first attempt stamped an unwanted MICA wordmark, text-free v2 kept as the designed still."},
+    "artifact_refs": [{"role": "designed-still", "path": "experiments/EXP-0013-subtle-image-to-video-motion/assets/reference/mica-hero-still.png", "media_type": "image/png", "status": "external", "sha256": "a556e5a2dbfe87d23cdf6e4d5c8a6b75ef38e29493ddd35d41e1d979bf7371cf", "external_location": "Local experiment workspace; generated bitmap retained outside git by default.", "byte_size": 1842082, "notes": "1536x1024 approved designed still; the motion reference."}],
+    "notes": "The still is a genuine approved artifact; the experiment tests whether generative motion adds life without breaking it."
+  },
+  "constraints": [
+    "Use the approved designed still (or its deterministic 1280x720 crop) as the first-frame image reference for every clip.",
+    "Preserve Mica exactly: low mustard-yellow trapezoid body, one large circular cyan front lens, exactly two black tank treads, one red triangular front decal, one folded black top antenna, blank unbranded body.",
+    "Motion must be restrained and on-brief: gentle idle life only for the primary clip (soft lens glow, faint antenna sway, slow dust), with the subject stationary and the camera locked off.",
+    "Do not introduce text, wheels, limbs, a face, extra lights, cargo, a second subject, or environmental story mid-clip.",
+    "Generate one clip per declared motion scope with no aesthetic retry loop and no post-generation semantic retouch.",
+    "Preserve native MP4 outputs and create deterministic extracted-frame evidence (first, quarter, mid, three-quarter, last) plus an ordered frame strip.",
+    "Record per-clip timing and exact cost (sora-2 720p is billed per second)."
+  ],
+  "variables": {
+    "independent": ["Motion scope across clips: restrained idle, a slightly larger idle, and a deliberately over-driven negative-control drive."],
+    "controlled": ["First-frame image reference", "Subject invariants", "Background", "Palette", "Materials", "Lighting family", "1280x720 landscape format", "Clip length", "Evaluation rubric"],
+    "dependent": ["Motion intent match", "Temporal consistency (flicker/warp/drift)", "Identity and geometry drift across frames", "Unwanted camera motion", "Artifact severity", "Production format and handoff", "Timing and cost"]
+  },
+  "success_criteria": [
+    {"id": "C01", "description": "Motion supports the brief and stays restrained.", "category": "intent_match", "required_gate": true, "method": "human_review", "threshold": "The primary clip reads as intentional subtle idle life (lens/antenna/ambient) rather than arbitrary or excessive motion; motion-intent scores at least 3 of 4.", "evidence_needed": "Prompt, first/last frames, ordered frame strip, and independent motion review.", "weight": null},
+    {"id": "C02", "description": "Frames remain temporally consistent.", "category": "temporal", "required_gate": true, "method": "human_review", "threshold": "No persistent warping, flicker, boiling, or texture drift on Mica across the clip; temporal-consistency scores at least 3 of 4.", "evidence_needed": "Ordered frame strip, spritesheet, and independent temporal review.", "weight": null},
+    {"id": "C03", "description": "Mica identity and geometry survive the motion.", "category": "geometry", "required_gate": true, "method": "human_review", "threshold": "Body, cyan lens, two-tread construction, red triangle, and antenna remain the same design across frames with no reconstruction.", "evidence_needed": "First and last frames against the designed still, plus independent review.", "weight": null},
+    {"id": "C04", "description": "The camera stays as directed (locked off for the primary clip).", "category": "composition", "required_gate": true, "method": "human_review", "threshold": "No unrequested push, pan, orbit, or reframing in the primary clip; subject scale and framing hold.", "evidence_needed": "First vs last frame framing comparison and independent review.", "weight": null},
+    {"id": "C05", "description": "No blocking defect or unwanted content appears.", "category": "defects", "required_gate": true, "method": "hybrid", "threshold": "No text, logo, extra light, limb, wheel, duplicate subject, or blocking artifact appears mid-clip; artifact severity scores at least 3 of 4.", "evidence_needed": "Full-resolution frames and independent artifact review.", "weight": null},
+    {"id": "C06", "description": "The clip is production-ready as a format.", "category": "handoff", "required_gate": false, "method": "hybrid", "threshold": "Native MP4 at 1280x720 usable with routine handling; production-format scores at least 3 of 4.", "evidence_needed": "Native MP4 metadata and independent review.", "weight": null},
+    {"id": "C07", "description": "Evidence is traceable and reproducible.", "category": "repeatability", "required_gate": true, "method": "measured", "threshold": "Reference, prompt, native MP4, extracted frames, and frame-strip hashes; dimensions; per-clip timing; and exact cost are recorded, with deterministic frame extraction reproducible.", "evidence_needed": "Run records, prompts, extraction script, and hashes.", "weight": null}
+  ],
+  "linked_capability_ids": ["CAP-0008"],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {"role": "designed-still", "path": "experiments/EXP-0013-subtle-image-to-video-motion/assets/reference/mica-hero-still.png", "media_type": "image/png", "status": "external", "sha256": "a556e5a2dbfe87d23cdf6e4d5c8a6b75ef38e29493ddd35d41e1d979bf7371cf", "external_location": "Local experiment workspace; deterministic conditioning PNG retained outside git by default.", "byte_size": 1842082, "notes": "1536x1024 approved designed still (gpt-image-1 medium)."},
+    {"role": "sora-first-frame-reference", "path": "experiments/EXP-0013-subtle-image-to-video-motion/assets/reference/mica-hero-720.png", "media_type": "image/png", "status": "external", "sha256": "d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d", "external_location": "Local experiment workspace; deterministic derived bitmap retained outside git by default.", "byte_size": 958249, "notes": "Deterministic 1280x720 cover-crop of the designed still, sized to match the sora-2 720p target."}
+  ],
+  "planned_runs": [
+    {"sequence": 1, "method": "Restrained idle motion (sora-2, 1280x720, first-frame reference)", "changed_variable": "Motion scope: subtle idle", "purpose": "Establish the restrained-motion primary clip."},
+    {"sequence": 2, "method": "Slightly larger idle motion", "changed_variable": "Motion scope: moderate idle", "purpose": "Test the restraint boundary before drift appears."},
+    {"sequence": 3, "method": "Over-driven drive-forward negative control", "changed_variable": "Motion scope: full locomotion", "purpose": "Expose where motion breaks framing and identity."}
+  ],
+  "human_verdict": null,
+  "lessons": [],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0013-subtle-image-to-video-motion/conclusion.md",
+  "next_action": "BLOCKED: sora-2 generation returned 401 (missing api.videos.write scope on the current key). Execute the planned motion clips once video generation is authorized on the OpenAI key, or run the same clips locally on the RTX 4070 (Stable Video Diffusion / AnimateDiff). The designed still and 1280x720 reference are already prepared.",
+  "tags": ["image-to-video", "subtle-motion", "reference-conditioning", "sora-2", "blocked-video-scope", "mica"]
+}

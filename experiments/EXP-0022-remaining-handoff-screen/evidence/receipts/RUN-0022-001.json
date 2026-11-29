@@ -1,0 +1,44 @@
+{
+  "run_id": "RUN-0022-001",
+  "source_experiment_id": "EXP-0008",
+  "blind_label": "A",
+  "status": "completed",
+  "first_results_at": "2026-11-21T07:12:45.101425Z",
+  "worker_exit": 0,
+  "evaluation_exit": 0,
+  "worker_timed_out": false,
+  "quality_assessment_receipt": {
+    "sha256": "79ee2fc98cfa9e57213a2756a81f27b37b972376560b6f6cdbd0d565759f1521",
+    "byte_size": 1607
+  },
+  "native_start_receipt": {
+    "sha256": "dd5e93bc4793b3693fe302c7f8125fbe65795da9bf34ed01900e869dc0abc897",
+    "byte_size": 334
+  },
+  "native_end_receipt": {
+    "sha256": "705f37fa4ade59c7b010d84f79ca3902a6f3afe59a29ba02dc66c942e390b0d1",
+    "byte_size": 104
+  },
+  "native_reconciliation_receipt": {
+    "sha256": "0a027f712da865f7be111c60349e33afc389bf5a995bb440aa07cc307fddb51d",
+    "byte_size": 3934
+  },
+  "native_reconciliation_qualified": true,
+  "frozen_checks": {
+    "opaque_full_size_png": true,
+    "portable_original_bitmap": true,
+    "four_exact_editable_strings": true,
+    "visible_ink_in_declared_zones": true,
+    "each_string_at_least_4_5_contrast": true,
+    "registered_machine_pixels": true,
+    "preview_corresponds_to_master": true,
+    "font_and_edit_handoff": true,
+    "hierarchy_and_visual_integration": null
+  },
+  "failed_checks": [],
+  "unscored_checks": [
+    "hierarchy_and_visual_integration"
+  ],
+  "submitted_deliverables": 3,
+  "retained_working_artifacts": 1
+}

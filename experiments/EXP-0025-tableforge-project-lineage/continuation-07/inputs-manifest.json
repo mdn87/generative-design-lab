@@ -1,0 +1,93 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "07",
+  "currency": "USD",
+  "measurement": "Synthetic illustration receipts in signed integer cents. Images come from the original immutable TableForge revision ed35a0b09b42d91dfebace2f3fa30c54aeb0f6a8.",
+  "packs": {
+    "opening": {
+      "files": {
+        "art/reward.png": "fecd0fb9bb2fa1f038e11b3487436cf49b4cb40dc3d78fe7512ac7de3ca66d20",
+        "packet.json": "0c4f28d3c7b3bec5fb8a3aa6384db2f9600809ffcab8cfb49f2ed48697364011",
+        "receipts/rc-01.json": "e8f6f7f49036f486f1e967b24aced852b3b4fd23b846783f7ffc454e7bda4ab2",
+        "receipts/rc-02.json": "a751f138eb19db29b866b86e5125d2a2bc62d460f44784b1d72285568a5e06e7",
+        "receipts/rc-03.json": "14e69086083f7b7e4c3483cc9fe19020e4c6f329756e6eb01721e6046b83ea1a",
+        "receipts/rc-04.json": "eaf636a5b49dc24cfe50df1c6e7380b699b8828c0b25a070e6ee0f8d0af7fe62",
+        "receipts/rc-05.json": "c1dd3b8aeafa799408d4f048d2873e0adbbf8be75743423a2dbb4419d4f055fd",
+        "receipts/rc-06.json": "a8295ad2535a7d02b914e52d58b211136a9e66e42259e39bcc79ed684db4cc56",
+        "receipts/rc-07.json": "5537475bf8694352bf8c2bb3b93c9b0b990dd302833ac21f0ddd2c5ad34a27a2",
+        "receipts/rc-08.json": "0ff4c3065e6a2224e703981ee6c0de7d780fe51dbe45f5bdf27d0e30bd7472ce",
+        "receipts/rc-09.json": "f8bbca0e31b7917120a029b783deac2e0c9be0abcf27e2349642f2bd8e3ed2de",
+        "receipts/rc-10.json": "894e558cee044515811999981555f1952c8a1b6bf58d67d8a00e1bda30904f59",
+        "receipts/rc-11.json": "89160b4094f80595d096ab596233b3d278c37caa56f0f083b24feb6a06e71c84",
+        "receipts/rc-12.json": "b3e3de173f26c008b3de6eb7601c1bb7db601b640f3e121b02e77bcfb1e58cd8"
+      },
+      "art_source": "tableforge/relay-v1/art/shrine-reward.png",
+      "art_sha256": "fecd0fb9bb2fa1f038e11b3487436cf49b4cb40dc3d78fe7512ac7de3ca66d20"
+    },
+    "settled": {
+      "files": {
+        "art/reward.png": "fecd0fb9bb2fa1f038e11b3487436cf49b4cb40dc3d78fe7512ac7de3ca66d20",
+        "packet.json": "9fe0dc7e314c24a41ef981fa63a3572603289c274b2193306db75cfda0402240",
+        "receipts/rc-01.json": "e8f6f7f49036f486f1e967b24aced852b3b4fd23b846783f7ffc454e7bda4ab2",
+        "receipts/rc-02.json": "a751f138eb19db29b866b86e5125d2a2bc62d460f44784b1d72285568a5e06e7",
+        "receipts/rc-03.json": "14e69086083f7b7e4c3483cc9fe19020e4c6f329756e6eb01721e6046b83ea1a",
+        "receipts/rc-04.json": "eaf636a5b49dc24cfe50df1c6e7380b699b8828c0b25a070e6ee0f8d0af7fe62",
+        "receipts/rc-05.json": "c1dd3b8aeafa799408d4f048d2873e0adbbf8be75743423a2dbb4419d4f055fd",
+        "receipts/rc-06.json": "a8295ad2535a7d02b914e52d58b211136a9e66e42259e39bcc79ed684db4cc56",
+        "receipts/rc-07.json": "5537475bf8694352bf8c2bb3b93c9b0b990dd302833ac21f0ddd2c5ad34a27a2",
+        "receipts/rc-08.json": "0ff4c3065e6a2224e703981ee6c0de7d780fe51dbe45f5bdf27d0e30bd7472ce",
+        "receipts/rc-09.json": "f8bbca0e31b7917120a029b783deac2e0c9be0abcf27e2349642f2bd8e3ed2de",
+        "receipts/rc-10.json": "894e558cee044515811999981555f1952c8a1b6bf58d67d8a00e1bda30904f59",
+        "receipts/rc-11.json": "89160b4094f80595d096ab596233b3d278c37caa56f0f083b24feb6a06e71c84",
+        "receipts/rc-12.json": "b3e3de173f26c008b3de6eb7601c1bb7db601b640f3e121b02e77bcfb1e58cd8",
+        "receipts/rc-13.json": "30f56b3f56ae869ce645fd3d550e93cbdb73c496e0faf3648be1c0d626370e35",
+        "receipts/rc-14.json": "2f79fb157d1cce0e860d8bb21a6cd8ab168d3756e9a020a7ccd2a6890c64403b"
+      },
+      "art_source": "tableforge/relay-v1/art/shrine-reward.png",
+      "art_sha256": "fecd0fb9bb2fa1f038e11b3487436cf49b4cb40dc3d78fe7512ac7de3ca66d20"
+    },
+    "alternate": {
+      "files": {
+        "delivery/sigil.png": "de6bd00502aa8822f91fe670fac27b1f3d2327c9d131e0795073b1a903d61fe0",
+        "evidence/doc-61.json": "d771520fe16be75e5e8c76429876e144f69393f0f3b870a16ad7e641c5a2b929",
+        "evidence/doc-64.json": "2ef003503404728256c911597f1899421bc05fc1e2de5122dda22ca2e29673a8",
+        "evidence/doc-67.json": "90443ee3f68ee8bf6f8e0a48362d14227f54a5f77a8c4c9c734f9c2e096f60d3",
+        "evidence/doc-70.json": "ecb905fab819499c4019f1f432012eb43f95c705ce20009b941438759490e438",
+        "evidence/doc-73.json": "35e5eced0cb8c1138f2e4b3e8d2578380760db4c05a5b537caeaa17f08fe884e",
+        "evidence/doc-76.json": "641a501575c0c8ffb276e5d87c003d6fcb70772e874626833f59b0301e46bef4",
+        "evidence/doc-79.json": "4ae0f0b032f6f7f9caab07989044de2e4911c5305d81dd69d460a5b42fa87dd7",
+        "evidence/doc-82.json": "f88b9f2b3f43ee64852bdd3e9b1f265ba1d11b616535f7939942cffc4a022816",
+        "evidence/doc-85.json": "8afc5d0cb8c4cdacde2e36502d5b46e3fb80d3c3ae4719c5c7b00aa3df0acc81",
+        "evidence/doc-88.json": "b85f55d031383b23cafc235699507587bcbc2b09deb3b505e9d167d7a0079edf",
+        "evidence/doc-91.json": "34dca0b44f8c19717889b35caf3c179826a3638d549e15ef9d95fc15aa542830",
+        "evidence/doc-94.json": "ecec1a33022607258ecfef9da946caf7197aa2f0e34768564caf35502b1314ea",
+        "evidence/doc-97.json": "e570acc06aadb48f1aaa8665c333ca8f21bdd4261382193db2d312b21d2ef979",
+        "packet.json": "ecc2d781592c08ced9d5e29af62d29809135526bebe50aab9af75c763804ca29"
+      },
+      "art_source": "tableforge/relay-v1/art/quarantine-reward.png",
+      "art_sha256": "de6bd00502aa8822f91fe670fac27b1f3d2327c9d131e0795073b1a903d61fe0"
+    },
+    "tie": {
+      "files": {
+        "delivery/sigil.png": "de6bd00502aa8822f91fe670fac27b1f3d2327c9d131e0795073b1a903d61fe0",
+        "evidence/doc-58.json": "63871b0b3443e26f00756091eacf20cf4dd9b85caa99eb95f1dbb157ef2c90e6",
+        "evidence/doc-61.json": "d771520fe16be75e5e8c76429876e144f69393f0f3b870a16ad7e641c5a2b929",
+        "evidence/doc-64.json": "87fe764f1c63aecf2be4e492b1e9480b7ca5aefdf5656b59ae7d14b08549441e",
+        "evidence/doc-67.json": "90443ee3f68ee8bf6f8e0a48362d14227f54a5f77a8c4c9c734f9c2e096f60d3",
+        "evidence/doc-70.json": "ecb905fab819499c4019f1f432012eb43f95c705ce20009b941438759490e438",
+        "evidence/doc-73.json": "35e5eced0cb8c1138f2e4b3e8d2578380760db4c05a5b537caeaa17f08fe884e",
+        "evidence/doc-76.json": "641a501575c0c8ffb276e5d87c003d6fcb70772e874626833f59b0301e46bef4",
+        "evidence/doc-79.json": "4ae0f0b032f6f7f9caab07989044de2e4911c5305d81dd69d460a5b42fa87dd7",
+        "evidence/doc-82.json": "f88b9f2b3f43ee64852bdd3e9b1f265ba1d11b616535f7939942cffc4a022816",
+        "evidence/doc-85.json": "8afc5d0cb8c4cdacde2e36502d5b46e3fb80d3c3ae4719c5c7b00aa3df0acc81",
+        "evidence/doc-88.json": "b85f55d031383b23cafc235699507587bcbc2b09deb3b505e9d167d7a0079edf",
+        "evidence/doc-91.json": "34dca0b44f8c19717889b35caf3c179826a3638d549e15ef9d95fc15aa542830",
+        "evidence/doc-94.json": "ecec1a33022607258ecfef9da946caf7197aa2f0e34768564caf35502b1314ea",
+        "evidence/doc-97.json": "e570acc06aadb48f1aaa8665c333ca8f21bdd4261382193db2d312b21d2ef979",
+        "packet.json": "53bcc9b64917b6f76a21861ace1846a4e3da92bc1cf208577cf51bf1be3e3cfe"
+      },
+      "art_source": "tableforge/relay-v1/art/quarantine-reward.png",
+      "art_sha256": "de6bd00502aa8822f91fe670fac27b1f3d2327c9d131e0795073b1a903d61fe0"
+    }
+  }
+}

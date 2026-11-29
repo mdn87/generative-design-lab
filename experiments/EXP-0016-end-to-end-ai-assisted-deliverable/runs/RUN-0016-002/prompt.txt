@@ -1,0 +1,3 @@
+gpt-image-1, size 1536x1024, quality medium. Prompt:
+
+A dark, moody, cinematic industrial-tech studio backdrop for a product launch. Deep navy-to-charcoal gradient, a soft teal rim glow on the right side, subtle atmospheric haze and faint bokeh, clean and premium. Wide empty negative space on the LEFT half for text. No product, no subject, no people, no text, no letters, no logo, no watermark. Abstract environment only.

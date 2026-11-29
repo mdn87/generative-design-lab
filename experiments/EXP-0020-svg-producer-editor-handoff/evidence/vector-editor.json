@@ -1,0 +1,194 @@
+{
+  "application": "Inkscape 1.4.4 (dcaf3e7, 2026-05-05)",
+  "binary_sha256": "08959a890a120e5d00ec9c60345bcfc3d2b6cd3a5fe73f38f982955b6419e944",
+  "input_msi_sha256": "2fa033e95113ae83d6430b2479e7e63e4266d0632a5b03f99ee3db9360e3b8b8",
+  "method": "Opened SVG with Inkscape and exported plain SVG. Rendered the original and that plain SVG with the same 627-pixel Inkscape renderer.",
+  "files": {
+    "Original": {
+      "coordinated-response": {
+        "source_sha256": "70da3dabd47d783fd8f273d52fdf52717fe2e7a7209ebd8c94bb0c8d32015bf3",
+        "exported_svg_sha256": "3a22629a0b71f000c02cb0d220b1999f3c2cb0e70034055aa98f681d8cc8ff5b",
+        "original_png_sha256": "a8ddbba9a89e39358fec092e75b51db83625ef47cbd0054f2ffaf1b0f5c3cdd4",
+        "roundtrip_png_sha256": "a8ddbba9a89e39358fec092e75b51db83625ef47cbd0054f2ffaf1b0f5c3cdd4",
+        "dimensions_px": [
+          627,
+          627
+        ],
+        "different_pixels": 0,
+        "rgba_rmse": 0.0,
+        "all_named_groups_retained": true,
+        "calls": [
+          {
+            "utc": "2026-11-21T06:27:15.375953+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:27:20.357939+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:27:24.277884+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "service-health": {
+        "source_sha256": "5eb472c45cb6f1db6e63af19e097c9c1e287e0ee4ee806d80b863fff0ade52f1",
+        "exported_svg_sha256": "9a7971d846eeb1d741704046bcad900ab42740806f2911ebae1beaed4551e2e6",
+        "original_png_sha256": "2005ebf63481bafd57c6d211766abe156283513109c0f39f45fb4826e699272a",
+        "roundtrip_png_sha256": "2005ebf63481bafd57c6d211766abe156283513109c0f39f45fb4826e699272a",
+        "dimensions_px": [
+          627,
+          627
+        ],
+        "different_pixels": 0,
+        "rgba_rmse": 0.0,
+        "all_named_groups_retained": true,
+        "calls": [
+          {
+            "utc": "2026-11-21T06:27:27.780945+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:27:31.626053+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:27:35.850956+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      }
+    },
+    "B": {
+      "coordinated-response": {
+        "source_sha256": "9080b29ff4e8c0a1a223b6a77690a7dcd49302611b070a9d10ab627a2bf6a79d",
+        "exported_svg_sha256": "0322a472b2deb90c345ab40afeb3aa5c607ea4ccd4bad93aca6774276b5a585d",
+        "original_png_sha256": "8ea93eb097a4cbd225bb872d8cf9043b17c4a9d5b52637113de3a2e6dc5f1d12",
+        "roundtrip_png_sha256": "8ea93eb097a4cbd225bb872d8cf9043b17c4a9d5b52637113de3a2e6dc5f1d12",
+        "dimensions_px": [
+          627,
+          627
+        ],
+        "different_pixels": 0,
+        "rgba_rmse": 0.0,
+        "all_named_groups_retained": true,
+        "calls": [
+          {
+            "utc": "2026-11-21T06:27:39.991420+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:27:45.361303+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:27:48.702280+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "service-health": {
+        "source_sha256": "5a5c127c07c7572e34542e492dacaf640570f55016890b909b6f09800af40493",
+        "exported_svg_sha256": "79ae399fa2cab26f94a29edbf349ab5306e839900c8c0e9e23927c5973be8635",
+        "original_png_sha256": "8d1ca7c012f9889f0a697266dd4526dd5309366d80862f73064f813c261fc09f",
+        "roundtrip_png_sha256": "8d1ca7c012f9889f0a697266dd4526dd5309366d80862f73064f813c261fc09f",
+        "dimensions_px": [
+          627,
+          627
+        ],
+        "different_pixels": 0,
+        "rgba_rmse": 0.0,
+        "all_named_groups_retained": true,
+        "calls": [
+          {
+            "utc": "2026-11-21T06:27:52.155566+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:27:54.940060+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:27:57.151988+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      }
+    },
+    "A": {
+      "coordinated-response": {
+        "source_sha256": "dd52201aa3da9aed6de0055be560603921a190352a0f6f0b0ae443d6d53bac0d",
+        "exported_svg_sha256": "102558bbb3a084578e2b150dcec029754b0bdcf33cb86190b8ccba0c8bd30ea6",
+        "original_png_sha256": "9dee97391585767f2d99a6e030811dd3911357cf73351891b262d63ea3017127",
+        "roundtrip_png_sha256": "9dee97391585767f2d99a6e030811dd3911357cf73351891b262d63ea3017127",
+        "dimensions_px": [
+          627,
+          627
+        ],
+        "different_pixels": 0,
+        "rgba_rmse": 0.0,
+        "all_named_groups_retained": true,
+        "calls": [
+          {
+            "utc": "2026-11-21T06:27:59.009907+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:28:00.815892+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:28:02.696952+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      "service-health": {
+        "source_sha256": "292409d2f5fb361c86c0979e995b77529ef20f6721b637ca5e5b2632e4a7b33f",
+        "exported_svg_sha256": "093eb439e30bcad21ec85427c3758cb0523997beaa650a3d342193c254066906",
+        "original_png_sha256": "8d1ca7c012f9889f0a697266dd4526dd5309366d80862f73064f813c261fc09f",
+        "roundtrip_png_sha256": "8d1ca7c012f9889f0a697266dd4526dd5309366d80862f73064f813c261fc09f",
+        "dimensions_px": [
+          627,
+          627
+        ],
+        "different_pixels": 0,
+        "rgba_rmse": 0.0,
+        "all_named_groups_retained": true,
+        "calls": [
+          {
+            "utc": "2026-11-21T06:28:04.603218+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:28:06.347524+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "utc": "2026-11-21T06:28:08.205742+00:00",
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      }
+    }
+  }
+}

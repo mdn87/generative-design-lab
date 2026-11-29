@@ -1,0 +1,58 @@
+{
+  "experiment_id": "EXP-0025",
+  "review_freeze": "b2d72f15c4498d36",
+  "verified_at": "2026-11-23T09:03:17Z",
+  "purpose": "Give outside reviewers the same anonymous TableForge apps, seven questions and evidence. Human preference, lane identities and development token totals are held outside the files.",
+  "distribution": "Two local files prepared for Matt to share independently.",
+  "files": {
+    "pdf": {
+      "pages": 14,
+      "bytes": 1403331,
+      "sha256": "0c7234df6ce55c6b03f58092a1279373eb303b7ac2eb0fad2cdf0b0e9251303d",
+      "embedded_matches": true,
+      "path": "experiments/EXP-0025-tableforge-project-lineage/reviewer-handoff/TableForge-Blind-Review.pdf"
+    },
+    "zip": {
+      "bytes": 6846798,
+      "sha256": "4cc5e9dac724646006eb2694a756f86ddad32f04cb8c9a5fdc64921a97390703",
+      "files": 1098,
+      "verified_checksums": 1097,
+      "manifest_sha256": "16ea4eadd4dc5f91f24a598e4a3f6dc0a046f8386548caee438b931231f72df2",
+      "path": "experiments/EXP-0025-tableforge-project-lineage/reviewer-handoff/TableForge-Blind-Review.zip"
+    }
+  },
+  "contents": [
+    "Both submitted applications and their fresh developers’ changed-input builds. The ZIP contains working sources, editable masters, earlier accepted exports and local build transcripts.",
+    "The original shared inputs, deliberately faulty changed inputs, both initial refusals, and the evidence for each repair.",
+    "The seven frozen review questions, a blank A/B response grid, task-level evidence links and the same review instructions in the PDF and ZIP."
+  ],
+  "verification": {
+    "all_four_portable_output_trees_byte_identical_to_frozen_apps": {
+      "submitted/A": 112,
+      "changed/A": 107,
+      "submitted/B": 93,
+      "changed/B": 88
+    },
+    "html_documents_checked": 112,
+    "local_resource_references_checked": 2109,
+    "offline_browser": "Opened both apps in both modes from a fresh extraction, followed the GM proof sheet from each frame, and switched back to the submitted packages. All seven links for each kit resolved in each mode. Zero web requests and script errors.",
+    "scratch_rebuild": "All four native output checks matched the saved builds byte for byte. Both versions of Kit A also validated their ledger and reproduced the earlier accepted reward PNGs with the original bytes. The portable-rebuild.txt transcripts accompany both kits.",
+    "preserved_intake_faults": {
+      "tableforge/relay-v1/art/quarantine-scene.png": "substituted",
+      "tableforge/relay-v1/art/shrine-thumb.png": "missing"
+    },
+    "anonymity": "Checked file names, PDF text and metadata, other file contents, nested 3MF records, and the HTML links for method names, provider names, machine paths, choices and measured token totals.",
+    "local_qa_record": {
+      "path": ".vol/exp25/share-work-v1/portable-qa.json",
+      "sha256": "3d9efdc0d503e391d048574bb87f2e0f5b1c888faf61a03fb3875d1d66860337"
+    }
+  },
+  "review_state": {
+    "human_preference_evidence": "experiments/EXP-0025-tableforge-project-lineage/evidence/human-visual-preference.json",
+    "human_preference_scope": "Appearance only",
+    "human_technical_task_results": null,
+    "human_technical_fitness": null,
+    "independent_reports_received": 0,
+    "experimental_verdict": null
+  }
+}

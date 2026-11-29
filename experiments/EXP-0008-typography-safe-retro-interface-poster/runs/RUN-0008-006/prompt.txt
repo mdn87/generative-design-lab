@@ -1,0 +1,7 @@
+Edit the supplied 1024 x 1536 text-free poster background while preserving its warm screen-printed retro-interface style, palette, paper texture, and exact machine design.
+
+Make one composition correction: uniformly scale the entire machine and every attached arc, disk, cable, shadow, panel, control, and decorative mark down to about 78 percent of its current size and position the complete subject inside x=150..874, y=500..1160. No machine pixel, shadow, line, arc, disk, or other subject geometry may extend below y=1180.
+
+Repaint all space below y=1180 as seamless warm paper texture matching the existing background. Keep y=1180..1536 completely empty except for subtle paper tooth. This must create an obvious blank-paper gap before the protected details zone x=80..944, y=1240..1456.
+
+Also keep headline zone x=80..944, y=80..480 as quiet paper. Do not add or alter any letters, words, numbers, glyphs, logos, labels, signage, captions, text-like marks, people, faces, or watermark. Do not add a panel or overlay; the protected zones must be empty in the edited bitmap itself.

@@ -1,0 +1,75 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0006",
+  "name": "Motion Primitives",
+  "category": "ui-system",
+  "resource_type": "open-source-library",
+  "status": "watchlist",
+  "summary": "Open-source React and Tailwind motion primitives designed as reusable interaction and transition building blocks.",
+  "roles": [
+    "motion-reference",
+    "implementation-source"
+  ],
+  "modalities": [
+    "ui",
+    "web",
+    "motion"
+  ],
+  "access": {
+    "delivery": [
+      "copy-paste",
+      "source-code"
+    ],
+    "commercial_model": "open-source",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "permissive-open-source",
+    "code_license": "MIT",
+    "model_license": null,
+    "asset_license": "Review examples separately",
+    "requires_review": false,
+    "notes": "Project identifies itself as beta."
+  },
+  "links": [
+    {
+      "label": "Official documentation",
+      "url": "https://motion-primitives.com/",
+      "kind": "official"
+    },
+    {
+      "label": "Source repository",
+      "url": "https://github.com/ibelick/motion-primitives",
+      "kind": "repository"
+    }
+  ],
+  "candidate_use_cases": [
+    "Define restrained microinteraction patterns.",
+    "Compare motion intensity independently from color and layout."
+  ],
+  "known_risks": [
+    "Beta status can mean breaking API or design changes.",
+    "Motion must be tested for accessibility and reduced-motion behavior."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0001",
+      "role": "Supporting motion vocabulary for AI Launch Motion",
+      "status": "candidate"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "motion",
+    "open-source-library",
+    "ui",
+    "ui-system",
+    "web"
+  ]
+}

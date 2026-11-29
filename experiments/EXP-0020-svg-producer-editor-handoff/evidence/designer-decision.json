@@ -1,0 +1,7 @@
+{
+  "choice": "converge",
+  "decision": "Option converge: Use a convergence glyph in every team badge: two solid teal circular sources stacked on the left feed one hollow teal-outlined circular destination on the right.",
+  "rationale": "Convergence makes the subject legible as separate teams feeding a shared response destination and keeps the badge distinct from the card status tracks.",
+  "constraint": "Keep the marks nonhuman and built from editable SVG primitives, with circles and simple links in the established navy and teal palette.",
+  "pending": "The remaining check is small-size legibility after the coordinated-response artwork receives its common polish."
+}

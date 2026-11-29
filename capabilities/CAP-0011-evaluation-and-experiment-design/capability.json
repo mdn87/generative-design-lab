@@ -1,0 +1,35 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0011",
+  "name": "Evaluation and Experiment Design",
+  "slug": "evaluation-and-experiment-design",
+  "track": "evaluation",
+  "status": "demonstrated",
+  "description": "Design fair comparisons, identify failure modes, and distinguish quality from production utility.",
+  "success_definition": "Three concluded experiments show predeclared criteria, independent evidence, and defensible human verdicts.",
+  "prerequisite_ids": [
+    "CAP-0001"
+  ],
+  "evidence": {
+    "experiment_ids": [
+      "EXP-0001",
+      "EXP-0014",
+      "EXP-0015",
+      "EXP-0016"
+    ],
+    "benchmark_ids": [],
+    "notes": "The success definition is met by three concluded experiments with predeclared criteria, independent evidence, and defensible human verdicts. EXP-0001 concluded with predeclared criteria, advisory review, preserved disagreement, and a human verdict. EXP-0014 predeclared RUBRIC-PRODUCTION gates, isolated one variable (source-masking strategy), collected three independent advisory reviews per run plus deterministic consensus, and reached a conditionally_useful verdict. EXP-0015 predeclared batch-selection gates, held budget equal across two allocation arms, collected three independent advisory reviews per arm plus consensus, and reached a conditionally_useful verdict with an actionable allocation recommendation. EXP-0016 adds a fourth concluded, predeclared, independently-reviewed experiment (unanimous advance, 4/4 across all six criteria on the finished deliverable). Independence rests on advisory-AI cross-review rather than diverse human panels, which caps confidence."
+  },
+  "confidence": 0.65,
+  "last_practiced": "2026-08-23",
+  "next_review": "2026-11-23",
+  "gaps": [
+    "Independent evidence is advisory-AI cross-review, not diverse human evaluation panels.",
+    "No measured inter-rater reliability across reviewers has been recorded.",
+    "Verdicts were recorded under a delegated autonomous approval rather than a separate human review session."
+  ],
+  "next_action": "Maintain retention by re-running a predeclared comparison periodically; add at least one experiment with a genuinely independent human evaluation to raise confidence.",
+  "notes_file": null,
+  "tags": []
+}

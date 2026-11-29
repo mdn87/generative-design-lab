@@ -1,0 +1,84 @@
+{
+  "description": "RunPod template-as-code for the rented-GPU lane. One persistent network volume holds weights + outputs + run packets; the GPU pod is disposable. Deploying these (creating the templates + volume via the RunPod API/console) is the human deploy step; this file is the pinned intent. Do not commit API keys.",
+  "network_volume": {
+    "name": "gdl-models-and-outputs",
+    "purpose": "Survives pod deletion; holds HF cache, model weights, inputs, outputs, and run manifests. Attach at /vol.",
+    "recommended_size_gb": 300,
+    "mount_path": "/vol",
+    "notes": "Sized for all four stacks sharing one volume (LTX weights dominate at ~120GB). Split per-profile volumes if isolating stacks."
+  },
+  "templates": [
+    {
+      "name": "gdl-3d-recon",
+      "image": "ghcr.io/mdn87/gdl-3d-recon:pinned",
+      "server_profile": "24GB",
+      "container_disk_gb": 20,
+      "volume_mount_path": "/vol",
+      "ports": [],
+      "recommended_gpu_type_ids": ["NVIDIA RTX A5000", "NVIDIA L4"],
+      "env": {
+        "GDL_EXPERIMENT_ID": "EXP-0017",
+        "GDL_GPU_PROVIDER": "runpod",
+        "GDL_INSTANCE_TYPE": "24GB",
+        "HF_HOME": "/vol/hf-cache",
+        "HF_TOKEN": "<secret: set at deploy, never commit>",
+        "TORCH_CUDA_ARCH_LIST": "8.6"
+      }
+    },
+    {
+      "name": "gdl-hunyuan21",
+      "image": "ghcr.io/mdn87/gdl-hunyuan21:pinned",
+      "server_profile": "48GB",
+      "container_disk_gb": 30,
+      "volume_mount_path": "/vol",
+      "ports": [],
+      "recommended_gpu_type_ids": ["NVIDIA RTX A6000", "NVIDIA L40S", "NVIDIA A100 80GB PCIe"],
+      "region_constraint": "Avoid EU / UK / South Korea: the Tencent Community License grants no rights there.",
+      "env": {
+        "GDL_EXPERIMENT_ID": "EXP-0017",
+        "GDL_GPU_PROVIDER": "runpod",
+        "GDL_INSTANCE_TYPE": "48GB",
+        "HF_HOME": "/vol/hf-cache",
+        "HF_TOKEN": "<secret: set at deploy, never commit>",
+        "TORCH_CUDA_ARCH_LIST": "8.0"
+      }
+    },
+    {
+      "name": "gdl-trellis2",
+      "image": "ghcr.io/mdn87/gdl-trellis2:pinned",
+      "server_profile": "48GB",
+      "container_disk_gb": 30,
+      "volume_mount_path": "/vol",
+      "ports": [],
+      "recommended_gpu_type_ids": ["NVIDIA RTX A6000", "NVIDIA L40S", "NVIDIA A100 80GB PCIe"],
+      "env": {
+        "GDL_EXPERIMENT_ID": "EXP-0017",
+        "GDL_GPU_PROVIDER": "runpod",
+        "GDL_INSTANCE_TYPE": "48GB",
+        "HF_HOME": "/vol/hf-cache",
+        "TORCH_CUDA_ARCH_LIST": "8.0",
+        "OPENCV_IO_ENABLE_OPENEXR": "1",
+        "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+      }
+    },
+    {
+      "name": "gdl-ltx25",
+      "image": "ghcr.io/mdn87/gdl-ltx25:pinned",
+      "server_profile": "A100-80GB / H100",
+      "container_disk_gb": 40,
+      "volume_mount_path": "/vol",
+      "ports": [{"internal": 8188, "type": "http"}],
+      "recommended_gpu_type_ids": ["NVIDIA A100 80GB PCIe", "NVIDIA H100 PCIe"],
+      "note": "Video only; excluded from EXP-0017. Provision ~120GB on the volume for LTX weights + cache.",
+      "env": {
+        "GDL_EXPERIMENT_ID": "EXP-0000",
+        "GDL_GPU_PROVIDER": "runpod",
+        "GDL_INSTANCE_TYPE": "A100-80GB",
+        "HF_HOME": "/vol/hf-cache",
+        "HF_TOKEN": "<secret: set at deploy, never commit>",
+        "MODE": "serve",
+        "TORCH_CUDA_ARCH_LIST": "8.0;9.0"
+      }
+    }
+  ]
+}

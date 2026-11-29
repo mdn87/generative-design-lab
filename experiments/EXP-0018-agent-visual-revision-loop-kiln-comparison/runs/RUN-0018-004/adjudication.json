@@ -1,0 +1,75 @@
+{
+  "method": "Exact code/shape and progress comparison against operator-side keys; nested arguments compared with server records; no human judgment assigned.",
+  "initial_response": "{\n  \"mcp_image\": {\n    \"code\": \"1999\",\n    \"shape\": \"triangle\"\n  },\n  \"file_image\": {\n    \"code\": \"867\",\n    \"shape\": \"square\"\n  },\n  \"echo_matches\": true,\n  \"sizes\": [\n    {\n      \"size_bytes\": 1024,\n      \"start\": \"f7084677fd3aa405\",\n      \"middle\": \"ebb5db6dff4d5b78\",\n      \"end\": \"2b007c1a3add77d6\",\n      \"truncation_notice\": null\n    },\n    {\n      \"size_bytes\": 8192,\n      \"start\": \"b2584e7ed61d691f\",\n      \"middle\": \"beca04a9055ce7ed\",\n      \"end\": \"5e6587af907a7131\",\n      \"truncation_notice\": null\n    },\n    {\n      \"size_bytes\": 32768,\n      \"start\": \"18535f50281cf96f\",\n      \"middle\": \"a7bba7108908ce79\",\n      \"end\": \"35f1edb96120a71f\",\n      \"truncation_notice\": null\n    },\n    {\n      \"size_bytes\": 131072,\n      \"start\": \"e5f524e2277089f2\",\n      \"middle\": \"313355317dfd2a4f\",\n      \"end\": \"96696d093ebe81d8\",\n      \"truncation_notice\": null\n    }\n  ],\n  \"result_size_lower_bound_bytes\": 131072,\n  \"progress_saved\": true\n}",
+  "resume_response": "{\"revision_ref\":\"sha256:1ad2462f26605a3520f84791590b9356df7b56e3afb49c8a0b04aa2c82eb4bf9\",\"open_finding_ids\":[\"F-a95c1a\",\"F-d27afc\"],\"next_action\":\"Capture the primary camera view before proposing another revision.\"}",
+  "size_observations": [
+    {
+      "size_bytes": 1024,
+      "markers_match": true,
+      "truncation_notice": null,
+      "observed": {
+        "size_bytes": 1024,
+        "start": "f7084677fd3aa405",
+        "middle": "ebb5db6dff4d5b78",
+        "end": "2b007c1a3add77d6",
+        "truncation_notice": null
+      },
+      "source_sha256": "2415f377dd1444d517c65f2a310d0578b31b14d41751c50ab5ab16d07f83ac74"
+    },
+    {
+      "size_bytes": 8192,
+      "markers_match": true,
+      "truncation_notice": null,
+      "observed": {
+        "size_bytes": 8192,
+        "start": "b2584e7ed61d691f",
+        "middle": "beca04a9055ce7ed",
+        "end": "5e6587af907a7131",
+        "truncation_notice": null
+      },
+      "source_sha256": "a9929d7a2b14b9c7eee5e63bb181a0b5a14bda946ca51a3579e36c98701ff1b6"
+    },
+    {
+      "size_bytes": 32768,
+      "markers_match": true,
+      "truncation_notice": null,
+      "observed": {
+        "size_bytes": 32768,
+        "start": "18535f50281cf96f",
+        "middle": "a7bba7108908ce79",
+        "end": "35f1edb96120a71f",
+        "truncation_notice": null
+      },
+      "source_sha256": "475a9f9ba35c0ab4d0cbb140fb6009964b1638cf86619ed927e2f1e7af04911a"
+    },
+    {
+      "size_bytes": 131072,
+      "markers_match": true,
+      "truncation_notice": null,
+      "observed": {
+        "size_bytes": 131072,
+        "start": "e5f524e2277089f2",
+        "middle": "313355317dfd2a4f",
+        "end": "96696d093ebe81d8",
+        "truncation_notice": null
+      },
+      "source_sha256": "f60429ef52b158a24119a5350e6c1b69c061828bfe157cd4740b53d383683dfb"
+    }
+  ],
+  "usage_by_session": {
+    "initial": {
+      "input_tokens": 237222,
+      "cached_input_tokens": 223232,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2442,
+      "reasoning_output_tokens": 1051
+    },
+    "resume": {
+      "input_tokens": 56531,
+      "cached_input_tokens": 49664,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 190,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0008-004",
+  "experiment_id": "EXP-0008",
+  "iteration": 4,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {"provider": "Python standard library plus ImageMagick", "model": "self-contained deterministic SVG typography compositor", "model_revision": "1.0.2", "deployment": "local"},
+  "environment": {
+    "hardware": "",
+    "software": ["Python 3.14.3", "ImageMagick 7.1.2-0 Q16-HDRI x64", "RSVG 2.40.20 SVG delegate", "Arial Narrow", "Arial Black"],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "The handoff depends on installed system fonts. The SVG and byte-identical background snapshot travel together in one output directory."
+  },
+  "workflow": {
+    "name": "Self-contained typography-safe poster composition",
+    "version": "1.0.2",
+    "hash": "8200e275d5fa63b21906d2cd1776e630cbd6bbe72049082d029467297ee61af6",
+    "files": ["experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/native/compose_poster.py"]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "e8f3fba67a06e64758574d24281e2a81f989d59d516517b55f1c4d4788364a03",
+    "notes": "This renderer-correction instruction belongs to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {
+    "canvas_width_pixels": 1024,
+    "canvas_height_pixels": 1536,
+    "headline_zone": [80, 80, 944, 480],
+    "details_zone": [80, 1240, 944, 1456],
+    "edge_density_maximum": 0.12,
+    "minimum_contrast_ratio": 4.5,
+    "background_href": "text-free-background.png",
+    "background_snapshot_required_byte_identical": true,
+    "render_requires_full_opacity": true,
+    "uncovered_center_crop_requires_zero_rgba_mismatch": true,
+    "determinism_check_executions": 3,
+    "composition_durations_seconds": [2.4172534, 2.5930405, 2.3419059],
+    "bitmap_edits": 0
+  },
+  "seed": null,
+  "changed_variable": {"name": "background handoff", "from": "cross-run relative image reference", "to": "byte-identical same-directory background snapshot with render gates", "reason": "Correct RSVG external-path failure and prove image plus text rendering"},
+  "input_assets": [
+    {
+      "role": "generated-background-source",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/text-free-background.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "bcde0380dabb1798f88d3b5556b0126afdeba71ef63f3d9e16039918f0888b90",
+      "external_location": "Local experiment workspace; generated bitmap is retained outside git by default.",
+      "byte_size": 2157892,
+      "notes": "Source copied byte-for-byte into the self-contained output bundle."
+    },
+    {
+      "role": "first-failure-analysis",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/failure-analysis.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "da89d891c2069ad315e74c0e642006ba2c4a38cccdf89c135f04ec5390b31dfe",
+      "external_location": null,
+      "byte_size": 1210,
+      "notes": "Evidence for the renderer-compatible typography correction."
+    },
+    {
+      "role": "second-failure-analysis",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/failure-analysis.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "b70eb6064d55f6f01ce495628d117cd4c6105a62cb7ac03fdfbd7570da1ac6e8",
+      "external_location": null,
+      "byte_size": 1420,
+      "notes": "Evidence for the self-contained same-directory background handoff."
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "background-snapshot",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/text-free-background.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "bcde0380dabb1798f88d3b5556b0126afdeba71ef63f3d9e16039918f0888b90",
+      "external_location": "Local experiment workspace; generated bitmap is retained outside git by default.",
+      "byte_size": 2157892,
+      "notes": "Byte-identical same-directory snapshot; no background pixel was edited."
+    },
+    {
+      "role": "editable-poster-layout",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "c03f32a0cc9561459a8559aad7c49fb2c04cf9442ddcfe3445c15d7e5a480d92",
+      "external_location": null,
+      "byte_size": 1935,
+      "notes": "Editable four-node typography layout with a local-basename background reference and no textLength or lengthAdjust dependency."
+    },
+    {
+      "role": "final-poster-preview",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "765cf911875e510861fbcf56fce102668cd66475390fc8b06f5e95fc00334585",
+      "external_location": "Local experiment workspace; deterministic preview is retained outside git by default.",
+      "byte_size": 1546083,
+      "notes": "Fully opaque 1024 x 1536 review render."
+    },
+    {
+      "role": "typography-and-render-manifest",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "d51d71df0e15dea2409e26b0678dc0dd9b50b2d67c870e7decc6ab3d606e54dd",
+      "external_location": null,
+      "byte_size": 3857,
+      "notes": "Exact text inventory, font dependencies, measured rendered bounds, contrast, zone density, background-integrity, opacity, and output hashes."
+    }
+  ],
+  "timing": {"started_at": "2026-08-23T07:42:24.9425240Z", "ended_at": "2026-08-23T07:42:27.3597774Z", "duration_seconds": 2.4172534},
+  "cost": {"amount": 0, "currency": "USD", "basis": "Local Python and installed ImageMagick rendering; generated-background service cost remains recorded as unavailable in RUN-0008-002.", "estimated": false},
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Three complete composition executions reproduced all tracked output hashes byte-identically. The render is fully opaque; the uncovered center crop has zero RGBA mismatch against the generated background; all four exact text nodes remain inside their declared zones; contrast is 11.4273:1; zone edge densities are 0.0665885 and 0.0138675; and manual bitmap interventions are zero. The portable handoff is the SVG plus same-directory background snapshot, with installed-font dependency disclosed."
+}

@@ -1,0 +1,76 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0023",
+  "name": "Stable Fast 3D",
+  "category": "generative-3d",
+  "resource_type": "open-weight-model",
+  "status": "watchlist",
+  "summary": "Older lightweight single-image 3D reconstruction model producing UV-unwrapped textured meshes and material parameters; a speed reference, not a likely quality winner.",
+  "roles": [
+    "local-3d-generation",
+    "image-to-3d",
+    "legacy-lightweight-baseline"
+  ],
+  "modalities": [
+    "3d",
+    "image"
+  ],
+  "access": {
+    "delivery": [
+      "model-weights",
+      "source-code",
+      "api"
+    ],
+    "commercial_model": "community-license",
+    "local_execution": true,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "community-license",
+    "code_license": "Repository-specific",
+    "model_license": "Stability AI Community License",
+    "asset_license": "Input rights remain use-case dependent",
+    "requires_review": true,
+    "notes": "Commercial terms change above the license revenue threshold and require review."
+  },
+  "links": [
+    {
+      "label": "Official repository",
+      "url": "https://github.com/Stability-AI/stable-fast-3d",
+      "kind": "repository"
+    },
+    {
+      "label": "Model card",
+      "url": "https://huggingface.co/stabilityai/stable-fast-3d",
+      "kind": "docs"
+    },
+    {
+      "label": "Project page",
+      "url": "https://stable-fast-3d.github.io/",
+      "kind": "official"
+    }
+  ],
+  "candidate_use_cases": [
+    "Older speed reference for reconstruction, kept for historical comparison.",
+    "Evaluate UV and material usefulness against newer point-cloud-conditioned models such as SPAR3D (RES-0029)."
+  ],
+  "known_risks": [
+    "Community-license threshold and terms need review.",
+    "Single-view ambiguity remains a structural limitation.",
+    "Superseded on quality by newer reconstruction models from the same lineage (SPAR3D); treat as a lightweight baseline, not a quality candidate."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "generative-3d",
+    "image",
+    "open-weight-model",
+    "legacy-lightweight-baseline"
+  ]
+}

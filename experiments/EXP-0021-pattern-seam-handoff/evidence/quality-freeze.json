@@ -1,0 +1,45 @@
+{
+  "frozen_at": "2026-11-21T06:49:35.762789+00:00",
+  "protocol_sha256": "d231397a1f11f46b1ff8362a2e3907a3c31dcffb9eebce9967d7b375e90614dc",
+  "common_brief_sha256": "69e2993fc9d4ca00d4f23a24eb8cea3a331a3b1ffc8887b06d8eca02323dbcb1",
+  "review_sha256": "690b46b3065fb7258913b70030230c26312d339c84aa58ce5ffdb28c5b75242b",
+  "reference_discrimination": {
+    "replay_and_editability": true,
+    "wrap_counterparts": true,
+    "periodicity_and_seams": true,
+    "inherited_corner_and_redesign": false
+  },
+  "qualified_design_inputs": true,
+  "blind_evidence": {
+    "A": {
+      "qa_sha256": "e7e2804ae709174936e2aef09a7b49eeffbc6779a3337d7ee5e277ba9f482e9c",
+      "preview_sha256": {
+        "A-source-tile.png": "eba5e88aa1d683f1482546f133de872fdb6e880351dc13d0b919f184c7957635",
+        "A-repeat-small.png": "d2a596f025376a4c83fd39370752af22a682aa9e0254cc310469b34d2eb773a2",
+        "A-repeat-medium.png": "8119f67bf0f9a4430b63047ccafcae66031042c4be1d2a363b7795bead7793b1",
+        "A-repeat-large.png": "d40257bc8b680278100648b9202478f3c350299ad1746485e0472f1e1cee1602"
+      },
+      "technical_checks": {
+        "replay_and_editability": true,
+        "wrap_counterparts": true,
+        "periodicity_and_seams": true,
+        "inherited_corner_and_redesign": true
+      }
+    },
+    "B": {
+      "qa_sha256": "96b17a603cc77b7205b03890c6c8bdb86694dcc1c93decd87c0b7547425ec9ca",
+      "preview_sha256": {
+        "B-source-tile.png": "51916eaa0c9be793a402ed955e6e7cad23b8e2e76a4c5634ebe16ccd4c8df31b",
+        "B-repeat-small.png": "1b6ae4fee5d23e00e2dda54bd70d1c35f3dfcac72d019785ed25d706aca3c461",
+        "B-repeat-medium.png": "b9ac59f0e94e70463eef753ca9a4790ab3210e6ffa5c66bbc71b4d3dff0f2c10",
+        "B-repeat-large.png": "e124407f27a331d70e9e7d7d21cacfa99fdc363da993093c4864ae9754df5ab4"
+      },
+      "technical_checks": {
+        "replay_and_editability": true,
+        "wrap_counterparts": true,
+        "periodicity_and_seams": true,
+        "inherited_corner_and_redesign": true
+      }
+    }
+  }
+}

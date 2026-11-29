@@ -1,0 +1,83 @@
+{
+  "assets": {
+    "coordinated-response.svg": {
+      "sha256": "9080b29ff4e8c0a1a223b6a77690a7dcd49302611b070a9d10ab627a2bf6a79d"
+    },
+    "service-health.svg": {
+      "sha256": "5a5c127c07c7572e34542e492dacaf640570f55016890b909b6f09800af40493"
+    }
+  },
+  "canvas": {
+    "height": 1254,
+    "view_box": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "width": 1254
+  },
+  "components": [
+    "card_shell",
+    "status_ring",
+    "placeholder_bars",
+    "state_track",
+    "status_card",
+    "abstract_team_node"
+  ],
+  "constraints": {
+    "embedded_rasters": false,
+    "external_resources": false,
+    "people": false,
+    "solid_fills_only": true,
+    "visible_text": false
+  },
+  "generator": "native/generate_assets.py",
+  "geometry": {
+    "card_radius": 56,
+    "card_stroke": 7,
+    "component_stroke": 7,
+    "safe_margin": 72,
+    "shadow_offset_x": 14,
+    "shadow_offset_y": 16
+  },
+  "schema_version": "1.0.0",
+  "tokens": {
+    "amber": "#FFAB16",
+    "canvas": "#FCF9F4",
+    "muted_blue": "#B9CBE1",
+    "navy": "#123269",
+    "pale_blue": "#E8F0F9",
+    "shadow": "#DCE7F3",
+    "surface": "#FFFFFF",
+    "teal": "#16A497"
+  },
+  "validation": {
+    "coordinated-response.svg": {
+      "element_counts": {
+        "circle": 32,
+        "desc": 1,
+        "g": 21,
+        "path": 18,
+        "rect": 13,
+        "svg": 1,
+        "title": 1
+      },
+      "external_references_found": [],
+      "forbidden_elements_found": []
+    },
+    "service-health.svg": {
+      "element_counts": {
+        "circle": 24,
+        "desc": 1,
+        "g": 19,
+        "path": 13,
+        "rect": 19,
+        "svg": 1,
+        "title": 1
+      },
+      "external_references_found": [],
+      "forbidden_elements_found": []
+    }
+  }
+}

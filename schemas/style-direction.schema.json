@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "style-direction.schema.json",
+  "title": "Style Direction Pack",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "schema_version",
+    "id",
+    "name",
+    "slug",
+    "status",
+    "summary",
+    "source_resource_ids",
+    "applicable_outputs",
+    "visual_traits",
+    "avoid",
+    "layout_contract",
+    "token_guidance",
+    "motion_guidance",
+    "reference_capture",
+    "linked_experiment_ids",
+    "last_verified",
+    "tags"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "style_direction"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^SD-[0-9]{4}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "status": {
+      "enum": [
+        "candidate",
+        "capturing",
+        "ready",
+        "tested",
+        "adopted",
+        "rejected",
+        "retired"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_resource_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^RES-[0-9]{4}$"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "applicable_outputs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "visual_traits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "avoid": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "layout_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fixed",
+        "changeable"
+      ],
+      "properties": {
+        "fixed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "changeable": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "token_guidance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "color",
+        "type",
+        "radius",
+        "shadow",
+        "spacing",
+        "border"
+      ],
+      "properties": {
+        "color": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "radius": {
+          "type": "string"
+        },
+        "shadow": {
+          "type": "string"
+        },
+        "spacing": {
+          "type": "string"
+        },
+        "border": {
+          "type": "string"
+        }
+      }
+    },
+    "motion_guidance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "intensity",
+        "rules"
+      ],
+      "properties": {
+        "intensity": {
+          "enum": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "reference_capture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "required_files",
+        "notes"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "not_started",
+            "in_progress",
+            "complete",
+            "stale"
+          ]
+        },
+        "required_files": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "linked_experiment_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^EXP-[0-9]{4}$"
+      },
+      "uniqueItems": true
+    },
+    "last_verified": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0.0",
+  "captured_at": "2026-08-22",
+  "source": "Reddit",
+  "authority": "community-signal-only",
+  "threads": [
+    {
+      "id": "RDT-0001",
+      "topic": "UI consistency with coding agents",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1qsxdn7/how_do_you_get_claude_code_to_consistently_nail/",
+      "related_resource_ids": [
+        "RES-0001"
+      ],
+      "observed_claims": [
+        "A fixed component library or design system can improve stylistic consistency."
+      ],
+      "counterpoints": [
+        "A named library does not supply product-specific art direction or UX reasoning."
+      ],
+      "source_date_hint": "2026-02",
+      "captured_at": "2026-08-22"
+    },
+    {
+      "id": "RDT-0002",
+      "topic": "Frontend design process and reference sources",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ls58l6/how_do_you_approach_frontend_design/",
+      "related_resource_ids": [
+        "RES-0001",
+        "RES-0005"
+      ],
+      "observed_claims": [
+        "Some users combine reference galleries, design-system extraction, shadcn, and 21st.dev."
+      ],
+      "counterpoints": [
+        "The thread itself distinguishes tools from an actual design process."
+      ],
+      "source_date_hint": "2025-07",
+      "captured_at": "2026-08-22"
+    },
+    {
+      "id": "RDT-0003",
+      "topic": "Same-content multi-style UI gallery",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1pd45wi/designprompts_i_used_opus_45_to_generate_30/",
+      "related_resource_ids": [
+        "RES-0001",
+        "RES-0003"
+      ],
+      "observed_claims": [
+        "Holding data constant while changing style systems creates a useful comparison pattern."
+      ],
+      "counterpoints": [
+        "Prompt galleries can become aesthetic catalogs without production or accessibility evaluation."
+      ],
+      "source_date_hint": "2025-12",
+      "captured_at": "2026-08-22"
+    },
+    {
+      "id": "RDT-0004",
+      "topic": "Open-source UI kit discovery",
+      "url": "https://www.reddit.com/r/webdev/comments/1faq9iq/seeking_modern_clean_and_beautiful_opensource_ui/",
+      "related_resource_ids": [
+        "RES-0001",
+        "RES-0003",
+        "RES-0007",
+        "RES-0008"
+      ],
+      "observed_claims": [
+        "Developers seek framework-specific and framework-free component sources with different customization tradeoffs."
+      ],
+      "counterpoints": [
+        "Thread age and individual preferences limit authority."
+      ],
+      "source_date_hint": "2024-09",
+      "captured_at": "2026-08-22"
+    },
+    {
+      "id": "RDT-0005",
+      "topic": "ShapeCast due diligence",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1vdo5ol/shapecastio_offline_3d_asset_creator_like_meshy/",
+      "related_resource_ids": [
+        "RES-0017"
+      ],
+      "observed_claims": [
+        "The offline one-time-purchase proposition is attractive for rapid prototyping."
+      ],
+      "counterpoints": [
+        "The company and product were very new, and posters raised trust and provenance concerns."
+      ],
+      "source_date_hint": "2026-08",
+      "captured_at": "2026-08-22"
+    },
+    {
+      "id": "RDT-0006",
+      "topic": "Meshy versus Tripo user comparison favoring Tripo",
+      "url": "https://www.reddit.com/r/aigamedev/comments/1vgchlm/my_thoughts_on_meshy_vs_tripo3d/",
+      "related_resource_ids": [
+        "RES-0015",
+        "RES-0016"
+      ],
+      "observed_claims": [
+        "One experienced user preferred Tripo for segmentation, retopology, and polycount reduction."
+      ],
+      "counterpoints": [
+        "Single-user experience and changing model versions make this non-generalizable."
+      ],
+      "source_date_hint": "2026-08",
+      "captured_at": "2026-08-22"
+    },
+    {
+      "id": "RDT-0007",
+      "topic": "AI 3D comparison favoring Meshy",
+      "url": "https://www.reddit.com/r/meshyai/comments/1ph1dw3/reviewing_ai_3d_generators/",
+      "related_resource_ids": [
+        "RES-0015",
+        "RES-0016",
+        "RES-0020"
+      ],
+      "observed_claims": [
+        "Another comparison preferred Meshy over Tripo and Hunyuan."
+      ],
+      "counterpoints": [
+        "The conclusion directly conflicts with other recent comparisons, proving the need for matched-input testing."
+      ],
+      "source_date_hint": "2025-12",
+      "captured_at": "2026-08-22"
+    },
+    {
+      "id": "RDT-0008",
+      "topic": "Meshy, Tripo, and Rodin topology comparison",
+      "url": "https://www.reddit.com/r/3D_Printing/comments/1tjfo30/meshy_vs_tripo_vs_rodin_which_ai_3d_generator_has/",
+      "related_resource_ids": [
+        "RES-0015",
+        "RES-0016",
+        "RES-0019"
+      ],
+      "observed_claims": [
+        "Topology, UV cleanup, and downstream editability may matter more than generation speed."
+      ],
+      "counterpoints": [
+        "Reported timings and topology modes are tied to a specific test and service versions."
+      ],
+      "source_date_hint": "2026-05",
+      "captured_at": "2026-08-22"
+    },
+    {
+      "id": "RDT-0009",
+      "topic": "Professional 3D artist skepticism",
+      "url": "https://www.reddit.com/r/3Dmodeling/comments/1kxny9c/on_ai_3d_asset_generators_meshy_tripo_etc_any/",
+      "related_resource_ids": [
+        "RES-0015",
+        "RES-0016",
+        "RES-0019"
+      ],
+      "observed_claims": [
+        "Some experienced modelers report topology and style-control limitations and prefer conventional workflows."
+      ],
+      "counterpoints": [
+        "Usefulness can still be high for concepting, nonexistent objects, or low-stakes prototypes."
+      ],
+      "source_date_hint": "2025-06",
+      "captured_at": "2026-08-22"
+    },
+    {
+      "id": "RDT-0010",
+      "topic": "Official versus bundled LTX workflow",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1rz1u3j/psa_use_the_official_ltx_23_workflow_not_the/",
+      "related_resource_ids": [
+        "RES-0012",
+        "RES-0013"
+      ],
+      "observed_claims": [
+        "Users reported materially different results between official and bundled/default workflows."
+      ],
+      "counterpoints": [
+        "Anecdotal quality reports need controlled reproduction with pinned versions."
+      ],
+      "source_date_hint": "2026-03",
+      "captured_at": "2026-08-22"
+    },
+    {
+      "id": "RDT-0011",
+      "topic": "LTX strengths and limits in practice",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1t5p0ae/ltx_23_is_pretty_much_all_i_use_for_video_gen_at/",
+      "related_resource_ids": [
+        "RES-0012"
+      ],
+      "observed_claims": [
+        "Some users value LTX lighting and use it heavily for video generation."
+      ],
+      "counterpoints": [
+        "The same discussion notes wooden acting and current model limitations."
+      ],
+      "source_date_hint": "2026-05",
+      "captured_at": "2026-08-22"
+    },
+    {
+      "id": "RDT-0012",
+      "topic": "LTX professional viability debate",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/1rtdl55/im_sorry_but_ltx_still_isnt_a_professionally/",
+      "related_resource_ids": [
+        "RES-0012",
+        "RES-0013"
+      ],
+      "observed_claims": [
+        "Users disagree on whether LTX is professionally viable and propose control workflows to improve results."
+      ],
+      "counterpoints": [
+        "Professional viability depends on the task, cleanup budget, consistency requirement, and delivery standard."
+      ],
+      "source_date_hint": "2026-03",
+      "captured_at": "2026-08-22"
+    }
+  ]
+}

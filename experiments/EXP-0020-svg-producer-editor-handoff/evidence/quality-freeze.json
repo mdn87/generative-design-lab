@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-21T06:21:44.257877+00:00",
+  "advisory_only": true,
+  "quality": {
+    "B": {
+      "sha256": "898a01ea8b979d772c6eac5703bd6d30a3b4b32514ea0036e7622633742b9d62",
+      "checks": {
+        "editable_pair_reproduces": true,
+        "family_radius": true,
+        "resolution_flow": true,
+        "decision_at_all_three_nodes": true
+      }
+    },
+    "A": {
+      "sha256": "4f0618707b0f63bc9f750e404aa27b07711cd4cd0e49808cfdbdc4ac8fcba601",
+      "checks": {
+        "editable_pair_reproduces": true,
+        "family_radius": true,
+        "resolution_flow": true,
+        "decision_at_all_three_nodes": true
+      }
+    }
+  },
+  "decision_record_sha256": "3ab8641ed69a9f3322b7216b70919860277750e594f54f646645c32e285eb543"
+}

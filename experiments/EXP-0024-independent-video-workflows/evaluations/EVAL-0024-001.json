@@ -1,0 +1,56 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0024-001",
+  "experiment_id": "EXP-0024",
+  "run_id": "RUN-0024-001",
+  "rubric_id": "RUBRIC-MOTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Independent decoded-media check",
+    "provider": null,
+    "model": null,
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "production-format",
+      "score": null,
+      "verdict": "pass",
+      "observations": [
+        "The review copy decoded in full at 1280 × 720, 60 fps, 4 seconds. It contained 240 distinct decoded frames."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0024-independent-video-workflows/evidence/execution.json"
+      ],
+      "confidence": 1
+    },
+    {
+      "criterion_id": "motion-intent",
+      "score": null,
+      "verdict": "unknown",
+      "observations": [
+        "Matt judges the actual movement, identity and suitability at normal speed."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0024-independent-video-workflows/evidence/execution.json"
+      ],
+      "confidence": 0
+    }
+  ],
+  "overall": {
+    "recommendation": "inconclusive",
+    "confidence": 0,
+    "summary": "The decoder verifies a playable artifact. Human review establishes its usability.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "Distinct frames do not establish readable subject motion."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0024-independent-video-workflows/evidence/execution.json"
+  ],
+  "created_at": "2026-11-21T10:43:27.569397+00:00"
+}

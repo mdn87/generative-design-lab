@@ -1,0 +1,17 @@
+Create one square storyboard contact sheet containing exactly three equal wide horizontal cinematic panels stacked top to bottom, separated by simple clean dark gutters. No title, captions, labels, panel numbers, logo, symbols that resemble writing, speech balloons, or watermark.
+
+The silent sequence is “Mica at the Floodgate.” Keep the same synthetic subject and location unmistakably consistent across all three panels.
+
+Mica in every panel: one compact nonhumanoid inspection rover; low matte mustard-yellow trapezoid body; one large circular cyan lens centered on its front face; exactly two black rubber tank treads; one small red triangular warning decal on the front-left body panel; one slim folded black antenna along the top-right edge. No arms, legs, human face, wheels, cargo, text, or extra lights. Do not duplicate Mica. Preserve its proportions, feature count, feature placement, material, and color across panels.
+
+Location in every panel: the same abandoned glass-roof greenhouse at blue hour; shallow reflective water across the central aisle; parallel rows of overgrown rectangular planters; the same steel floodgate spanning the aisle; one restrained red emergency strip above the gate; coherent cool blue-gray ambient light with only the red gate accent. No people, animals, other vehicles, readable signs, or weather change.
+
+Camera continuity: remain on the same side of the greenhouse aisle, restrained cinematic perspective with no fisheye, and keep Mica traveling left to right in every frame. Grounded production-readable storyboard concept art with the same brush texture, render density, palette, and lighting logic throughout.
+
+TOP — wide establishing frame: Mica enters from the lower-left and approaches the closed floodgate at center-right. Cyan lens active, antenna folded.
+
+MIDDLE — medium side three-quarter frame: Mica pauses near center, still oriented left to right, and projects one narrow cyan scan beam onto the damaged latch of the still-closed floodgate. Its body does not transform.
+
+BOTTOM — medium-wide resolution frame: the same floodgate is now open and Mica crosses through toward the right edge. No scan beam; cyan lens active; antenna folded.
+
+Make the three actions visually legible without words. Preserve identity and environment continuity over decorative novelty. Render one finished square PNG sheet, fully opaque.

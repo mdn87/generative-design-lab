@@ -1,0 +1,71 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0015",
+  "title": "Fixed-Budget Batch Generation and Selection",
+  "slug": "fixed-budget-batch-generation-and-selection",
+  "status": "concluded",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Under a fixed generation budget, does wide-and-cheap candidate fan-out beat few-and-better candidates, and does more candidates improve the decision or just move labor into selection?",
+  "design_problem": "For one defined badge brief, spend the same budget two ways (many low-quality candidates vs few medium-quality candidates) and measure useful-result rate, best-of-set quality, and selection burden.",
+  "intended_deliverable": "Two equal-budget candidate batches, per-arm contact sheets, per-candidate cost/timing manifests, a usefulness assessment, best-of-set picks, and advisory cross-review of the selection outcome.",
+  "hypothesis": "Wide-and-cheap fan-out yields more raw candidates but a lower useful-result rate and higher selection burden; few-and-better yields a higher hit rate per candidate, and beyond a small number more candidates mostly move labor into selection rather than improving the best available result.",
+  "baseline": {
+    "type": "none",
+    "description": "The trivial reference is a single best-effort generation (n=1). This experiment compares two budget allocations for the same spend rather than against a manual baseline.",
+    "measured": false,
+    "metrics": {"active_time_minutes": null, "elapsed_time_minutes": null, "direct_cost": null, "revision_count": null, "quality_notes": "A single generation gives no selection choice; the comparison of interest is how a fixed budget is best allocated across candidates."},
+    "artifact_refs": [],
+    "notes": "Budget held approximately equal (~$0.13) across both arms; only the allocation changes."
+  },
+  "constraints": [
+    "Use one identical badge brief for both arms; change only the budget allocation.",
+    "Hold total spend approximately equal (~$0.13) across arms.",
+    "Preserve every candidate and record per-candidate sha256, byte size, wall time, and cost in a committed manifest.",
+    "Do not cherry-pick before recording; the full batch is the evidence.",
+    "Assess useful-result rate, best-of-set quality, and selection burden per arm."
+  ],
+  "variables": {
+    "independent": ["Budget allocation: 12 low-quality candidates vs 3 medium-quality candidates at equal spend."],
+    "controlled": ["Badge brief", "Model (gpt-image-1)", "Size (1024x1024)", "Total budget (~$0.13)", "Evaluation rubric"],
+    "dependent": ["Useful-result rate", "Best-of-set quality", "Selection burden (candidates to review)", "Total cost and latency", "Reproducibility"]
+  },
+  "success_criteria": [
+    {"id": "C01", "description": "Each arm yields at least one usable best-of-set badge meeting the brief.", "category": "handoff", "required_gate": true, "method": "human_review", "threshold": "A best pick per arm is a clean, centered, circular flat Mica badge with no text; handoff scores at least 3 of 4.", "evidence_needed": "Per-arm contact sheets, best-pick identification, and independent review.", "weight": null},
+    {"id": "C02", "description": "Useful-result rate is measured per arm.", "category": "process", "required_gate": true, "method": "hybrid", "threshold": "The count of candidates meeting the brief is recorded for each arm and the rates are compared.", "evidence_needed": "Contact sheets, manifests, and independent per-candidate assessment.", "weight": null},
+    {"id": "C03", "description": "Budget is held equal and cost/latency recorded.", "category": "cost_latency", "required_gate": true, "method": "measured", "threshold": "Both arms cost within a few cents of each other; per-arm candidate count and wall time are recorded.", "evidence_needed": "Per-candidate cost/timing manifests.", "weight": null},
+    {"id": "C04", "description": "Selection burden is characterized.", "category": "process", "required_gate": false, "method": "human_review", "threshold": "The review effort (candidates to inspect, ease of choosing the best) is described and compared across arms.", "evidence_needed": "Contact sheets and independent review.", "weight": null},
+    {"id": "C05", "description": "The best picks carry no policy or text defects.", "category": "policy_licensing", "required_gate": true, "method": "human_review", "threshold": "Best picks contain no text, no third-party marks, and a synthetic unbranded subject; policy-license scores at least 3 of 4.", "evidence_needed": "Best-pick inspection and independent review.", "weight": null},
+    {"id": "C06", "description": "The comparison yields an actionable allocation recommendation.", "category": "process", "required_gate": false, "method": "human_review", "threshold": "The evidence supports a defensible recommendation on when to prefer wide-cheap vs narrow-better; decision-value scores at least 3 of 4.", "evidence_needed": "Both contact sheets and independent review.", "weight": null}
+  ],
+  "linked_capability_ids": ["CAP-0011"],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {"role": "badge-brief", "path": "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt", "media_type": "text/plain", "status": "available", "sha256": "fc2878601a9c6324681e14113f3783aec65c891ac9296c00b964c2f3ca4a795d", "external_location": null, "byte_size": null, "notes": "Shared brief used identically by both arms."}
+  ],
+  "planned_runs": [
+    {"sequence": 1, "method": "Wide-cheap: 12 low-quality candidates", "changed_variable": "Budget allocation: wide-cheap-12-low", "purpose": "Measure useful-result rate and selection burden for many cheap candidates."},
+    {"sequence": 2, "method": "Narrow-better: 3 medium-quality candidates", "changed_variable": "Budget allocation: narrow-better-3-medium", "purpose": "Measure useful-result rate and best-of-set quality for few better candidates."}
+  ],
+  "human_verdict": {
+    "verdict": "conditionally_useful",
+    "decided_by": "Matthew Newman",
+    "decided_at": "2026-08-23",
+    "rationale": "Both equal-budget arms produced a usable, text-free, circular Mica badge (cleanup/handoff/policy gates passed). Wide-cheap (Arm A) advanced with a confident winner and surfaced the model's failure modes at ~25% hit rate and higher screening labor; narrow-better (Arm B) gave cleaner candidates but fewer options (consensus revise, decision-value 2). Both failed the repeatability gate because gpt-image-1 exposes no seed - a real but non-blocking limitation for a one-off pick. Recorded under a standing autonomous 'assume approval, keep cross-reviews' instruction.",
+    "conditions": ["Acceptable when exact-pixel reproducibility is not required (you pick once).", "Prefer wide-and-cheap fan-out to explore and surface failure modes; prefer few-and-better when per-candidate polish matters and screening time is scarce."],
+    "confidence": 0.8
+  },
+  "lessons": [
+    "For a flat, forgiving target (icons/badges), spending a fixed budget wide surfaces both a confident winner and the model's failure modes; more candidates add decision value up to a point, then mostly add screening labor.",
+    "Spending the same budget on fewer higher-quality candidates raises per-candidate polish and consistency but narrows the choice, which reviewers scored as lower decision-value.",
+    "gpt-image-1 exposes no seed, so hosted image batches are not reproducible; the chosen file, not the prompt, is the durable artifact.",
+    "The recurring identity-drift failure mode for Mica badges is round wheels rendered instead of tank treads, plus occasional squircle-vs-circle and perspective drift."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/conclusion.md",
+  "next_action": "Rerun the allocation test on a less forgiving high-fidelity target (e.g., a photoreal product hero) to test whether the wide-cheap advantage inverts when low-quality candidates collapse.",
+  "tags": ["batch-generation", "fixed-budget", "candidate-selection", "useful-result-rate", "gpt-image-1", "mica"]
+}

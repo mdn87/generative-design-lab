@@ -1,0 +1,82 @@
+{
+  "reason": "Matt wanted the problem-solving work itself to run independently in parallel. The coordinator had supplied the solution to both pilot lanes.",
+  "separate_from": "EXP-0024",
+  "unjudged": true,
+  "runs": [
+    {
+      "qualification": true,
+      "label": "Qualification",
+      "native_process_exit": null,
+      "technical_failures": [],
+      "model_inference_seconds": 45.844,
+      "movie_sha256": "17a6b7848fc61c2afa26aa5f8f46b3edef7fc3db54864c656e7ac817e36225ac",
+      "diagnostic_sha256": "3244f2c3c7b867ef310e362a7b7fc100687e10497a6b3aff6fba89dee9a79a14",
+      "human_judgment": null
+    },
+    {
+      "qualification": false,
+      "label": "A",
+      "native_process_exit": 1,
+      "technical_failures": [],
+      "model_inference_seconds": 49.39,
+      "movie_sha256": "44988b587a9e3eddfc0849ed286733f28b373f0d56c433f87e1385bec8552467",
+      "diagnostic_sha256": "8cce303d5557b368ebd49db5b8ca8e8daabb79c18093d7fe960f98ca07e81892",
+      "human_judgment": null
+    },
+    {
+      "qualification": false,
+      "label": "B",
+      "native_process_exit": 0,
+      "technical_failures": [],
+      "model_inference_seconds": 47.86,
+      "movie_sha256": "834eb6e74e8c76159fdd0c5ab1a8178badb0d31cc29670620205c212bb320e7c",
+      "diagnostic_sha256": "e05a1015961257e2ea23f5fe09ba0da82ce335bab53d2ebb6d0310d34cf05e1d",
+      "human_judgment": null
+    }
+  ],
+  "negative_and_positive_controls": {
+    "old-A": {
+      "failed_checks": [
+        "delivery_format",
+        "shaft_visible_and_single",
+        "readable_rightward_sweep",
+        "start_and_settle",
+        "smooth_out_and_back",
+        "shaft_stays_defined",
+        "protected_rover_detail",
+        "locked_scene_and_mount"
+      ],
+      "sha256": "1b744c096b5b6a8aafdea4cfd2c345c05d6b61ec119f5d49cc3974813496ce31"
+    },
+    "old-B": {
+      "failed_checks": [
+        "delivery_format",
+        "shaft_visible_and_single",
+        "readable_rightward_sweep",
+        "start_and_settle",
+        "smooth_out_and_back",
+        "shaft_stays_defined",
+        "protected_rover_detail",
+        "locked_scene_and_mount"
+      ],
+      "sha256": "1b744c096b5b6a8aafdea4cfd2c345c05d6b61ec119f5d49cc3974813496ce31"
+    },
+    "static": {
+      "failed_checks": [
+        "readable_rightward_sweep"
+      ],
+      "sha256": "1ee8a84fc5fa9105510bace84dbbb9acf3553cb8dd2b9504e9a7a49842001c42"
+    },
+    "blur": {
+      "failed_checks": [
+        "shaft_stays_defined",
+        "protected_rover_detail"
+      ],
+      "sha256": "9cedb87a4298830f6bd470ad3eea31e967e129b77d5d1900e0e21f8c522192d2"
+    },
+    "sharp": {
+      "failed_checks": [],
+      "sha256": "e78de0a7a5da16263abd346330c7b82b511f555417deb0a9f17befe35bbae2a4"
+    }
+  }
+}

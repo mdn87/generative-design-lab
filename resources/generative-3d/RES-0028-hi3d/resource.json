@@ -1,0 +1,83 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0028",
+  "name": "Hi3D",
+  "category": "generative-3d",
+  "resource_type": "hosted-service",
+  "status": "planned-test",
+  "summary": "Hosted high-resolution image-to-3D service (Hitem3D, rebranded Hi3D in 2026 by Math Magic) producing detailed textured meshes with PBR materials.",
+  "roles": [
+    "3d-generation-backend",
+    "image-to-3d",
+    "hosted-quality-candidate",
+    "api-backend"
+  ],
+  "modalities": [
+    "3d",
+    "image"
+  ],
+  "access": {
+    "delivery": [
+      "web",
+      "api"
+    ],
+    "commercial_model": "subscription",
+    "local_execution": false,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "commercial-proprietary",
+    "code_license": null,
+    "model_license": "Hosted service terms",
+    "asset_license": "Output rights depend on current plan and terms",
+    "requires_review": true,
+    "notes": "Hitem3D and Hi3D name the same product after a 2026 rebrand; hitem3d.ai still resolves. Record plan, credit cost, model revision, and retention policy for every test. Do not hard-code prices."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://www.hitem3d.ai/",
+      "kind": "official"
+    },
+    {
+      "label": "Pricing",
+      "url": "https://www.hitem3d.ai/pricing",
+      "kind": "pricing"
+    },
+    {
+      "label": "Hi3D research paper (video-diffusion image-to-3D)",
+      "url": "https://arxiv.org/abs/2409.07452",
+      "kind": "paper"
+    }
+  ],
+  "candidate_use_cases": [
+    "Hosted quality arm for the hosted-versus-rented 3D benchmark (EXP-0017).",
+    "High-resolution image-to-3D concept assets when a rented GPU is not warranted.",
+    "Compare hosted mesh detail, PBR channels, and cleanup time against open-weight runs on rented NVIDIA GPUs."
+  ],
+  "known_risks": [
+    "Marketing resolution claims do not establish production-ready topology, UV, or manifold state.",
+    "Cloud upload, asset retention, credit burn, and commercial terms require review before spending.",
+    "The name Hi3D also refers to an unrelated academic model (arXiv 2409.07452); keep the hosted product distinct in records."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0017",
+      "role": "Hosted quality candidate in the four-way 3D benchmark.",
+      "status": "planned"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-24",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "generative-3d",
+    "hosted-service",
+    "image",
+    "hosted-quality-candidate"
+  ]
+}

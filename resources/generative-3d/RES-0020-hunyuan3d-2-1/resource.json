@@ -1,0 +1,70 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0020",
+  "name": "Hunyuan3D 2.1",
+  "category": "generative-3d",
+  "resource_type": "open-weight-model",
+  "status": "watchlist",
+  "summary": "Openly released image-to-3D framework with shape generation, PBR texture synthesis, weights, and training code.",
+  "roles": [
+    "local-3d-generation",
+    "image-to-3d",
+    "research-baseline",
+    "fine-tuning-candidate"
+  ],
+  "modalities": [
+    "3d",
+    "image"
+  ],
+  "access": {
+    "delivery": [
+      "model-weights",
+      "source-code",
+      "api-server"
+    ],
+    "commercial_model": "community-license",
+    "local_execution": true,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "community-license",
+    "code_license": "Repository-specific",
+    "model_license": "Tencent Hunyuan 3D 2.1 Community License",
+    "asset_license": "Input and output rights remain use-case dependent",
+    "requires_review": true,
+    "notes": "The license has territorial exclusions and other restrictions. Legal review is required before production use."
+  },
+  "links": [
+    {
+      "label": "Official repository",
+      "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+      "kind": "repository"
+    },
+    {
+      "label": "License",
+      "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/LICENSE",
+      "kind": "license"
+    }
+  ],
+  "candidate_use_cases": [
+    "Local/rented-GPU image-to-3D benchmark.",
+    "Compare open-weight output and operational cost against hosted services."
+  ],
+  "known_risks": [
+    "High compute and environment complexity.",
+    "Nonstandard community license and territorial exclusions."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "generative-3d",
+    "image",
+    "open-weight-model"
+  ]
+}

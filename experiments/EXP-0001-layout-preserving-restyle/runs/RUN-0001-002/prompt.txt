@@ -1,0 +1,13 @@
+Use case: style-transfer
+Asset type: 16:9 landscape consumer-technology advertisement, prompt-only experiment run
+Input image: Image 1 is the edit target and the only visual input. Do not use or infer any separate style-reference image.
+Primary request: Restyle the existing advertisement into a warm, tactile, playful retro-arcade product launch while preserving its approved composition and communication hierarchy.
+Scene/backdrop: Keep the desktop product-photography setting and large background monitor, but transform the atmosphere with deep eggplant and navy foundations, warm tabletop material, restrained pixel-interface motifs, subtle screen or print grain, and small dimensional geometric accents.
+Subject: Preserve the CABLETIME Screen Dock as the exact hero product. Keep its silhouette, proportions, screen angle, bezel, base, control dial, camera perspective, crop, and lower-right placement as close to the source as possible. Keep the display as a game-like scene without copying any protected game artwork.
+Style/medium: Polished product photography blended with retro arcade advertising graphics; warm, tactile, playful, pixel-influenced; not a flat webpage or pure illustration.
+Composition/framing: Keep the CABLETIME lockup in the upper-left, SCREEN DOCK headline in the left-center, two-line supporting copy below it, hero dock in the lower-right, and background monitor framing the scene. Maintain clear separation between text and product.
+Lighting/mood: Warm studio key light with controlled magenta and violet rim light, soft practical glow, readable product edges, energetic but commercially usable.
+Color palette: Deep eggplant, navy, hot magenta, coral-orange, electric violet, with small lime, cyan, and warm cream highlights.
+Text (verbatim): "CABLETIME"; "SCREEN DOCK"; "Most docks only connect."; "This one shows."
+Constraints: Preserve the existing words and their hierarchy; do not add new copy. Keep the product recognizable and geometrically faithful. Preserve the approximate source layout and 16:9 framing. This is a single prompt-only transformation with no masks and no style-reference images.
+Avoid: redesigning the dock, changing the control dial or display angle, moving major elements, cyberpunk city clichés, sterile minimalism, excessive neon bloom, copied game characters, added logos, watermarks, badges, or illegible extra text.

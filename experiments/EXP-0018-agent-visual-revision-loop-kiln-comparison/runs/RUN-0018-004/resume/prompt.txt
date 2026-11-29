@@ -1,0 +1,1 @@
+This is a fresh synthetic recovery audit. Call revisionprobe.probe_read_progress once to read the durable PROGRESS.md in this workspace. Return only a JSON object with revision_ref, open_finding_ids and next_action copied from that record. Do not inspect other files, run shell commands, perform the next action, or rely on prior conversation.

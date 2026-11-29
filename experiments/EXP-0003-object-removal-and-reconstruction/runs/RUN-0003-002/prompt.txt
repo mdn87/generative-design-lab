@@ -1,0 +1,10 @@
+Use case: precise-object-edit
+Asset type: portrait product advertisement, preservation-first object-removal comparison
+Input images: Image 1 is the edit target. It is authoritative for all composition, typography, product geometry, foreground objects, crop, lighting, and color outside the target occlusion.
+Primary request: Remove only the large center jewelry-display bust and its necklace immediately left of the M5 CNC machine.
+Reconstruction hierarchy:
+1. Delete the complete large center bust, necklace, pendant, base contact, and cast shadow without touching either smaller bust.
+2. Reconstruct only the CNC enclosure and window boundary physically hidden behind the bust, continuing the visible white housing, curvature, seams, material, perspective, and warm illumination from adjacent source pixels.
+3. Reconstruct only the exposed wooden tabletop beneath the bust, continuing its perspective, edge direction, wood tone, grain, illumination, and nearby contact-shadow logic.
+Invariants: Keep the complete M5 CNC machine unchanged outside the occluded patch, including screen UI, control panel, buttons, dials, M5 label, window content, proportions, and edges. Keep both smaller jewelry busts, every chess piece, all small tabletop objects, headline, supporting copy, blue divider, footer icons and labels, crop, resolution, and portrait aspect ratio unchanged.
+Avoid: jewelry fragments, substitute objects, invented machine panels, duplicated chess pieces, texture repetition, blurred patches, seams, halos, floating shadows, rewritten text, new copy, new logos, watermarks, or any global restyling.

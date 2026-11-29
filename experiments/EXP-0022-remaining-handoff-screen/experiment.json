@@ -1,0 +1,230 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0022",
+  "title": "First-submission handoff screen across the remaining design workloads",
+  "slug": "remaining-handoff-screen",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-11-21",
+  "updated_at": "2026-11-21",
+  "question": "How do first-submission design quality, human visual preference and end-to-end resource use compare across the two handoff methods?",
+  "design_problem": "Apply matched producer and fresh-editor handoffs to distinct design revisions from the archived coordinator queue.",
+  "intended_deliverable": "One blind comparison per qualified workload, a record of every failed or partial first submission, and an explicit qualification result for every queued case.",
+  "hypothesis": "The representation of upstream design decisions may affect how a fresh editor realizes them, with preparation costs and first-attempt quality that vary by workload.",
+  "baseline": {
+    "type": "existing_asset",
+    "description": "The ordinary design handoff is the comparison route for each qualified case.",
+    "measured": true,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "Each qualified pair uses its own frozen source case. Aggregate quality and cost judgments await the human ballot and accounting."
+    },
+    "artifact_refs": [],
+    "notes": "The ordinary route's assigned letter is private for each case until Matt votes."
+  },
+  "constraints": [
+    "Retain the first submission and errors. A selected later repair or replication is a separate observation.",
+    "All creative assets and case-specific source text stay private. Blind letters are independently assigned per case.",
+    "Matt requested the remaining screen as a batch. The coordinator proposed the individual workloads. Matt has selected no follow-up replication."
+  ],
+  "variables": {
+    "independent": [
+      "Ordinary written handoff or verified TORC projection of that note."
+    ],
+    "controlled": [
+      "Per-case source files, work order, local grants, producer and fresh-editor configuration, and frozen evaluator."
+    ],
+    "dependent": [
+      "First-submission file and visual gates, blind human preference, and reconciled end-to-end usage after voting."
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "Preserve every qualified first submission.",
+      "category": "process",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "The two preallocated submissions each have a frozen receipt and a recorded quality outcome, including a genuine failure.",
+      "evidence_needed": "Qualification, dispatch, candidate and assessment checksums."
+    },
+    {
+      "id": "C02",
+      "description": "Collect independent human visual judgments before revealing allocations.",
+      "category": "handoff",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "The frozen review permits a preference, tie, neither or skip for each available pair.",
+      "evidence_needed": "Neutral browser freeze and a subsequent ballot."
+    },
+    {
+      "id": "C03",
+      "description": "Account for the full cost boundary separately.",
+      "category": "cost_latency",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Reconcile native response counts through blind delivery and include preparation and shared work, or mark the affected total unknown.",
+      "evidence_needed": "Private lifecycle and reconciliation receipts plus the later accounting record."
+    }
+  ],
+  "linked_capability_ids": [],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "frozen-study-protocol",
+      "path": "experiments/EXP-0022-remaining-handoff-screen/protocol.md",
+      "media_type": "text/markdown",
+      "status": "available",
+      "sha256": "f07e3e03e918e014363804657cd7e8b071abc747b7d1df3b313c4da6e01ec4fb",
+      "byte_size": 1817,
+      "external_location": null
+    },
+    {
+      "role": "blind-delivery-freeze",
+      "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/batch-blind-freeze.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "7812f1764f442673179f93d66a2381722bd5e5c9924a2220a39991c97b3d24af",
+      "byte_size": 5827,
+      "external_location": null
+    },
+    {
+      "role": "case-qualification-and-inputs",
+      "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/qualification.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "f02991cb413a051e63ed3624009a4fdcaa5b79d6cc355d403a5a604436316fe2",
+      "byte_size": 69910,
+      "external_location": null
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Per-case blind submission A",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0008 if qualified."
+    },
+    {
+      "sequence": 2,
+      "method": "Per-case blind submission B",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0008 if qualified."
+    },
+    {
+      "sequence": 3,
+      "method": "Per-case blind submission A",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0003 if qualified."
+    },
+    {
+      "sequence": 4,
+      "method": "Per-case blind submission B",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0003 if qualified."
+    },
+    {
+      "sequence": 5,
+      "method": "Per-case blind submission A",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0004 if qualified."
+    },
+    {
+      "sequence": 6,
+      "method": "Per-case blind submission B",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0004 if qualified."
+    },
+    {
+      "sequence": 7,
+      "method": "Per-case blind submission A",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0009 if qualified."
+    },
+    {
+      "sequence": 8,
+      "method": "Per-case blind submission B",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0009 if qualified."
+    },
+    {
+      "sequence": 9,
+      "method": "Per-case blind submission A",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0010 if qualified."
+    },
+    {
+      "sequence": 10,
+      "method": "Per-case blind submission B",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0010 if qualified."
+    },
+    {
+      "sequence": 11,
+      "method": "Per-case blind submission A",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0011 if qualified."
+    },
+    {
+      "sequence": 12,
+      "method": "Per-case blind submission B",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0011 if qualified."
+    },
+    {
+      "sequence": 13,
+      "method": "Per-case blind submission A",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0012 if qualified."
+    },
+    {
+      "sequence": 14,
+      "method": "Per-case blind submission B",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0012 if qualified."
+    },
+    {
+      "sequence": 15,
+      "method": "Per-case blind submission A",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0013 if qualified."
+    },
+    {
+      "sequence": 16,
+      "method": "Per-case blind submission B",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0013 if qualified."
+    },
+    {
+      "sequence": 17,
+      "method": "Per-case blind submission A",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0018 if qualified."
+    },
+    {
+      "sequence": 18,
+      "method": "Per-case blind submission B",
+      "changed_variable": "Editor startup handoff",
+      "purpose": "First submission for source EXP-0018 if qualified."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "The saved blind ballot split two wins per method, with four ties and both motion clips unusable. TORC used 46,674 more tokens across the nine comparisons (+0.1481%).",
+    "Matt selected the poster for possible replication on a different reference and subsequently prioritized an end-to-end video production trial. The criterion that decoded frames differ missed the visibly blurred motion."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0022-remaining-handoff-screen/conclusion.md",
+  "next_action": "See human-results.md for the recorded ballot. EXP-0023 follows the motion failure through a guided production and revision process. Retain the poster choice for later.",
+  "tags": [
+    "paired-screen",
+    "first-submission",
+    "handoff",
+    "blind-review"
+  ]
+}

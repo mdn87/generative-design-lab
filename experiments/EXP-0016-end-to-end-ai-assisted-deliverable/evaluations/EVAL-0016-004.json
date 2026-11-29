@@ -1,0 +1,161 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0016-004",
+  "experiment_id": "EXP-0016",
+  "run_id": "RUN-0016-003",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Advisory cross-review consensus",
+    "provider": "codex-team",
+    "model": "deterministic review aggregation",
+    "version": "1.0.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0016-001, EVAL-0016-002, EVAL-0016-003 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.89
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0016-001, EVAL-0016-002, EVAL-0016-003 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.87
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0016-001, EVAL-0016-002, EVAL-0016-003 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.88
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0016-001, EVAL-0016-002, EVAL-0016-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 4, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.82
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0016-001, EVAL-0016-002, EVAL-0016-003 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.83
+    },
+    {
+      "criterion_id": "editability",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0016-001, EVAL-0016-002, EVAL-0016-003 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.92
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.87,
+    "summary": "Aggregated independent advisory reviews EVAL-0016-001, EVAL-0016-002, EVAL-0016-003. This is not a human verdict.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "Agreement among advisory reviewers does not replace human final authority.",
+    "The aggregation preserves majority agreement and reports ties as inconclusive."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T14:21:13Z"
+}

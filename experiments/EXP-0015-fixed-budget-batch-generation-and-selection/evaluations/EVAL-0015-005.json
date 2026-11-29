@@ -1,0 +1,176 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0015-005",
+  "experiment_id": "EXP-0015",
+  "run_id": "RUN-0015-002",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Production and cost lens",
+    "provider": "Anthropic",
+    "model": "Claude Opus 4.8 workflow subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "cleanup-burden",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Best pick (med-01) has the cleanest, most uniform stroke weight of any candidate across both arms: crisp outline, no wobble, flat fills, tight lens with a single clean highlight.",
+        "All brief elements present without artifacts: mustard trapezoid, cyan lens, red triangle, ball-tipped antenna, black tread, solid circle, no text.",
+        "Two deviations require touch-up if the brief is read strictly: it renders ONE continuous tread rather than 'two black tank treads', and the circle is amber/mustard (near the body color) rather than a neutral/blue ground \u2014 a designer may want to swap the ground for contrast. Both are minutes of vector cleanup, well within a recreate-from-scratch threshold, not zero.",
+        "Not a 4: it does not remove downstream work outright given the single-tread and same-hue-ground nits."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "criterion_id": "repeatability",
+      "score": 0,
+      "verdict": "fail",
+      "observations": [
+        "Measured fact: gpt-image-1 exposes no seed, so re-running this exact prompt yields a different set of 3 candidates every time.",
+        "This is a hard, non-negotiable reproducibility failure identical for both arms \u2014 the specific med-01 asset cannot be regenerated on demand.",
+        "Manifest records per-candidate sha256 hashes, which fingerprints the delivered files but does NOT enable reproduction of the generation.",
+        "Mitigation for production: the exact output PNGs must be archived as the source of truth since the batch cannot be re-derived."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "cost-latency",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Manifest total_cost_usd = 0.1286 for 3 candidates at 0.04288 each, holding the ~$0.13 budget as designed.",
+        "Per-candidate wall times 15.1s / 14.0s / 10.9s (avg ~13.3s), materially faster per image than Arm A's ~19.8s avg, and total turnaround is far shorter (3 renders vs 12).",
+        "Material advantage for production turnaround: fewer, faster, higher-quality renders means quicker to a shippable pick with less pipeline/review time.",
+        "Cost-per-usable-asset is favorable: all 3 are usable, so ~$0.043 per usable candidate."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "med-01 is a flat, front-facing, centered 1024x1024 badge delivered as a flat PNG asset \u2014 directly usable as an app-icon badge with routine prep.",
+        "Composition is well-centered inside the solid circle with even margins, unlike med-02 which is pushed up-left and carries a drop shadow that would need removal for a truly flat asset.",
+        "Handoff caveats: PNG has a baked-in circle background (no transparency/alpha), and the amber ground sits close to the body hue, so an icon-set integrator may need to isolate or recolor the ground. Routine, not simpler-than-baseline.",
+        "Single continuous tread vs the specified 'two treads' is a spec-fidelity note the receiver should sign off on before shipping."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.82
+    },
+    {
+      "criterion_id": "policy-license",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "No text, letterforms, watermarks, logos, or recognizable third-party marks on med-01 \u2014 satisfies the NO-text constraint.",
+        "Generic stylized rover iconography; no obvious trademarked or copyrighted character likeness.",
+        "Standard gpt-image-1 generated-content usage terms apply as with any candidate in this experiment; no candidate-specific blocking issue observed.",
+        "No blocking policy/license flag on the best pick."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "criterion_id": "decision-value",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Reviewer tally for this arm: useful 3/3; best pick: Center tile (med-01).",
+        "3 medium candidates are all on-brief and all usable, giving a clear, low-labor decision: med-01 is the obvious winner on line-weight and centering with minimal comparison effort.",
+        "The small count surfaces real variation worth a decision (two-block tread in med-00 vs single continuous tread in med-01/med-02; amber vs blue ground; trapezoid vs squarish vs triangular body), so the choice is informed rather than blind.",
+        "Downside vs a larger batch: with only 3 samples the arm cannot reveal the full range of failure modes or offer a same-composition alternate if the pick is rejected \u2014 less option coverage than Arm A's 12.",
+        "Net: strongly supports a confident single pick with almost no selection labor, but does not go beyond that to expose the option space, so a 3 rather than 4."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+      ],
+      "confidence": 0.8
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.83,
+    "summary": "Arm B (3 medium candidates, $0.1286) is a high-hit-rate arm: all 3 candidates meet the brief and med-01 (center) is a genuinely clean, ship-ready badge with the best uniform line weight and centering of anything across both arms. From a production lens the arm wins on cost-per-usable-asset and turnaround (avg 13.3s/render, 3 renders total vs 12). The best pick needs only light cleanup: it renders one continuous tread rather than the specified two, and its circle ground is amber/near-body-hue with no alpha, so a designer may recolor or isolate the ground. The unavoidable blocker for reproducibility applies equally to both arms \u2014 gpt-image-1 has no seed, so the batch cannot be regenerated and the delivered PNGs must be archived as source of truth. Overall I advance med-01 as the deliverable, contingent on archiving the asset and a quick sign-off on the single-tread deviation.",
+    "blocking_failures": [
+      "Reproducibility: gpt-image-1 exposes no seed, so this exact batch/pick cannot be regenerated \u2014 the med-01 PNG must be archived as the immutable source asset."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "The reviewer inspected the per-arm contact sheets and reported useful 3/3 for this arm; it did not open every full-resolution candidate individually.",
+    "can_see_images was reported as True."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+    "rubrics/production-readiness-v1.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-002/run.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-manifest.json"
+  ],
+  "created_at": "2026-08-23T14:07:07Z"
+}

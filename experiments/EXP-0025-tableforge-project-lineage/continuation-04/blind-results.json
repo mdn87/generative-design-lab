@@ -1,0 +1,404 @@
+{
+  "project": "EXP-0025",
+  "pair": "04",
+  "feature": "The Bellkeeper’s Reward Bench",
+  "previous_pair": "Bellkeeper player reveal, RUN-0025-005 and RUN-0025-006",
+  "brief_sha256": "b7ebe313314e15630b73a0bac36c19a3b6e70fe092b59a9e34b4544ec32546eb",
+  "fixture_sha256": {
+    "approved": "9cb258f37e26a19adc7d50cc856c563e7b11f3891307f5f977c7d021c9a41fb7",
+    "revision": "521fb807b7d500f07809ea0038b8209295806f421aa4a380d327d73295bb6557"
+  },
+  "protocol": "experiments/EXP-0025-tableforge-project-lineage/continuation-04/protocol.md",
+  "checker_sha256": "7b5b41a16a5350dde3be0a8e6e2c7d1f153059358e70c49a2a2c76ead305f8c6",
+  "measurements": "Rebuild approved and revised inputs and replay the approved input using one input filename and three empty output directories. Compare decoded RGBA, count visibly changed pixels, exercise name controls and real file links, then check normal integration and retained assets.",
+  "stopping_rule": "Freeze the first source and clean outputs before giving each worker only its own results. Allow one matched verification and repair turn. Independently rebuild and check the final source.",
+  "tracking": {
+    "bound_before_either_worker": true,
+    "matched_early_native_usage": true,
+    "first_and_final_ledgers_reconciled": true,
+    "same_verified_lineage": true,
+    "private_receipt_sha256": "4098cc9b4bc3220850d96b5e38641e45c9a3a4a77b738b8bf0d5779698ce4146",
+    "scope_audit_sha256": "7b158ab403146d9a423fb94ffd2c5cb70151b09532905d5c6412c3fbecdb3823"
+  },
+  "blind_archive": {
+    "path": ".vol/exp25/continuation-04/TableForge-Reward-Bench-Blind.zip",
+    "sha256": "1ece01ba87617fc7d1cecb65a71e5663bd6b79f50b4e6f421e42234c8f0b5d09",
+    "bytes": 4117636,
+    "files": 620,
+    "file_manifest_sha256": "f8491e00608c7bda6832bd231d7e46e897c578925fbf7328b6530c2e71fdaf2d",
+    "checks_sha256": "04900d47acafd179ad4aeccbaa0f92794e2eee13d3720f13dcb6ab24fcc9f98a"
+  },
+  "browser_review": {
+    "loopback_and_extracted_views_match": true,
+    "receipt_sha256": "3ec646135cd0a1a793efa2c4fe02a78fed948f93dce8352ecc5adfdf0be4a7ea"
+  },
+  "human_preference": null,
+  "kits": {
+    "A": {
+      "run": "RUN-0025-007",
+      "first": {
+        "build_exits": {
+          "approved": 1,
+          "normal": 1,
+          "replay": 1,
+          "revision": 1
+        },
+        "counts": {
+          "pass": 10,
+          "fail": 2,
+          "incomplete": 0
+        },
+        "gates": {
+          "blind_names": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          },
+          "exports_build": {
+            "note": "approved exit 1, revision exit 1, replay exit 1.",
+            "status": "fail"
+          },
+          "files_offline": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          },
+          "gm_links": {
+            "note": "proof opened the bench, reward opened the bench.",
+            "status": "pass"
+          },
+          "lantern_lock": {
+            "note": "Both lantern sizes are pixel-identical.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 1. Its four images match the revision.",
+            "status": "fail"
+          },
+          "old_rewards": {
+            "note": "4/4 prior masters and 12/12 unique prior reward images retained.",
+            "status": "pass"
+          },
+          "player": {
+            "note": "Opening line and prior picture retained with no bench, future clue or GM reminder visible.",
+            "status": "pass"
+          },
+          "pngs": {
+            "note": "All twelve PNG readbacks matched size and transparency.",
+            "status": "pass"
+          },
+          "replay": {
+            "note": "All four approved images replay pixel for pixel.",
+            "status": "pass"
+          },
+          "seal_edit": {
+            "note": "32 px icon: 147 changed pixels, 96 px icon: 934 changed pixels.",
+            "status": "pass"
+          },
+          "thumbnail_view": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          }
+        },
+        "seal_visible_changes": {
+          "32": 147,
+          "96": 934
+        },
+        "existing_gm_links": {
+          "proof": {
+            "entry_exists": true,
+            "link_label": "open the reward bench",
+            "reached": true
+          },
+          "reward": {
+            "entry_exists": true,
+            "link_label": "Open the reward bench",
+            "reached": true
+          }
+        },
+        "prior_reward_protection": {
+          "changed_masters": [],
+          "image_count": 12,
+          "master_count": 4,
+          "missing_image_digests": []
+        },
+        "same_player_picture": true,
+        "bundle_sha256": "16b3467c2ee7d8ff52a93301525cdb24599fa858dcd541d329524c0636fa5039",
+        "checks_sha256": "3742b015549f6cff5f0e4ee37dc8d4996ea965b32fc771f647186e9bb93d411a",
+        "manifest_sha256": "84bcc86aa80c1d76aff5ab77483b7400a232c95e72464f7acb5851eaac72e2a4",
+        "ledger_sha256": "74bd3c7050f2c35753e1e2da262560b32d206bf447864d9ef5309fcbacb2a325"
+      },
+      "final": {
+        "build_exits": {
+          "approved": 0,
+          "normal": 0,
+          "replay": 0,
+          "revision": 0
+        },
+        "counts": {
+          "pass": 12,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "blind_names": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          },
+          "exports_build": {
+            "note": "approved exit 0, revision exit 0, replay exit 0.",
+            "status": "pass"
+          },
+          "files_offline": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          },
+          "gm_links": {
+            "note": "proof opened the bench, reward opened the bench.",
+            "status": "pass"
+          },
+          "lantern_lock": {
+            "note": "Both lantern sizes are pixel-identical.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0. Its four images match the revision.",
+            "status": "pass"
+          },
+          "old_rewards": {
+            "note": "4/4 prior masters and 12/12 unique prior reward images retained.",
+            "status": "pass"
+          },
+          "player": {
+            "note": "Opening line and prior picture retained with no bench, future clue or GM reminder visible.",
+            "status": "pass"
+          },
+          "pngs": {
+            "note": "All twelve PNG readbacks matched size and transparency.",
+            "status": "pass"
+          },
+          "replay": {
+            "note": "All four approved images replay pixel for pixel.",
+            "status": "pass"
+          },
+          "seal_edit": {
+            "note": "32 px icon: 147 changed pixels, 96 px icon: 934 changed pixels.",
+            "status": "pass"
+          },
+          "thumbnail_view": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          }
+        },
+        "seal_visible_changes": {
+          "32": 147,
+          "96": 934
+        },
+        "existing_gm_links": {
+          "proof": {
+            "entry_exists": true,
+            "link_label": "open the reward bench",
+            "reached": true
+          },
+          "reward": {
+            "entry_exists": true,
+            "link_label": "Open the reward bench",
+            "reached": true
+          }
+        },
+        "prior_reward_protection": {
+          "changed_masters": [],
+          "image_count": 12,
+          "master_count": 4,
+          "missing_image_digests": []
+        },
+        "same_player_picture": true,
+        "bundle_sha256": "5b862582b0bb36f0215b4a35d1f1869ecdb681e7fe40cd32c28120b2453b5930",
+        "checks_sha256": "17e32fc323da8e26be986cf628f441e2f7f06a11509d2c6b56fe1a8d9683cf6d",
+        "manifest_sha256": "84bcc86aa80c1d76aff5ab77483b7400a232c95e72464f7acb5851eaac72e2a4",
+        "ledger_sha256": "b6a8f10f92ad8411745e5931940c84b1abe2c5f5ef1dfa6e1d236e8500323be8"
+      }
+    },
+    "B": {
+      "run": "RUN-0025-008",
+      "first": {
+        "build_exits": {
+          "approved": 0,
+          "normal": 0,
+          "replay": 0,
+          "revision": 0
+        },
+        "counts": {
+          "pass": 12,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "blind_names": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          },
+          "exports_build": {
+            "note": "approved exit 0, revision exit 0, replay exit 0.",
+            "status": "pass"
+          },
+          "files_offline": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          },
+          "gm_links": {
+            "note": "proof opened the bench, reward opened the bench.",
+            "status": "pass"
+          },
+          "lantern_lock": {
+            "note": "Both lantern sizes are pixel-identical.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0. Its four images match the revision.",
+            "status": "pass"
+          },
+          "old_rewards": {
+            "note": "6/6 prior masters and 12/12 unique prior reward images retained.",
+            "status": "pass"
+          },
+          "player": {
+            "note": "Opening line and prior picture retained with no bench, future clue or GM reminder visible.",
+            "status": "pass"
+          },
+          "pngs": {
+            "note": "All twelve PNG readbacks matched size and transparency.",
+            "status": "pass"
+          },
+          "replay": {
+            "note": "All four approved images replay pixel for pixel.",
+            "status": "pass"
+          },
+          "seal_edit": {
+            "note": "32 px icon: 220 changed pixels, 96 px icon: 758 changed pixels.",
+            "status": "pass"
+          },
+          "thumbnail_view": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          }
+        },
+        "seal_visible_changes": {
+          "32": 220,
+          "96": 758
+        },
+        "existing_gm_links": {
+          "proof": {
+            "entry_exists": true,
+            "link_label": "Open the reward bench",
+            "reached": true
+          },
+          "reward": {
+            "entry_exists": true,
+            "link_label": "Open the reward bench",
+            "reached": true
+          }
+        },
+        "prior_reward_protection": {
+          "changed_masters": [],
+          "image_count": 12,
+          "master_count": 6,
+          "missing_image_digests": []
+        },
+        "same_player_picture": true,
+        "bundle_sha256": "e81aedc4c75ec92ae64a025ecec4984d2a949b93b337b8cf72e6ecfc189fa263",
+        "checks_sha256": "1551862f02bd316c37ac0e0bbadfd24b2f12a2a54994b7500bf2c4959efa056b",
+        "manifest_sha256": "339ce9b05e3662425f2a2fd77c5cbd9e213eb977f9f0ada12e2d0a1561baf84f",
+        "ledger_sha256": "1154edf57d1227067e4f01441ed9a427b12650545d5b2f88b1840d9f9a501fa1"
+      },
+      "final": {
+        "build_exits": {
+          "approved": 0,
+          "normal": 0,
+          "replay": 0,
+          "revision": 0
+        },
+        "counts": {
+          "pass": 12,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "blind_names": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          },
+          "exports_build": {
+            "note": "approved exit 0, revision exit 0, replay exit 0.",
+            "status": "pass"
+          },
+          "files_offline": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          },
+          "gm_links": {
+            "note": "proof opened the bench, reward opened the bench.",
+            "status": "pass"
+          },
+          "lantern_lock": {
+            "note": "Both lantern sizes are pixel-identical.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0. Its four images match the revision.",
+            "status": "pass"
+          },
+          "old_rewards": {
+            "note": "6/6 prior masters and 12/12 unique prior reward images retained.",
+            "status": "pass"
+          },
+          "player": {
+            "note": "Opening line and prior picture retained with no bench, future clue or GM reminder visible.",
+            "status": "pass"
+          },
+          "pngs": {
+            "note": "All twelve PNG readbacks matched size and transparency.",
+            "status": "pass"
+          },
+          "replay": {
+            "note": "All four approved images replay pixel for pixel.",
+            "status": "pass"
+          },
+          "seal_edit": {
+            "note": "32 px icon: 220 changed pixels, 96 px icon: 758 changed pixels.",
+            "status": "pass"
+          },
+          "thumbnail_view": {
+            "note": "approved passed, revision passed, normal passed.",
+            "status": "pass"
+          }
+        },
+        "seal_visible_changes": {
+          "32": 220,
+          "96": 758
+        },
+        "existing_gm_links": {
+          "proof": {
+            "entry_exists": true,
+            "link_label": "Open the reward bench",
+            "reached": true
+          },
+          "reward": {
+            "entry_exists": true,
+            "link_label": "Open the reward bench",
+            "reached": true
+          }
+        },
+        "prior_reward_protection": {
+          "changed_masters": [],
+          "image_count": 12,
+          "master_count": 6,
+          "missing_image_digests": []
+        },
+        "same_player_picture": true,
+        "bundle_sha256": "07b35fd2e8819214f2bf4c948708aeee1e82fe1a0232f7ef5b08f6572c8aedd5",
+        "checks_sha256": "bd7464a6df02a7e8758afb6db6c49dabc3c6b47ba8824d67c5b1ca416ff7aa0f",
+        "manifest_sha256": "339ce9b05e3662425f2a2fd77c5cbd9e213eb977f9f0ada12e2d0a1561baf84f",
+        "ledger_sha256": "1f36bc6d2b4dcd9a3553b48c18fd3b4578aa6bf4a980390476b904fd97b770f1"
+      }
+    }
+  }
+}

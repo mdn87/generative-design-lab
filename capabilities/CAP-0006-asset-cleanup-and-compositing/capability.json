@@ -1,0 +1,38 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0006",
+  "name": "Asset Cleanup and Compositing",
+  "slug": "asset-cleanup-and-compositing",
+  "track": "production",
+  "status": "practiced",
+  "description": "Repair, isolate, upscale, and composite generated material into editable production assets.",
+  "success_definition": "Representative outputs can be cleaned and integrated within the defined time threshold.",
+  "prerequisite_ids": [
+    "CAP-0002"
+  ],
+  "evidence": {
+    "experiment_ids": [
+      "EXP-0001",
+      "EXP-0002",
+      "EXP-0003",
+      "EXP-0004",
+      "EXP-0007",
+      "EXP-0014",
+      "EXP-0016"
+    ],
+    "benchmark_ids": [],
+    "notes": "EXP-0002 concluded with a positive human verdict for finished PNG outputs. EXP-0003 and EXP-0004 showed prompt-only removal and extension regenerated protected content and remained flattened. EXP-0007 produced an editable vector pattern handoff and recovered transparently from a renderer failure. EXP-0014 is the first experiment to actually isolate, upscale, and composite generated material into a representative deliverable and to compare cleanup burden directly: a transparent-background source passed every production gate (cleanup 4, handoff 4) with a byte-reproducible pipeline, while automated keying of a graduated studio backdrop failed cleanup and handoff. EXP-0016 added a second clean compositing deliverable (transparent hero subject, synthetic grounding shadow, composite onto an atmosphere) that reviewers scored 4/4 on artifact-severity and editability. Status advances to practiced; it has not reached demonstrated because no stopwatch-measured finishing-time threshold versus a manual baseline has been recorded."
+  },
+  "confidence": 0.35,
+  "last_practiced": "2026-08-23",
+  "next_review": null,
+  "gaps": [
+    "No stopwatch-measured finishing-time threshold versus a manual masking baseline.",
+    "The successful path relies on generating a transparent background; keying a graduated studio backdrop still requires manual masking.",
+    "The finished composite is a flattened raster, not a layered editable handoff."
+  ],
+  "next_action": "Measure finishing time against a manual masking baseline and test a layered/editable composite handoff.",
+  "notes_file": null,
+  "tags": []
+}

@@ -1,0 +1,96 @@
+{
+  "record_type": "benchmark",
+  "schema_version": "1.0.0",
+  "id": "BM-0001",
+  "title": "Layout Preservation Under Visual Restyling",
+  "slug": "layout-preservation",
+  "version": "0.1.0",
+  "status": "draft",
+  "design_problem": "Change the visual style of an approved composition while preserving placement, crop, hierarchy, and exclusion zones closely enough for practical production use.",
+  "capability_ids": [
+    "CAP-0002",
+    "CAP-0003"
+  ],
+  "fixed_inputs": [
+    {
+      "role": "source-layout",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/input/source-layout.png",
+      "media_type": "image/png",
+      "status": "pending",
+      "sha256": null,
+      "external_location": null,
+      "byte_size": null,
+      "notes": "Add a non-client or cleared source layout before activating the benchmark."
+    },
+    {
+      "role": "style-reference-set",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/reference/",
+      "media_type": "inode/directory",
+      "status": "pending",
+      "sha256": null,
+      "external_location": null,
+      "byte_size": null,
+      "notes": "Freeze and hash the exact reference set when the benchmark becomes active."
+    }
+  ],
+  "baseline": {
+    "type": "manual_workflow",
+    "reference_experiment_id": "EXP-0001",
+    "notes": "The first experiment will establish the measured manual baseline."
+  },
+  "protocol": {
+    "steps": [
+      "Record the conventional manual restyle baseline before viewing generated candidates.",
+      "Run a minimal prompt-only method with the same source layout and target brief.",
+      "Run a reference-controlled method with fixed output size and budget.",
+      "Apply one targeted refinement based on the most important observed failure.",
+      "Evaluate all outputs with the still-image and production-readiness rubrics.",
+      "Record a final human verdict and benchmark activation decision."
+    ],
+    "fixed_conditions": [
+      "Source layout and dimensions",
+      "Target design brief and reference set",
+      "Required hierarchy and exclusion zones",
+      "Evaluation rubrics",
+      "Human reviewer"
+    ],
+    "allowed_variations": [
+      "Generation model and deployment path",
+      "Control mechanism",
+      "Workflow implementation",
+      "One declared refinement variable per iteration"
+    ],
+    "required_evidence": [
+      "Source and reference asset hashes",
+      "Prompt and workflow metadata",
+      "All compared outputs including rejected candidates",
+      "Overlay or side-by-side composition comparison",
+      "Cleanup time and actions",
+      "Human evaluation and final verdict"
+    ]
+  },
+  "rubric_ids": [
+    "RUBRIC-STILL-IMAGE",
+    "RUBRIC-PRODUCTION"
+  ],
+  "comparison_policy": "Do not compare runs as benchmark results until fixed input assets are frozen and the manual baseline is measured. Required gates take precedence over aesthetic preference.",
+  "rerun_triggers": [
+    "A materially new composition-control method becomes available.",
+    "A model family claims improved reference or layout adherence.",
+    "The preferred workflow changes enough to affect cleanup or repeatability.",
+    "The technique reaches its scheduled retention review."
+  ],
+  "change_log": [
+    {
+      "date": "2026-08-22",
+      "version": "0.1.0",
+      "change": "Seeded draft protocol and placeholder inputs.",
+      "comparability_impact": "none"
+    }
+  ],
+  "tags": [
+    "still-image",
+    "composition",
+    "reference-control"
+  ]
+}

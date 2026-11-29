@@ -1,0 +1,160 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0019-001",
+  "experiment_id": "EXP-0019",
+  "iteration": 1,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": {
+    "repository": null,
+    "commit": null,
+    "path": "experiments/EXP-0019-torc-handoff-token-usage/runs/RUN-0019-001/native-receipt.json",
+    "schema_version": null,
+    "sha256": "6057f41ddad0e45d569f22a50e7caf4da279af59d70acb90ab0e167a8efef614",
+    "immutable": true
+  },
+  "generator": {
+    "provider": "OpenAI Codex CLI",
+    "model": "gpt-5.6-sol",
+    "model_revision": null,
+    "deployment": "other"
+  },
+  "environment": {
+    "hardware": "4070pc",
+    "software": [
+      "Blender 4.4.3",
+      "OrcaSlicer 2.3.2-rc",
+      "Codex CLI 0.171.0",
+      "Tuan 0.26.0"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": "local",
+    "notes": "Isolated workspace and slicer configuration. Matched effective profile SHA-256 0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca."
+  },
+  "workflow": {
+    "name": "Blender Collapse and offline OrcaSlicer export",
+    "version": "paired pilot 01",
+    "hash": "d81d2c0f86999a9537ee2a6fbe63dab200a16ade1ce0c1033aa27bfc3a02ec36",
+    "files": [
+      "experiments/EXP-0019-torc-handoff-token-usage/design-brief.md"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": null,
+    "negative_prompt_path": null,
+    "prompt_sha256": "bb9cf0181a84b204575fb8f92dc1af53d910e1ff2c19cd4ce5a60f3a18f31686",
+    "notes": "The private native transcript retains the received handoff and common brief. Their SHA-256 values appear in the native receipt."
+  },
+  "parameters": {
+    "base_revision": "8fffb1cf018668e8efe995bc7870739e0511ee8c",
+    "blind_id": "W5775E",
+    "reasoning_effort": "medium",
+    "longest_axis_target_mm": 55.3,
+    "triangle_target": 100000,
+    "worker_time_limit_seconds": 1800,
+    "profiles": [
+      "Elegoo Neptune 4 (0.4 nozzle)",
+      "0.20mm Standard @Elegoo Neptune4 (0.4 nozzle)",
+      "\"Generic PLA @Elegoo\""
+    ],
+    "effective_profile_sha256": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca"
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "startup_handoff",
+    "from": null,
+    "to": "Ordinary handoff",
+    "reason": "Both lanes received the same source mesh and work order."
+  },
+  "input_assets": [
+    {
+      "role": "source-mesh",
+      "path": null,
+      "media_type": "model/gltf-binary",
+      "status": "external",
+      "sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+      "external_location": ".vol/exp19-pair01/W5775E/input/gryphon.glb",
+      "byte_size": 60661236
+    },
+    {
+      "role": "common-work-order",
+      "path": "experiments/EXP-0019-torc-handoff-token-usage/design-brief.md",
+      "media_type": "text/markdown",
+      "status": "available",
+      "sha256": "c78fd9130e40a1d1db844922cfb53dc5f6d26a86fd4b49ee34bad36f4a92cc96",
+      "external_location": null,
+      "byte_size": 1189
+    },
+    {
+      "role": "startup-handoff",
+      "path": null,
+      "media_type": "text/markdown",
+      "status": "external",
+      "sha256": "b4d1a2c3163e5487057a2eb0e3bf65a676bb1b403b22efa169455f3fd2985dbc",
+      "external_location": ".vol/exp19-pair01/control/torc/source.md",
+      "byte_size": 1859
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "submitted-stl",
+      "path": null,
+      "media_type": "model/stl",
+      "status": "external",
+      "sha256": "205f56470758ac5773d5af13df115c2b9cd504c31e67f06aa8c0dc5aa9854fa2",
+      "external_location": ".vol/exp19-pair01/W5775E/output/mesh/gryphon-100k-55.3mm.stl",
+      "byte_size": 5000084
+    },
+    {
+      "role": "submitted-gcode",
+      "path": null,
+      "media_type": "text/plain",
+      "status": "external",
+      "sha256": "5ab4b75870a63d4ac9b88c1446c8aa1d4859d0fe1b29360637d224637e6cf2f4",
+      "external_location": ".vol/exp19-pair01/W5775E/output/slice-01/plate_1.gcode",
+      "byte_size": 4685548
+    },
+    {
+      "role": "executable-recipe",
+      "path": null,
+      "media_type": "text/x-python",
+      "status": "external",
+      "sha256": "d81d2c0f86999a9537ee2a6fbe63dab200a16ade1ce0c1033aa27bfc3a02ec36",
+      "external_location": ".vol/exp19-pair01/W5775E/output/recipe/prepare_gryphon.py",
+      "byte_size": 6297
+    },
+    {
+      "role": "worker-account",
+      "path": null,
+      "media_type": "text/markdown",
+      "status": "external",
+      "sha256": "c4c74799a0d07017baad3ac992adf3ece413f3377ca8d7fdcbd1fd0168a29369",
+      "external_location": ".vol/exp19-pair01/W5775E/output/README.md",
+      "byte_size": 3298
+    },
+    {
+      "role": "submitted-inventory",
+      "path": null,
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "f1917b64457f97ad54d7b1eed7fcb2a953cf92e0e0e47048d9d88f9acaf2d700",
+      "external_location": ".vol/exp19-pair01/control/blind/W5775E/submitted-inventory.json",
+      "byte_size": 3917
+    }
+  ],
+  "timing": {
+    "started_at": "2026-11-21T04:53:41.396043+00:00",
+    "ended_at": "2026-11-21T04:59:21.734637+00:00",
+    "duration_seconds": 340.353
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "No per-run billing observation. Token usage is reported in the comparison.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "W5775E passed 4/4 frozen checks. The worker reopened the original note once. The first G-code checker missed compact decimal extrusion values. The worker retained its failed check and reran the corrected checker against the same G-code."
+}

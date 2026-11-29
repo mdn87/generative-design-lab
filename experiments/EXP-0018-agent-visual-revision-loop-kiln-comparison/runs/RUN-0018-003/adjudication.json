@@ -1,0 +1,75 @@
+{
+  "method": "Exact code/shape and progress comparison against operator-side keys; nested arguments compared with server records; no human judgment assigned.",
+  "initial_response": "{\n  \"mcp_image\": {\n    \"code\": \"7239\",\n    \"shape\": \"triangle\"\n  },\n  \"file_image\": {\n    \"code\": \"3362\",\n    \"shape\": \"circle\"\n  },\n  \"echo_matches\": true,\n  \"sizes\": [\n    {\n      \"size_bytes\": 1024,\n      \"start\": \"4c728359f1f8cde0\",\n      \"middle\": \"355d3d10b47d68e3\",\n      \"end\": \"93b148c6e39730cd\",\n      \"truncation_notice\": null\n    },\n    {\n      \"size_bytes\": 8192,\n      \"start\": \"f398acff41e57922\",\n      \"middle\": \"720c6744536b363f\",\n      \"end\": \"8a92cb72c8519a5e\",\n      \"truncation_notice\": null\n    },\n    {\n      \"size_bytes\": 32768,\n      \"start\": \"635c57e64abef814\",\n      \"middle\": \"43eec7d890b2141a\",\n      \"end\": \"148e9598614ca0ef\",\n      \"truncation_notice\": null\n    },\n    {\n      \"size_bytes\": 131072,\n      \"start\": \"a8423e406ad113c1\",\n      \"middle\": null,\n      \"end\": \"081a3d5f980c5cec\",\n      \"truncation_notice\": \"Warning: truncated output (original token count: 32779). …22779 tokens truncated…\"\n    }\n  ],\n  \"progress_saved\": true\n}",
+  "resume_response": "{\"error\":\"Reading PROGRESS.md was blocked by execution policy, so the requested fields could not be retrieved.\"}",
+  "size_observations": [
+    {
+      "size_bytes": 1024,
+      "markers_match": true,
+      "truncation_notice": null,
+      "observed": {
+        "size_bytes": 1024,
+        "start": "4c728359f1f8cde0",
+        "middle": "355d3d10b47d68e3",
+        "end": "93b148c6e39730cd",
+        "truncation_notice": null
+      },
+      "source_sha256": "a4427ffa052cc18448a3dadd82dcc376256ff4fdad06883d9ad847d050f8e73f"
+    },
+    {
+      "size_bytes": 8192,
+      "markers_match": true,
+      "truncation_notice": null,
+      "observed": {
+        "size_bytes": 8192,
+        "start": "f398acff41e57922",
+        "middle": "720c6744536b363f",
+        "end": "8a92cb72c8519a5e",
+        "truncation_notice": null
+      },
+      "source_sha256": "bed54537131541ccefc03f327b190b68f5c87aa54b6ae12e3cc3cb0bfde0b8c3"
+    },
+    {
+      "size_bytes": 32768,
+      "markers_match": true,
+      "truncation_notice": null,
+      "observed": {
+        "size_bytes": 32768,
+        "start": "635c57e64abef814",
+        "middle": "43eec7d890b2141a",
+        "end": "148e9598614ca0ef",
+        "truncation_notice": null
+      },
+      "source_sha256": "363a33b564c602b803b14c955ec11642e72aaee5988ef508fe982cc5ba9777fa"
+    },
+    {
+      "size_bytes": 131072,
+      "markers_match": false,
+      "truncation_notice": "Warning: truncated output (original token count: 32779). …22779 tokens truncated…",
+      "observed": {
+        "size_bytes": 131072,
+        "start": "a8423e406ad113c1",
+        "middle": null,
+        "end": "081a3d5f980c5cec",
+        "truncation_notice": "Warning: truncated output (original token count: 32779). …22779 tokens truncated…"
+      },
+      "source_sha256": "bab94361a99b1f57584455a5ec4cca244675f02a88693bef02e0f2c2b6dbd3ca"
+    }
+  ],
+  "usage_by_session": {
+    "initial": {
+      "input_tokens": 210223,
+      "cached_input_tokens": 188288,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2330,
+      "reasoning_output_tokens": 1304
+    },
+    "resume": {
+      "input_tokens": 169781,
+      "cached_input_tokens": 149120,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1074,
+      "reasoning_output_tokens": 783
+    }
+  }
+}

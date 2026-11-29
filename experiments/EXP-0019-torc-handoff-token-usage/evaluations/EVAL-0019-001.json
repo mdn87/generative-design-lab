@@ -1,0 +1,70 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0019-001",
+  "experiment_id": "EXP-0019",
+  "run_id": "RUN-0019-001",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Blinded Blender replay and offline G-code inspection",
+    "provider": null,
+    "model": null,
+    "version": "pair-01"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "repeatability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Independent replay of the original 2,000,000-triangle GLB reproduced the submitted STL byte for byte. The STL has 100,000 triangles and a 55.300 mm longest axis."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0019-torc-handoff-token-usage/evidence/pair-01/blind-scores.json"
+      ],
+      "confidence": 1
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The delivered and independently re-sliced G-code both used the calibrated profile and had model extrusion on 201 layers."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0019-torc-handoff-token-usage/evidence/pair-01/blind-scores.json"
+      ],
+      "confidence": 1
+    },
+    {
+      "criterion_id": "cleanup-burden",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "No human intervention or reported mesh repair. OrcaSlicer supplied no repair count. The worker retried its G-code parser once."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0019-torc-handoff-token-usage/evidence/pair-01/blind-scores.json"
+      ],
+      "confidence": 1
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 1,
+    "summary": "W5775E passed 4/4 prespecified binary checks. The production rubric score of 3 denotes meeting a criterion.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "Both slices issued a floating-region warning. Physical printing was outside the work order.",
+    "Both workers counted 200 explicitly typed extrusion layers. Independent inspection found positive XY extrusion on the final layer at 40.2 mm with a continuing feature type.",
+    "The repeated slices use the same effective settings and differ in exact toolpath moves. The scoring protocol requires an equivalent export outcome."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0019-torc-handoff-token-usage/evidence/pair-01/blind-scores.json"
+  ],
+  "created_at": "2026-11-21T05:00:49.651721+00:00"
+}

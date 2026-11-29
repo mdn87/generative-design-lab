@@ -1,0 +1,11 @@
+Use case: precise-object-edit
+Asset type: 16:9 landscape consumer-technology advertisement, one bounded refinement run
+Input images: Image 1 is the edit target and must remain unchanged except for the source-content fidelity corrections below. Image 2 is authoritative for the original dock geometry and the shipwreck-on-grassy-cliffs scene shown on the dock display. Images 3 and 4 remain style references only for palette, lighting, texture, pixel-interface language, and tactile product staging; never import their products, brands, characters, badges, layouts, or objects.
+Primary request: Correct only the reference-leakage and source-content-fidelity failures in Image 1.
+Required correction 1: Remove all arcade-character or ghost-like figures from the right background and any other reference-derived character shapes. Replace them with unobtrusive blurred geometric light blocks or neutral shelving details that do not attract attention.
+Required correction 2: Restore the dock display content to a faithful retro-pixel restyle of Image 2's shipwreck on grassy cliffs, preserving its subject, camera angle, crop, and broad land/sky relationships.
+Required correction 3: Preserve the dock silhouette and physical details from Image 2, especially the screen angle, bezel, silver base, circular control dial, and camera perspective.
+Invariants: Keep Image 1's successful composition, product placement, background monitor and mountain atmosphere, warm tabletop, eggplant/navy/magenta/coral palette, lighting, headline style, text placement, and overall hierarchy unchanged.
+Text (verbatim): "CABLETIME"; "SCREEN DOCK"; "Most docks only connect."; "This one shows."
+Constraints: Do not add new objects or copy any distinctive artwork. Change only the source-content fidelity problems named above.
+Avoid: arcade characters, ghosts, mascots, reference products, logos other than CABLETIME, badges, calls to action, crowdfunding marks, new copy, watermarks, moving major elements, redesigning the dock, or changing the established art direction.

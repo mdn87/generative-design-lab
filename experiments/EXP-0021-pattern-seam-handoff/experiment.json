@@ -1,0 +1,266 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0021",
+  "title": "Seamless packaging pattern handoff",
+  "slug": "pattern-seam-handoff",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-11-21",
+  "updated_at": "2026-11-22",
+  "question": "Which handoff yields the preferred first packaging liner at three repeat sizes, and what does it cost in tokens?",
+  "design_problem": "Replace the mechanical grid in the Signal Garden pattern while protecting all tile joins.",
+  "intended_deliverable": "Two editable tiles and their three repeated fields, an anonymous browser comparison, visual verdict and reconciled token counts.",
+  "hypothesis": "A verified capsule can carry a corner design decision into a fresh pattern edit. Visible quality may diverge even among technically repeatable tiles.",
+  "baseline": {
+    "type": "existing_asset",
+    "description": "Corrected Signal Garden tile and generator from RUN-0007-002.",
+    "measured": true,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "The historical original is a tooling control."
+    },
+    "artifact_refs": [
+      {
+        "role": "baseline-generator",
+        "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/generate_pattern.py",
+        "external_location": null,
+        "media_type": "text/x-python",
+        "status": "available",
+        "sha256": "41a256a51286d93d2eb0b2fc9a5ad00ce9954f99b790f7a3d6fb34cd8bff7e4f",
+        "byte_size": 10938
+      },
+      {
+        "role": "baseline-verifier",
+        "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/verify_pattern.py",
+        "external_location": null,
+        "media_type": "text/x-python",
+        "status": "available",
+        "sha256": "048dd30bc7cb680dd46b3c6047484b7bd1f5a5991fff896fb2b62e524a140792",
+        "byte_size": 8902
+      },
+      {
+        "role": "baseline-repeat-large",
+        "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large.svg",
+        "external_location": null,
+        "media_type": "image/svg+xml",
+        "status": "available",
+        "sha256": "87d6482f38ea1d790c1c936f1fc5381f23ecd9a6c5a414bbba6bf9fc923b6e6d",
+        "byte_size": 4207
+      },
+      {
+        "role": "baseline-repeat-medium",
+        "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium.svg",
+        "external_location": null,
+        "media_type": "image/svg+xml",
+        "status": "available",
+        "sha256": "1364d9468b728a1bb35b7c63e2f177d87281884144b875a1b2c81a89be3a07b9",
+        "byte_size": 4212
+      },
+      {
+        "role": "baseline-repeat-small",
+        "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small.svg",
+        "external_location": null,
+        "media_type": "image/svg+xml",
+        "status": "available",
+        "sha256": "9830764f35615171b66b9b502641bb08282af957f98f476eccf8ab28f9391ca6",
+        "byte_size": 4204
+      },
+      {
+        "role": "baseline-source-tile",
+        "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile.svg",
+        "external_location": null,
+        "media_type": "image/svg+xml",
+        "status": "available",
+        "sha256": "9995840c0d91d9d716cb4c66c9ca38ea88bc1f8400efd2e4b40d8cf47eb5f251",
+        "byte_size": 3938
+      },
+      {
+        "role": "baseline-manifest",
+        "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+        "external_location": null,
+        "media_type": "application/json",
+        "status": "available",
+        "sha256": "d44c58a93781b6a8ede857a3c4a4aa78cfe313977f0193480fd15dff9a15fc79",
+        "byte_size": 3841
+      }
+    ],
+    "notes": "The original reproduced and failed the new hollow-corner direction as expected."
+  },
+  "constraints": [
+    "Independent fresh editor for each equal native producer.",
+    "Only the received handoff changes. There is no second source-note copy.",
+    "Blind review precedes cost and method reveal."
+  ],
+  "variables": {
+    "independent": [
+      "Ordinary design note or verified TORC capsule derived from the same note."
+    ],
+    "controlled": [
+      "Baseline files, work order, art direction, model, reasoning effort, grants and rendering."
+    ],
+    "dependent": [
+      "First-attempt seam quality, human preference and provider input plus output."
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "Reproduce the editable submission.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Four SVGs and the manifest match the independent replay.",
+      "evidence_needed": "Per-run quality receipt."
+    },
+    {
+      "id": "C02",
+      "description": "Verify opposite edge and corner counterparts.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Named horizontal, vertical and four-corner uses match.",
+      "evidence_needed": "Source geometry and wrap report."
+    },
+    {
+      "id": "C03",
+      "description": "Check the rendered joins at three sizes.",
+      "category": "defects",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Opaque varied content, zero offset mismatch and seam profiles within the internal 95th percentile.",
+      "evidence_needed": "Per-scale pixel metrics."
+    },
+    {
+      "id": "C04",
+      "description": "Carry the new corner direction.",
+      "category": "handoff",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "A hollow amber ring appears at the four-tile join and the interior changes.",
+      "evidence_needed": "Ring samples and comparison against the original."
+    },
+    {
+      "id": "C05",
+      "description": "Assess visible continuity and rhythm.",
+      "category": "composition",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "Matt can select A, B or tie after inspecting the three fields. A visibly clipped motif fails continuity.",
+      "evidence_needed": "Blind quality freeze and human review."
+    },
+    {
+      "id": "C06",
+      "description": "Account for actual responses.",
+      "category": "cost_latency",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Every response reconciles across terminal and Tuan through blind delivery.",
+      "evidence_needed": "Controller and per-run native evidence."
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0003",
+    "CAP-0006"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "baseline-generator",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/generate_pattern.py",
+      "external_location": null,
+      "media_type": "text/x-python",
+      "status": "available",
+      "sha256": "41a256a51286d93d2eb0b2fc9a5ad00ce9954f99b790f7a3d6fb34cd8bff7e4f",
+      "byte_size": 10938
+    },
+    {
+      "role": "baseline-verifier",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/verify_pattern.py",
+      "external_location": null,
+      "media_type": "text/x-python",
+      "status": "available",
+      "sha256": "048dd30bc7cb680dd46b3c6047484b7bd1f5a5991fff896fb2b62e524a140792",
+      "byte_size": 8902
+    },
+    {
+      "role": "baseline-repeat-large",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large.svg",
+      "external_location": null,
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "87d6482f38ea1d790c1c936f1fc5381f23ecd9a6c5a414bbba6bf9fc923b6e6d",
+      "byte_size": 4207
+    },
+    {
+      "role": "baseline-repeat-medium",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium.svg",
+      "external_location": null,
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "1364d9468b728a1bb35b7c63e2f177d87281884144b875a1b2c81a89be3a07b9",
+      "byte_size": 4212
+    },
+    {
+      "role": "baseline-repeat-small",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small.svg",
+      "external_location": null,
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "9830764f35615171b66b9b502641bb08282af957f98f476eccf8ab28f9391ca6",
+      "byte_size": 4204
+    },
+    {
+      "role": "baseline-source-tile",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile.svg",
+      "external_location": null,
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "9995840c0d91d9d716cb4c66c9ca38ea88bc1f8400efd2e4b40d8cf47eb5f251",
+      "byte_size": 3938
+    },
+    {
+      "role": "baseline-manifest",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+      "external_location": null,
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "d44c58a93781b6a8ede857a3c4a4aa78cfe313977f0193480fd15dff9a15fc79",
+      "byte_size": 3841
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Ordinary written handoff",
+      "changed_variable": "Editor handoff",
+      "purpose": "Redesign the packaging liner."
+    },
+    {
+      "sequence": 2,
+      "method": "Verified TORC capsule",
+      "changed_variable": "Editor handoff",
+      "purpose": "Redesign the packaging liner."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "Matt preferred B (TORC). A (ordinary) failed visual continuity despite passing pixel periodicity at three sizes.",
+    "TORC used 64,603 more end-to-end tokens (3.76%). The two production workers used 4,205 fewer tokens before capsule preparation.",
+    "Check all painted overflow against opposite edges. Keep a failed first submission and bill later repairs separately."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0021-pattern-seam-handoff/conclusion.md",
+  "next_action": "Use Pattern B as the selected design. EXP-0022 screened the remaining workloads once per method, and its blind ballot selected only the poster for replication. The study-wide usefulness verdict remains open.",
+  "tags": [
+    "seamless-pattern",
+    "svg",
+    "handoff",
+    "paired-pilot",
+    "blind-review"
+  ]
+}

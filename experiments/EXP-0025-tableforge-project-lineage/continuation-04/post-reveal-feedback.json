@@ -1,0 +1,32 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "04",
+  "reviewer": "Matthew Newman",
+  "source": "Matt’s follow-up in the TableForge project chat after the methods and token totals were revealed.",
+  "observed_at": "2026-11-24T07:20:35.076Z",
+  "received_while_blind": false,
+  "scope": "Visual quality of the final reward icons at their two export sizes, with the pair’s token usage known.",
+  "kit": "B",
+  "run_id": "RUN-0025-008",
+  "observations": [
+    {
+      "size_px": [
+        32,
+        32
+      ],
+      "judgment": "Matt found B’s inventory thumbnails passable given its lower token total."
+    },
+    {
+      "size_px": [
+        96,
+        96
+      ],
+      "judgment": "Matt preferred A’s icons to B’s at this size."
+    }
+  ],
+  "verbatim": "i mean if B was cheaper the 32x32 icons are passable at least. the 96x96 icons are worse though",
+  "blind_preference": "experiments/EXP-0025-tableforge-project-lineage/continuation-04/human-preference.json",
+  "blind_preference_sha256": "f172a22e63d65e51dc6591ac9b6d1391256b54658ae223e3107d840fee69a23a",
+  "method_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-04/method-reveal.json",
+  "method_reveal_sha256": "10f13f21a525388e5f50c9cb40b189e75bb8f8e0ed1270b5dcc45d0541afc066"
+}

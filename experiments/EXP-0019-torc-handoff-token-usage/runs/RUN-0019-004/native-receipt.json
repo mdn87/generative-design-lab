@@ -1,0 +1,46 @@
+{
+  "run_id": "RUN-0019-004",
+  "opaque_id": "W6F8BA",
+  "session_ref_sha256": "ded5546667afe1cdcef6b4c1849493a300623f8fc8caf5ae09f48b30661b89c1",
+  "turn_ref_sha256": "951cb9fad489f1f0838bdb84ba0c61c09496a3eb23e7828b50e47667e19b586b",
+  "model": "gpt-5.6-sol",
+  "effort": "medium",
+  "cli_version": "0.171.0",
+  "sandbox": "workspace-write",
+  "approval_policy": "never",
+  "parent": null,
+  "observed_descendants": 0,
+  "initial_input_hashes": {
+    "handoff": {
+      "received": "6388198af1f326d597221a83c98fa35c058e609fe1c6e9b3ebcc174c41bff1b2",
+      "expected": "6388198af1f326d597221a83c98fa35c058e609fe1c6e9b3ebcc174c41bff1b2"
+    },
+    "brief": {
+      "received": "c78fd9130e40a1d1db844922cfb53dc5f6d26a86fd4b49ee34bad36f4a92cc96",
+      "expected": "c78fd9130e40a1d1db844922cfb53dc5f6d26a86fd4b49ee34bad36f4a92cc96"
+    }
+  },
+  "full_packet_sha256": "f4db46c36b1e4b1b45e9248735f7752c39684f9e10a9028fe89d0fe2257afe2d",
+  "complete_native_prefix_byte_end": 473077,
+  "complete_native_prefix_sha256": "7b2e99069163b53a6477a4bba957287c56d1e77efd8d19c6a2ff978335348719",
+  "provider_responses": 15,
+  "native_terminal": {
+    "input_tokens": 484865,
+    "cached_input_tokens": 458624,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 9680,
+    "reasoning_output_tokens": 2586
+  },
+  "tuan_each_response_matched": true,
+  "tuan_acquisition_sha256": "02292ae9f7d1865a925ce43ec5a7fb7a96d0c76c311b83b059b730fae5972785",
+  "tuan_reconciliation_sha256": "bbab1697e69918049bb389235cd2d0803a9ac634cc61aef465fd9b2f1a7fb417",
+  "native_cli_stream_sha256": "046041316c036c9c061f05fa2a2214d14f92c1cc8024caf1d4284a2413864eb5",
+  "native_task_started_utc": "2026-11-21T05:34:53.048Z",
+  "ended_at": "2026-11-21T05:38:47.766968+00:00",
+  "elapsed_seconds": 235.378,
+  "exit": 0,
+  "timed_out": false,
+  "input_access_audit_sha256": "ec173951a8bb3820aa832df61b7facec11dcb97f6a934dcf5137ce10af629e1c",
+  "submitted_inventory_sha256": "770450d9708c3f271448d98c0c13a594765012ab7681ced2528c6b182b5649a2",
+  "qa_sha256": "ea6131b98169ac3cee14b83fafa4768024ab1f8c15060ef9b50a4422208c85b0"
+}

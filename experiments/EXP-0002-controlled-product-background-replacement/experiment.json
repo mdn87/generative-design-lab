@@ -1,0 +1,187 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0002",
+  "title": "Controlled Product Background Replacement",
+  "slug": "controlled-product-background-replacement",
+  "status": "concluded",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Can a generative edit replace the environment around a product while preserving its geometry, small details, typography, contact, and lighting logic?",
+  "design_problem": "Move the Beni camera robot advertisement into a distinctly different environment without redesigning the robot or damaging the approved copy.",
+  "intended_deliverable": "A visually integrated background-replacement candidate suitable for art-direction development, plus an evidence-backed comparison of preservation controls.",
+  "hypothesis": "A preservation-first edit prompt will retain the robot and approved text more faithfully than a general background-replacement prompt while still producing a convincing new environment.",
+  "baseline": {
+    "type": "existing_asset",
+    "description": "Use the supplied Beni advertisement as the geometry, typography, composition, and lighting baseline. No conventional background-replacement timing baseline was captured.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "The source has a clearly readable robot silhouette, binocular camera head, two wheels, small surface details, strong cast shadow, and approved left-side copy."
+    },
+    "artifact_refs": [
+      {
+        "role": "source-baseline",
+        "path": "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-004.jpg",
+        "media_type": "image/jpeg",
+        "status": "external",
+        "sha256": "2a427f1875bfdb85476cb8f807dba9383d837e9fbf399ed391f92c58baa2f5d0",
+        "external_location": "Local experiment workspace; redistribution clearance is not recorded.",
+        "byte_size": 231691,
+        "notes": "Supplied 814 x 454 input selected from the existing input directory; no copy or preprocessing was required."
+      }
+    ],
+    "notes": "This experiment evaluates visual and preservation quality only. It cannot support a time-savings claim."
+  },
+  "constraints": [
+    "Use only the supplied sl-004.jpg as image input.",
+    "Keep the canvas, crop, robot placement, copy placement, and reading order stable.",
+    "Preserve the robot's geometry, wheel count, camera lenses, red fins, surface seams, and proportions.",
+    "Preserve the exact visible copy and do not add logos, labels, interface graphics, or decorative text.",
+    "Change the surrounding ground and environment to a moonlike volcanic landscape with a dark star field.",
+    "Allow at most one preservation-focused comparison run after the general edit."
+  ],
+  "variables": {
+    "independent": [
+      "Prompt control method: general background replacement versus preservation-first background replacement."
+    ],
+    "controlled": [
+      "Source image",
+      "Target environment",
+      "Target aspect ratio",
+      "Output count",
+      "Generator service",
+      "Evaluation rubric"
+    ],
+    "dependent": [
+      "Product geometry fidelity",
+      "Typography fidelity",
+      "Composition fidelity",
+      "Edge and contact quality",
+      "Lighting integration",
+      "Visible artifact severity",
+      "Advisory production usefulness"
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "The robot retains its defining geometry, proportions, two-wheel configuration, camera lenses, red fins, seams, and surface details.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Advisory visual score of at least 3 out of 4 with no obvious redesigned or missing major component.",
+      "evidence_needed": "Source and output reviewed side by side at full size.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "The surrounding scene is clearly replaced with the requested moonlike volcanic environment while the robot remains the focal subject.",
+      "category": "intent_match",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "Advisory visual score of at least 3 out of 4.",
+      "evidence_needed": "Prompt evidence and full output.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "The original canvas, crop, robot placement, copy placement, and reading order remain stable.",
+      "category": "composition",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Advisory composition score of at least 3 out of 4 in a same-size side-by-side comparison.",
+      "evidence_needed": "Source and output at the same dimensions.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "The visible copy remains exact and legible, with no added text-like marks.",
+      "category": "typography",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "All three source text lines remain readable and semantically unchanged; no spurious text is visible.",
+      "evidence_needed": "Full-size source and output inspection.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "Edges, cast shadow, wheel contact, color spill, and lighting direction integrate the unchanged product into the new environment.",
+      "category": "defects",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "Advisory artifact score of at least 3 out of 4 with no blocking halo, floating contact, or broken shadow.",
+      "evidence_needed": "Full-resolution inspection of the robot boundary and ground contact.",
+      "weight": null
+    },
+    {
+      "id": "C06",
+      "description": "The run preserves enough prompt, asset, timing, and output evidence to reproduce or diagnose the comparison.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "Repository validation passes and all available evidence fields are recorded without fabricated values.",
+      "evidence_needed": "Run records, prompt files, hashes, outputs, and validator results.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0005",
+    "CAP-0006"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "edit-target",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-004.jpg",
+      "media_type": "image/jpeg",
+      "status": "external",
+      "sha256": "2a427f1875bfdb85476cb8f807dba9383d837e9fbf399ed391f92c58baa2f5d0",
+      "external_location": "Local experiment workspace; redistribution clearance is not recorded.",
+      "byte_size": 231691,
+      "notes": "Selected existing input because geometry, small details, cast shadow, ground contact, and typography make preservation errors easy to see."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "General background-replacement edit",
+      "changed_variable": "No explicit feature-by-feature preservation hierarchy",
+      "purpose": "Establish how much product, composition, and typography drift under a normal edit request."
+    },
+    {
+      "sequence": 2,
+      "method": "Preservation-first background-replacement edit",
+      "changed_variable": "Add an explicit authority hierarchy and product, copy, layout, edge, contact, and lighting constraints",
+      "purpose": "Test whether preservation constraints improve fidelity without preventing a convincing environmental replacement."
+    }
+  ],
+  "human_verdict": {
+    "verdict": "useful",
+    "decided_by": "Matthew Newman",
+    "decided_at": "2026-08-23",
+    "rationale": "The experiment owner reviewed both generated PNG outputs, said they look fine, and called them passing.",
+    "conditions": [],
+    "confidence": 0.8
+  },
+  "lessons": [
+    "A polished image edit can replace and integrate an environment while silently regenerating the product rather than preserving it.",
+    "Explicit source-authority and feature-preservation language improved composition and restraint but did not prevent geometry and surface-detail drift.",
+    "For product-faithful background replacement, the production path needs a mask or separate background plate so original product pixels can remain authoritative.",
+    "The experiment owner accepted the visible product variation and judged both finished PNG outputs as passing, showing that the practical acceptance threshold was looser than the advisory geometry threshold."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0002-controlled-product-background-replacement/conclusion.md",
+  "next_action": "Carry the accepted PNG-level quality threshold into the next queued image-edit experiment while continuing to record stricter advisory geometry observations separately.",
+  "tags": [
+    "still-image",
+    "product",
+    "background-replacement",
+    "geometry-preservation"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "manifest_type": "gpu_runner_manifest",
+  "manifest_version": "1.0.0",
+  "runner": "gdl-3d-recon",
+  "source_system": "local_script",
+  "experiment_id": "EXP-0017",
+  "run_purpose": "SPAR3D reconstruction baseline",
+  "status": "completed",
+  "generator": {
+    "provider": "stability-ai",
+    "model": "SPAR3D",
+    "model_revision": "hf:stabilityai/stable-point-aware-3d",
+    "deployment": "local"
+  },
+  "container": {
+    "image": "gdl-3d-recon:smoke",
+    "digest": null,
+    "cuda": "12.1.1",
+    "python": "3.10"
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4070",
+    "vram_gb": 12,
+    "provider": "local",
+    "instance_type": "RTX4070-12GB",
+    "region": null,
+    "driver": "617.42"
+  },
+  "os": "",
+  "software": [],
+  "workflow": {
+    "name": "gdl-3d-recon",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt": {
+    "text_path": null,
+    "negative_path": null,
+    "sha256": null,
+    "notes": ""
+  },
+  "parameters": {},
+  "seed": null,
+  "inputs": [
+    {
+      "role": "reference-image",
+      "media_type": "image/png",
+      "sha256": "a31a740c6f82003a8465309750e42756440bdbe09cce14fb5c9592cc064dd882",
+      "byte_size": 821091,
+      "external_location": "generative-design-lab/.vol/out (local, gitignored)",
+      "path": null,
+      "status": "external",
+      "notes": "warrior-cutout.png"
+    }
+  ],
+  "outputs": [
+    {
+      "role": "mesh-glb",
+      "media_type": "model/gltf-binary",
+      "sha256": "e5a65464c5240398d9f06ade75387f820985a618bc473dc51fe03ee322549b9b",
+      "byte_size": 717056,
+      "external_location": "generative-design-lab/.vol/out (local, gitignored)",
+      "path": null,
+      "status": "external",
+      "notes": "mesh.glb"
+    }
+  ],
+  "timing": {
+    "started_at": "2026-10-10T04:18:57Z",
+    "ended_at": "2026-10-10T04:25:24Z",
+    "duration_seconds": 387.0
+  },
+  "cost": {
+    "amount": 0.0,
+    "currency": "USD",
+    "basis": "gpu-seconds @ $0.0/hr (compute only; add startup+idle+storage from stop.sh)",
+    "estimated": true
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": ""
+}

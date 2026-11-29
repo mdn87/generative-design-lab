@@ -1,0 +1,42 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0000",
+  "name": "Replace with resource name",
+  "category": "replace-with-category",
+  "resource_type": "replace-with-type",
+  "status": "intake",
+  "summary": "Describe why this resource may matter to design work.",
+  "roles": [],
+  "modalities": [],
+  "access": {
+    "delivery": [],
+    "commercial_model": "unknown",
+    "local_execution": false,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "unknown",
+    "code_license": null,
+    "model_license": null,
+    "asset_license": null,
+    "requires_review": true,
+    "notes": "Verify before installation, payment, or production use."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://example.com/",
+      "kind": "official"
+    }
+  ],
+  "candidate_use_cases": [],
+  "known_risks": [],
+  "experiment_fit": [],
+  "verification": {
+    "status": "unverified",
+    "last_checked": null,
+    "notes": ""
+  },
+  "tags": []
+}

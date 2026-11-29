@@ -1,0 +1,107 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0008-003",
+  "experiment_id": "EXP-0008",
+  "iteration": 3,
+  "status": "failed",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {"provider": "Python standard library plus ImageMagick", "model": "deterministic SVG typography compositor", "model_revision": "1.0.1", "deployment": "local"},
+  "environment": {
+    "hardware": "",
+    "software": ["Python 3.14.3", "ImageMagick 7.1.2-0 Q16-HDRI x64", "RSVG 2.40.20 SVG delegate"],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "Headline fitting was corrected, but RSVG did not resolve the cross-run relative raster reference during rendering."
+  },
+  "workflow": {
+    "name": "Renderer-compatible conventional typography correction",
+    "version": "1.0.1",
+    "hash": "98b6ac48b60d92cdad7a842a93dd04341f9a73da22e9c60e152016aa071c4475",
+    "files": ["experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/native/compose_poster.py"]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "2c67ed886ef1702c6ce3812eb36c6658e5d4224b227b6cf1c04becec53979843",
+    "notes": "This corrective implementation instruction belongs to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {"headline_font": "Arial Narrow", "headline_text_length_attribute": false, "background_href": "../../RUN-0008-002/output/text-free-background.png", "bitmap_edits": 0},
+  "seed": null,
+  "changed_variable": {"name": "headline fitting", "from": "unsupported SVG textLength", "to": "measured Arial Narrow Bold width without textLength", "reason": "Correct RSVG 2.40.20 headline clipping while preserving generated background"},
+  "input_assets": [
+    {
+      "role": "generated-background",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/text-free-background.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "bcde0380dabb1798f88d3b5556b0126afdeba71ef63f3d9e16039918f0888b90",
+      "external_location": "Local experiment workspace; generated bitmap is retained outside git by default.",
+      "byte_size": 2157892,
+      "notes": "Unchanged source bitmap from RUN-0008-002."
+    },
+    {
+      "role": "prior-failure-analysis",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/failure-analysis.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "da89d891c2069ad315e74c0e642006ba2c4a38cccdf89c135f04ec5390b31dfe",
+      "external_location": null,
+      "byte_size": 1210,
+      "notes": "Renderer diagnosis that motivated removal of textLength."
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "failed-editable-layout",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/poster-layout.svg",
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "0051308cb367591283a213134b027af6e50452196cc1525c9c97b6dd563464a1",
+      "external_location": null,
+      "byte_size": 1961,
+      "notes": "Headline fits without textLength, but the external background path fails in the installed renderer."
+    },
+    {
+      "role": "failed-preview",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/final-poster-preview.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "6e92786f93c5ed1547f2ea99bc89923c02c58328348d97b10a3b9de759e56b75",
+      "external_location": "Local experiment workspace; failed preview is retained outside git by default.",
+      "byte_size": 46794,
+      "notes": "Typography panels render, while the background remains transparent."
+    },
+    {
+      "role": "typography-manifest",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/typography-manifest.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "cb1b9a72b625bcd97e1a9b134bac8e7fd88c387df7d9dfa9286a07a7808cf185",
+      "external_location": null,
+      "byte_size": 2092,
+      "notes": "Typography inventory and pre-render layout checks from the second failed composition."
+    },
+    {
+      "role": "failure-analysis",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/failure-analysis.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "b70eb6064d55f6f01ce495628d117cd4c6105a62cb7ac03fdfbd7570da1ac6e8",
+      "external_location": null,
+      "byte_size": 1420,
+      "notes": "Preserved diagnosis and same-directory snapshot decision for RUN-0008-004."
+    }
+  ],
+  "timing": {"started_at": "2026-08-23T07:38:54.0496217Z", "ended_at": "2026-08-23T07:38:54.6493021Z", "duration_seconds": 0.5996804},
+  "cost": {"amount": 0, "currency": "USD", "basis": "Local Python and installed ImageMagick rendering; no metered service used.", "estimated": false},
+  "manual_interventions": [],
+  "error": {
+    "category": "production_integration",
+    "message": "The installed RSVG delegate did not resolve the cross-run relative PNG reference, producing a preview with typography but no generated background.",
+    "evidence_refs": ["experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/failure-analysis.json", "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/final-poster-preview.png"],
+    "recoverable": true
+  },
+  "notes": "This run proves the renderer-compatible headline fit but fails the complete-composition requirement. RUN-0008-004 supersedes the handoff path while preserving the background bytes and all failure evidence."
+}

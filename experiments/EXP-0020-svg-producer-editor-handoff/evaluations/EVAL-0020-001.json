@@ -1,0 +1,60 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0020-001",
+  "experiment_id": "EXP-0020",
+  "run_id": "RUN-0020-001",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Independent generator replay, SVG geometry inspection and Inkscape import/export",
+    "provider": null,
+    "model": null,
+    "version": "1.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "repeatability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Fresh generator replay reproduced both SVGs and the manifest. Both plain-SVG exports were inspected in Inkscape at 627 pixels."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0020-svg-producer-editor-handoff/evidence/quality-A.json",
+        "experiments/EXP-0020-svg-producer-editor-handoff/evidence/vector-editor.json"
+      ]
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Measured the chosen terminal arrangement and connection topology in all three badges, the shared card radii and the revised transition path."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0020-svg-producer-editor-handoff/evidence/quality-A.json",
+        "experiments/EXP-0020-svg-producer-editor-handoff/evidence/vector-editor.json"
+      ]
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 1,
+    "summary": "Edit A passed 4 of four prespecified checks. Matt recorded his separate visual preference.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "One upstream glyph decision and one pair of SVG families.",
+    "A command-level audit establishes explicit source-note reads. The evidence cannot establish the private reasoning that produced an edit."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0020-svg-producer-editor-handoff/evidence/quality-A.json",
+    "experiments/EXP-0020-svg-producer-editor-handoff/evidence/vector-editor.json"
+  ],
+  "created_at": "2026-11-21T06:30:42.902515+00:00"
+}

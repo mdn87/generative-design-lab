@@ -1,0 +1,222 @@
+{
+  "experiment_id": "EXP-0020",
+  "pair": 1,
+  "upstream_experiment": "EXP-0006",
+  "base_revision": "90c6ffa6174b031c9810edcc895467e1cc945f11",
+  "human_review": {
+    "path": "experiments/EXP-0020-svg-producer-editor-handoff/evidence/human-review.json",
+    "sha256": "65e5592e1c936bd5dcb86edeb94067814417562ac75db51b9841ca8628836486"
+  },
+  "blind_review": {
+    "path": "experiments/EXP-0020-svg-producer-editor-handoff/review.html",
+    "sha256": "785d888b7b86bf212d0252ce55dc50506fd69d18af694b6f1e9477724efa2d7e"
+  },
+  "frozen_quality": {
+    "path": "experiments/EXP-0020-svg-producer-editor-handoff/evidence/quality-freeze.json",
+    "sha256": "a3af9ae6026112163c3487f68dcee55a6177a63a3f5148d71cd74737a0fefcdb"
+  },
+  "designer_decision": {
+    "path": "experiments/EXP-0020-svg-producer-editor-handoff/evidence/designer-decision.json",
+    "sha256": "c354b5167d4d0795e55f1148e43bf2a0def7ab510b3bd4278438f7d132a434c7"
+  },
+  "designer_note": {
+    "path": "experiments/EXP-0020-svg-producer-editor-handoff/evidence/designer-handoff.md",
+    "sha256": "9cb93662abcc0389c4044011f5489db36ebe4316064dd7558f7d9092fe514b63"
+  },
+  "vector_editor": {
+    "path": "experiments/EXP-0020-svg-producer-editor-handoff/evidence/vector-editor.json",
+    "sha256": "a7872f5f746825f4e1bef3b2931cd51cc17dc7df4b5643b329f101c323c2ad0e"
+  },
+  "decision_frozen_at": "2026-11-21T06:16:05.863990+00:00",
+  "brief_sha256": "14da1628f0c8a036d03dc3b7b167a165d9664f83fab6c1c0ed8347eea35c90f7",
+  "calibration": {
+    "native_parent_child_pairs": 2,
+    "qualified": true,
+    "provider_responses": 21
+  },
+  "accounting": {
+    "complete": true,
+    "unique_provider_responses": 112,
+    "coordinator_responses": 41,
+    "coordinator_capsule_preparation_responses": 4,
+    "common_designer_responses": 12,
+    "shared_all_methods": {
+      "input_tokens": 7396042,
+      "cached_input_tokens": 7255424,
+      "output_tokens": 36032,
+      "reasoning_output_tokens": 13659,
+      "cache_write_input_tokens": 0,
+      "uncached_input_tokens": 140618,
+      "total_tokens": 7432074
+    },
+    "coordinator_prefix_sha256": "8cb23cd4b613f7be7a2bf92379b1f392ad1313ecfef35eac31a5b1f41c39ae1c",
+    "coordinator_reconciliation_sha256": "d5f47e813a9618cdebd2b148fd713368690052d9b2afa3221a31bdf92e7614c3",
+    "delivered_at": "2026-11-21T06:24:07.298Z",
+    "through": "2026-11-21T06:24:30.435Z",
+    "definition": "Provider input plus output through blinded evidence delivery. Cached input is included in input and reasoning is included in output. Equal shares of shared preparation, the common designer, qualification, coordination and blind review. Separate lane producer, editor and method preparation for each arm.",
+    "parser_version": "0.27.0",
+    "qualification_note": "Tuan marked the CLI format unlisted. Counts were reconciled per response and against native terminal totals.",
+    "paid_amount": null
+  },
+  "arms": {
+    "ordinary": {
+      "label": "B",
+      "run_id": "RUN-0020-002",
+      "evaluation_id": "EVAL-0020-002",
+      "received_handoff_bytes": 1008,
+      "received_handoff_sha256": "9cb93662abcc0389c4044011f5489db36ebe4316064dd7558f7d9092fe514b63",
+      "observed_source_note_rereads": 0,
+      "lineage_receipt": {
+        "path": "experiments/EXP-0020-svg-producer-editor-handoff/runs/RUN-0020-002/native-receipt.json",
+        "sha256": "6e64eeee519efa418431d1bbf65291e6fad299e941b45d666e843ff5cf9fcefa"
+      },
+      "advisory_checks_passed": 4,
+      "advisory_checks_possible": 4,
+      "score_receipt": {
+        "path": "experiments/EXP-0020-svg-producer-editor-handoff/evidence/quality-B.json",
+        "sha256": "898a01ea8b979d772c6eac5703bd6d30a3b4b32514ea0036e7622633742b9d62"
+      },
+      "worker_seconds": 197.816,
+      "producer": {
+        "input_tokens": 97686,
+        "cached_input_tokens": 89088,
+        "output_tokens": 900,
+        "reasoning_output_tokens": 394,
+        "cache_write_input_tokens": 0,
+        "uncached_input_tokens": 8598,
+        "total_tokens": 98586
+      },
+      "editor": {
+        "input_tokens": 492072,
+        "cached_input_tokens": 472960,
+        "output_tokens": 7881,
+        "reasoning_output_tokens": 3588,
+        "cache_write_input_tokens": 0,
+        "uncached_input_tokens": 19112,
+        "total_tokens": 499953
+      },
+      "lane_only": {
+        "input_tokens": 589758,
+        "cached_input_tokens": 562048,
+        "output_tokens": 8781,
+        "reasoning_output_tokens": 3982,
+        "cache_write_input_tokens": 0,
+        "uncached_input_tokens": 27710,
+        "total_tokens": 598539
+      },
+      "method_preparation": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "uncached_input_tokens": 0,
+        "total_tokens": 0
+      },
+      "half_shared": {
+        "input_tokens": 3698021.0,
+        "cached_input_tokens": 3627712.0,
+        "output_tokens": 18016.0,
+        "reasoning_output_tokens": 6829.5,
+        "cache_write_input_tokens": 0.0,
+        "uncached_input_tokens": 70309.0,
+        "total_tokens": 3716037.0
+      },
+      "total": {
+        "input_tokens": 4287779.0,
+        "cached_input_tokens": 4189760.0,
+        "output_tokens": 26797.0,
+        "reasoning_output_tokens": 10811.5,
+        "cache_write_input_tokens": 0.0,
+        "uncached_input_tokens": 98019.0,
+        "total_tokens": 4314576.0
+      }
+    },
+    "capsule": {
+      "label": "A",
+      "run_id": "RUN-0020-001",
+      "evaluation_id": "EVAL-0020-001",
+      "received_handoff_bytes": 992,
+      "received_handoff_sha256": "5cc4ea57ded7c3186d8597d3ee6aa7b225f29f139cd2947cc85fb4798dc2b716",
+      "observed_source_note_rereads": 1,
+      "lineage_receipt": {
+        "path": "experiments/EXP-0020-svg-producer-editor-handoff/runs/RUN-0020-001/native-receipt.json",
+        "sha256": "f8278f04a1ea65a02c9cb4e6ed5ae49b86283522b0ace0996af364b99f11d416"
+      },
+      "advisory_checks_passed": 4,
+      "advisory_checks_possible": 4,
+      "score_receipt": {
+        "path": "experiments/EXP-0020-svg-producer-editor-handoff/evidence/quality-A.json",
+        "sha256": "4f0618707b0f63bc9f750e404aa27b07711cd4cd0e49808cfdbdc4ac8fcba601"
+      },
+      "worker_seconds": 195.285,
+      "producer": {
+        "input_tokens": 77838,
+        "cached_input_tokens": 69504,
+        "output_tokens": 767,
+        "reasoning_output_tokens": 417,
+        "cache_write_input_tokens": 0,
+        "uncached_input_tokens": 8334,
+        "total_tokens": 78605
+      },
+      "editor": {
+        "input_tokens": 434015,
+        "cached_input_tokens": 404352,
+        "output_tokens": 7391,
+        "reasoning_output_tokens": 871,
+        "cache_write_input_tokens": 0,
+        "uncached_input_tokens": 29663,
+        "total_tokens": 441406
+      },
+      "lane_only": {
+        "input_tokens": 511853,
+        "cached_input_tokens": 473856,
+        "output_tokens": 8158,
+        "reasoning_output_tokens": 1288,
+        "cache_write_input_tokens": 0,
+        "uncached_input_tokens": 37997,
+        "total_tokens": 520011
+      },
+      "method_preparation": {
+        "input_tokens": 706054,
+        "cached_input_tokens": 702080,
+        "output_tokens": 2513,
+        "reasoning_output_tokens": 769,
+        "cache_write_input_tokens": 0,
+        "uncached_input_tokens": 3974,
+        "total_tokens": 708567
+      },
+      "half_shared": {
+        "input_tokens": 3698021.0,
+        "cached_input_tokens": 3627712.0,
+        "output_tokens": 18016.0,
+        "reasoning_output_tokens": 6829.5,
+        "cache_write_input_tokens": 0.0,
+        "uncached_input_tokens": 70309.0,
+        "total_tokens": 3716037.0
+      },
+      "total": {
+        "input_tokens": 4915928.0,
+        "cached_input_tokens": 4803648.0,
+        "output_tokens": 28687.0,
+        "reasoning_output_tokens": 8886.5,
+        "cache_write_input_tokens": 0.0,
+        "uncached_input_tokens": 112280.0,
+        "total_tokens": 4944615.0
+      }
+    }
+  },
+  "signed_ordinary_minus_torc_tokens": -630039.0,
+  "signed_percent_of_ordinary": -14.602570449564453,
+  "producer_correction": "The initial adapter expected the designer to put both clauses of the decision into one JSON field. The complete ordinary note contained both clauses. The corrected adapter located each verbatim and verified its integrity against the original TORC carry. All four associated coordinator responses were charged to TORC.",
+  "accounting_audit": "A cross-sum detected an exhausted iterator in the reporting helper before any numbers were released. Reaggregation from the original per-response records reconciled all input and output tokens.",
+  "evidence_digests": {
+    "predeclared_controls": "e216940514f783b1a99345c9b7ef88ff1f3770edb3d3268936aa4166d4fea18b",
+    "dispatch_freeze": "c198d6ecc81dcf9bd4c2c18e13160b04840d092f442b342bbccc9ffa6ef1edf9",
+    "carry": "50689584dd9d1a035f5b50b9c4bd49f6e478e04e1a60ad748a4de8e413ccf0bb",
+    "verified_capsule": "66aa290fc640a805ba77c92347748282d96f9d4f158bf6f0b33816dbfef44a13",
+    "capsule_source_map": "58a7b909f14cccc176995dd69511d210183adf2d8b6f4fd5e8c4dd5c4e5b7686",
+    "adapter_first_attempt": "9989c355073c7d3c97c09c9cc8b67247a80909551293a64b9067475b7cb1cdbb",
+    "full_native_accounting": "506208384491ff5133a376f62267d45dfd56b6879f373ca657082a0f7f02cef7"
+  }
+}

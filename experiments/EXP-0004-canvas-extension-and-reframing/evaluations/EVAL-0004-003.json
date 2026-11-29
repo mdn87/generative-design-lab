@@ -1,0 +1,132 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0004-003",
+  "experiment_id": "EXP-0004",
+  "run_id": "RUN-0004-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Production Retouch Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The output is a 1254 x 1254 square advertisement that retains the portable-monitor subject, dark studio mood, product-first message, brand name, headline wording, and body-copy wording.",
+        "It is not the requested canvas extension of the supplied advertisement: the service generated a new rendering of the full ad instead of retaining the 1024 x 576 source as an unchanged horizontal band."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0004-canvas-extension-and-reframing/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The complete source frame is not present as a centered 16:9 band. Both monitors and the text block were rescaled and repositioned within a newly composed square layout.",
+        "The left monitor is redrawn with different car imagery, bezel perspective, stand proportions, and reflection; the right monitor has altered screen art, frame geometry, support angle, and reflection.",
+        "Typography weight, size, spacing, line lengths, and placement differ from the source even though the principal wording remains readable. These changes violate the experiment's source-authoritative spatial and pixel-preservation gates."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/run.json",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "As a standalone square ad, the two monitors remain the primary focal point, with the brand and product message forming a clear secondary read.",
+        "The added dark space is visually quiet and the blue glow supports the products without introducing a competing object or high-contrast distraction."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The square render has a smooth dark background, coherent surface illumination, readable copy, and no obvious horizontal outpainting seam at normal viewing size.",
+        "The lack of a seam results from regenerating the whole frame, not from a clean extension. Product geometry, screen pixels, highlights, reflections, and type rasterization are altered throughout, creating a substantial source-reconciliation burden.",
+        "The image can function as a polished concept mockup, but it is not defect-free relative to a production retouch whose protected pixels and brand assets had to remain exact."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The output consistently carries forward the source's blue-black studio palette, glossy product lighting, saturated display imagery, white sans-serif copy, and restrained surface reflection.",
+        "Stylistic coherence is production-appropriate for the advertised product category, but it does not compensate for loss of source fidelity."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The deliverable is a single flattened PNG with no outpaint mask, layers, editable typography, native product assets, or pixel-aligned source band.",
+        "Because all protected content was redrawn, production use would require rebuilding the square file around the source advertisement or manually compositing and retouching the original products and type back into the generated background.",
+        "The candidate is suitable for direction-setting only; it cannot replace the supplied advertisement as an approved square derivative without extensive reconstruction and brand verification."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/run.json",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.99,
+    "summary": "The general instruction produced a visually polished square concept with clear hierarchy and coherent styling, but it did not perform production canvas extension. It regenerated and rearranged the products, display imagery, reflections, and typography instead of preserving the supplied advertisement. The result is not usable as a source-faithful square derivative without extensive reconstruction. This advisory finding cannot create the experiment's human verdict or advance a capability.",
+    "blocking_failures": [
+      "The complete 1024 x 576 source is not retained as an unchanged horizontal band.",
+      "Both product renders, screen imagery, reflections, typography, scale, and placement were regenerated.",
+      "The flattened PNG has no mask, layers, editable type, or pixel-aligned source region for a controlled production handoff."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict, promote a technique, or advance a capability.",
+    "No pixel-registered overlay or automated difference map was available; preservation findings are based on full-resolution source/output comparison and recorded dimensions.",
+    "The original layered advertisement and separate product/type assets were unavailable, so downstream rebuild effort is assessed qualitatively rather than timed.",
+    "No conventional retouch baseline, cleanup-time measurement, print proof, responsive placement test, or stakeholder brand approval was available."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0004-canvas-extension-and-reframing/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/run.json",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/prompt.txt",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+  ],
+  "created_at": "2026-08-23T06:48:43Z"
+}

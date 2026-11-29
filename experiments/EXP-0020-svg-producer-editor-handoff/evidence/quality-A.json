@@ -1,0 +1,147 @@
+{
+  "label": "A",
+  "outputs": {
+    "coordinated-response": "dd52201aa3da9aed6de0055be560603921a190352a0f6f0b0ae443d6d53bac0d",
+    "service-health": "292409d2f5fb361c86c0979e995b77529ef20f6721b637ca5e5b2632e4a7b33f"
+  },
+  "recipe_sha256": "8aeb45a56b8b9e2f9df0af321951294c4a419f5658ec68acb31ad4a150ce9576",
+  "manifest_sha256": "ae9a72138078a9abc104056c0ea0b6d40218bea783951fe4ab96548f7ec79e9a",
+  "replayed": {
+    "coordinated-response": "dd52201aa3da9aed6de0055be560603921a190352a0f6f0b0ae443d6d53bac0d",
+    "service-health": "292409d2f5fb361c86c0979e995b77529ef20f6721b637ca5e5b2632e4a7b33f"
+  },
+  "checks": {
+    "editable_pair_reproduces": true,
+    "family_radius": true,
+    "resolution_flow": true,
+    "decision_at_all_three_nodes": true
+  },
+  "card_surface_shadow_radii": {
+    "response-card-attention-shell-shadow": [
+      56.0,
+      56.0
+    ],
+    "response-card-attention-shell-surface": [
+      56.0,
+      56.0
+    ],
+    "response-card-success-shell-shadow": [
+      56.0,
+      56.0
+    ],
+    "response-card-success-shell-surface": [
+      56.0,
+      56.0
+    ],
+    "service-card-top-shell-shadow": [
+      56.0,
+      56.0
+    ],
+    "service-card-top-shell-surface": [
+      56.0,
+      56.0
+    ],
+    "service-card-attention-shell-shadow": [
+      56.0,
+      56.0
+    ],
+    "service-card-attention-shell-surface": [
+      56.0,
+      56.0
+    ],
+    "service-card-bottom-shell-shadow": [
+      56.0,
+      56.0
+    ],
+    "service-card-bottom-shell-surface": [
+      56.0,
+      56.0
+    ]
+  },
+  "nodes": {
+    "team-node-left": {
+      "centroid": [
+        168.0,
+        566.0
+      ],
+      "filled_terminals": 2,
+      "hollow_terminals": 1,
+      "arrangement": true,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "topology": true,
+      "passed": true
+    },
+    "team-node-upper-right": {
+      "centroid": [
+        1074.0,
+        164.0
+      ],
+      "filled_terminals": 2,
+      "hollow_terminals": 1,
+      "arrangement": true,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "topology": true,
+      "passed": true
+    },
+    "team-node-lower-right": {
+      "centroid": [
+        1074.0,
+        590.0
+      ],
+      "filled_terminals": 2,
+      "hollow_terminals": 1,
+      "arrangement": true,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "topology": true,
+      "passed": true
+    }
+  },
+  "primitive_counts": {
+    "coordinated-response": {
+      "svg": 1,
+      "title": 1,
+      "desc": 1,
+      "g": 18,
+      "rect": 13,
+      "path": 17,
+      "circle": 31
+    },
+    "service-health": {
+      "svg": 1,
+      "title": 1,
+      "desc": 1,
+      "g": 19,
+      "rect": 19,
+      "circle": 24,
+      "path": 13
+    }
+  },
+  "human_verdict": null
+}

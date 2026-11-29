@@ -1,0 +1,128 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0005-007",
+  "experiment_id": "EXP-0005",
+  "run_id": "RUN-0005-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Advisory cross-review consensus",
+    "provider": "codex-team",
+    "model": "deterministic review aggregation",
+    "version": "1.0.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0005-001, EVAL-0005-003, EVAL-0005-005 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/prompt.txt",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0005-001, EVAL-0005-003, EVAL-0005-005 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0005-001, EVAL-0005-003, EVAL-0005-005 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0005-001, EVAL-0005-003, EVAL-0005-005 reported verdicts ['partial', 'pass', 'pass'] and scores [2, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Cross-review inputs EVAL-0005-001, EVAL-0005-003, EVAL-0005-005 reported verdicts ['partial', 'pass', 'partial'] and scores [2, 3, 2]."
+      ],
+      "evidence_refs": [
+        "style-directions/SD-0002-corporate-utility/style-direction.json",
+        "style-directions/SD-0002-corporate-utility/DESIGN.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.66
+    },
+    {
+      "criterion_id": "editability",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Cross-review inputs EVAL-0005-001, EVAL-0005-003, EVAL-0005-005 reported verdicts ['partial', 'partial', 'pass'] and scores [2, 2, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.65
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.65,
+    "summary": "Aggregated independent advisory reviews EVAL-0005-001, EVAL-0005-003, EVAL-0005-005. This is not a human verdict.",
+    "blocking_failures": [
+      "Decorative tonal gradients and highlight shading appear across multiple elements despite the explicit flat/no-gradient constraint.",
+      "The paired output does not preserve the same background treatment, abstraction level, or flat rendering mode, so the set-level consistency gate is not met.",
+      "The flattened PNG has no vector or layered structure for efficiently enforcing semantic fills and removing the unwanted shading.",
+      "The companion output creates a blocking shift in rendering mode, detail density, background treatment, and subject abstraction, so the two-asset deliverable is not materially consistent.",
+      "RUN-0005-001 uses visible gradients despite the predeclared flat and no-decorative-gradient constraint."
+    ]
+  },
+  "limitations": [
+    "Agreement among advisory reviewers does not replace human final authority.",
+    "The aggregation preserves majority agreement and reports ties as inconclusive."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/experiment.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+    "style-directions/SD-0002-corporate-utility/style-direction.json",
+    "style-directions/SD-0002-corporate-utility/DESIGN.md",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/prompt.txt",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T06:59:02Z"
+}

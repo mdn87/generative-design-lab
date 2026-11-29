@@ -1,0 +1,12 @@
+Edit the supplied product image to create one material-and-lighting variant. The source bitmap is authoritative for every product and camera pixel relationship.
+
+Change only these properties:
+- Replace the warm-white polymer shell appearance with fine bead-blasted charcoal anodized aluminum.
+- Replace the warm high-key studio lighting with restrained cool low-key lighting: large cool upper-left softbox, subtle neutral frontal fill, controlled warm rim from upper-right, and a soft grounded shadow.
+- Change the seamless studio sweep to deep blue-gray.
+
+Preserve exactly: the 1254 x 1254 canvas; product pixel position and scale; complete outer silhouette; rear-high rounded-wedge proportions; every corner and plane; camera, crop, azimuth, elevation, roll, perspective, and grounded pose; one blank smoked display; one burnt-orange knob; exactly five front vents; one right-side USB-C port; all feature positions, sizes, shapes, and edge coordinates.
+
+The knob must remain burnt-orange anodized aluminum and the display must remain blank smoked glass. Do not move, resize, redraw, mirror, rotate, crop, reconstruct, reinterpret, add, or remove any product feature.
+
+Absolute exclusions: no text, logo, display UI, symbol, glow, extra seam, light, button, knob, port, vent, speaker, cable, prop, person, hand, packaging, room, or visible environment. Do not beautify or redesign the product. This is a material and lighting study only.

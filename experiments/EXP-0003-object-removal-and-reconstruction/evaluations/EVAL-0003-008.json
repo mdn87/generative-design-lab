@@ -1,0 +1,132 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0003-008",
+  "experiment_id": "EXP-0003",
+  "run_id": "RUN-0003-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Advisory cross-review consensus",
+    "provider": "codex-team",
+    "model": "deterministic review aggregation",
+    "version": "1.0.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0003-002, EVAL-0003-004, EVAL-0003-006 reported verdicts ['pass', 'partial', 'pass'] and scores [3, 2, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.64
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Cross-review inputs EVAL-0003-002, EVAL-0003-004, EVAL-0003-006 reported verdicts ['partial', 'partial', 'partial'] and scores [2, 2, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/run.json",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0003-002, EVAL-0003-004, EVAL-0003-006 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Cross-review inputs EVAL-0003-002, EVAL-0003-004, EVAL-0003-006 reported verdicts ['partial', 'partial', 'partial'] and scores [2, 2, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0003-002, EVAL-0003-004, EVAL-0003-006 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "Cross-review inputs EVAL-0003-002, EVAL-0003-004, EVAL-0003-006 reported verdicts ['fail', 'fail', 'fail'] and scores [1, 1, 1]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/run.json",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.98,
+    "summary": "Aggregated independent advisory reviews EVAL-0003-002, EVAL-0003-004, EVAL-0003-006. This is not a human verdict.",
+    "blocking_failures": [
+      "Protected chess pieces and small tabletop props near the target are not source-identical.",
+      "The output changes the source dimensions and slightly changes its aspect ratio.",
+      "No mask, layered file, or isolated reconstruction patch is available for a fidelity-safe production handoff.",
+      "The preservation-first hierarchy did not keep composition, typography, product geometry, and foreground details unchanged outside the target patch.",
+      "The 1118 x 1407 output changes the source's 680 x 870 dimensions and exact portrait aspect ratio.",
+      "No mask, source-aligned patch, layers, editable typography, or native edit record supports a controlled production handoff.",
+      "Full-frame regeneration materially changes the source canvas, machine geometry, remaining props, and small details outside the removal region despite explicit invariants.",
+      "The artifact-severity score is below the predeclared threshold because unrelated fine content was redrawn.",
+      "The flattened output provides no mask or layered path for isolating the plausible removal patch."
+    ]
+  },
+  "limitations": [
+    "Agreement among advisory reviewers does not replace human final authority.",
+    "The aggregation preserves majority agreement and reports ties as inconclusive."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/run.json",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/prompt.txt",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+  ],
+  "created_at": "2026-08-23T06:41:21Z"
+}

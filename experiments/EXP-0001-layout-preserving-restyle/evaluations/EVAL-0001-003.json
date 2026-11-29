@@ -1,0 +1,131 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0001-003",
+  "experiment_id": "EXP-0001",
+  "run_id": "RUN-0001-004",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Codex visual review",
+    "provider": "OpenAI",
+    "model": "Codex session model (exact revision unknown)",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The output retains the coherent retro-arcade product-launch direction established in RUN-0001-003.",
+        "Removing reference-derived characters reduces distraction without weakening the intended mood."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-004/output/targeted-refinement.png"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The fixed brand, headline, supporting copy, background-monitor frame, and lower-right hero-product regions remain stable relative to RUN-0001-003 and broadly match the source layout.",
+        "A normalized overlay is still required to verify the documented displacement tolerance."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006.jpg",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/output/reference-controlled.png",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-004/output/targeted-refinement.png"
+      ],
+      "confidence": 0.86
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The headline and product remain dominant, followed by the supporting copy and brand.",
+        "Removing the bright character shapes improves the product's dominance on the right side."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-004/output/targeted-refinement.png"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The reference-derived arcade-character shapes are removed and the original shipwreck-on-grassy-cliffs subject is restored on the dock display.",
+        "The dock remains coherent and recognizable; exact geometry and material fidelity still require product-owner review.",
+        "The required advertising copy remains legible, but it is generated into the flattened image rather than editable."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006.jpg",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-004/output/targeted-refinement.png"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The refinement preserves the tactile tabletop staging, saturated violet-magenta lighting, pixel headline treatment, and warm commercial product-photography character.",
+        "Reference-specific character motifs no longer dominate the result."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/reference/retrograde-arcade-reference.png",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/reference/ap30-product-launch-reference.png",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-004/output/targeted-refinement.png"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The result remains a flattened PNG with no masks, layers, or editable typography.",
+        "The image can serve as an art-direction comp, but final production requires typography reconstruction and product/environment separation or retouching."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-004/run.json",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-004/output/targeted-refinement.png"
+      ],
+      "confidence": 0.97
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.93,
+    "summary": "The bounded refinement repairs the identified reference-leakage and screen-content failures while preserving the controlled run's art direction and layout. It is the strongest candidate for human selection and portrait transfer, but it remains an art-direction comp rather than a production-ready editable asset. This advisory recommendation is not the human verdict.",
+    "blocking_failures": [
+      "No editable typography, masks, or layered source is available.",
+      "Exact dock geometry and material fidelity require product-owner review before production use."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot select the winning method or set the experiment's human verdict.",
+    "No normalized same-size overlay or automated displacement measurement was available.",
+    "No physical product reference or editable source was available for detailed geometry and production-integration checks.",
+    "Manual cleanup time and direct cost were not measured."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0001-layout-preserving-restyle/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006.jpg",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/reference/retrograde-arcade-reference.png",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/reference/ap30-product-launch-reference.png",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/output/reference-controlled.png",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-004/run.json",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-004/prompt.txt",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-004/output/targeted-refinement.png"
+  ],
+  "created_at": "2026-08-23T00:52:32Z"
+}

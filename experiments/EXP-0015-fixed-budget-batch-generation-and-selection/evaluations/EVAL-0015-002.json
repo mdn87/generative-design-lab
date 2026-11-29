@@ -1,0 +1,175 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0015-002",
+  "experiment_id": "EXP-0015",
+  "run_id": "RUN-0015-001",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Production and cost lens",
+    "provider": "Anthropic",
+    "model": "Claude Opus 4.8 workflow subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "cleanup-burden",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Best pick (R1C2) is close but not spec-clean: the red triangle is rendered as an orange dot, so a designer must add/recolor the marker to meet brief.",
+        "Lens is a soft cyan gradient rather than a bold flat cyan, so a flat-style pass would need to flatten the highlight.",
+        "Background circle color varies tile-to-tile (mid-blue here) with no fixed brand blue, so the delivered badge would need a color lock.",
+        "No manual retouch was applied, so all cleanup falls on the handoff designer; the fixes are within a normal touch-up threshold but not zero."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "criterion_id": "repeatability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "gpt-image-1 exposes no seed, so re-running the exact prompt cannot reproduce R1C2 or any specific tile.",
+        "The 12-candidate batch is itself non-deterministic; a rerun yields a different 12 with different drift patterns.",
+        "Only the saved PNG is the reproducible artifact; the generation step is not."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "cost-latency",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Arm A fits the ~$0.13 budget at ~$0.138 for 12 low-quality candidates.",
+        "Per-candidate latency avg 19.8s, so ~12x that is roughly 4 minutes of wall time if serial - acceptable for a batch draft, but slower per-image than Arm B's 13.3s.",
+        "Budget fit is on-target, not a material advantage; the low-quality tier trades per-image fidelity for count."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "R1C2 is a flat raster PNG on a solid circle, usable as a delivered badge in principle.",
+        "Low-quality tier means edges/outline weight are softer than Arm B; upscaling for a real app icon (e.g., 1024px) risks visible softness.",
+        "Marker recolor (orange dot -> red triangle) and lens flattening are required before it ships, so it is not a drop-in delivery.",
+        "No vector/transparent-background asset is produced; the circle is baked into the raster."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.7
+    },
+    {
+      "criterion_id": "policy-license",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "No text appears on R1C2, satisfying the NO-text requirement.",
+        "No visible logos, trademarks, or third-party marks on the best pick.",
+        "Generic robot iconography; no obvious rights blocker for the selected candidate."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.8
+    },
+    {
+      "criterion_id": "decision-value",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Reviewer tally for this arm: useful 3/12; best pick: Row 1, column 2 (top row, second tile): a solid mid-blue circle with a centered mustard trapezoid body, cyan gradient lens with highlight, four-wheel dark tank tread, short black antenna, clean uniform black outline. It is the most on-model, front-facing, cleanly bounded-in-a-true-circle candidate. Its only brief miss is the marker: it shows a small orange dot rather than the specified red triangle..",
+        "The 12-candidate spread does surface real design options and failure modes: true-circle vs squircle (R1C1), trapezoid vs hexagon/dome (R1C3, R3C2), tank-tread vs separate wheels (R2C4, R3C1, R3C3), front-facing vs 3/4 angle (R3C4).",
+        "Only ~3 of 12 (R1C2, R2C3, R2C1) are genuinely on-brief, so ~75% is labor to visually reject - the high count adds screening burden.",
+        "Because there is a clearly best on-model tile (R1C2), a confident single choice is supportable; the extra candidates reveal identity-drift risks that inform the prompt, which is decision-useful.",
+        "Wide background-color variance across tiles helps show the badge is not color-locked, a useful risk signal for handoff."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.75
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.72,
+    "summary": "Arm A spent ~$0.138 on 12 low-quality candidates and yielded one solid, on-model, true-circle best pick (Row 1, Col 2) plus about two more usable tiles - roughly 3 of 12 meet the brief. The count usefully exposes identity-drift failure modes (squircle backgrounds, hexagon/dome bodies, separate wheels vs tank treads, 3/4 angles, orange dot vs red triangle), which is good decision signal, but ~75% of the batch is screening labor. From a production lens the arm is workable but not clean: the best pick still needs marker recolor to the specified red triangle and a flat-style pass on the gradient lens, and the low-quality tier leaves outlines softer than Arm B, raising upscale risk for a real app icon. Budget fit is on-target (~$0.13) though per-image latency (19.8s) is slower than Arm B's 13.3s. The gating problem for both arms is repeatability: gpt-image-1 exposes no seed, so neither the specific pick nor the batch is reproducible - only the saved PNG survives.",
+    "blocking_failures": [
+      "Repeatability: no seed in gpt-image-1, so the batch and the chosen tile cannot be regenerated; only the saved raster is reproducible.",
+      "Best pick shows an orange dot instead of the specified red triangle, requiring cleanup before delivery.",
+      "No color-locked brand circle: background hue varies widely across the batch, so the delivered badge color is not fixed."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "The reviewer inspected the per-arm contact sheets and reported useful 3/12 for this arm; it did not open every full-resolution candidate individually.",
+    "can_see_images was reported as True."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+    "rubrics/production-readiness-v1.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+  ],
+  "created_at": "2026-08-23T14:07:07Z"
+}

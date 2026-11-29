@@ -1,0 +1,10 @@
+Perform a background-only edit of the supplied Beni camera-robot advertisement. Treat the source pixels defining the robot, all visible copy, and their placement as authoritative.
+
+Change only the environment: replace the orange studio-track background and ground with a cinematic moonlike volcanic landscape using charcoal basalt, fine gray regolith, restrained rust-orange mineral accents, low distant ridges, and a dark star field.
+
+Preserve exactly:
+- the 814:454 landscape composition, crop, negative space, and reading order;
+- the robot's position, scale, camera angle, silhouette, proportions, two-wheel configuration, binocular camera head, two illuminated lenses, red fins, seams, joints, panel details, materials, and white/orange color design;
+- the exact text `meet`, `Beni`, and `Your First All-Terrain Camera Robot`, including wording, capitalization, line breaks, relative size, left alignment, and placement.
+
+Integrate the unchanged robot into the new ground with a physically plausible contact shadow beneath both wheels, the same right-cast shadow direction, subtle reflected gray/rust color at its lower edges, and no halo or cutout boundary. Keep the typography clean and flat, not textured by the environment. Do not add, remove, redraw, relabel, or reinterpret any product component. Do not add people, vehicles, buildings, flags, logos, labels, UI graphics, decorative symbols, or extra text. Return one finished landscape advertising image.

@@ -1,0 +1,76 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0016-002",
+  "experiment_id": "EXP-0016",
+  "iteration": 2,
+  "status": "completed",
+  "source_system": "hosted_service",
+  "source_record": null,
+  "generator": {
+    "provider": "OpenAI",
+    "model": "gpt-image-1",
+    "model_revision": null,
+    "deployment": "hosted_api"
+  },
+  "environment": {
+    "hardware": "",
+    "software": [
+      "openai-python 2.30.0"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": ""
+  },
+  "workflow": {
+    "name": "AI backdrop generation (atmosphere, medium)",
+    "version": "1.0.0",
+    "hash": null,
+    "files": []
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-002/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "30560da4eda0b2a2f7017a598595590be0f90ab9290a19497dd8feb887c51271",
+    "notes": "Belongs to this run as evidence."
+  },
+  "parameters": {
+    "size": "1536x1024",
+    "quality": "medium",
+    "wall_seconds": 19.2
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "pipeline_step",
+    "from": "subject-generation",
+    "to": "backdrop-generation",
+    "reason": "Generate the atmospheric backdrop with left negative space"
+  },
+  "input_assets": [],
+  "output_assets": [
+    {
+      "role": "ai-backdrop",
+      "path": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "aaca339e11def01b2a00001d232784efe73827b0330be7cf594c901ab50f42dc",
+      "external_location": "Local experiment workspace; bitmap retained outside git by default.",
+      "byte_size": 1737056,
+      "notes": "1536x1024 atmosphere; left negative space respected, but a conventional scrim was still added at assembly for guaranteed type legibility."
+    }
+  ],
+  "timing": {
+    "started_at": null,
+    "ended_at": null,
+    "duration_seconds": null
+  },
+  "cost": {
+    "amount": 0.063155,
+    "currency": "USD",
+    "basis": "gpt-image-1 medium 1536x1024, from returned image output tokens.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "AI atmosphere largely respected the type-safe left zone, but AI cannot guarantee it; a conventional scrim was added downstream."
+}

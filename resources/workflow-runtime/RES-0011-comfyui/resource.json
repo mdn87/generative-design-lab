@@ -1,0 +1,81 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0011",
+  "name": "ComfyUI",
+  "category": "workflow-runtime",
+  "resource_type": "open-source-tool",
+  "status": "planned-test",
+  "summary": "Node-based generative AI application and backend for constructing reproducible image, video, audio, and 3D workflows.",
+  "roles": [
+    "workflow-runtime",
+    "local-inference",
+    "workflow-export",
+    "api-backend"
+  ],
+  "modalities": [
+    "image",
+    "video",
+    "audio",
+    "3d"
+  ],
+  "access": {
+    "delivery": [
+      "desktop",
+      "source-code",
+      "api",
+      "nodes"
+    ],
+    "commercial_model": "open-source",
+    "local_execution": true,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "copyleft-open-source",
+    "code_license": "GPL-3.0",
+    "model_license": "Model-specific",
+    "asset_license": "Workflow and custom-node specific",
+    "requires_review": true,
+    "notes": "Each model, custom node, and downloaded asset has its own terms in addition to ComfyUI."
+  },
+  "links": [
+    {
+      "label": "Official documentation",
+      "url": "https://docs.comfy.org/",
+      "kind": "docs"
+    },
+    {
+      "label": "Source repository",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "kind": "repository"
+    }
+  ],
+  "candidate_use_cases": [
+    "Primary local workflow runtime for controlled experiments.",
+    "Export workflow graphs as run evidence."
+  ],
+  "known_risks": [
+    "Custom-node dependency drift can break reproducibility.",
+    "A working graph can still omit model hashes, node commits, or environment details."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0001",
+      "role": "Candidate execution runtime for reference-controlled generation",
+      "status": "candidate"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "audio",
+    "image",
+    "open-source-tool",
+    "video",
+    "workflow-runtime"
+  ]
+}

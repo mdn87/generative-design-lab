@@ -1,0 +1,81 @@
+{
+  "record_type": "style_direction",
+  "schema_version": "1.0.0",
+  "id": "SD-0005",
+  "name": "Enterprise Application",
+  "slug": "enterprise-application",
+  "status": "candidate",
+  "summary": "Operational enterprise application direction with dense but ordered information, explicit states, conventional navigation, and practical handoff.",
+  "source_resource_ids": [
+    "RES-0007",
+    "RES-0008"
+  ],
+  "applicable_outputs": [
+    "web-ui",
+    "dashboard",
+    "raster-study"
+  ],
+  "visual_traits": [
+    "practical",
+    "structured",
+    "dense",
+    "predictable",
+    "operational"
+  ],
+  "avoid": [
+    "marketing hero conventions inside task screens",
+    "hidden state",
+    "oversized cards",
+    "motion that delays work"
+  ],
+  "layout_contract": {
+    "fixed": [
+      "task hierarchy",
+      "table geometry",
+      "navigation position",
+      "status visibility",
+      "keyboard path"
+    ],
+    "changeable": [
+      "brand palette",
+      "surface grouping",
+      "density within tolerance",
+      "icon and border treatment"
+    ]
+  },
+  "token_guidance": {
+    "color": "neutral application surfaces with semantic states",
+    "type": "high-legibility system or humanist sans",
+    "radius": "small",
+    "shadow": "minimal",
+    "spacing": "compact",
+    "border": "explicit grouping"
+  },
+  "motion_guidance": {
+    "intensity": "low",
+    "rules": [
+      "state confirmation only",
+      "no decorative entrance motion on repeated workflows"
+    ]
+  },
+  "reference_capture": {
+    "status": "not_started",
+    "required_files": [
+      "references/full-view.png",
+      "references/components.png",
+      "references/typography.png",
+      "references/provenance.json"
+    ],
+    "notes": "Capture only what is needed to communicate the direction. Record source URL, date, license, and the specific property taken from each reference."
+  },
+  "linked_experiment_ids": [
+    "EXP-0001"
+  ],
+  "last_verified": "2026-08-22",
+  "tags": [
+    "style-direction",
+    "web-ui",
+    "dashboard",
+    "raster-study"
+  ]
+}

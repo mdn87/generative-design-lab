@@ -1,0 +1,83 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0004",
+  "name": "Magic UI",
+  "category": "ui-system",
+  "resource_type": "open-source-library",
+  "status": "watchlist",
+  "summary": "Animated React, Tailwind, and Motion components that provide a recognizable AI-product-launch visual vocabulary and an official MCP interface.",
+  "roles": [
+    "style-direction-source",
+    "motion-reference",
+    "implementation-source",
+    "mcp-source"
+  ],
+  "modalities": [
+    "ui",
+    "web",
+    "motion"
+  ],
+  "access": {
+    "delivery": [
+      "copy-paste",
+      "registry",
+      "mcp"
+    ],
+    "commercial_model": "mixed",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "mixed",
+    "code_license": "MIT for open components and MCP repository",
+    "model_license": null,
+    "asset_license": "Pro templates and third-party assets require separate review",
+    "requires_review": true,
+    "notes": "Keep free components distinct from Pro templates."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://magicui.design/",
+      "kind": "official"
+    },
+    {
+      "label": "MCP documentation",
+      "url": "https://magicui.design/docs/mcp",
+      "kind": "docs"
+    },
+    {
+      "label": "MCP repository",
+      "url": "https://github.com/magicuidesign/mcp",
+      "kind": "repository"
+    }
+  ],
+  "candidate_use_cases": [
+    "Luminous AI-launch style references.",
+    "Controlled motion-pattern study."
+  ],
+  "known_risks": [
+    "Ambient effects can overwhelm usability and content hierarchy.",
+    "Copy-paste components may introduce unnecessary dependencies or performance costs."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0001",
+      "role": "AI Launch Motion reference direction",
+      "status": "candidate"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "motion",
+    "open-source-library",
+    "ui",
+    "ui-system",
+    "web"
+  ]
+}

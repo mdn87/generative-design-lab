@@ -1,0 +1,104 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0025-009",
+  "experiment_id": "EXP-0025",
+  "iteration": 9,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {
+    "provider": "Anthropic Claude Code",
+    "model": "claude-opus-5-5",
+    "model_revision": null,
+    "deployment": "desktop_app"
+  },
+  "environment": {
+    "hardware": "4070pc",
+    "software": [
+      "Claude Code 2.1.325",
+      "Tuan 0.27.0"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "Independent native worker session resumed once from first submission to final delivery."
+  },
+  "workflow": {
+    "name": "TableForge GM print proof, blind pair 05",
+    "version": "1",
+    "hash": null,
+    "files": [
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-05/brief.md",
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-05/protocol.md",
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-05/prepare_deliveries.py",
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-05/check_proof.py"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0025-tableforge-project-lineage/continuation-05/brief.md",
+    "negative_prompt_path": null,
+    "prompt_sha256": "5a850435b7d6c165bcc432359fecebbfc046b30ab1d9abdfd45bc8b4e522d57b",
+    "notes": "Both workers received the same brief, supplied delivery packs, model, effort and stage prompts. The alternate pack was held by the coordinator."
+  },
+  "parameters": {
+    "anonymous_kit": "A",
+    "fresh_worker": true,
+    "effort": "high",
+    "worker_sessions": 1,
+    "worker_children": 0,
+    "meter_bound_before_start": true,
+    "receipt_matches_native_for_both_stages": true
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "project_context_method",
+    "from": null,
+    "to": "held for blind judgment",
+    "reason": "Continue each team’s established handoff method, source and project history."
+  },
+  "input_assets": [
+    {
+      "role": "Matched delivery inputs and original PNG source hashes",
+      "path": "experiments/EXP-0025-tableforge-project-lineage/continuation-05/inputs-manifest.json",
+      "external_location": null,
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "7b76bdec4cff753c88fd2c3e32249509bfd920eefa12a63c8fd112dc51a82a9a",
+      "byte_size": 3819
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "Offline blind review ZIP with both kits and both stages",
+      "path": ".vol/exp25/continuation-05/TableForge-Print-Proof-Blind.zip",
+      "external_location": ".vol/exp25/continuation-05/TableForge-Print-Proof-Blind.zip",
+      "media_type": "application/zip",
+      "status": "external",
+      "sha256": "50e3680288237240f5099a5e9d0b7be87751c3449e2c204c7d6c0c893023f467",
+      "byte_size": 4226892
+    },
+    {
+      "role": "Browser and build observations",
+      "path": ".vol/exp25/continuation-05/public/checks.json",
+      "external_location": ".vol/exp25/continuation-05/public/checks.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "4e2ad639ddbf43f965f0180b734c240aa6701c13ed072270dc731dfd43597679",
+      "byte_size": 110101
+    }
+  ],
+  "timing": {
+    "started_at": "2026-11-24T07:37:53.501Z",
+    "ended_at": "2026-11-24T08:33:25.535Z",
+    "duration_seconds": 3332.034
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "No per-run invoice is available. The reconciled worker and coordinator token totals are held for Matt’s blind judgment.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Frozen first and final sources, delivery packs, build logs, files, screenshots, provider usage and Tuan records remain available by their receipt hashes."
+}

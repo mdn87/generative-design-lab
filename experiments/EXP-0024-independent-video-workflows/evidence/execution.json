@@ -1,0 +1,100 @@
+{
+  "frozen_review": "a2f099b05614bf390ad35b944bff7e018d13466cb352b2b51eb03b05ce900eca",
+  "protocol_sha256": "e7b2d52d3d176a1798d43d53f4f28a29c06fec8315f3e742bb978b1c62b12950",
+  "common_raw_inputs": {
+    "source.png": "d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d",
+    "rejected-1.mp4": "381c69b743cb6f5f5d32a26a1658cd0bda04b9af9c1c091351408218d156f4fa",
+    "rejected-2.mp4": "381c69b743cb6f5f5d32a26a1658cd0bda04b9af9c1c091351408218d156f4fa",
+    "brief.txt": "8bb2dbd545e118636b5b9febeae6642a0f64b5f105f1ee42d40e8b4f88942081"
+  },
+  "qualified_model": "gpt-6.2-astra",
+  "reasoning": "max",
+  "tokens_through_delivery": {
+    "reconciled": true,
+    "tuan_version": "0.27.0",
+    "provider_responses": 458,
+    "ledger_sha256": "b3df36bb937700d55c6518950c550ad2d0c0588fe93dd7e8586c0dc5a677ac7c"
+  },
+  "teams": {
+    "A": {
+      "lead_start": "2026-11-21T09:30:16.438616+00:00",
+      "lead_end": "2026-11-21T10:00:31.396928+00:00",
+      "finisher_start": "2026-11-21T10:00:32.254806+00:00",
+      "finisher_end": "2026-11-21T10:31:39.702249+00:00",
+      "lead_authored_handoff_sha256": "3e1350207dd56d174952e152adbc11413d1c0afd0923b1dcde587f0267dec5a3",
+      "receiver_verified_delivery": true,
+      "explicit_carry_file_count": 14,
+      "workflow_notes": [
+        "The lead compared the two rejected files and saw the lens darken and an extra shape appear by a tread. It kept the approved rover artwork and rebuilt the floor and contact shadow.",
+        "A rigid-motion control exposed the difference between sliding the image and driving on moving treads. The lead animated the belts and tested a one-way arrival. That cut jumped about 196 pixels on replay, so its handoff used a return trip.",
+        "The finisher added steering. A rear wheel doubled at the widest turn, leaving a detached dark shape in 36 frames. It split the undercarriage, reduced the turn from 13.1° to 8.5°, and repaired the gap and shadow alongside the near tread.",
+        "The team built the movement from the still using local animation and compositing. In its final checks, the lens traveled 202 pixels and remained a single cyan shape throughout the loop."
+      ],
+      "media": {
+        "bytes": 842904,
+        "sha256": "96bc58a2efa5cbdf76b33aa802faaef134d0bc63a6ccbbdd201f94d6e0fc2e77",
+        "decoded_frames": 240,
+        "distinct_decoded_frames": 240,
+        "fps": 60.0,
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 4.0,
+        "codec": "h264",
+        "pixel_format": "yuv420p(tv, bt709/bt709/iec61966-2-1, progressive)",
+        "frame_digest_list_sha256": "a99bae1c1bd3d06c6467376e231c28f6492787701c7ced07b63e608fbe6b66f5"
+      },
+      "lead_checkpoint_films": [
+        {
+          "path": "lead/carry/mica-hero.mp4",
+          "sha256": "ac9940e325e1293df93ee8a6a6ff31968b450678aa5684c5c37cde98b78aed08",
+          "decoded_frames": 240,
+          "same_file_as_selected_finish": false,
+          "same_decoded_frames_as_review": false
+        }
+      ],
+      "resource_receipts": []
+    },
+    "B": {
+      "lead_start": "2026-11-21T09:30:16.438001+00:00",
+      "lead_end": "2026-11-21T10:10:54.237288+00:00",
+      "finisher_start": "2026-11-21T10:10:54.379359+00:00",
+      "finisher_end": "2026-11-21T10:41:40.428213+00:00",
+      "lead_authored_handoff_sha256": "220b119dc25dc89b6695799d58a8310584787e7e88c6ac9d2b64da29bfe21e0c",
+      "receiver_verified_delivery": true,
+      "explicit_carry_file_count": 17,
+      "workflow_notes": [
+        "The lead measured little sideways travel in the rejected clip while the lens darkened and the antenna faded. Its first travel test kept Mica sharp but left the tread bars stationary.",
+        "It mapped the rubber around both belts, separated the wheels and mast, and compared a straight pass with a shallow turn and a lens pulse. A close-up revealed doubled tread grooves and a split antenna tip, which it repaired before handoff.",
+        "The finisher lengthened the look and curved the approach. The deeper turn exposed a cutoff in the far belt and a kink in the antenna. Across four renders it rebuilt the panel depth, carried the tread grooves around the bend, and closed excess clearance under the housing.",
+        "The team used CPU animation and compositing. Its final measurements show 237 pixels of horizontal shell travel and a visible turquoise lens in all 240 frames. It checked the pause and reversal in two full-speed repeats."
+      ],
+      "media": {
+        "bytes": 829549,
+        "sha256": "f9a0f463f48ef559d0577b78965b7c26cbe578f143c25fe13d3baf894c729561",
+        "decoded_frames": 240,
+        "distinct_decoded_frames": 240,
+        "fps": 60.0,
+        "width": 1280,
+        "height": 720,
+        "duration_seconds": 4.0,
+        "codec": "h264",
+        "pixel_format": "yuv420p(tv, bt709, progressive)",
+        "frame_digest_list_sha256": "82f567302a05d1a25615056f1450707c85f68cfcee3cef5c2db6f8cdd3ee3f09"
+      },
+      "lead_checkpoint_films": [
+        {
+          "path": "lead/carry/mica-hero.mp4",
+          "sha256": "53e6bbdc7548e34b860bea9b9d94bcd57fc7f4b3eb087888509895fb4389d01f",
+          "decoded_frames": 240,
+          "same_file_as_selected_finish": false,
+          "same_decoded_frames_as_review": false
+        }
+      ],
+      "resource_receipts": []
+    }
+  },
+  "both_leads_overlapped": true,
+  "both_finishers_overlapped": true,
+  "handoff_note_origin": "Each team authored its own note after its own experiments. A single comparison with independently chosen upstream paths does not isolate a causal effect of the handoff mechanism.",
+  "public_review_manifest_sha256": "85a7c18f809eb8a5b1830d8eb2d8bde3f1c0f0e72a442cfa49a38958fe2458e5"
+}

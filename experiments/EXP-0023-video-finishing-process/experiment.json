@@ -1,0 +1,92 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0023",
+  "title": "Guided rover video finishing pilot",
+  "slug": "video-finishing-process",
+  "status": "archived",
+  "owner": "Matthew Newman",
+  "created_at": "2026-11-21",
+  "updated_at": "2026-11-21",
+  "question": "Can editors finish a specific antenna shot with a coordinator-supplied renderer and diagnostics?",
+  "design_problem": "A pilot provided a shot design, a generation pipeline and a measurement procedure for both editors.",
+  "intended_deliverable": "A guided short clip from each route and preserved draft and revision evidence.",
+  "hypothesis": "A guided local-area diffusion and compositing workflow might preserve the fixed rover while making its movement readable.",
+  "baseline": {
+    "type": "existing_asset",
+    "description": "The rejected Mica clips from EXP-0022.",
+    "measured": true,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "Matt observed blur instead of movement."
+    },
+    "artifact_refs": [],
+    "notes": "The original ballot rejected both first submissions."
+  },
+  "constraints": [
+    "The coordinator prescribed the shot, implementation and diagnostics before the editors started."
+  ],
+  "variables": {
+    "independent": [
+      "Ordinary or TORC editorial handoff."
+    ],
+    "controlled": [
+      "Shot, renderer, diagnostics, still and GPU."
+    ],
+    "dependent": [
+      "Guided editorial result and resource use."
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "category": "temporal",
+      "description": "Preserve the measured technical finish for the prescribed movement.",
+      "method": "measured",
+      "threshold": "Retain decoded footage and the original control checks.",
+      "required_gate": true,
+      "evidence_needed": "Clip, diagnostics and inference receipt."
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0008"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Renderer qualification",
+      "changed_variable": "Pilot stage",
+      "purpose": "Qualify or operate the guided pipeline."
+    },
+    {
+      "sequence": 2,
+      "method": "Guided editor A",
+      "changed_variable": "Pilot stage",
+      "purpose": "Qualify or operate the guided pipeline."
+    },
+    {
+      "sequence": 3,
+      "method": "Guided editor B",
+      "changed_variable": "Pilot stage",
+      "purpose": "Qualify or operate the guided pipeline."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "Matt asked for independent problem solving. Matching editor runs on a prebuilt solution cannot answer that question."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0023-video-finishing-process/conclusion.md",
+  "next_action": "Use EXP-0024 for the independent problem-solving comparison. Keep this pilot excluded from its inputs and token boundary.",
+  "tags": [
+    "motion",
+    "guided-pilot",
+    "superseded-scope"
+  ]
+}

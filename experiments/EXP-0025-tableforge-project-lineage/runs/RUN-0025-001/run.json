@@ -1,0 +1,123 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0025-001",
+  "experiment_id": "EXP-0025",
+  "iteration": 1,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {
+    "provider": "Anthropic Claude Code",
+    "model": "claude-opus-5-5",
+    "model_revision": null,
+    "deployment": "desktop_app"
+  },
+  "environment": {
+    "hardware": "4070pc",
+    "software": [
+      "Claude Code 2.1.325",
+      "Tuan 0.27.0",
+      "Git 2.49.0.windows.1",
+      "OrcaSlicer 2.3.2-rc"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "Both teams run on the same host in separate local repositories."
+  },
+  "workflow": {
+    "name": "Independent TableForge project from intake to replay",
+    "version": "1",
+    "hash": null,
+    "files": [
+      "experiments/EXP-0025-tableforge-project-lineage/harness.md",
+      "docs/tableforge-feature-trials.md"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0025-tableforge-project-lineage/design-brief.md",
+    "negative_prompt_path": null,
+    "prompt_sha256": "3cc64ffd3118bf96c14ae57a3b7686695e553b13702e200037a76ac43b173952",
+    "notes": "Both teams received this identical product brief. The private native stage folder retains each complete delivered prompt."
+  },
+  "parameters": {
+    "effort": "high",
+    "max_simultaneous_teammates": 2,
+    "base_commit": "7022e04fff4b24affdca541c9bd2136ae1aaaafc",
+    "input_commit": "f5751d0167e650a0237b35af17df6caa4c245214",
+    "frozen_bundle_sha256": "af6115c969325f09871dc29f2a6d13e03c7610deaf8c27cdd61b607495e0a003",
+    "private_tuan_meter_qualified_before_first_call": true,
+    "native_stages": 9,
+    "distinct_lead_and_receiver_sessions": 2
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "project_context_method",
+    "from": null,
+    "to": "ordinary",
+    "reason": "Random assignment within a pair. Each team makes its own product decisions."
+  },
+  "input_assets": [
+    {
+      "role": "Shared original input manifest",
+      "path": ".vol/exp25/frozen/bundle/manifest.json",
+      "external_location": ".vol/exp25/frozen/bundle/manifest.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "111704c391d7b0516d6a1b3601407950c1a89ff0a4768dfe773327f2b145ff02",
+      "byte_size": 8496
+    },
+    {
+      "role": "Held-out replay manifest",
+      "path": ".vol/exp25/frozen/private/heldout-manifest.json",
+      "external_location": ".vol/exp25/frozen/private/heldout-manifest.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "5afe61ac508f08e2435084789a8ed4fcf09c9552d536ded29be10ca28abd88ee",
+      "byte_size": 3400
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "Revised product and its Git history",
+      "path": ".vol/exp25/archives/RUN-0025-001/submission.bundle",
+      "external_location": ".vol/exp25/archives/RUN-0025-001/submission.bundle",
+      "media_type": "application/x-git-bundle",
+      "status": "external",
+      "sha256": "72518e67aeacc897c587414740ae95038c06601c85a82b2f3b691a59ffbc6129",
+      "byte_size": 7851365
+    },
+    {
+      "role": "Fresh developer's replay and repairs",
+      "path": ".vol/exp25/archives/RUN-0025-001/fresh-replay.bundle",
+      "external_location": ".vol/exp25/archives/RUN-0025-001/fresh-replay.bundle",
+      "media_type": "application/x-git-bundle",
+      "status": "external",
+      "sha256": "a5b77554784cacd4804d6ca85e671dfdc2f248245f49b3c0914651986e0b293f",
+      "byte_size": 8164122
+    },
+    {
+      "role": "Native commits, checkpoints and phase receipt hashes",
+      "path": ".vol/exp25/archives/RUN-0025-001/source-manifest.json",
+      "external_location": ".vol/exp25/archives/RUN-0025-001/source-manifest.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "d7890d1d56892095d8431be0b9325df7525ee53e075f5c55926f0371cbe23878",
+      "byte_size": 8889
+    }
+  ],
+  "timing": {
+    "started_at": "2026-11-23T03:08:17.725Z",
+    "ended_at": "2026-11-23T06:41:45.072Z",
+    "duration_seconds": 12807.347
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "No per-run invoice is available. The sealed comparison reports each team's native and Tuan totals, with common coordination shown separately.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Completion records a delivered app and an attempted fresh-developer replay. The blind ballot records fitness, failures and preference. Native bundles and receipt hashes are retained privately."
+}

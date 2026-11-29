@@ -1,0 +1,168 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0015-003",
+  "experiment_id": "EXP-0015",
+  "run_id": "RUN-0015-001",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Budget-strategist lens",
+    "provider": "Anthropic",
+    "model": "Claude Opus 4.8 workflow subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "cleanup-burden",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Best pick (R2C1) is front-facing, centered, flat, in a true circle with correct mustard body, cyan lens, tread, antenna, and a triangle marker \u2014 within threshold, minor cleanup only.",
+        "Triangle color reads orange rather than clearly red on R2C1; a one-color swap is the main retouch, cheaper than recreating.",
+        "The batch shows a single continuous tread band rather than 'two black tank treads' on nearly all usable tiles, so best-pick still needs interpretation of that spec but is not a full rebuild."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.72
+    },
+    {
+      "criterion_id": "repeatability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "gpt-image-1 exposes no seed, so re-running this 12-shot batch yields a different 12 candidates \u2014 the specific best pick is not reproducible.",
+        "The high spread in this batch (squircle container, wheels-not-treads, 3/4 perspective tiles) shows re-rolls would land in a wide, unpredictable distribution."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "cost-latency",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Arm A fits the ~$0.13 budget (measured ~$0.138) at parity with Arm B.",
+        "12 candidates at avg 19.8s each is roughly 238s of generation vs Arm B's ~40s \u2014 materially slower wall-clock for the same budget, so no latency advantage.",
+        "Budget is spent but turnaround is the weakest of the two arms."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "R2C1 is deliverable as an app-icon badge: flat, centered, correct silhouette, solid-circle framing, no text.",
+        "Line weight on the best pick is consistent and bold, suitable for icon scaling.",
+        "Only routine handoff work (triangle color, optional tread-count nudge) \u2014 not simpler than a baseline, hence 3 not 4."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.75
+    },
+    {
+      "criterion_id": "policy-license",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "No text appears on the best pick or anywhere in the batch \u2014 brief's 'NO text' is respected.",
+        "No logos, watermarks, or third-party marks visible on R2C1.",
+        "No blocking rights issue on the selected candidate."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "decision-value",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Reviewer tally for this arm: useful 4/12; best pick: Row 2, column 1 (leftmost of the middle row): solid blue circle, front-facing mustard trapezoid body, single continuous black tank tread with visible road-wheels, cyan domed lens, small red/orange triangle on the body, short straight antenna. Cleanest brief-compliant, symmetric, flat rendering in the batch. Row 2 col 3 is a near-equal backup..",
+        "Only 4 of 12 tiles meet the brief (R1C2, R2C1, R2C3, and marginally R1C4), so 8 candidates are effectively wasted review labor from identity drift: wheels instead of treads (R2C4, R3C1, R3C3, R3C4), squircle instead of circle (R1C1), and 3/4 perspective (R3C3, R3C4).",
+        "The wide spread DOES surface a real risk \u2014 gpt-image-1 frequently substitutes wheels for treads and drifts to perspective views \u2014 which is genuine decision-value information for prompt hardening.",
+        "But two of the four usable tiles (R2C1, R2C3) are near-duplicates, so the extra count mostly adds sorting burden rather than distinct good options; the confident pick could have been reached with far fewer, better-controlled candidates.",
+        "Net: supports a confident choice (a clean winner exists) but the 12-count inflates review labor more than it widens genuinely usable options \u2014 3, not 4."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+        "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+      ],
+      "confidence": 0.7
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.7,
+    "summary": "Arm A (12 low-quality candidates, ~$0.138) yields a usable delivered badge: the best pick at Row 2 Col 1 is front-facing, flat, correctly colored, in a true circle with tread/lens/antenna/triangle, needing only a triangle-color tweak. But the batch's decision-value per dollar is thin \u2014 only 4 of 12 tiles meet the brief and two of those are near-duplicates, while 8 tiles fail on identity drift (wheels instead of treads, squircle container, 3/4 perspective). The 12-count mostly adds review labor rather than distinct good options; the same confident choice was reachable with fewer, better-controlled candidates. Latency is the worst of the two arms (~238s vs ~40s). Not reproducible (no seed). Advance the best pick, but from a budget-strategy view the cheap-and-many approach buys sorting work, not a better final decision.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "The reviewer inspected the per-arm contact sheets and reported useful 4/12 for this arm; it did not open every full-resolution candidate individually.",
+    "can_see_images was reported as True."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/experiment.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/design-brief.md",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt",
+    "rubrics/production-readiness-v1.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armB-medium-contact.png",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/run.json",
+    "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"
+  ],
+  "created_at": "2026-08-23T14:07:07Z"
+}

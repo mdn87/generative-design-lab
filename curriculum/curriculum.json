@@ -1,0 +1,223 @@
+{
+  "record_type": "curriculum",
+  "schema_version": "1.0.0",
+  "title": "First 20 Practical Generative Design Experiments",
+  "principle": "Begin with tasks whose conventional solution is understood, then judge whether generative methods add useful capability.",
+  "items": [
+    {
+      "sequence": 1,
+      "title": "Layout-preserving restyle",
+      "capability_ids": [
+        "CAP-0002",
+        "CAP-0003"
+      ],
+      "question": "Compare manual, prompt-only, and reference-controlled restyling of one known layout.",
+      "experiment_id": "EXP-0001",
+      "status": "concluded"
+    },
+    {
+      "sequence": 2,
+      "title": "Object removal and reconstruction",
+      "capability_ids": [
+        "CAP-0006"
+      ],
+      "question": "Remove one difficult object and compare generative fill with conventional repair.",
+      "experiment_id": "EXP-0003",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 3,
+      "title": "Canvas extension and reframing",
+      "capability_ids": [
+        "CAP-0002",
+        "CAP-0006"
+      ],
+      "question": "Extend a composition to a new aspect ratio while preserving the original focal structure.",
+      "experiment_id": "EXP-0004",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 4,
+      "title": "Controlled product background replacement",
+      "capability_ids": [
+        "CAP-0005",
+        "CAP-0006"
+      ],
+      "question": "Replace a background while preserving product geometry, edges, reflections, and brand cues.",
+      "experiment_id": "EXP-0002",
+      "status": "concluded"
+    },
+    {
+      "sequence": 5,
+      "title": "Brief-to-supporting brand imagery",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0004"
+      ],
+      "question": "Generate supporting imagery from a synthetic brand brief and test consistency across a small set.",
+      "experiment_id": "EXP-0005",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 6,
+      "title": "Consistent icon or spot-illustration set",
+      "capability_ids": [
+        "CAP-0004"
+      ],
+      "question": "Produce a coherent multi-asset set and measure variation in stroke, form, perspective, and detail.",
+      "experiment_id": "EXP-0006",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 7,
+      "title": "Seamless pattern and texture generation",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0006"
+      ],
+      "question": "Create a repeatable pattern or material texture and test seams, scale, and editability.",
+      "experiment_id": "EXP-0007",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 8,
+      "title": "Typography-safe poster workflow",
+      "capability_ids": [
+        "CAP-0002",
+        "CAP-0007"
+      ],
+      "question": "Generate imagery around planned type zones, then finish all typography conventionally.",
+      "experiment_id": "EXP-0008",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 9,
+      "title": "Product visualization from reference or rough CAD",
+      "capability_ids": [
+        "CAP-0005"
+      ],
+      "question": "Create a controlled visualization while checking geometry, camera, and material fidelity.",
+      "experiment_id": "EXP-0009",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 10,
+      "title": "Lighting and material variants with fixed geometry",
+      "capability_ids": [
+        "CAP-0005"
+      ],
+      "question": "Explore art direction without changing product form or camera.",
+      "experiment_id": "EXP-0010",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 11,
+      "title": "Storyboard frame consistency",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0009"
+      ],
+      "question": "Create a short sequence of still frames with stable subject, environment, and camera logic.",
+      "experiment_id": "EXP-0011",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 12,
+      "title": "Subject consistency across four stills",
+      "capability_ids": [
+        "CAP-0003",
+        "CAP-0009"
+      ],
+      "question": "Maintain identity and design details across pose, crop, or scene changes.",
+      "experiment_id": "EXP-0012",
+      "status": "evaluating"
+    },
+    {
+      "sequence": 13,
+      "title": "Subtle image-to-video motion",
+      "capability_ids": [
+        "CAP-0008"
+      ],
+      "question": "Add restrained motion to a designed still without losing art direction.",
+      "experiment_id": "EXP-0013",
+      "status": "ready"
+    },
+    {
+      "sequence": 14,
+      "title": "Controlled camera move",
+      "capability_ids": [
+        "CAP-0008",
+        "CAP-0009"
+      ],
+      "question": "Test a defined push, orbit, or pan with fixed endpoints and framing.",
+      "experiment_id": null,
+      "status": "queued"
+    },
+    {
+      "sequence": 15,
+      "title": "Seamless motion loop",
+      "capability_ids": [
+        "CAP-0008",
+        "CAP-0009"
+      ],
+      "question": "Create a short loop and measure endpoint mismatch and visible repetition defects.",
+      "experiment_id": null,
+      "status": "queued"
+    },
+    {
+      "sequence": 16,
+      "title": "Controlled transition between designed endpoints",
+      "capability_ids": [
+        "CAP-0008",
+        "CAP-0009"
+      ],
+      "question": "Transition between two approved frames without uncontrolled subject or style drift.",
+      "experiment_id": null,
+      "status": "queued"
+    },
+    {
+      "sequence": 17,
+      "title": "Cleanup, upscale, and composite pipeline",
+      "capability_ids": [
+        "CAP-0006",
+        "CAP-0010"
+      ],
+      "question": "Take a generated artifact through the actual finishing and handoff tools.",
+      "experiment_id": "EXP-0014",
+      "status": "concluded"
+    },
+    {
+      "sequence": 18,
+      "title": "Fixed-budget batch generation and selection",
+      "capability_ids": [
+        "CAP-0011"
+      ],
+      "question": "Compare candidate fan-out, selection burden, and useful-result rate under a fixed budget.",
+      "experiment_id": "EXP-0015",
+      "status": "concluded"
+    },
+    {
+      "sequence": 19,
+      "title": "Hosted service versus rented GPU",
+      "capability_ids": [
+        "CAP-0012"
+      ],
+      "question": "Run the same benchmark through two deployment paths and compare cost, speed, setup, control, and reproducibility.",
+      "experiment_id": null,
+      "status": "queued"
+    },
+    {
+      "sequence": 20,
+      "title": "End-to-end AI-assisted deliverable",
+      "capability_ids": [
+        "CAP-0001",
+        "CAP-0006",
+        "CAP-0010",
+        "CAP-0011"
+      ],
+      "question": "Produce a complete representative deliverable and document where generative AI helped, failed, or added risk.",
+      "experiment_id": "EXP-0016",
+      "status": "concluded"
+    }
+  ]
+}

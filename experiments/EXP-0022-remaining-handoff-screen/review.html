@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design handoff review</title><style>
+:root{color-scheme:light;--ink:#1e302c;--muted:#52635d;--paper:#f7f7f0;--line:#cbd2c8;--accent:#22503f}
+*{box-sizing:border-box}html{scroll-padding-top:4rem}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif}
+main{max-width:1350px;margin:auto;padding:clamp(16px,3vw,43px)}h1,h2{font-family:"Instrument Serif",Georgia,serif;letter-spacing:-.025em;font-weight:400;line-height:1.12;margin:0}
+h1{font-size:clamp(32px,5.1vw,61px)}h2{font-size:clamp(25px,3.1vw,38px)}p{margin:.5rem 0;color:var(--muted)}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:9px 0;margin-top:10px;border-block:1px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:2}
+select,button,textarea{font:inherit;color:inherit}select,button{border:1px solid #aebbb0;border-radius:5px;background:white;padding:5px 9px}button{cursor:pointer}button:hover{border-color:var(--accent)}:focus-visible{outline:3px solid #b17a20;outline-offset:2px}
+nav span{margin-left:auto;color:var(--muted);font-size:14px}section{padding:25px 0 23px;border-bottom:1px solid var(--line)}.proofs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2vw,22px);margin-top:12px}figure{margin:0;min-width:0}
+figcaption{display:flex;align-items:center;justify-content:space-between;margin-bottom:5px;font-weight:650}figcaption a{font-size:13px;font-weight:400}a{color:var(--accent)}
+.frame{border:1px solid var(--line);background:white;display:grid;place-items:center;min-height:130px}.frame img,.frame video{width:100%;height:clamp(190px,42vw,555px);object-fit:contain;display:block}
+.ref{margin:.55rem 0;max-width:830px}.ref img{max-width:100%;max-height:440px;object-fit:contain;display:block;margin:5px 0}summary{cursor:pointer;color:var(--accent)}
+fieldset{border:0;margin:12px 0 0;padding:0;display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}legend{font-weight:650;margin-bottom:4px}label.choice{border:1px solid var(--line);background:#fff;padding:4px 9px;border-radius:5px;white-space:nowrap;cursor:pointer}
+input{accent-color:var(--accent)}label:has(input:checked).choice{background:#e2ecdf;border-color:var(--accent)}.feedback{display:flex;align-items:center;gap:14px;margin:10px 0 0;flex-wrap:wrap}.feedback input{cursor:pointer}.notes{box-sizing:border-box;width:min(540px,100%);padding:5px 8px;border:1px solid var(--line);border-radius:4px;resize:vertical;min-height:34px}
+.submit{background:var(--accent);color:white;padding:8px 16px}.submit:disabled{opacity:.55}#save{padding:17px 0}#status{margin-left:8px}.metrics{margin:.7rem 0}
+@media(max-width:600px){main{padding:13px}nav{gap:5px}nav span{margin-left:0}select{max-width:80vw}.frame img,.frame video{height:clamp(160px,45vw,260px)}fieldset{gap:5px}label.choice{padding:3px 5px}.proofs{gap:6px}}
+</style></head><body><main><h1>Design handoff review</h1>
+<p>Choose a result for each pair and mark any workload worth testing again. Letters are assigned independently for each pair. Open a proof at full size to inspect fine details.</p>
+<nav aria-label="Review navigation"><label for="jump">Jump to</label><select id="jump"><option value="">Choose a workload</option></select><span id="progress" aria-live="polite"></span></nav>
+<div id="pairs"></div><div id="unavailable"></div><form id="save"><button type="submit" class="submit" disabled>Save review and reveal methods</button><span id="status" aria-live="polite"></span></form>
+</main><script>
+const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
+const qs=s=>document.querySelector(s);let cases=[],digest='',ballot={};
+function sync(){const n=cases.filter(c=>ballot[c.id]?.choice).length;qs('#progress').textContent=n+' of '+cases.length+' reviewed';qs('#save button').disabled=n!==cases.length;try{localStorage.setItem('handoff-review-'+digest,JSON.stringify(ballot))}catch{}}
+function fig(label,media){const fig=el('figure'),cap=el('figcaption',label);fig.append(cap);const frame=el('div',null,'frame');fig.append(frame);
+ if(!media?.image&&!media?.video){frame.append(el('p','No viewable first submission.'));return fig}
+ const big=el('a','Full size');big.href=media.video||media.full||media.image;big.target='_blank';big.rel='noopener';cap.append(big);
+ let pic;if(media.video){pic=el('video');pic.src=media.video;pic.controls=true;pic.playsInline=true;pic.preload='metadata';if(media.image)pic.poster=media.image}else{pic=el('img');pic.src=media.image;pic.alt=label+' first submission';pic.loading='lazy'}frame.append(pic);return fig}
+function show(c){const section=el('section');section.id='case-'+c.id;const sel=el('option',c.title);sel.value=section.id;qs('#jump').append(sel);
+ section.append(el('h2',c.title),el('p',c.instruction));if(c.reference){const det=el('details',null,'ref');det.append(el('summary','View shared reference'));const a=el('a');a.href=c.reference;a.target='_blank';a.rel='noopener';const img=el('img');img.src=c.reference;img.alt='Shared reference for '+c.title;img.loading='lazy';a.append(img);det.append(a);section.append(det)}
+ const grid=el('div',null,'proofs');grid.append(fig('A',c.A),fig('B',c.B));section.append(grid);
+ if(c.A?.video&&c.B?.video){const play=el('button','Play both from the start');play.onclick=()=>{for(const v of grid.querySelectorAll('video')){v.currentTime=0;v.play().catch(()=>{})}};section.append(play)}
+ const field=el('fieldset');field.append(el('legend','Visual judgment'));const b=ballot[c.id]??=( {choice:'',again:false,note:''} );
+ for(const [value,title] of [['A','A wins'],['B','B wins'],['tie','Tie'],['neither','Neither is usable'],['skip','Skip']]){const label=el('label',null,'choice');const r=el('input');r.type='radio';r.name='pick-'+c.id;r.value=value;r.checked=b.choice===value;r.onchange=()=>{b.choice=value;sync()};label.append(r,' '+title);field.append(label)}
+ section.append(field);const row=el('div',null,'feedback'),again=el('label');const rep=el('input');rep.type='checkbox';rep.checked=!!b.again;rep.onchange=()=>{b.again=rep.checked;sync()};again.append(rep,' Test this workload again');row.append(again);
+ const note=el('textarea',null,'notes');note.rows=1;note.maxLength=1500;note.placeholder='Reason (optional)';note.setAttribute('aria-label','Reason for '+c.title);note.value=b.note||'';note.oninput=()=>{b.note=note.value;sync()};row.append(note);section.append(row);qs('#pairs').append(section)}
+function showResult(res){for(const c of cases){const s=qs('#case-'+c.id),one=res.cases?.[c.id];if(!one)continue;
+ const p=el('p',null,'metrics');const values=[];for(const l of ['A','B']){const r=one[l];if(r){const gates=r.failed_checks?.length?' · failed '+r.failed_checks.join(', '):'';values.push(l+' — '+r.method+(r.total_tokens==null?' · end-to-end tokens unverified':' · '+r.total_tokens.toLocaleString(undefined,{maximumFractionDigits:2})+' total tokens')+gates)}}p.textContent=values.join(' | ');s.append(p);
+ const aa=Object.values(one),ordinary=aa.find(x=>x.method==='Ordinary handoff'),torc=aa.find(x=>x.method==='TORC');
+ if(ordinary?.total_tokens>0 && torc?.total_tokens!=null){const delta=torc.total_tokens-ordinary.total_tokens,relative=Math.abs(100*delta/ordinary.total_tokens);s.append(el('p',delta===0?'The methods used the same total tokens.':'TORC used '+Math.abs(delta).toLocaleString()+' '+(delta>0?'more':'fewer')+' tokens ('+relative.toFixed(2)+'%).'))}
+ if(aa.every(x=>x.worker_tokens!=null)){const breakdown=el('details',null,'ref');breakdown.append(el('summary','Token breakdown'));for(const letter of ['A','B']){const x=one[letter];breakdown.append(el('p',letter+' · '+x.worker_tokens.toLocaleString()+' producer and editor, '+x.preparation_tokens.toLocaleString()+' method preparation, '+x.common_tokens.toLocaleString()+' shared work.'))}s.append(breakdown)}
+ }
+ for(const elem of document.querySelectorAll('fieldset input,.feedback input,.notes,#save button'))elem.disabled=true;
+ const picked=cases.filter(c=>res.ballot?.[c.id]?.again).map(c=>c.title);
+ if(res.accounting_state==='reconciling'){
+   const waitForTotals=async()=>{try{const latest=await (await fetch('ballot-status')).json();if(latest.accounting_state!=='reconciling'){location.reload();return}}catch{}setTimeout(waitForTotals,8000)};
+   setTimeout(waitForTotals,8000);
+ }
+ qs('#status').textContent=picked.length?'Review saved. You selected '+picked.join(', ')+' for another test.':'Review saved. You selected no workloads for another test.'}
+async function start(){let data=await (await fetch('cases.json')).json();digest=data.freeze;cases=data.cases;try{ballot=JSON.parse(localStorage.getItem('handoff-review-'+digest)||'{}')}catch{ballot={}}
+ for(const c of cases)show(c);if(data.unavailable.length){const box=el('section');box.append(el('h2','Could not run'));for(const u of data.unavailable){const p=el('p');p.append(el('strong',u.title+'. '),u.reason);box.append(p)}qs('#unavailable').append(box)}
+ qs('#jump').onchange=e=>{if(e.target.value)document.getElementById(e.target.value)?.scrollIntoView()};sync();try{const saved=await fetch('ballot-status');if(saved.ok){const outcome=await saved.json();if(outcome.recorded){Object.assign(ballot,outcome.ballot);for(const c of cases){const item=ballot[c.id],box=qs('#case-'+c.id);for(const r of box.querySelectorAll('input[type=radio]'))r.checked=r.value===item.choice;box.querySelector('input[type=checkbox]').checked=item.again;box.querySelector('textarea').value=item.note||''}sync();showResult(outcome)}}}catch{}
+}
+qs('#save').onsubmit=async e=>{e.preventDefault();qs('#save button').disabled=true;try{const r=await fetch('ballot',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({freeze:digest,ballot})});const data=await r.json();if(!r.ok)throw Error(data.error||'Could not save review');showResult(data)}catch(err){qs('#status').textContent=String(err);sync()}}
+start().catch(()=>{qs('#status').textContent='The local review files could not load.'});
+</script></body></html>

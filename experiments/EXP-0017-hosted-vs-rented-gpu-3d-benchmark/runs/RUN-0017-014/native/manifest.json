@@ -1,0 +1,93 @@
+{
+  "manifest_type": "gpu_runner_manifest",
+  "manifest_version": "1.0.0",
+  "runner": "gdl-hunyuan21",
+  "source_system": "local_script",
+  "experiment_id": "EXP-0017",
+  "run_purpose": "hunyuan explorer",
+  "status": "completed",
+  "generator": {
+    "provider": "tencent",
+    "model": "Hunyuan3D-2.1",
+    "model_revision": "hf:tencent/Hunyuan3D-2.1",
+    "deployment": "rental_gpu"
+  },
+  "container": {
+    "image": "ghcr.io/mdn87/gdl-hunyuan21:pinned",
+    "digest": "sha256:6d6b14ff67de54e8518d4a0218420e8d94857a7de567445047aade094aa5a126",
+    "cuda": "12.4.1",
+    "python": "3.11"
+  },
+  "gpu": {
+    "name": "NVIDIA A100 80GB PCIe",
+    "vram_gb": 80,
+    "provider": "runpod",
+    "instance_type": "A100-80GB-PCIe secure",
+    "region": "US-KS-2|US-MO-1",
+    "driver": "580.159.04"
+  },
+  "os": "",
+  "software": [],
+  "workflow": {
+    "name": "gdl-hunyuan21",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt": {
+    "text_path": null,
+    "negative_path": null,
+    "sha256": null,
+    "notes": ""
+  },
+  "parameters": {},
+  "seed": null,
+  "inputs": [
+    {
+      "role": "reference-image",
+      "media_type": "image/png",
+      "sha256": "4ab0f24307fb84b5e846a1cdaf3c3739fd4624cbe8dc46c5b5392a6a492f24cc",
+      "byte_size": 868765,
+      "external_location": "HF dataset redacted-hf-user/gdl-exp0017-shuttle outputs/hunyuan/ (private); local copy generative-design-lab/.vol/out/outputs/hunyuan",
+      "path": null,
+      "status": "external",
+      "notes": "explorer.png"
+    }
+  ],
+  "outputs": [
+    {
+      "role": "mesh-glb",
+      "media_type": "model/gltf-binary",
+      "sha256": "be4f533ede61d2da6a23b917247a5acd903e0bb2d82fcc0bf116f400824a2836",
+      "byte_size": 3867636,
+      "external_location": "HF dataset redacted-hf-user/gdl-exp0017-shuttle outputs/hunyuan/ (private); local copy generative-design-lab/.vol/out/outputs/hunyuan",
+      "path": null,
+      "status": "external",
+      "notes": "textured.glb"
+    },
+    {
+      "role": "mesh-shape-glb",
+      "media_type": "model/gltf-binary",
+      "sha256": "bd44ebf5185f54dc6a0fd1dbad6ce7c4bbcb5423b14b7a7462eacf5041418a2c",
+      "byte_size": 14679844,
+      "external_location": "HF dataset redacted-hf-user/gdl-exp0017-shuttle outputs/hunyuan/ (private); local copy generative-design-lab/.vol/out/outputs/hunyuan",
+      "path": null,
+      "status": "external",
+      "notes": "shape.glb"
+    }
+  ],
+  "timing": {
+    "started_at": "2026-10-10T05:28:23Z",
+    "ended_at": "2026-10-10T05:31:38Z",
+    "duration_seconds": 195.0
+  },
+  "cost": {
+    "amount": 0.097,
+    "currency": "USD",
+    "basis": "gpu-seconds @ $1.79/hr (compute only; add startup+idle+storage from stop.sh)",
+    "estimated": true
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": ""
+}

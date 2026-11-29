@@ -1,0 +1,98 @@
+{
+  "record_type": "technique",
+  "schema_version": "1.0.0",
+  "id": "TECH-0001",
+  "title": "Reference-Controlled Restyling",
+  "slug": "reference-controlled-restyling",
+  "status": "candidate",
+  "description": "Change visual style while preserving approved spatial structure through explicit composition and style references.",
+  "model_agnostic_principle": "Separate structural control from visual-style control, hold the source composition fixed, and keep typography outside the generative image path unless the experiment specifically tests text generation.",
+  "problem_classes": [
+    "Art-direction exploration from an approved layout",
+    "Restyling an existing visual without rebuilding composition",
+    "Generating background or illustrative treatments around fixed design zones"
+  ],
+  "works_for": [
+    "Rapid art-direction exploration from a fixed product-ad layout",
+    "Carrying a selected visual direction across landscape and portrait formats when bounded layout drift is acceptable"
+  ],
+  "constraints": [
+    "Reference-control behavior differs by model and interface.",
+    "Generated text and precise typography remain a known risk.",
+    "A flattened output may still require masks, reconstruction, or manual compositing.",
+    "Visual references can leak recognizable objects or motifs even when prompts explicitly exclude them.",
+    "Strict product scale and placement tolerance was not demonstrated on the portrait transfer.",
+    "Time savings remain unknown because EXP-0001 did not capture a valid conventional restyle baseline."
+  ],
+  "workflow_summary": [
+    "Freeze the approved composition and target dimensions.",
+    "Separate structure references from style references.",
+    "Define non-negotiable hierarchy and exclusion zones.",
+    "Generate or transform while preserving the same evidence package.",
+    "Compare against the source with overlays and production cleanup measurements.",
+    "Set typography and final precision elements manually."
+  ],
+  "implementation_variants": [
+    {
+      "name": "Built-in source-first reference control with one bounded correction",
+      "systems": [
+        "Codex built-in image generation"
+      ],
+      "model_families": [
+        "Exact model unknown"
+      ],
+      "notes": "Use the source as authority for layout and product content, label style references narrowly, then permit one correction focused on source fidelity. This produced useful landscape and portrait exploration, but not strict layout or editable-production evidence.",
+      "evidence_run_ids": [
+        "RUN-0001-002",
+        "RUN-0001-003",
+        "RUN-0001-004",
+        "RUN-0001-005",
+        "RUN-0001-006"
+      ]
+    }
+  ],
+  "failure_modes": [
+    "Composition drift despite broad semantic similarity",
+    "Reference style overwhelms subject or hierarchy",
+    "Text-like artifacts occupy reserved design areas",
+    "Edge and mask cleanup eliminates the time advantage",
+    "Model-specific control settings fail to transfer to a newer version"
+  ],
+  "evidence": {
+    "experiment_ids": [
+      "EXP-0001"
+    ],
+    "run_ids": [
+      "RUN-0001-002",
+      "RUN-0001-003",
+      "RUN-0001-004",
+      "RUN-0001-005",
+      "RUN-0001-006"
+    ],
+    "evaluation_ids": [
+      "EVAL-0001-001",
+      "EVAL-0001-002",
+      "EVAL-0001-003",
+      "EVAL-0001-004",
+      "EVAL-0001-005"
+    ]
+  },
+  "promotion": {
+    "requirements_met": [
+      "One concluded experiment with a positive human verdict",
+      "Useful visual-exploration evidence across meaningfully different landscape and portrait inputs"
+    ],
+    "approved_by": null,
+    "approved_at": null,
+    "rationale": "EXP-0001 supplies positive human evidence, but the technique remains a candidate because the planned conventional baseline was invalidated and the owner did not explicitly approve technique promotion."
+  },
+  "human_approved": false,
+  "last_verified": null,
+  "next_retest": null,
+  "notes_file": "techniques/TECH-0001-reference-controlled-restyling/notes.md",
+  "tags": [
+    "still-image",
+    "composition",
+    "reference-control"
+  ]
+}

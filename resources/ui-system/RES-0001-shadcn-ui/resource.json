@@ -1,0 +1,81 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0001",
+  "name": "shadcn/ui",
+  "category": "ui-system",
+  "resource_type": "open-source-library",
+  "status": "planned-test",
+  "summary": "Editable component source and registry conventions that give coding agents a consistent implementation vocabulary without hiding the code behind a package abstraction.",
+  "roles": [
+    "style-direction-source",
+    "implementation-source",
+    "agent-readable-registry"
+  ],
+  "modalities": [
+    "ui",
+    "web"
+  ],
+  "access": {
+    "delivery": [
+      "copy-paste",
+      "cli",
+      "registry",
+      "mcp"
+    ],
+    "commercial_model": "open-source",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "permissive-open-source",
+    "code_license": "MIT",
+    "model_license": null,
+    "asset_license": "Per referenced asset",
+    "requires_review": false,
+    "notes": "Review third-party registry items separately."
+  },
+  "links": [
+    {
+      "label": "Official documentation",
+      "url": "https://ui.shadcn.com/docs",
+      "kind": "docs"
+    },
+    {
+      "label": "Registry documentation",
+      "url": "https://ui.shadcn.com/docs/registry",
+      "kind": "docs"
+    },
+    {
+      "label": "MCP documentation",
+      "url": "https://ui.shadcn.com/docs/mcp",
+      "kind": "docs"
+    }
+  ],
+  "candidate_use_cases": [
+    "Canonical component vocabulary for fixed-layout UI experiments.",
+    "Source structure for agent-applied design-system tests."
+  ],
+  "known_risks": [
+    "Default styling is easily overused and can make unrelated products look alike.",
+    "Third-party registries may carry separate licenses and quality levels."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0001",
+      "role": "Reference vocabulary for graphite and product-UI style directions",
+      "status": "candidate"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "open-source-library",
+    "ui",
+    "ui-system",
+    "web"
+  ]
+}

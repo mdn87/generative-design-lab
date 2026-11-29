@@ -1,0 +1,77 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0005",
+  "name": "21st.dev",
+  "category": "ui-system",
+  "resource_type": "community-registry",
+  "status": "watchlist",
+  "summary": "Community catalog and AI-facing registry for React components, themes, templates, shaders, and gradients from many authors.",
+  "roles": [
+    "component-discovery",
+    "style-direction-source",
+    "agent-readable-registry"
+  ],
+  "modalities": [
+    "ui",
+    "web",
+    "motion"
+  ],
+  "access": {
+    "delivery": [
+      "web",
+      "copy-paste",
+      "prompt",
+      "mcp"
+    ],
+    "commercial_model": "mixed",
+    "local_execution": false,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "mixed",
+    "code_license": "Varies by author and item",
+    "model_license": null,
+    "asset_license": "Varies by author and item",
+    "requires_review": true,
+    "notes": "Every copied item needs item-level provenance and license verification."
+  },
+  "links": [
+    {
+      "label": "Official catalog",
+      "url": "https://21st.dev/",
+      "kind": "official"
+    },
+    {
+      "label": "21st AI",
+      "url": "https://21st.dev/ai",
+      "kind": "official"
+    },
+    {
+      "label": "Organization repositories",
+      "url": "https://github.com/21st-dev",
+      "kind": "repository"
+    }
+  ],
+  "candidate_use_cases": [
+    "Discover style exemplars and narrow component patterns.",
+    "Test registry-assisted agent implementation."
+  ],
+  "known_risks": [
+    "Popularity is not a quality or accessibility guarantee.",
+    "Items from different authors do not automatically form a coherent design system."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "community-registry",
+    "motion",
+    "ui",
+    "ui-system",
+    "web"
+  ]
+}

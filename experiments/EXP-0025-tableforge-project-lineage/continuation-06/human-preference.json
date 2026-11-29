@@ -1,0 +1,22 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "06",
+  "reviewer": "Matthew Newman",
+  "source": "Matt’s blind comparison and explicit overall vote in the TableForge project chat",
+  "observed_at": "2026-11-25T01:28:46.845Z",
+  "received_while_blind": true,
+  "scope": "Overall preference for the miniature and portrait proof, with separate feedback on the layout, studio portrait and readability of the fixed views.",
+  "overall_preference": "A",
+  "verbatim": "Kit A wins overall",
+  "prior_blind_comment": {
+    "observed_at": "2026-11-25T01:27:21.094Z",
+    "verbatim": "the layout and the 3 quarters view is better on a but the fixed proof views are harder to read because there's no contrast lines"
+  },
+  "criterion_feedback": {
+    "layout": "A preferred",
+    "three_quarter_studio_portrait": "A preferred",
+    "fixed_proof_views": "Matt found A’s fixed views harder to read because they lacked contrast lines."
+  },
+  "blind_results_sha256": "6e5d71502ac1157b40e62e50238bd85161808f55c7adf8c7192aa6e63359eb89",
+  "review_archive_sha256": "805adadb2bc870f4fc6e3324c76bf419a746b1601b58add155dbac828026cd20"
+}

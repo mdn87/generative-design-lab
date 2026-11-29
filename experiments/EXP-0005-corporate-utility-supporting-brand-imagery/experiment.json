@@ -1,0 +1,215 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0005",
+  "title": "Corporate Utility Supporting Brand Imagery",
+  "slug": "corporate-utility-supporting-brand-imagery",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Can the v0.2 Corporate Utility style contract produce two distinct supporting illustrations that remain recognizably inside one synthetic SaaS brand system?",
+  "design_problem": "Create a small supporting-image set for a synthetic incident-response SaaS brand without client material, embedded text, or dependence on copied third-party layouts.",
+  "intended_deliverable": "Two square supporting illustrations for different product concepts, evaluated as a coherent set.",
+  "hypothesis": "Holding the SD-0002 palette, form language, hierarchy, stroke, shadow, and exclusion rules fixed will produce consistent assets across two different communication subjects.",
+  "baseline": {
+    "type": "none",
+    "description": "No previous brand-imagery set exists. The predeclared SD-0002 contract and synthetic Northstar Relay brief are the comparison standard.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "This is a first contract-application study, not a productivity comparison."
+    },
+    "artifact_refs": [
+      {
+        "role": "style-contract",
+        "path": "style-directions/SD-0002-corporate-utility/style-direction.json",
+        "media_type": "application/json",
+        "status": "available",
+        "sha256": "7a5a211cfd32fcd928c0ef89c8bf017a12a8b358c5704fb8e369eb1a12ffb4c5",
+        "external_location": null,
+        "byte_size": 2010,
+        "notes": "v0.2 Corporate Utility structured contract."
+      },
+      {
+        "role": "style-summary",
+        "path": "style-directions/SD-0002-corporate-utility/DESIGN.md",
+        "media_type": "text/markdown",
+        "status": "available",
+        "sha256": "7b55382b6a8eb8f54f68391f77363c26ca429131f91b8c6f903b76effa4c651a",
+        "external_location": null,
+        "byte_size": 640,
+        "notes": "Human-readable direction and capture boundary."
+      }
+    ],
+    "notes": "SD-0002 has no completed reference capture, so this experiment tests contract-only influence and cannot claim reference-image control."
+  },
+  "constraints": [
+    "Use only synthetic Northstar Relay subject matter; do not use client material or copied layouts.",
+    "Keep a shared warm off-white, deep navy, teal, amber, and pale-blue semantic palette across both assets.",
+    "Keep flat vector-like geometry, consistent navy stroke weight, medium corner radii, comfortable spacing, and light single-direction shadows across both assets.",
+    "Keep one clear central concept per image with generous safe margins and no dense ornament.",
+    "Do not generate words, letters, numbers, logos, watermarks, people, devices, photorealism, 3D rendering, glass effects, texture noise, or decorative gradients.",
+    "Use the same generator service, square target, output count, style language, palette, and rubric; change only the communication subject."
+  ],
+  "variables": {
+    "independent": [
+      "Communication subject: service health versus coordinated response.",
+      "Follow-up conditioning method for coordinated response: text-only versus RUN-0005-001 visual family anchor."
+    ],
+    "controlled": [
+      "SD-0002 style contract",
+      "Synthetic brand brief",
+      "Palette",
+      "Stroke and shape language",
+      "Shadow treatment",
+      "Square format",
+      "Output count",
+      "Generator service",
+      "Evaluation rubric"
+    ],
+    "dependent": [
+      "Subject legibility",
+      "Cross-asset palette consistency",
+      "Cross-asset form-language consistency",
+      "Hierarchy and safe-area consistency",
+      "Unwanted text or detail",
+      "Advisory set recommendation"
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "Each asset communicates its assigned concept without embedded text: service health or coordinated response.",
+      "category": "intent_match",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Independent advisory reviewers identify the intended concept from the visual structure and score intent match at least 3 out of 4.",
+      "evidence_needed": "Both full-resolution outputs and their run prompts.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "Both assets use a materially consistent semantic palette and color roles.",
+      "category": "brand",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Deep navy, teal, amber, pale blue, and warm off-white retain comparable prominence and semantic roles across both outputs.",
+      "evidence_needed": "Side-by-side full-resolution outputs.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "Both assets use a materially consistent form language, including stroke, radii, spacing, shadow, and abstraction level.",
+      "category": "brand",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Reviewers judge the pair as one asset family with no blocking shift in rendering mode or detail density.",
+      "evidence_needed": "Side-by-side full-resolution outputs and SD-0002 contract.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "Each asset maintains clear single-concept hierarchy, comfortable whitespace, and safe margins suitable for a SaaS support card.",
+      "category": "composition",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Primary concept remains legible at thumbnail size and no element crowds the outer safe area.",
+      "evidence_needed": "Full-size and thumbnail inspection of both outputs.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "Neither asset introduces prohibited text, logos, photorealism, people, devices, dense ornament, or high-severity visual defects.",
+      "category": "defects",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "No prohibited content and artifact-severity score at least 3 out of 4.",
+      "evidence_needed": "Full-resolution output inspection.",
+      "weight": null
+    },
+    {
+      "id": "C06",
+      "description": "The workflow preserves contract hashes, prompts, run metadata, output hashes, timing, and independent advisory evaluations.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "automated_metric",
+      "threshold": "All required records validate and every contract, prompt, and output reference is hashed.",
+      "evidence_needed": "Experiment, run, prompt, output, evaluation, and validation records.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0003",
+    "CAP-0004"
+  ],
+  "style_direction_ids": [
+    "SD-0002"
+  ],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "style-contract",
+      "path": "style-directions/SD-0002-corporate-utility/style-direction.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "7a5a211cfd32fcd928c0ef89c8bf017a12a8b358c5704fb8e369eb1a12ffb4c5",
+      "external_location": null,
+      "byte_size": 2010,
+      "notes": "Contract influence is explicit; no reference image is supplied."
+    },
+    {
+      "role": "style-summary",
+      "path": "style-directions/SD-0002-corporate-utility/DESIGN.md",
+      "media_type": "text/markdown",
+      "status": "available",
+      "sha256": "7b55382b6a8eb8f54f68391f77363c26ca429131f91b8c6f903b76effa4c651a",
+      "external_location": null,
+      "byte_size": 640,
+      "notes": "Direction intent and exclusions."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Corporate Utility service-health illustration",
+      "changed_variable": "Initial communication subject",
+      "purpose": "Create the first asset and establish the generated interpretation of the style contract."
+    },
+    {
+      "sequence": 2,
+      "method": "Corporate Utility coordinated-response illustration",
+      "changed_variable": "Communication subject only",
+      "purpose": "Test whether the same contract remains recognizable across a different concept."
+    },
+    {
+      "sequence": 3,
+      "method": "Reference-conditioned Corporate Utility coordinated-response illustration",
+      "changed_variable": "Visual family anchor: none versus RUN-0005-001",
+      "purpose": "Test whether conditioning the same coordinated-response subject on the stronger sibling asset reduces rendering-mode drift."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "The SD-0002 text contract produced one strong service-health asset with clear hierarchy and the intended broad palette and component language.",
+    "Repeating the same style language for a different subject did not hold background treatment, abstraction level, gradient use, dimensionality, or detail density fixed.",
+    "The coordinated-response output introduced three prohibited people and a transparent background despite explicit exclusions.",
+    "The two outputs share broad palette and rounded-card cues but did not meet the predeclared asset-family consistency threshold.",
+    "At the initial conclusion, a visual anchor or reusable vector/component system was the smallest useful next control variable; SD-0002's formal reference capture remained incomplete.",
+    "RUN-0005-003 showed that conditioning the coordinated-response subject on RUN-0005-001 materially restored the opaque background, semantic palette roles, stroke and radius system, restrained shadows, abstraction level, density, and family coherence.",
+    "Visual anchoring reduced rendering-mode drift but did not enforce all negative constraints: three person-like node glyphs and tonal gradients remained, and the flattened raster still lacked reusable components."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/conclusion.md",
+  "next_action": "Leave authority fields unchanged, retain RUN-0005-003 as evidence that visual anchoring reduces style drift, and test an editable vector or component-based reconstruction that replaces person-like glyphs and enforces flat semantic fills.",
+  "tags": [
+    "still-image",
+    "brand-imagery",
+    "style-direction",
+    "synthetic-brief",
+    "autonomous-cross-review"
+  ]
+}

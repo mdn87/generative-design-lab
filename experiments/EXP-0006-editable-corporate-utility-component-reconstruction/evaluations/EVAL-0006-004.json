@@ -1,0 +1,160 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0006-004",
+  "experiment_id": "EXP-0006",
+  "run_id": "RUN-0006-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Advisory cross-review consensus",
+    "provider": "codex-team",
+    "model": "deterministic review aggregation",
+    "version": "1.0.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0006-001, EVAL-0006-002, EVAL-0006-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/design-brief.md",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/prompt.txt",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0006-001, EVAL-0006-002, EVAL-0006-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/design-brief.md"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0006-001, EVAL-0006-002, EVAL-0006-003 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0006-001, EVAL-0006-002, EVAL-0006-003 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/generate_assets.py",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-012.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0006-001, EVAL-0006-002, EVAL-0006-003 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/assets/reference/SD-0002-v0.2.1.snapshot.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/generate_assets.py",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-007.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-012.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0006-001, EVAL-0006-002, EVAL-0006-003 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/run.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/generate_assets.py",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/render_previews.ps1",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-007.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-012.json"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.99,
+    "summary": "Aggregated independent advisory reviews EVAL-0006-001, EVAL-0006-002, EVAL-0006-003. This is not a human verdict.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "Agreement among advisory reviewers does not replace human final authority.",
+    "The aggregation preserves majority agreement and reports ties as inconclusive."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/experiment.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/design-brief.md",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/assets/reference/SD-0002-v0.2.1.snapshot.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/run.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/prompt.txt",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+    "rubrics/still-image-design-v1.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/generate_assets.py",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/render_previews.ps1",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-007.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-012.json"
+  ],
+  "created_at": "2026-08-23T07:16:47Z"
+}

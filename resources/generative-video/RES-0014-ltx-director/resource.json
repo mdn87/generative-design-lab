@@ -1,0 +1,67 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0014",
+  "name": "LTX Director",
+  "category": "generative-video",
+  "resource_type": "community-open-source-tool",
+  "status": "watchlist",
+  "summary": "Community timeline-oriented ComfyUI nodes for sequencing LTX prompts, images, transitions, audio, and shot structure.",
+  "roles": [
+    "timeline-authoring",
+    "video-workflow",
+    "shot-sequencing"
+  ],
+  "modalities": [
+    "video",
+    "audio"
+  ],
+  "access": {
+    "delivery": [
+      "custom-nodes",
+      "source-code"
+    ],
+    "commercial_model": "open-source",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "copyleft-open-source",
+    "code_license": "GPL-3.0 for the referenced repository",
+    "model_license": "LTX model-specific",
+    "asset_license": "Workflow and sample specific",
+    "requires_review": true,
+    "notes": "This is a community layer, not the authoritative LTX runtime."
+  },
+  "links": [
+    {
+      "label": "Source repository",
+      "url": "https://github.com/WhatDreamsCost/WhatDreamsCost-ComfyUI",
+      "kind": "repository"
+    },
+    {
+      "label": "Community announcement",
+      "url": "https://www.reddit.com/r/comfyui/comments/1tczzpz/ltx_director_an_allinone_timeline_editor_i2v_t2v/",
+      "kind": "community"
+    }
+  ],
+  "candidate_use_cases": [
+    "Explore timeline-based motion-design workflows after official LTX baselines."
+  ],
+  "known_risks": [
+    "Adds another dependency and abstraction layer.",
+    "Community reports on quality and prompt adherence are mixed."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "audio",
+    "community-open-source-tool",
+    "generative-video",
+    "video"
+  ]
+}

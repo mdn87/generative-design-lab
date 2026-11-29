@@ -1,0 +1,52 @@
+{
+  "captured_at": "2026-10-13T06:15:08.711803+00:00",
+  "harness": "claude-code",
+  "version": "2.1.296 (Claude Code)",
+  "requested_model": "opus",
+  "effort": "high",
+  "workspace": "C:\\Users\\user\\Desktop\\MyDocs\\FusionAI\\.worktrees\\exp0018-audit\\_seeds\\revision-audit-4301c127c24da7f7",
+  "transport": "mcp-stdio",
+  "timeout_seconds_per_session": 300,
+  "expected_echo": {
+    "camera": {
+      "shot": {
+        "eye": [
+          1.25,
+          -2.5,
+          3
+        ],
+        "target": [
+          0,
+          0,
+          50
+        ],
+        "orthographic": true
+      }
+    },
+    "edits": [
+      {
+        "target": "fins",
+        "change": {
+          "count": 48,
+          "note": "literal Ω / \\ path",
+          "optional": null
+        }
+      }
+    ]
+  },
+  "expected_progress": {
+    "revision_ref": "sha256:3a4c589527186889b4602188c771a588e94332c7b117b3f526729f664c39c8eb",
+    "open_finding_ids": [
+      "F-35d829",
+      "F-b578c0"
+    ],
+    "next_action": "Capture the primary camera view before proposing another revision."
+  },
+  "result_size_ladder_bytes": [
+    1024,
+    8192,
+    32768,
+    131072
+  ],
+  "image_probe_source": "revision_loop_probe.py 0.1.0, equivalent synthetic MCP probe; Kiln not installed"
+}

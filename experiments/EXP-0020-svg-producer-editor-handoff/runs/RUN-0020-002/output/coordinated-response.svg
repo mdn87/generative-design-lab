@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-labelledby="title desc">
+<title id="title">Northstar Relay coordinated response illustration</title>
+<desc id="desc">An attention workflow connects three abstract team nodes and resolves through a directional path into a success workflow.</desc>
+<g id="canvas"><rect x="0" y="0" width="1254" height="1254" fill="#FCF9F4"/></g>
+<g id="coordinated-response-asset">
+<g id="response-card-attention">
+<g id="response-card-attention-shell">
+<rect x="316" y="108" width="650" height="230" fill="#DCE7F3" rx="56" ry="56" id="response-card-attention-shell-shadow"/>
+<rect x="302" y="92" width="650" height="230" fill="#FFFFFF" rx="56" ry="56" stroke="#123269" stroke-width="7" id="response-card-attention-shell-surface"/>
+</g>
+<g id="status-attention-398-207">
+<circle cx="398" cy="207" r="64" fill="#FFAB16"/>
+<circle cx="398" cy="207" r="42" fill="#FFFFFF"/>
+<circle cx="398" cy="207" r="36" fill="#FFAB16"/>
+<g id="attention-mark-398-207">
+<path d="M 398 177 L 398 217" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="398" cy="241" r="7" fill="#FFFFFF"/>
+</g>
+</g>
+<g id="placeholder-bars-492-144">
+<rect x="492" y="144" width="195" height="20" fill="#FFAB16" rx="10" ry="10"/>
+<rect x="492" y="193" width="160" height="16" fill="#B9CBE1" rx="8" ry="8"/>
+<circle cx="503" cy="237" r="10" fill="#B9CBE1"/>
+<rect x="527" y="229" width="92" height="16" fill="#B9CBE1" rx="8" ry="8"/>
+</g>
+<g id="state-track-880-150">
+<rect x="837" y="115" width="86" height="118" fill="#E8F0F9" rx="22" ry="22"/>
+<circle cx="880" cy="150" r="13" fill="#FFAB16" stroke="#123269" stroke-width="5"/>
+<path d="M 880 163 L 880 180" fill="none" stroke="#123269" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="880" cy="193" r="13" fill="#E8F0F9" stroke="#123269" stroke-width="5"/>
+<path d="M 880 206 L 880 223" fill="none" stroke="#123269" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="880" cy="236" r="13" fill="#E8F0F9" stroke="#123269" stroke-width="5"/>
+</g>
+</g>
+<g id="team-connectors">
+<path d="M 248 590 C 400 590 520 632 682 650" fill="none" stroke="#123269" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" id="team-connector-left" stroke-dasharray="5 16"/>
+<path d="M 1006 460 C 900 472 824 565 716 640" fill="none" stroke="#123269" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" id="team-connector-upper-right" stroke-dasharray="5 16"/>
+<path d="M 1006 720 C 900 720 824 674 716 658" fill="none" stroke="#123269" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" id="team-connector-lower-right" stroke-dasharray="5 16"/>
+</g>
+<g id="resolution-transition">
+<path d="M 627 322 C 627 430 770 492 700 650 C 650 764 627 826 627 932" fill="none" stroke="#E8F0F9" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" id="resolution-flow-underlay"/>
+<path d="M 627 322 C 627 430 770 492 700 650 C 650 764 627 826 627 932" fill="none" stroke="#123269" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" id="resolution-flow"/>
+<circle cx="627" cy="322" r="14" fill="#16A497" id="attention-flow-terminal"/>
+<circle cx="700" cy="650" r="20" fill="#FFFFFF" stroke="#16A497" stroke-width="8" id="team-handoff-terminal"/>
+<path d="M 601 902 L 627 932 L 653 902" fill="none" stroke="#123269" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" id="resolution-arrow"/>
+</g>
+<g id="team-node-left">
+<circle cx="184" cy="604" r="76" fill="#DCE7F3" id="team-node-left-shadow"/>
+<circle cx="172" cy="590" r="76" fill="#FFFFFF" stroke="#123269" stroke-width="7" id="team-node-left-surface"/>
+<g id="team-node-left-convergence-glyph">
+<path d="M 157 567 C 172 567 174 583 185 586" fill="none" stroke="#123269" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" id="team-node-left-connector-upper"/>
+<path d="M 157 613 C 172 613 174 597 185 594" fill="none" stroke="#123269" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" id="team-node-left-connector-lower"/>
+<circle cx="145" cy="567" r="12" fill="#16A497" id="team-node-left-source-upper"/>
+<circle cx="145" cy="613" r="12" fill="#16A497" id="team-node-left-source-lower"/>
+<circle cx="201" cy="590" r="17" fill="#FFFFFF" stroke="#16A497" stroke-width="7" id="team-node-left-destination"/>
+</g>
+</g>
+<g id="team-node-upper-right">
+<circle cx="1094" cy="474" r="76" fill="#DCE7F3" id="team-node-upper-right-shadow"/>
+<circle cx="1082" cy="460" r="76" fill="#FFFFFF" stroke="#123269" stroke-width="7" id="team-node-upper-right-surface"/>
+<g id="team-node-upper-right-convergence-glyph">
+<path d="M 1067 437 C 1082 437 1084 453 1095 456" fill="none" stroke="#123269" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" id="team-node-upper-right-connector-upper"/>
+<path d="M 1067 483 C 1082 483 1084 467 1095 464" fill="none" stroke="#123269" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" id="team-node-upper-right-connector-lower"/>
+<circle cx="1055" cy="437" r="12" fill="#16A497" id="team-node-upper-right-source-upper"/>
+<circle cx="1055" cy="483" r="12" fill="#16A497" id="team-node-upper-right-source-lower"/>
+<circle cx="1111" cy="460" r="17" fill="#FFFFFF" stroke="#16A497" stroke-width="7" id="team-node-upper-right-destination"/>
+</g>
+</g>
+<g id="team-node-lower-right">
+<circle cx="1094" cy="734" r="76" fill="#DCE7F3" id="team-node-lower-right-shadow"/>
+<circle cx="1082" cy="720" r="76" fill="#FFFFFF" stroke="#123269" stroke-width="7" id="team-node-lower-right-surface"/>
+<g id="team-node-lower-right-convergence-glyph">
+<path d="M 1067 697 C 1082 697 1084 713 1095 716" fill="none" stroke="#123269" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" id="team-node-lower-right-connector-upper"/>
+<path d="M 1067 743 C 1082 743 1084 727 1095 724" fill="none" stroke="#123269" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" id="team-node-lower-right-connector-lower"/>
+<circle cx="1055" cy="697" r="12" fill="#16A497" id="team-node-lower-right-source-upper"/>
+<circle cx="1055" cy="743" r="12" fill="#16A497" id="team-node-lower-right-source-lower"/>
+<circle cx="1111" cy="720" r="17" fill="#FFFFFF" stroke="#16A497" stroke-width="7" id="team-node-lower-right-destination"/>
+</g>
+</g>
+<g id="response-card-success">
+<g id="response-card-success-shell">
+<rect x="316" y="948" width="650" height="230" fill="#DCE7F3" rx="56" ry="56" id="response-card-success-shell-shadow"/>
+<rect x="302" y="932" width="650" height="230" fill="#FFFFFF" rx="56" ry="56" stroke="#123269" stroke-width="7" id="response-card-success-shell-surface"/>
+</g>
+<g id="status-success-398-1047">
+<circle cx="398" cy="1047" r="64" fill="#16A497"/>
+<circle cx="398" cy="1047" r="42" fill="#FFFFFF"/>
+<circle cx="398" cy="1047" r="36" fill="#16A497"/>
+<path d="M 374 1047 L 393 1066 L 428 1022" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" id="check-398-1047"/>
+</g>
+<g id="placeholder-bars-492-984">
+<rect x="492" y="984" width="195" height="20" fill="#16A497" rx="10" ry="10"/>
+<rect x="492" y="1033" width="160" height="16" fill="#B9CBE1" rx="8" ry="8"/>
+<circle cx="503" cy="1077" r="10" fill="#B9CBE1"/>
+<rect x="527" y="1069" width="92" height="16" fill="#B9CBE1" rx="8" ry="8"/>
+</g>
+<g id="state-track-880-990">
+<rect x="837" y="955" width="86" height="118" fill="#E8F0F9" rx="22" ry="22"/>
+<circle cx="880" cy="990" r="13" fill="#16A497" stroke="#123269" stroke-width="5"/>
+<path d="M 880 1003 L 880 1020" fill="none" stroke="#123269" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="880" cy="1033" r="13" fill="#16A497" stroke="#123269" stroke-width="5"/>
+<path d="M 880 1046 L 880 1063" fill="none" stroke="#123269" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="880" cy="1076" r="13" fill="#16A497" stroke="#123269" stroke-width="5"/>
+</g>
+</g>
+</g>
+</svg>

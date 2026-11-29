@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title desc">
+<title id="title">Signal garden small repeat field</title>
+<desc id="desc">Editable seamless field using a 96 pixel repeat from the normalized source tile.</desc>
+<defs>
+<g id="motif-edge-orbit">
+  <path d="M -42 18 C -22 9, -8 -3, 11 -24 C 23 -37, 34 -43, 45 -48" fill="none" stroke="#17345F" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M -22 8 C -37 -8, -52 -2, -49 14 C -38 19, -29 16, -22 8 Z" fill="#159D91"/>
+  <path d="M 1 -14 C -12 -29, -2 -41, 13 -36 C 19 -28, 15 -20, 1 -14 Z" fill="#DDE9F4" stroke="#17345F" stroke-width="2"/>
+  <path d="M 25 -36 C 29 -54, 45 -59, 53 -45 C 49 -34, 38 -30, 25 -36 Z" fill="#159D91"/>
+</g>
+<g id="motif-edge-capsule">
+  <path d="M -33 -38 C -22 -19, -9 -7, 8 5 C 21 14, 29 28, 34 43" fill="none" stroke="#17345F" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M -17 -14 C -37 -15, -42 1, -28 10 C -17 8, -12 0, -17 -14 Z" fill="#DDE9F4" stroke="#17345F" stroke-width="2"/>
+  <path d="M 8 5 C 16 -12, 32 -10, 36 5 C 29 15, 20 16, 8 5 Z" fill="#159D91"/>
+  <circle cx="33" cy="42" r="4.5" fill="#F3A712"/>
+</g>
+<g id="motif-corner-signal">
+  <circle cx="0" cy="0" r="8" fill="#FCF9F4" stroke="#F3A712" stroke-width="3"/>
+</g>
+<g id="motif-sprig">
+  <path d="M -28 40 C -24 19, -12 1, 5 -14 C 18 -26, 27 -37, 31 -48" fill="none" stroke="#17345F" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M -14 8 C -34 -1, -44 11, -35 25 C -23 27, -15 20, -14 8 Z" fill="#159D91"/>
+  <path d="M 3 -13 C -2 -32, 13 -40, 25 -30 C 25 -18, 17 -12, 3 -13 Z" fill="#DDE9F4" stroke="#17345F" stroke-width="2"/>
+  <path d="M 22 -36 C 31 -52, 48 -51, 52 -35 C 44 -26, 34 -26, 22 -36 Z" fill="#159D91"/>
+  <circle cx="-28" cy="40" r="4" fill="#F3A712"/>
+</g>
+<g id="motif-loop">
+  <path d="M -38 28 C -19 19, -4 6, 8 -12 C 17 -26, 26 -36, 40 -43" fill="none" stroke="#17345F" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M -15 15 C -31 2, -43 10, -39 25 C -29 31, -20 26, -15 15 Z" fill="#DDE9F4" stroke="#17345F" stroke-width="2"/>
+  <path d="M 7 -11 C 16 4, 33 2, 36 -13 C 28 -23, 18 -22, 7 -11 Z" fill="#159D91"/>
+  <path d="M 27 -36 C 26 -51, 40 -57, 51 -47 C 52 -36, 43 -30, 27 -36 Z" fill="#DDE9F4"/>
+</g>
+<g id="motif-dot-cluster">
+  <path d="M -25 17 C -11 10, 2 -2, 14 -19" fill="none" stroke="#17345F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M -7 7 C -20 -5, -31 4, -25 15 C -17 19, -10 15, -7 7 Z" fill="#159D91"/>
+  <path d="M 7 -10 C 11 -24, 24 -27, 30 -16 C 26 -7, 18 -5, 7 -10 Z" fill="#DDE9F4"/>
+  <circle cx="-25" cy="17" r="3.5" fill="#F3A712"/>
+</g>
+<g id="tile-art">
+<rect id="tile-background" x="0" y="0" width="256" height="256" fill="#FCF9F4"/>
+<g id="wrap-horizontal-edge-orbit">
+<use id="horizontal-edge-orbit-left" xlink:href="#motif-edge-orbit" transform="translate(0 104) rotate(-8)"/>
+<use id="horizontal-edge-orbit-right" xlink:href="#motif-edge-orbit" transform="translate(256 104) rotate(-8)"/>
+</g>
+<g id="wrap-vertical-edge-capsule">
+<use id="vertical-edge-capsule-top" xlink:href="#motif-edge-capsule" transform="translate(164 0) rotate(-18)"/>
+<use id="vertical-edge-capsule-bottom" xlink:href="#motif-edge-capsule" transform="translate(164 256) rotate(-18)"/>
+</g>
+<g id="wrap-four-corner-signal">
+<use id="corner-signal-top-left" xlink:href="#motif-corner-signal" transform="translate(0 0)"/>
+<use id="corner-signal-top-right" xlink:href="#motif-corner-signal" transform="translate(256 0)"/>
+<use id="corner-signal-bottom-left" xlink:href="#motif-corner-signal" transform="translate(0 256)"/>
+<use id="corner-signal-bottom-right" xlink:href="#motif-corner-signal" transform="translate(256 256)"/>
+</g>
+<g id="interior-rhythm">
+<use id="interior-sprig" xlink:href="#motif-sprig" transform="translate(64 185) rotate(-15)"/>
+<use id="interior-loop" xlink:href="#motif-loop" transform="translate(199 167) rotate(24)"/>
+<use id="interior-dots-upper" xlink:href="#motif-dot-cluster" transform="translate(84 49) rotate(12)"/>
+<use id="interior-dots-lower" xlink:href="#motif-dot-cluster" transform="translate(165 235) rotate(63)"/>
+<path id="interior-connector" d="M 94 135 C 117 123, 137 126, 155 143" fill="none" stroke="#159D91" stroke-width="3" stroke-linecap="round"/>
+<path id="interior-connector-leaf" d="M 126 128 C 130 113, 144 110, 151 120 C 147 130, 138 134, 126 128 Z" fill="#DDE9F4" stroke="#17345F" stroke-width="2"/>
+</g>
+</g>
+</defs>
+<defs>
+  <pattern id="signal-garden-pattern-small" patternUnits="userSpaceOnUse" width="96" height="96" viewBox="0 0 256 256">
+    <use xlink:href="#tile-art"/>
+  </pattern>
+</defs>
+<g id="small-repeat-field">
+  <rect id="small-repeat-surface" x="0" y="0" width="768" height="768" fill="url(#signal-garden-pattern-small)"/>
+</g>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0015-001",
+  "experiment_id": "EXP-0015",
+  "iteration": 1,
+  "status": "completed",
+  "source_system": "hosted_service",
+  "source_record": null,
+  "generator": {
+    "provider": "OpenAI",
+    "model": "gpt-image-1",
+    "model_revision": null,
+    "deployment": "hosted_api"
+  },
+  "environment": {
+    "hardware": "",
+    "software": ["openai-python 2.30.0"],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "12 independent hosted image generations at low quality from one shared badge brief."
+  },
+  "workflow": {
+    "name": "Fixed-budget batch generation (12x low quality)",
+    "version": "1.0.0",
+    "hash": null,
+    "files": ["experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json"]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/runs/RUN-0015-001/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "fc2878601a9c6324681e14113f3783aec65c891ac9296c00b964c2f3ca4a795d",
+    "notes": "Identical shared badge brief for both arms; the only changed variable is budget allocation."
+  },
+  "parameters": {"arm": "wide-cheap", "candidates": 12, "quality": "low", "size": "1024x1024", "seed_control": "none (gpt-image-1 exposes no seed; candidates are independently random)", "avg_wall_seconds": 19.8},
+  "seed": null,
+  "changed_variable": {
+    "name": "budget_allocation",
+    "from": null,
+    "to": "wide-cheap-12-low",
+    "reason": "Spend the fixed ~$0.13 budget on many low-quality candidates"
+  },
+  "input_assets": [
+    {"role": "badge-brief", "path": "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/reference/badge-brief.txt", "media_type": "text/plain", "status": "available", "sha256": "fc2878601a9c6324681e14113f3783aec65c891ac9296c00b964c2f3ca4a795d", "external_location": null, "byte_size": null, "notes": "Shared brief used identically by both arms."}
+  ],
+  "output_assets": [
+    {"role": "candidate-manifest", "path": "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-manifest.json", "media_type": "application/json", "status": "available", "sha256": "f2fd5c2163d7cbeea060931239818706bc3939fa4410ae28446d4c35fd4211ec", "external_location": null, "byte_size": null, "notes": "Per-candidate sha256, byte size, wall time, and cost for all 12 low-quality candidates (files low-00.png..low-11.png, gitignored)."},
+    {"role": "contact-sheet", "path": "experiments/EXP-0015-fixed-budget-batch-generation-and-selection/assets/output/armA-low-contact.png", "media_type": "image/png", "status": "external", "sha256": "a556a810e188d229e0ae7ca5ada2edc05ce01df3afe6d6a7e285c489f5dde0ac", "external_location": "Local experiment workspace; derived bitmap retained outside git by default.", "byte_size": null, "notes": "4x3 contact sheet of the 12 low-quality candidates for selection review."}
+  ],
+  "timing": {
+    "started_at": null,
+    "ended_at": null,
+    "duration_seconds": null
+  },
+  "cost": {
+    "amount": 0.1382,
+    "currency": "USD",
+    "basis": "12 gpt-image-1 low-quality 1024x1024 generations at ~$0.0115 each, computed from returned image output tokens.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Wide-cheap arm. gpt-image-1 exposes no seed, so the batch is not reproducible; re-running would produce different candidates. Roughly 8-10 of 12 candidates read as clearly usable flat Mica badges; a few show wheel-like treads instead of tank treads and one is a squircle rather than a circle. More candidates gave more variety but 12 images to review is meaningfully more selection labor than the narrow arm."
+}

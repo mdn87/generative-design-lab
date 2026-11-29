@@ -1,0 +1,212 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0017",
+  "title": "Hosted Service Versus Rented GPU 3D Benchmark",
+  "slug": "hosted-vs-rented-gpu-3d-benchmark",
+  "status": "concluded",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-24",
+  "updated_at": "2026-10-25",
+  "question": "For the same input image and scale target, how do a hosted 3D service and open-weight models on a rented NVIDIA GPU compare on quality, cleanup, cost, and reproducibility?",
+  "design_problem": "Choosing between a hosted 3D service and a rented-GPU open-weight workflow for producing a usable 3D asset from a single reference image.",
+  "intended_deliverable": "A recorded four-way benchmark and a verdict on when to use hosted versus rented-GPU 3D generation.",
+  "hypothesis": "The hosted service and the 48GB open-weight models will produce more usable geometry than the reconstruction baseline, but rented-GPU control and cost may still favor open weights for iteration; infrastructure overhead must be separated from model quality.",
+  "baseline": {
+    "type": "previous_best",
+    "description": "The inexpensive reconstruction arm (SPAR3D on a 24GB rented GPU) is the low-cost reference point that the hosted service and 48GB open-weight models must beat on usable geometry to justify their cost.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": ""
+    },
+    "artifact_refs": [],
+    "notes": "Baseline is measured as one of the four benchmark runs rather than a separate manual pass. 2026-10-25: the SPAR3D baseline arm ran locally on the RTX 4070 (RUN-0017-004/005/006/009/010), not on a rented 24GB GPU as planned; timing and $0 direct cost are in those run records. baseline.measured stays false until the quality half is scored by a human."
+  },
+  "constraints": [
+    "All four arms use the same input image, target object, scale target, and evaluation rubric.",
+    "LTX and any video generation are excluded; video is a separate experiment with its own run format.",
+    "Open-weight arms run in per-model containers (gdl-hunyuan21, gdl-trellis2, gdl-3d-recon), not one monolithic install.",
+    "The two high-quality open-weight arms run on the same 48GB-class GPU so hardware is not a confound between them.",
+    "Do not run this comparison until a stable benchmark input exists, or infrastructure differences will be confused with model-quality differences."
+  ],
+  "variables": {
+    "independent": [
+      "Generation path: hosted service (Hi3D or Meshy), Hunyuan3D 2.1 on 48GB, TRELLIS.2 on 48GB, or SPAR3D reconstruction baseline on 24GB."
+    ],
+    "controlled": [
+      "Input reference image",
+      "Target object and scale target",
+      "Evaluation rubric",
+      "GPU class within each server profile (24GB reconstruction, 48GB high-quality)",
+      "Downstream Blender and slicer validation steps"
+    ],
+    "dependent": [
+      "Geometry fidelity",
+      "Unseen-side plausibility",
+      "Component separation",
+      "PBR channels and UV quality",
+      "Polygon count and manifold state",
+      "Slicer acceptance",
+      "Cleanup time",
+      "Generation time and startup overhead",
+      "Total rental or service cost",
+      "Reproducibility"
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "Each arm produces a mesh whose geometry fidelity and unseen-side plausibility are scored against the same reference and rubric.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "Human score of at least 3 of 4 on geometry fidelity for at least one non-baseline arm; all arms scored.",
+      "evidence_needed": "Input image, each output mesh, and rendered comparison views.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "Manifold state, polygon count, UV, and slicer acceptance are recorded for every arm.",
+      "category": "editability",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Manifold and slicer-acceptance status captured for all four arms; at least one arm passes slicer import without manual repair.",
+      "evidence_needed": "Blender inspection notes and slicer import result per arm.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "Generation time, startup overhead, and total hosted or rental cost are recorded per arm with the actual GPU, region, image, and storage.",
+      "category": "cost_latency",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Timing and direct cost recorded for all four arms; no hard-coded prices.",
+      "evidence_needed": "Run records with timing and cost fields, plus provider billing snapshot.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "The rented-GPU arms are reproducible from the recorded container digest, weight revision, and parameters.",
+      "category": "repeatability",
+      "required_gate": false,
+      "method": "human_review",
+      "threshold": "A second run from the recorded packet reproduces comparable geometry, or the divergence is documented.",
+      "evidence_needed": "Container digest, model revision, seed, and a repeat run comparison.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0012"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": "BM-0002",
+  "source_assets": [
+    {
+      "role": "reference-image",
+      "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/assets/input/benchmark-subject.png",
+      "sha256": "abc33b635acfaba5d630d3e7bb3afcd463c210c07e93e60b4c80e6821fc67a91",
+      "notes": "Frozen BM-0002 subject (gryphon cutout). Left out of the public repository on 2026-11-28. The file derives from Hero Forge models and no right to redistribute it is recorded. The hash is kept.",
+      "media_type": "image/png",
+      "status": "redacted"
+    },
+    {
+      "role": "scale-target",
+      "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/assets/input/scale-target.txt",
+      "sha256": "a3751e185ebc1c0a67304152ba7e7092db2f4755827bdefcfe276b211386e314",
+      "notes": "55.3 mm longest axis.",
+      "media_type": "text/plain",
+      "status": "available"
+    },
+    {
+      "role": "extra-input",
+      "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/assets/input/warrior-lowpoly.png",
+      "sha256": "a31a740c6f82003a8465309750e42756440bdbe09cce14fb5c9592cc064dd882",
+      "notes": "FusionAI character reference (runs/character-shared-image-20261009), cutout. Not the benchmark subject; run as additional subject on every arm. Hi3D arm already exists in FusionAI.",
+      "media_type": "image/png",
+      "status": "available"
+    },
+    {
+      "role": "extra-input",
+      "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/assets/input/ranger-lowpoly.png",
+      "sha256": "be93c53fecfe24953e98d77b9ebeb1483b82903ca4310db9bab8ac4373da9097",
+      "notes": "FusionAI character reference (runs/ranger-shared-image-20261009), cutout. Same as above.",
+      "media_type": "image/png",
+      "status": "available"
+    },
+    {
+      "role": "extra-input",
+      "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/assets/input/explorer-render.png",
+      "media_type": "image/png",
+      "status": "redacted",
+      "sha256": "4ab0f24307fb84b5e846a1cdaf3c3739fd4624cbe8dc46c5b5392a6a492f24cc",
+      "notes": "Hero Forge explorer rendered from its own ground-truth STL with scripts/render_stl_input.py (matte, transparent bg, 3/4 front, base included). GT STL: experiments/_hero-forge-examples/Hero_Forge_Explorer_Demo/Hero_Forge_Explorer_Demo.stl (gitignored, local), sha256 63cb7396de230ec225d61d2cdd5e5c59f833f4f92499facea42ae32e7daf49c9, bbox 28.48 x 40.02 x 25.86 mm; scale target 40.02 mm longest axis incl. base. Measured-fidelity subject; not the frozen BM-0002 subject. Left out of the public repository on 2026-11-28. The file derives from Hero Forge models and no right to redistribute it is recorded. The hash is kept."
+    },
+    {
+      "role": "extra-input",
+      "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/assets/input/paladin-render.png",
+      "media_type": "image/png",
+      "status": "redacted",
+      "sha256": "108208df67e2a2014fc30cc56aac7d3411dab9cfdf248cac6ddc5c818918eb7e",
+      "notes": "Hero Forge paladin rendered from its own ground-truth STL with scripts/render_stl_input.py (matte, transparent bg, 3/4 front, base included). GT STL: experiments/_hero-forge-examples/Hero_Forge_Paladin_Demo/Hero_Forge_Paladin_Demo.stl (gitignored, local), sha256 112154356c97ead547610b95e1ee0bdd76bae895a9b9db906c07ccbc33041aff, bbox 33.10 x 40.20 x 31.83 mm; scale target 40.2 mm longest axis incl. base. Measured-fidelity subject; not the frozen BM-0002 subject. Left out of the public repository on 2026-11-28. The file derives from Hero Forge models and no right to redistribute it is recorded. The hash is kept."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "SPAR3D reconstruction baseline (RES-0029) in gdl-3d-recon on a 24GB rented GPU.",
+      "changed_variable": "Generation path: inexpensive reconstruction baseline",
+      "purpose": "Establish the low-cost reference the other arms must beat on usable geometry."
+    },
+    {
+      "sequence": 2,
+      "method": "Hosted quality run through Hi3D (RES-0028) or Meshy (RES-0015).",
+      "changed_variable": "Generation path: hosted service",
+      "purpose": "Measure hosted mesh detail, PBR, cleanup, and cost with no local GPU management."
+    },
+    {
+      "sequence": 3,
+      "method": "Hunyuan3D 2.1 (RES-0020) in gdl-hunyuan21 on a 48GB-class rented GPU.",
+      "changed_variable": "Generation path: 48GB open-weight model A",
+      "purpose": "Measure high-quality open-weight geometry and the real 48GB pipeline overhead."
+    },
+    {
+      "sequence": 4,
+      "method": "TRELLIS.2 (RES-0021) in gdl-trellis2 on the same 48GB-class GPU.",
+      "changed_variable": "Generation path: 48GB open-weight model B",
+      "purpose": "Compare a second high-quality open-weight model on identical hardware."
+    }
+  ],
+  "human_verdict": {
+    "verdict": "conditionally_useful",
+    "decided_by": "Matt",
+    "decided_at": "2026-10-25",
+    "rationale": "Hi3D is the arm the lab will use. On the measured half of the verdict (bidirectional chamfer against the ground-truth STL in a scale-normalized frame, lower is better) Hi3D v3.0 was closest on every scored subject: gryphon 0.075 against 0.149 for Hunyuan3D 2.1, 0.175 for SPAR3D and 0.219 for TripoSR; explorer 0.059 against 0.080, 0.375 and 0.559; paladin 0.059 against 0.126, 0.514 and 0.538. Matt decided on 2026-10-25 not to run the formal RUBRIC-3D-RECON pass or trial further third-party services: the measured comparison and the matched views were enough to pick Hi3D. The human rubric (C01) and the slicer gate (C02) were therefore not completed, so the verdict is conditional rather than useful.",
+    "conditions": [
+      "Use Hi3D v3.0 Quality through the web app. The API needs a separately purchased resource package (error 30010000 on 2026-10-09); the web credit balance does not apply to it.",
+      "Hi3D output is a 2.0M-triangle textured GLB; decimate or remesh before slicing or editing. The C02 slicer gate (PrusaSlicer CLI import without manual repair) was not run for any arm.",
+      "C01 formal rubric scoring (4-point geometry fidelity and unseen-side plausibility) was not recorded; the choice rests on measured chamfer, F-score and HD95 plus the matched views in the report.",
+      "The Hi3D warrior and ranger runs (RUN-0017-022/023) received the un-cut RGB reference rather than the frozen cutout and have no timing; treat them as not strictly matched to the other arms.",
+      "Cost per Hi3D model is 65 web credits with no USD rate recorded. Rented A100 Hunyuan3D runs cost $0.07 to $0.39 each after reconciliation; local arms cost $0 direct."
+    ],
+    "confidence": 0.6
+  },
+  "lessons": [
+    "For single-image reconstruction of small figures, the hosted Hi3D v3.0 service beat the open-weight Hunyuan3D 2.1 on a rented A100 by about 2x on chamfer and the cheap local baselines (SPAR3D, TripoSR) by 3x to 9x. Measured fidelity alone separated the arms clearly enough to choose without a rubric pass.",
+    "A hosted service's web credit balance and its API credits can be separate products. Verify the API path before planning automation; Hi3D's web balance did not cover API calls (error 30010000).",
+    "At this scale rented-GPU cost is dominated by session overhead ($1.26 billed for $0.93 of job time, including an aborted first pod), and gated model weights can remove an arm entirely (TRELLIS.2 never ran because DINOv3 and RMBG-2.0 were unreadable with the lab token)."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/conclusion.md",
+  "next_action": "Concluded 2026-10-25: Hi3D v3.0 chosen as the lab's image-to-3D arm (conditionally useful). Nothing scheduled. If ever wanted: the C02 slicer gate on one Hi3D mesh and a decimation preset for the 2.0M-triangle output (backlog P1.4).",
+  "tags": [
+    "3d",
+    "hosted-vs-rented",
+    "rented-gpu",
+    "benchmark",
+    "infrastructure"
+  ]
+}

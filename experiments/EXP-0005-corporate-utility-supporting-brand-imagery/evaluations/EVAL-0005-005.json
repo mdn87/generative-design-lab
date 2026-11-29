@@ -1,0 +1,132 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0005-005",
+  "experiment_id": "EXP-0005",
+  "run_id": "RUN-0005-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Comparative Set Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Three stacked service modules, a central pulse symbol, two teal check states, and one amber attention state communicate service health without words, letters, or numbers.",
+        "The calm, conventional SaaS treatment matches the synthetic Northstar Relay communication goal and keeps the status meaning legible at thumbnail scale."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/prompt.txt",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The requested modules form a stable vertical stack around one central pulse, and the two success states and one attention state remain distinct.",
+        "The centered structure uses generous left and right margins and adequate top and bottom clearance; no element crowds or crosses the square safe area."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The navy pulse signal is the primary read, the three large status symbols are secondary, and the small abstract module details remain subordinate.",
+        "The symmetric spacing and warm off-white field preserve this order at full and thumbnail size without dense ornament."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Outlines, rounded corners, connectors, icons, and shadow edges are clean and internally consistent at full resolution, with no malformed text-like marks or stray objects.",
+        "The image contains no people, devices, logos, watermarks, or photorealistic content; the visible tonal gradients are a contract-control issue rather than a high-severity rendering defect."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Warm off-white, deep navy, teal, amber, and pale blue occupy the intended roles, while medium radii, consistent outlines, comfortable spacing, and light down-right shadows make this the stronger SD-0002 interpretation.",
+        "Teal and amber rings, the central pale-blue circle, and several status bars use visible tonal gradients despite the flat and no-decorative-gradient rule.",
+        "The companion asset shares the palette, outlines, rounded panels, and status iconography, so the pair is broadly recognizable as related; however, RUN-0005-002 shifts to people, transparent ground, heavier gradients, denser detail, and more dimensional rendering, preventing materially consistent family control."
+      ],
+      "evidence_refs": [
+        "style-directions/SD-0002-corporate-utility/style-direction.json",
+        "style-directions/SD-0002-corporate-utility/DESIGN.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "editability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The 1254 x 1254 RGB PNG has a complete warm off-white background, clean safe margins, and sufficient resolution for direct use as the declared raster support-card asset.",
+        "It has no layers or vector source, so removing the unwanted gradients would require regeneration or localized reconstruction, but the current image can enter a raster workflow without structural repair."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.98,
+    "summary": "RUN-0005-001 clearly communicates service health and is the stronger contract application: its palette, status semantics, navy outlines, spacing, and stable card geometry mostly follow SD-0002. It still introduces gradients contrary to the flat contract. The two outputs are recognizably related at a broad SaaS-illustration level, but RUN-0005-002 introduces a transparent ground, three people, denser detail, and stronger dimensional effects, so the pair does not meet the declared one-family threshold. The hypothesis is not supported by this pair; use RUN-0005-001 as the visual anchor and regenerate the companion under stricter exclusions. This advisory finding cannot set the human verdict.",
+    "blocking_failures": [
+      "The companion output creates a blocking shift in rendering mode, detail density, background treatment, and subject abstraction, so the two-asset deliverable is not materially consistent.",
+      "RUN-0005-001 uses visible gradients despite the predeclared flat and no-decorative-gradient constraint."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote the style direction, or advance a capability.",
+    "SD-0002 has no completed reference capture, so this review measures contract-only control and cannot assess fidelity to reference images.",
+    "No native vector files, layers, seed, exact hosted model revision, or direct cost were available."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/experiment.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+    "style-directions/SD-0002-corporate-utility/style-direction.json",
+    "style-directions/SD-0002-corporate-utility/DESIGN.md",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/prompt.txt",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T06:56:27Z"
+}

@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "evaluation.schema.json",
+  "title": "Generative Design Evaluation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "schema_version",
+    "id",
+    "experiment_id",
+    "run_id",
+    "rubric_id",
+    "rubric_version",
+    "evaluator",
+    "advisory_only",
+    "criteria",
+    "overall",
+    "limitations",
+    "source_evidence",
+    "created_at"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "evaluation"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^EVAL-[0-9]{4}-[0-9]{3}$"
+    },
+    "experiment_id": {
+      "type": "string",
+      "pattern": "^EXP-[0-9]{4}$"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^RUN-[0-9]{4}-[0-9]{3}$"
+    },
+    "rubric_id": {
+      "type": "string",
+      "pattern": "^RUBRIC-[A-Z0-9-]+$"
+    },
+    "rubric_version": {
+      "type": "string"
+    },
+    "evaluator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "name",
+        "provider",
+        "model",
+        "version"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "human",
+            "advisory_ai",
+            "automated_metric",
+            "aire_observer"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provider": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "advisory_only": {
+      "type": "boolean"
+    },
+    "criteria": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "criterion_id",
+          "score",
+          "verdict",
+          "observations",
+          "evidence_refs",
+          "confidence"
+        ],
+        "properties": {
+          "criterion_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "score": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 4
+          },
+          "verdict": {
+            "enum": [
+              "pass",
+              "fail",
+              "partial",
+              "na",
+              "unknown"
+            ]
+          },
+          "observations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    },
+    "overall": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recommendation",
+        "confidence",
+        "summary",
+        "blocking_failures"
+      ],
+      "properties": {
+        "recommendation": {
+          "enum": [
+            "advance",
+            "revise",
+            "reject",
+            "inconclusive"
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "summary": {
+          "type": "string"
+        },
+        "blocking_failures": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "evaluator": {
+            "properties": {
+              "type": {
+                "not": {
+                  "const": "human"
+                }
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "advisory_only": {
+            "const": true
+          }
+        }
+      }
+    }
+  ]
+}

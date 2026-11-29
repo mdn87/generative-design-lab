@@ -1,0 +1,34 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0009",
+  "name": "Temporal Consistency",
+  "slug": "temporal-consistency",
+  "track": "motion",
+  "status": "unseen",
+  "description": "Maintain identity, structure, texture, lighting, and continuity across frames and shots.",
+  "success_definition": "A multi-shot or repeated-subject test meets temporal gates without excessive repair.",
+  "prerequisite_ids": [
+    "CAP-0008"
+  ],
+  "evidence": {
+    "experiment_ids": [
+      "EXP-0011",
+      "EXP-0012"
+    ],
+    "benchmark_ids": [],
+    "notes": "EXP-0011 provides pre-motion advisory evidence from a three-frame storyboard: subject identity, broad environment, palette, rendering style, and gate-state sequence remained coherent, but screen direction failed because the rover faced left while its position advanced right. Unequal panels and pseudo-writing also prevented production handoff. Status and confidence remain unchanged because the required human authority and multi-shot or motion-level success are absent."
+  },
+  "confidence": 0.0,
+  "last_practiced": null,
+  "next_review": null,
+  "gaps": [
+    "No motion clip has tested identity, geometry, texture, or lighting across actual intermediate frames.",
+    "The first storyboard test failed screen-direction continuity despite strong subject identity.",
+    "Shared-canvas stills do not establish consistency across independent shots or generation sessions.",
+    "Independent model-sheet-conditioned stills retained semantic identity but drifted in antenna, tread, and camera geometry."
+  ],
+  "next_action": "Correct screen-direction control across four reference-conditioned stills, then begin a four-second single-shot test using the accepted subject and camera axis.",
+  "notes_file": null,
+  "tags": []
+}

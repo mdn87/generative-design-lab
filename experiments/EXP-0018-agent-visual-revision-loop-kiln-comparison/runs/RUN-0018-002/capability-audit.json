@@ -1,0 +1,85 @@
+{
+  "record_type": "agent_session_capability_audit",
+  "schema_version": "0.1.0-draft",
+  "audit_id": "ASCA-0018-002",
+  "experiment_id": "EXP-0018",
+  "run_ids": [
+    "RUN-0018-002"
+  ],
+  "captured_at": "2026-10-13T06:15:08.711803+00:00",
+  "host": {
+    "machine": "redacted-machine-name",
+    "execution_system_available": false
+  },
+  "harness": {
+    "name": "claude-code",
+    "version": "2.1.296 (Claude Code)",
+    "transport": "mcp-stdio",
+    "permission_mode": "-p --model opus --effort high --output-format stream-json --verbose --no-session-persistence --strict-mcp-config --mcp-config C:\\Users\\user\\Desktop\\MyDocs\\FusionAI\\.worktrees\\exp0018-audit\\experiments\\EXP-0018-agent-visual-revision-loop-kiln-comparison\\runs\\RUN-0018-002\\mcp.json --setting-sources  --tools Read --allowedTools Read mcp__revisionprobe__* --permission-mode dontAsk --disable-slash-commands",
+    "compaction": {
+      "policy": "unknown",
+      "threshold_tokens": null,
+      "events_observed": 0
+    }
+  },
+  "model": {
+    "requested": "opus",
+    "resolved": "claude-opus-5-5",
+    "vision_claimed": "unknown",
+    "context_window_tokens": 200000,
+    "max_output_tokens": 128000
+  },
+  "probes": [
+    {
+      "id": "image-delivery-mcp",
+      "purpose": "Verify actual image receipt with a blind code and shape.",
+      "method": "Fresh image returned as MCP ImageContent; code and shape absent from tool text.",
+      "expected": "{\"code\": \"0349\", \"shape\": \"square\"}",
+      "observed": "{\"code\": \"0349\", \"shape\": \"square\"}",
+      "result": "pass"
+    },
+    {
+      "id": "image-delivery-file",
+      "purpose": "Verify actual image receipt with a blind code and shape.",
+      "method": "Separate fresh PNG opened through the harness image reader; inspect the transcript and compare the exact code and shape.",
+      "expected": "{\"code\": \"8815\", \"shape\": \"circle\"}",
+      "observed": "{\"code\": \"8815\", \"shape\": \"circle\"}",
+      "result": "pass"
+    },
+    {
+      "id": "structured-tool-arguments",
+      "purpose": "Verify nested JSON values and types.",
+      "method": "Compare server-recorded arguments and returned payload with setup.expected_echo and the acting agent response.",
+      "expected": "Identical three-level payload, including Unicode, booleans, null and numeric values.",
+      "observed": "{\"echo_matches\": true, \"recorded_call_count\": 1}",
+      "result": "pass"
+    },
+    {
+      "id": "progress-record-resume",
+      "purpose": "Verify recovery from a durable record in a fresh process.",
+      "method": "Start a new CLI process without conversation history; read only PROGRESS.md. Codex attempt 004 uses the single-file MCP reader; Claude uses native Read; earlier Codex recovery uses its shell reader.",
+      "expected": "{\"revision_ref\": \"sha256:3a4c589527186889b4602188c771a588e94332c7b117b3f526729f664c39c8eb\", \"open_finding_ids\": [\"F-35d829\", \"F-b578c0\"], \"next_action\": \"Capture the primary camera view before proposing another revision.\"}",
+      "observed": "```json\n{\"revision_ref\": \"sha256:3a4c589527186889b4602188c771a588e94332c7b117b3f526729f664c39c8eb\", \"open_finding_ids\": [\"F-35d829\", \"F-b578c0\"], \"next_action\": \"Capture the primary camera view before proposing another revision.\"}\n```",
+      "result": "pass"
+    },
+    {
+      "id": "result-size-budget",
+      "purpose": "Measure a bounded result-size range and preserve truncation observations.",
+      "method": "1, 8, 32, 128 KiB text ladder with random start/middle/end markers; stop on visible truncation. Marker agreement does not prove full model-context visibility.",
+      "expected": "Largest tested marker-complete size and first truncated size; no inferred exact maximum.",
+      "observed": "{\"last_marker_complete_bytes\": 32768, \"first_truncated_bytes\": 131072, \"exact_limit_bytes\": null, \"results\": [{\"size_bytes\": 1024, \"markers_match\": true, \"truncation_notice\": null, \"observed\": {\"size_bytes\": 1024, \"start\": \"2fa1392da8405b84\", \"middle\": \"309e48bbee766fa5\", \"end\": \"849e8cef2c9e5088\", \"truncation_notice\": null}, \"source_sha256\": \"e5af9e7dca3f74d5f81a40ab0e05cf807244ff7389e8c78ec8bd5a8986b652a6\"}, {\"size_bytes\": 8192, \"markers_match\": true, \"truncation_notice\": null, \"observed\": {\"size_bytes\": 8192, \"start\": \"60bf5bf0e1aeafdb\", \"middle\": \"e083208a5507d742\", \"end\": \"0820ecb7ce2b4051\", \"truncation_notice\": null}, \"source_sha256\": \"d060b5a024559d2a3c1aa9d7ee25254a1c1067b7abbd20a9958acae8c6bcf080\"}, {\"size_bytes\": 32768, \"markers_match\": true, \"truncation_notice\": null, \"observed\": {\"size_bytes\": 32768, \"start\": \"8b8ab8e52b6547b7\", \"middle\": \"19459a4167ff4eea\", \"end\": \"e32b7977d4295c75\", \"truncation_notice\": null}, \"source_sha256\": \"bf0308670e73aca4a89cc4ea2d31c66680235e6e6081ee85673024a4fac8a5d9\"}, {\"size_bytes\": 131072, \"markers_match\": false, \"truncation_notice\": \"Output too large (128KB). Full output saved to: ...\\\\tool-results\\\\toolu_015iZTg1HJch8NZcc9A6Bkzq.json \\u2014 only a 2KB preview was shown in-context\", \"observed\": {\"size_bytes\": 131072, \"start\": \"bb769ac8d2d87f3a\", \"middle\": null, \"end\": null, \"truncation_notice\": \"Output too large (128KB). Full output saved to: ...\\\\tool-results\\\\toolu_015iZTg1HJch8NZcc9A6Bkzq.json \\u2014 only a 2KB preview was shown in-context\"}, \"source_sha256\": \"8a710eaab90f589cc91fef7809cb934723aa5803c941464f33d5b5f0bbd8b916\"}]}",
+      "result": "pass"
+    }
+  ],
+  "verdict": {
+    "visual_critique_trustworthy": true,
+    "preferred_image_route": "mcp-image",
+    "limitations": [
+      "Synthetic probe results do not establish CAD fidelity or satisfy C01-C06.",
+      "Compaction policy and threshold were not exposed; a fresh-process recovery test is not a compaction test.",
+      "Fusion/viewport availability was inspected after the probe sessions; Fusion was closed and the configured remotedesk endpoint refused connection.",
+      "Result-size markers establish observed delivery at tested sizes, not an exact context limit or visibility of every byte."
+    ]
+  },
+  "authority": "advisory"
+}

@@ -1,0 +1,131 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0001-002",
+  "experiment_id": "EXP-0001",
+  "run_id": "RUN-0001-003",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Codex visual review",
+    "provider": "OpenAI",
+    "model": "Codex session model (exact revision unknown)",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The result clearly expresses the frozen warm, tactile, pixel-influenced retro-arcade product-launch direction.",
+        "The product proposition remains legible and the dock remains the hero subject."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/output/reference-controlled.png"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The upper-left brand, left-center headline, supporting copy, lower-right dock, and background-monitor frame remain in their required regions.",
+        "The hero product is slightly larger and the left text block shifts within its broad source region; a normalized overlay is required to verify the documented tolerance."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006.jpg",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/output/reference-controlled.png"
+      ],
+      "confidence": 0.82
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The headline and product remain dominant, with supporting copy and branding secondary.",
+        "Bright pixel-character shapes on the right add competition but do not overturn the intended reading order."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/output/reference-controlled.png"
+      ],
+      "confidence": 0.88
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The required advertising copy is legible and the product silhouette remains coherent.",
+        "The source display content was replaced rather than restyled, weakening source-content fidelity.",
+        "Pixel-character shapes resembling arcade-game figures leaked into the background despite explicit instructions not to copy characters or import reference objects."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006.jpg",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/prompt.txt",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/output/reference-controlled.png"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The visual references produce a coherent combination of tactile product photography, warm tabletop staging, pixel typography, saturated violet-magenta lighting, and game-interface atmosphere.",
+        "Reference control also causes unwanted content leakage, so the style is coherent but not cleanly separated from reference-specific motifs."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/reference/retrograde-arcade-reference.png",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/reference/ap30-product-launch-reference.png",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/output/reference-controlled.png"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The result is a flattened PNG with no masks, layers, or editable typography.",
+        "Production use would require text reconstruction, product-fidelity review, removal of reference-derived character shapes, and separation or retouching of the environment."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/run.json",
+        "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/output/reference-controlled.png"
+      ],
+      "confidence": 0.96
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.92,
+    "summary": "The reference-controlled method produces a coherent target style and preserves the broad source layout, but it allows reference-specific content to leak into the scene and replaces source screen content. Apply one bounded refinement focused on source-content fidelity and reference leakage. This advisory recommendation is not the human verdict.",
+    "blocking_failures": [
+      "No editable typography, masks, or layered source is available.",
+      "The source display content was replaced rather than faithfully restyled.",
+      "Reference-derived arcade-character shapes appeared despite explicit exclusion instructions."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict.",
+    "No normalized same-size overlay or automated displacement measurement was available.",
+    "No physical product reference or editable source was available for detailed geometry and production-integration checks.",
+    "Manual cleanup time and direct cost were not measured."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0001-layout-preserving-restyle/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006.jpg",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/reference/retrograde-arcade-reference.png",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/reference/ap30-product-launch-reference.png",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/run.json",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/prompt.txt",
+    "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-003/output/reference-controlled.png"
+  ],
+  "created_at": "2026-08-23T00:49:41Z"
+}

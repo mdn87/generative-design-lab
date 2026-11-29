@@ -1,0 +1,51 @@
+{
+  "run_id": "RUN-0019-001",
+  "opaque_workspace": "W5775E",
+  "provider_session_ref": "sha256:ed0868ce7aefae98264b7b717717e0e75d5c75b538f49a037a2ced380d2d0822",
+  "provider_turn_ref": "sha256:06ccdd719c84383acedab980d4307e111ad71915d7139292196b784a2ff201e1",
+  "parent_session_id": null,
+  "native_session_source": "exec",
+  "observed_native_descendants": 0,
+  "cli": "0.171.0",
+  "model": "gpt-5.6-sol",
+  "effort": "medium",
+  "native_sandbox": "workspace-write",
+  "approval_policy": "never",
+  "received_bytes_handoff": 1859,
+  "received_payload_hashes": {
+    "handoff": {
+      "received": "b4d1a2c3163e5487057a2eb0e3bf65a676bb1b403b22efa169455f3fd2985dbc",
+      "expected": "b4d1a2c3163e5487057a2eb0e3bf65a676bb1b403b22efa169455f3fd2985dbc"
+    },
+    "brief": {
+      "received": "c78fd9130e40a1d1db844922cfb53dc5f6d26a86fd4b49ee34bad36f4a92cc96",
+      "expected": "c78fd9130e40a1d1db844922cfb53dc5f6d26a86fd4b49ee34bad36f4a92cc96"
+    }
+  },
+  "full_submitted_packet_sha256": "bb9cf0181a84b204575fb8f92dc1af53d910e1ff2c19cd4ce5a60f3a18f31686",
+  "source_mesh_sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+  "native_complete_prefix": {
+    "byte_end": 633842,
+    "sha256": "4a42a023cb7fa111fc16e92445b8ac6a330eba27a6a7fbffa54a72f77dce5644"
+  },
+  "worker_native_terminal": {
+    "input_tokens": 1012744,
+    "cached_input_tokens": 973952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 14128,
+    "reasoning_output_tokens": 3143
+  },
+  "model_responses": 25,
+  "model_responses_matched_individually": true,
+  "tuan_summary_sha256": "0547d752ae607ab92cb619278c92fce6e9162dcc8acd21532966595b3f15f80e",
+  "collector_acquisition_sha256": "2474ce8c0955f557f271026bb1aeee41e0feaad45fbcef9ecafe510569029d5c",
+  "receiver_access_audit_sha256": "bf66eeb657df007fbb1e94ec46a3bcd8d1f8452851a5e45c1065830fa182d673",
+  "submitted_file_inventory_sha256": "f1917b64457f97ad54d7b1eed7fcb2a953cf92e0e0e47048d9d88f9acaf2d700",
+  "frozen_quality_evidence_sha256": "c1b9e6614d02e310da37f67e1fbb1359bbc1eb79a6b6dbf3e11975df93b417f1",
+  "raw_cli_events_sha256": "bc77d57c482b3ef64a8431998237a5e60d823f727d60789f34418087632ec0ae",
+  "worker_exit": 0,
+  "timed_out": false,
+  "started_at": "2026-11-21T04:53:41.396043+00:00",
+  "ended_at": "2026-11-21T04:59:21.734637+00:00",
+  "elapsed_seconds": 340.353
+}

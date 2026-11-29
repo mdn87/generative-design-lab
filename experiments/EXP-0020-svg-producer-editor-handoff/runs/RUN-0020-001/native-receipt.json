@@ -1,0 +1,74 @@
+{
+  "run_id": "RUN-0020-001",
+  "method": "Verified TORC capsule",
+  "label": "A",
+  "root_producer": {
+    "session_sha256": "f48b112963864bbcdd4b05ec15b9a1cf0860725645ee26bc11cfd6cb4b625268",
+    "parent_sha256": null,
+    "cli": "0.171.0",
+    "model": "gpt-5.6-sol",
+    "effort": "medium",
+    "grant": "workspace-write",
+    "native_complete_prefix_bytes": 225034,
+    "native_complete_prefix_sha256": "8318df816b666b970f29ac8a4e5075be9c00a19c0989c23b984347ada0bf9e85",
+    "native_terminal_matches": true,
+    "every_tuan_response_matches": true,
+    "provider_responses": 4,
+    "token_metrics": {
+      "input_tokens": 77838,
+      "cached_input_tokens": 69504,
+      "output_tokens": 767,
+      "reasoning_output_tokens": 417,
+      "cache_write_input_tokens": 0
+    },
+    "native_interval": {
+      "start": "2026-11-21T06:16:34.715Z",
+      "end": "2026-11-21T06:19:48.488Z"
+    }
+  },
+  "fresh_editor": {
+    "session_sha256": "e82c26de629674444fdc07711b7936aa5484107e53ca0da210ba4d36cb8a12af",
+    "parent_sha256": "f48b112963864bbcdd4b05ec15b9a1cf0860725645ee26bc11cfd6cb4b625268",
+    "cli": "0.171.0",
+    "model": "gpt-5.6-sol",
+    "effort": "medium",
+    "grant": "workspace-write",
+    "native_complete_prefix_bytes": 756428,
+    "native_complete_prefix_sha256": "243edc66d83af37b427782388c98597211b48dd2d37f99393f4a75154249e782",
+    "native_terminal_matches": true,
+    "every_tuan_response_matches": true,
+    "provider_responses": 13,
+    "token_metrics": {
+      "input_tokens": 434015,
+      "cached_input_tokens": 404352,
+      "output_tokens": 7391,
+      "reasoning_output_tokens": 871,
+      "cache_write_input_tokens": 0
+    },
+    "native_interval": {
+      "start": "2026-11-21T06:16:54.069Z",
+      "end": "2026-11-21T06:19:45.400Z"
+    }
+  },
+  "native_descendant_count": 1,
+  "no_history_fork": true,
+  "exact_received_handoff_and_brief": {
+    "brief_sha256": "14da1628f0c8a036d03dc3b7b167a165d9664f83fab6c1c0ed8347eea35c90f7",
+    "handoff_sha256": "5cc4ea57ded7c3186d8597d3ee6aa7b225f29f139cd2947cc85fb4798dc2b716",
+    "content_visible_on_native_child_tool_result": true,
+    "native_tool_result_sequence": 19,
+    "source_note_command_hits": [
+      25
+    ],
+    "possible_cross_lane_command_hits": [],
+    "new_history": true,
+    "limitation": "Command receipts identify explicit paths. They do not trace every operating-system file read."
+  },
+  "native_reconciliation_sha256": "f4c5501621ef7c6f14e3948e7f514bb650e92fb7fa2c620c076475e529a432ae",
+  "original_events_sha256": "b0d6c9c834f793a1840433eaaba844d96d54cc42f6f8964008056fac55d6ef40",
+  "initial_parent_prompt_sha256": "d046abf3611020786a00c1baa78e7683c14732c473955a646afc37f17483ef26",
+  "submitted_source_report_sha256": "42db6b8d76f92e272c8dcf1e18e26348de8a4ba2f04f71f3ee6ca9d70be612b8",
+  "elapsed_seconds": 195.285,
+  "timed_out": false,
+  "exit": 0
+}

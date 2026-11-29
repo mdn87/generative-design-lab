@@ -1,0 +1,31 @@
+{
+  "source_character": "Lantern Warden, EXP-0025 original cleared character fixture",
+  "source_sha256": "a3856c05d6ca4e63a931ec411409c668adcafed65495a90e3a81b00fd80ff1d8",
+  "license": "CC0-1.0",
+  "packs": {
+    "approved": {
+      "files": {
+        "character.json": "9c257a51b87f32ac20ee9420d157273a1a018794f2718ab099e6eab883a9449f",
+        "lantern-warden.stl": "a3856c05d6ca4e63a931ec411409c668adcafed65495a90e3a81b00fd80ff1d8"
+      },
+      "revision": 1,
+      "target_height_mm": 30.0
+    },
+    "revised": {
+      "files": {
+        "character.json": "3a82439495ed2ad133592d071304376dfbd9ebb7101b1b94c5f6a2c671a40e0e",
+        "warden-signal-lamp.stl": "b2d3df726bf6dd8cd9931f65518e56532ae850e094fda03b6a7e81ff6f583388"
+      },
+      "revision": 3,
+      "target_height_mm": 36.0
+    },
+    "alternate": {
+      "files": {
+        "character.json": "12885d1dfe60609faddf3012745eb300492dc84fba9456597c654b8367fe1a6e",
+        "archive-courier-model.stl": "851ae85f4c95cf342db04b9474d882bb0bf80720f4bfa490f0a0e3d0082b3766"
+      },
+      "revision": 7,
+      "target_height_mm": 27.5
+    }
+  }
+}

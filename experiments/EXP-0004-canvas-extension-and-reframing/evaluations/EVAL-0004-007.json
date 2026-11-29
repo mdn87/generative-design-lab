@@ -1,0 +1,133 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0004-007",
+  "experiment_id": "EXP-0004",
+  "run_id": "RUN-0004-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Advisory cross-review consensus",
+    "provider": "codex-team",
+    "model": "deterministic review aggregation",
+    "version": "1.0.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Cross-review inputs EVAL-0004-001, EVAL-0004-003, EVAL-0004-005 reported verdicts ['partial', 'partial', 'partial'] and scores [2, 2, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0004-canvas-extension-and-reframing/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/run.json",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "Cross-review inputs EVAL-0004-001, EVAL-0004-003, EVAL-0004-005 reported verdicts ['fail', 'fail', 'partial'] and scores [1, 1, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0004-canvas-extension-and-reframing/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/run.json"
+      ],
+      "confidence": 0.66
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0004-001, EVAL-0004-003, EVAL-0004-005 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Cross-review inputs EVAL-0004-001, EVAL-0004-003, EVAL-0004-005 reported verdicts ['partial', 'partial', 'partial'] and scores [2, 2, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0004-001, EVAL-0004-003, EVAL-0004-005 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "Cross-review inputs EVAL-0004-001, EVAL-0004-003, EVAL-0004-005 reported verdicts ['fail', 'fail', 'fail'] and scores [1, 1, 1]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/run.json",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.66,
+    "summary": "Aggregated independent advisory reviews EVAL-0004-001, EVAL-0004-003, EVAL-0004-005. This is not a human verdict.",
+    "blocking_failures": [
+      "The complete source is regenerated rather than retained as an unchanged horizontal center band.",
+      "Both products, screen imagery, stands, typography, reflections, and spatial relationships differ materially from the source.",
+      "The flattened PNG contains no mask, layers, or isolated extension regions for a fidelity-safe production handoff.",
+      "The complete 1024 x 576 source is not retained as an unchanged horizontal band.",
+      "Both product renders, screen imagery, reflections, typography, scale, and placement were regenerated.",
+      "The flattened PNG has no mask, layers, editable type, or pixel-aligned source region for a controlled production handoff.",
+      "The complete 1024 x 576 source is not retained as an unchanged center band.",
+      "Both monitors, their screen imagery and stands, typography, scale, placement, and reflections are regenerated despite required preservation gates.",
+      "The flattened PNG provides no mask or layered structure for restoring authoritative source pixels without major recompositing."
+    ]
+  },
+  "limitations": [
+    "Agreement among advisory reviewers does not replace human final authority.",
+    "The aggregation preserves majority agreement and reports ties as inconclusive."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0004-canvas-extension-and-reframing/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/run.json",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/prompt.txt",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png",
+    "experiments/EXP-0004-canvas-extension-and-reframing/experiment.json",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/output/immutable-band-extension.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T06:51:23Z"
+}

@@ -1,0 +1,70 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "02",
+  "released_at": "2026-11-24T03:37:29Z",
+  "release": "Matt requested the method and token comparison after his blind impression and both independent reviews were recorded.",
+  "kits": {
+    "A": {
+      "method": "torc",
+      "run_id": "RUN-0025-003",
+      "predecessor_run": "RUN-0025-002",
+      "first_submission_team_tokens": 5969224,
+      "additional_verification_and_repair_team_tokens": 10873624,
+      "final_team_tokens": 16842848,
+      "shared_coordination_tokens": 9473475,
+      "pair_02_total_tokens": 26316323,
+      "pair_01_total_tokens": 99894938,
+      "both_pairs_total_tokens": 126211261
+    },
+    "B": {
+      "method": "ordinary",
+      "run_id": "RUN-0025-004",
+      "predecessor_run": "RUN-0025-001",
+      "first_submission_team_tokens": 10464698,
+      "additional_verification_and_repair_team_tokens": 5230328,
+      "final_team_tokens": 15695026,
+      "shared_coordination_tokens": 9473474,
+      "pair_02_total_tokens": 25168500,
+      "pair_01_total_tokens": 131504059,
+      "both_pairs_total_tokens": 156672559
+    }
+  },
+  "comparison": {
+    "pair_01": {
+      "torc_minus_ordinary_tokens": -31609121,
+      "percent_change_relative_to_ordinary": -24.04,
+      "tokens_across_both_lanes": 231398997
+    },
+    "pair_02": {
+      "torc_minus_ordinary_tokens": 1147823,
+      "percent_change_relative_to_ordinary": 4.56,
+      "tokens_across_both_lanes": 51484823
+    },
+    "cumulative": {
+      "torc_minus_ordinary_tokens": -30461298,
+      "percent_change_relative_to_ordinary": -19.44,
+      "tokens_across_both_lanes": 282883820
+    }
+  },
+  "lineage": {
+    "kit": "A",
+    "id": "relay-review-kit",
+    "inherited_revisions": 15,
+    "final_revisions": 17,
+    "incoming_capsule_read": true
+  },
+  "accounting": {
+    "scope": "Production through verification of each blind delivery. Count worker usage including cache reads. Allocate shared coordination equally, with the single odd token in pair 02 assigned to A. Preflight and subsequent independent reviews fall outside these totals.",
+    "pair_02_shared_tokens": 18946949,
+    "pair_02_measured_through": "2026-11-24T02:41:40.784Z",
+    "worker_and_coordinator_response_ids_disjoint_across_pairs": true
+  },
+  "evidence": {
+    "pair_01_reveal": "experiments/EXP-0025-tableforge-project-lineage/evidence/method-reveal.json",
+    "pair_01_ledger_sha256": "98c25a63074122c4fd4ff6a131ba564675e644328969fa8ae9d94a310d5726da",
+    "pair_02_sealed_ledger_sha256": "48394dde9d80d3e4adbbb95e443a7b315500505dc0e574441411896fa18c247b",
+    "blind_builds": "experiments/EXP-0025-tableforge-project-lineage/continuation-02/blind-results.json",
+    "blind_reviews": "experiments/EXP-0025-tableforge-project-lineage/continuation-02/independent-reviews/findings.md",
+    "human_impression": "experiments/EXP-0025-tableforge-project-lineage/continuation-02/independent-reviews/human-impression.json"
+  }
+}

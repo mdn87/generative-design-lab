@@ -1,0 +1,91 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0009-001",
+  "experiment_id": "EXP-0009",
+  "iteration": 1,
+  "status": "completed",
+  "source_system": "hosted_service",
+  "source_record": null,
+  "generator": {"provider": "OpenAI", "model": "built-in image generation", "model_revision": null, "deployment": "hosted_api"},
+  "environment": {
+    "hardware": "",
+    "software": ["Codex built-in image generation", "Python 3.14.3", "ImageMagick 7.1.2-0 Q16-HDRI x64"],
+    "operating_system": "Hosted service plus Windows 11 export host",
+    "instance_type": null,
+    "notes": "The hosted service exposed no model revision, seed, generation host, or direct cost."
+  },
+  "workflow": {
+    "name": "Text-only studio product visualization baseline with deterministic review export",
+    "version": "1.0.1",
+    "hash": "86bd7936b1dc6ff316819b7c0d2e06656adc0f799e1ecff137ef675422913799",
+    "files": ["experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/native/normalize_render.py"]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "c99c9988102214733764d1388f0090ee8e7a7d79b93ad01645d87ba724273418",
+    "notes": "The locked written product contract belongs to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {
+    "requested_canvas_pixels": [1024, 1024],
+    "service_native_canvas_pixels": [1254, 1254],
+    "review_export_pixels": [1024, 1024],
+    "visual_reference_supplied": false,
+    "generation_tool_wall_time_seconds": 15.4,
+    "normalization_durations_seconds": [1.0104195, 0.8815297],
+    "normalization_executions": 2,
+    "post_generation_retouch_operations": 0
+  },
+  "seed": null,
+  "changed_variable": {"name": "visual reference conditioning", "from": null, "to": "written product specification only", "reason": "Establish text-only geometry, feature, camera, and material fidelity"},
+  "input_assets": [
+    {
+      "role": "synthetic-product-specification",
+      "path": "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/product-spec.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "4c822f65d829c6de1d0507ea61036e9bc92210008502fd28a93e589b2fef7b2e",
+      "external_location": null,
+      "byte_size": 1937,
+      "notes": "Written geometry, feature, camera, and material contract shared by both runs."
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "service-native-text-only-render",
+      "path": "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/text-only-product-render.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "2471c46960e97dc4368df182571dd8b7b986e080407158e39fd2329a0b3acdd8",
+      "external_location": "Local experiment workspace; generated bitmap is retained outside git by default.",
+      "byte_size": 1609101,
+      "notes": "Unmodified 1254 x 1254 fully opaque hosted-service output."
+    },
+    {
+      "role": "normalized-text-only-review-render",
+      "path": "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/text-only-product-render-1024.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "bd662f319f5066b0dccea0bfbb1dc62ba29952d5ecc8e0147d92914fd18d28a7",
+      "external_location": "Local experiment workspace; deterministic review export is retained outside git by default.",
+      "byte_size": 1032611,
+      "notes": "Fully opaque 1024 x 1024 Lanczos delivery resize; no semantic or local pixel retouch."
+    },
+    {
+      "role": "output-integrity-manifest",
+      "path": "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/output-manifest.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "1a713999ea5716754f771e9e8976f6da8b502f5e68cde407f4c6dab5efa7a9ed",
+      "external_location": null,
+      "byte_size": 867,
+      "notes": "Source and review dimensions, opacity, hashes, transform, and retouch count."
+    }
+  ],
+  "timing": {"started_at": null, "ended_at": null, "duration_seconds": 16.4104195},
+  "cost": {"amount": null, "currency": "USD", "basis": "Direct built-in image-generation cost was not exposed; local review export used installed tooling.", "estimated": false},
+  "manual_interventions": [],
+  "error": null,
+  "notes": "The text-only run received no rough-CAD image. The hosted service ignored the requested pixel dimensions and returned 1254 x 1254; the source remains unchanged and a deterministic 1024 review export is recorded separately. A preliminary normalizer execution raised a Python False-literal typo after writing the derived PNG but before manifest creation; the tracked correction reproduced the final image and manifest byte-identically across two executions."
+}

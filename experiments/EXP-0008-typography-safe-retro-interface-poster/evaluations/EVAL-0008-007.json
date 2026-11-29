@@ -1,0 +1,176 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0008-007",
+  "experiment_id": "EXP-0008",
+  "run_id": "RUN-0008-006",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Advisory cross-review consensus",
+    "provider": "codex-team",
+    "model": "deterministic review aggregation",
+    "version": "1.0.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0008-004, EVAL-0008-005, EVAL-0008-006 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/design-brief.md",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/prompt.txt",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/strict-zone-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-005/output/strict-zone-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/assets/reference/SD-0003-v0.2.1.snapshot.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0008-004, EVAL-0008-005, EVAL-0008-006 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 4, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/evaluations/EVAL-0008-002.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-005/output/failure-analysis.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/strict-zone-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/typography-manifest.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/experiment.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/design-brief.md",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/text-free-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/middle-diagnostic.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-005/output/strict-zone-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/poster-layout.svg"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0008-004, EVAL-0008-005, EVAL-0008-006 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/typography-manifest.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/middle-diagnostic.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0008-004, EVAL-0008-005, EVAL-0008-006 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 4, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/evaluations/EVAL-0008-002.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-005/output/failure-analysis.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/native/compose_poster.py",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/strict-zone-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/typography-manifest.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/run.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0008-004, EVAL-0008-005, EVAL-0008-006 reported verdicts ['pass', 'pass', 'pass'] and scores [3, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/assets/reference/SD-0003-v0.2.1.snapshot.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/strict-zone-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-005/output/strict-zone-background.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "editability",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0008-004, EVAL-0008-005, EVAL-0008-006 reported verdicts ['pass', 'pass', 'pass'] and scores [4, 3, 4]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/run.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/run.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/prompt.txt",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/native/compose_poster.py",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/text-free-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/typography-manifest.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-005/output/failure-analysis.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/strict-zone-background.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.99,
+    "summary": "Aggregated independent advisory reviews EVAL-0008-004, EVAL-0008-005, EVAL-0008-006. This is not a human verdict.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "Agreement among advisory reviewers does not replace human final authority.",
+    "The aggregation preserves majority agreement and reports ties as inconclusive."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/experiment.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/design-brief.md",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/assets/reference/SD-0003-v0.2.1.snapshot.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/evaluations/EVAL-0008-001.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/evaluations/EVAL-0008-002.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/evaluations/EVAL-0008-003.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-005/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-005/prompt.txt",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-005/output/failure-analysis.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-005/output/strict-zone-background.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/prompt.txt",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/native/compose_poster.py",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/strict-zone-background.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/text-free-background.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/poster-layout.svg",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/final-poster-preview.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/typography-manifest.json",
+    "rubrics/still-image-design-v1.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/text-free-background.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/middle-diagnostic.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json"
+  ],
+  "created_at": "2026-08-23T08:03:23Z"
+}

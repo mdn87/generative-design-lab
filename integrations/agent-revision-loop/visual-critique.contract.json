@@ -1,0 +1,89 @@
+{
+  "record_type": "visual_critique",
+  "schema_version": "0.1.0-draft",
+  "critique_id": "VC-####-###-NN (experiment, run, iteration)",
+  "experiment_id": "EXP-####",
+  "run_id": "RUN-####-###",
+  "iteration": "integer; 0 is the review of the starting revision before any change",
+  "audit_ref": "ASCA id governing this session. A critique whose audit has no verified image route may carry structural findings only; its visual findings are not counted.",
+  "author": {
+    "role": "acting-agent | independent-reviewer",
+    "harness": "as in the audit",
+    "model": "requested alias and resolved id as in the audit"
+  },
+  "subject": {
+    "system": "fusionai | kiln | blender | other",
+    "revision_ref": "content hash or immutable reference of the exact spec or source reviewed",
+    "parent_revision_ref": "hash or reference of the revision this one was derived from; null for iteration 0",
+    "build_status": "ok | failed | not_built",
+    "build_ref": "path to the replay result, build receipt or render receipt for this revision"
+  },
+  "capture": {
+    "path": "repository-relative or evidence-packet path of the primary image reviewed",
+    "sha256": "hash of that image file",
+    "camera": "identifier of the camera used: template name, preset, or explicit camera record",
+    "viewport_conditions": {
+      "template_opened": "true | false | null",
+      "camera_applied": "true | false | null",
+      "visual_style": "shaded | shaded-with-edges | wireframe | null",
+      "warning_count": "integer or null",
+      "contamination_checked": "true | false - stale bodies or prior attempts ruled out"
+    },
+    "delivery": {
+      "route": "mcp-image | file-native-reader",
+      "verified": "true | false - whether the model demonstrably received this image, e.g. it described a planted marker or the route matches the audit's passing probe and the response references image-only content",
+      "notes": "how verification was done, or why it could not be"
+    },
+    "additional_captures": [
+      "paths and hashes of targeted or secondary captures, each with its camera identifier"
+    ]
+  },
+  "requirement_refs": [
+    "identifiers of the brief, family lock, expectation rule, printability binding or rubric criterion that findings are judged against, e.g. family:halo-fin-ladder.v1#lock:interface:host_silhouette"
+  ],
+  "findings": [
+    {
+      "id": "F1, F2, ...",
+      "kind": "visual_observation | structural_measurement",
+      "statement": "one defect, stated plainly; what is wrong, not what to do",
+      "evidence_location": "image region, exported part path, or measurement id in the structural report",
+      "requirement_ref": "one entry from requirement_refs",
+      "severity": "blocker | major | minor | note",
+      "confidence": "0.0 to 1.0",
+      "proposed_correction": {
+        "target": "schema path of the parameter or operation to change, e.g. operations.fins.z_start",
+        "change": "one bounded change, with the value where known",
+        "preserves": [
+          "locks and parameters explicitly left unchanged by this correction"
+        ]
+      }
+    }
+  ],
+  "failure_class": "none | invalid_tool_arguments | build_failure | qa_blocker | visual_defect | evidence_failure. Name the class that actually blocks progress. Changing the camera cannot fix a build failure; resubmitting unchanged source is not a repair when the class is unknown.",
+  "decision": {
+    "action": "revise | accept | recapture | stop_capability_gap",
+    "selected_finding_ids": [
+      "the single finding addressed by the next revision; more than one only when they share a target"
+    ],
+    "rationale": "why this change next, in one or two sentences"
+  },
+  "comparison": {
+    "note": "required from iteration 1 onward; null at iteration 0",
+    "before_revision_ref": "parent revision hash",
+    "after_revision_ref": "this revision hash",
+    "same_camera": "true | false - comparison is only valid on the same reference camera",
+    "before_capture_sha256": "hash",
+    "after_capture_sha256": "hash",
+    "resolved_finding_ids": [
+      "finding ids from earlier critiques that this revision resolved, pending human confirmation"
+    ],
+    "regressions": [
+      {
+        "requirement_ref": "the lock, expectation or criterion that regressed",
+        "statement": "what changed that should not have"
+      }
+    ],
+    "structural_delta": "summary of the structural report differences, or path to a diff"
+  },
+  "authority": "advisory - findings and decisions are the acting agent's claims; validity and verdicts are human"
+}

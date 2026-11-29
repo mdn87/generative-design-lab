@@ -1,0 +1,10 @@
+{
+  "record_type": "evaluation",
+  "evaluator": {
+    "type": "advisory_ai"
+  },
+  "advisory_only": false,
+  "overall": {
+    "final_verdict": "useful"
+  }
+}

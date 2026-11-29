@@ -1,0 +1,226 @@
+{
+  "experiment_id": "EXP-0021",
+  "human_review": {
+    "path": "experiments/EXP-0021-pattern-seam-handoff/evidence/human-review.json",
+    "sha256": "08da55085c4d5c3b6d97713d5d491beec25091546149b9819eb2b24d229a7ac1"
+  },
+  "freeze": {
+    "path": "experiments/EXP-0021-pattern-seam-handoff/evidence/quality-freeze.json",
+    "sha256": "2368bf4f15d0cff7ec6b020625dc97243ab8092723a97b0f97d8454b1f4ac23b"
+  },
+  "workflow_source": "EXP-0007",
+  "base": "ae807bcc4992a8c7403a981c25903471b7ecb909",
+  "accounting": {
+    "complete": true,
+    "delivery_time": "2026-11-21T06:50:17.261Z",
+    "through": "2026-11-21T06:50:18.839Z",
+    "tuan_version": "0.27.0",
+    "controller_responses": 28,
+    "dedicated_preparation_responses": 1,
+    "unique_responses": 70,
+    "coordinator_receipt_sha256": "6c5ce1d04a394fcfd5b5c1ea8743201bb197db05f8ce93e9df5ac97a083d3871",
+    "common": {
+      "input_tokens": 2692282,
+      "cached_input_tokens": 2568832,
+      "output_tokens": 20625,
+      "reasoning_output_tokens": 4717,
+      "cache_write_input_tokens": 0,
+      "uncached_input_tokens": 123450,
+      "total_tokens": 2712907
+    },
+    "arms": {
+      "capsule": {
+        "label": "B",
+        "producer": {
+          "input_tokens": 77512,
+          "cached_input_tokens": 69248,
+          "output_tokens": 678,
+          "reasoning_output_tokens": 293,
+          "cache_write_input_tokens": 0,
+          "uncached_input_tokens": 8264,
+          "total_tokens": 78190
+        },
+        "editor": {
+          "input_tokens": 272691,
+          "cached_input_tokens": 250752,
+          "output_tokens": 6421,
+          "reasoning_output_tokens": 1212,
+          "cache_write_input_tokens": 0,
+          "uncached_input_tokens": 21939,
+          "total_tokens": 279112
+        },
+        "workers": {
+          "input_tokens": 350203,
+          "cached_input_tokens": 320000,
+          "output_tokens": 7099,
+          "reasoning_output_tokens": 1505,
+          "cache_write_input_tokens": 0,
+          "uncached_input_tokens": 30203,
+          "total_tokens": 357302
+        },
+        "method_preparation": {
+          "input_tokens": 67945,
+          "cached_input_tokens": 66432,
+          "output_tokens": 863,
+          "reasoning_output_tokens": 80,
+          "cache_write_input_tokens": 0,
+          "uncached_input_tokens": 1513,
+          "total_tokens": 68808
+        },
+        "common_share": {
+          "input_tokens": 1346141.0,
+          "cached_input_tokens": 1284416.0,
+          "output_tokens": 10312.5,
+          "reasoning_output_tokens": 2358.5,
+          "cache_write_input_tokens": 0.0,
+          "uncached_input_tokens": 61725.0,
+          "total_tokens": 1356453.5
+        },
+        "total": {
+          "input_tokens": 1764289.0,
+          "cached_input_tokens": 1670848.0,
+          "output_tokens": 18274.5,
+          "reasoning_output_tokens": 3943.5,
+          "cache_write_input_tokens": 0.0,
+          "uncached_input_tokens": 93441.0,
+          "total_tokens": 1782563.5
+        }
+      },
+      "ordinary": {
+        "label": "A",
+        "producer": {
+          "input_tokens": 77430,
+          "cached_input_tokens": 69120,
+          "output_tokens": 782,
+          "reasoning_output_tokens": 427,
+          "cache_write_input_tokens": 0,
+          "uncached_input_tokens": 8310,
+          "total_tokens": 78212
+        },
+        "editor": {
+          "input_tokens": 277864,
+          "cached_input_tokens": 254976,
+          "output_tokens": 5431,
+          "reasoning_output_tokens": 742,
+          "cache_write_input_tokens": 0,
+          "uncached_input_tokens": 22888,
+          "total_tokens": 283295
+        },
+        "workers": {
+          "input_tokens": 355294,
+          "cached_input_tokens": 324096,
+          "output_tokens": 6213,
+          "reasoning_output_tokens": 1169,
+          "cache_write_input_tokens": 0,
+          "uncached_input_tokens": 31198,
+          "total_tokens": 361507
+        },
+        "method_preparation": {
+          "input_tokens": 0,
+          "cached_input_tokens": 0,
+          "output_tokens": 0,
+          "reasoning_output_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "uncached_input_tokens": 0,
+          "total_tokens": 0
+        },
+        "common_share": {
+          "input_tokens": 1346141.0,
+          "cached_input_tokens": 1284416.0,
+          "output_tokens": 10312.5,
+          "reasoning_output_tokens": 2358.5,
+          "cache_write_input_tokens": 0.0,
+          "uncached_input_tokens": 61725.0,
+          "total_tokens": 1356453.5
+        },
+        "total": {
+          "input_tokens": 1701435.0,
+          "cached_input_tokens": 1608512.0,
+          "output_tokens": 16525.5,
+          "reasoning_output_tokens": 3527.5,
+          "cache_write_input_tokens": 0.0,
+          "uncached_input_tokens": 92923.0,
+          "total_tokens": 1717960.5
+        }
+      }
+    },
+    "signed_ordinary_minus_torc": -64603.0,
+    "signed_percent_of_ordinary": -3.7604473443947053
+  },
+  "definition": "Provider input plus output through blind delivery. Common calibration and controller responses are divided equally; a half token is an allocation of an odd shared total. Capsule-only preparation is charged to that run.",
+  "private_evidence": {
+    "native_comparison": {
+      "path": ".vol/exp21-pattern01/control/accounting/comparison.json",
+      "sha256": "a7693d0a8f5a9201a6b171ca13189c4789a45d1b3e04dd237b8ba0aa521bdadc"
+    },
+    "coordinator_prefix": {
+      "path": ".vol/exp21-pattern01/control/accounting/coordinator.json",
+      "sha256": "6c5ce1d04a394fcfd5b5c1ea8743201bb197db05f8ce93e9df5ac97a083d3871"
+    },
+    "worker_dispatch": {
+      "path": ".vol/exp21-pattern01/control/dispatch-freeze.json",
+      "sha256": "ab3487412e89331d8fbbb6f8d6a61cec4728edf36b4128b8ef3996f0c809f0a9"
+    },
+    "canonical_projection": {
+      "path": ".vol/exp21-pattern01/control/torc/carry.json",
+      "sha256": "d63620981c4f0ec82d73b94b08d229aded502817467b797a65784455ca3076b0"
+    },
+    "verified_projection": {
+      "path": ".vol/exp21-pattern01/control/torc/verified.json",
+      "sha256": "3bc35b42a520618f5e53ff5ab5c7f1c059cf2493234a43ab46ddd16f330c97d6"
+    },
+    "source_map": {
+      "path": ".vol/exp21-pattern01/control/torc/source-map.json",
+      "sha256": "5f78383aecea3d609ab3a4dcd7d88a8a6cc69aee11c03b815cd785bcef36c564"
+    }
+  },
+  "runs": {
+    "B": {
+      "run_id": "RUN-0021-002",
+      "method": "Verified TORC capsule",
+      "checks_before_review": {
+        "replay_and_editability": true,
+        "wrap_counterparts": true,
+        "periodicity_and_seams": true,
+        "inherited_corner_and_redesign": true
+      },
+      "human_visual_continuity": "preferred",
+      "technical_evidence": {
+        "path": "experiments/EXP-0021-pattern-seam-handoff/evidence/quality-B.json",
+        "sha256": "96b17a603cc77b7205b03890c6c8bdb86694dcc1c93decd87c0b7547425ec9ca"
+      },
+      "overflow_check_after_review": {
+        "path": "experiments/EXP-0021-pattern-seam-handoff/evidence/overflow-B.json",
+        "sha256": "656b845803e24b73e0b665972ea26988b9b49ffc53bccf85149bb838b4d0ef01"
+      },
+      "native_evidence": {
+        "path": "experiments/EXP-0021-pattern-seam-handoff/runs/RUN-0021-002/native-receipt.json",
+        "sha256": "58ad9f1f7e4645419801972898df1cbfe5a1e5444fd8fe8a170f392e5c8caefe"
+      }
+    },
+    "A": {
+      "run_id": "RUN-0021-001",
+      "method": "Ordinary written handoff",
+      "checks_before_review": {
+        "replay_and_editability": true,
+        "wrap_counterparts": true,
+        "periodicity_and_seams": true,
+        "inherited_corner_and_redesign": true
+      },
+      "human_visual_continuity": "failed",
+      "technical_evidence": {
+        "path": "experiments/EXP-0021-pattern-seam-handoff/evidence/quality-A.json",
+        "sha256": "e7e2804ae709174936e2aef09a7b49eeffbc6779a3337d7ee5e277ba9f482e9c"
+      },
+      "overflow_check_after_review": {
+        "path": "experiments/EXP-0021-pattern-seam-handoff/evidence/overflow-A.json",
+        "sha256": "00d569c7bc7e90be532935dfd92d26ddc6c573d91e565db14947ca2d24becdf7"
+      },
+      "native_evidence": {
+        "path": "experiments/EXP-0021-pattern-seam-handoff/runs/RUN-0021-001/native-receipt.json",
+        "sha256": "cb51c34f785eff996511d13b2e424dc3554c49754def603700834588083d5895"
+      }
+    }
+  },
+  "native_producer_intervals_overlap": true
+}

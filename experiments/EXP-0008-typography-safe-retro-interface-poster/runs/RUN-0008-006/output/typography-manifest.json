@@ -1,0 +1,153 @@
+{
+  "record_type": "typography_manifest",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0008",
+  "run_id": "RUN-0008-006",
+  "canvas": {
+    "width": 1024,
+    "height": 1536
+  },
+  "generated_background": {
+    "source_path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-006/output/strict-zone-background.png",
+    "source_sha256": "f2666bcb6208c8ffa8cc12f06becaa442c1332c4a07b4b1c6d611a3323c45adb",
+    "source_byte_size": 2060927,
+    "snapshot_path": "output/text-free-background.png",
+    "snapshot_sha256": "f2666bcb6208c8ffa8cc12f06becaa442c1332c4a07b4b1c6d611a3323c45adb",
+    "snapshot_byte_size": 2060927,
+    "source_snapshot_equal": true,
+    "bitmap_edits": 0
+  },
+  "text_inventory": [
+    "SIGNAL / NOISE",
+    "DESIGN SYSTEMS AFTER DARK",
+    "OCT 17 · 7 PM",
+    "ORBIT HALL · DETROIT"
+  ],
+  "text_node_count": 4,
+  "unexpected_text_nodes": [],
+  "fonts": [
+    "Arial Narrow",
+    "Arial Black"
+  ],
+  "font_environment": "Installed Windows system fonts resolved by RSVG/ImageMagick",
+  "colors": {
+    "paper": "#F4E4C1",
+    "navy": "#102D3C",
+    "orange": "#C94B12",
+    "teal": "#2F6665"
+  },
+  "contrast": {
+    "foreground": "#102D3C",
+    "background": "#F4E4C1",
+    "ratio": 11.4273,
+    "minimum_required": 4.5,
+    "passes": true
+  },
+  "protected_zone_metrics": {
+    "headline": {
+      "x": 80,
+      "y": 80,
+      "width": 864,
+      "height": 400,
+      "blurred_canny_edge_density": 0.0782436,
+      "edge_density_threshold": 0.12,
+      "edge_density_pass": true,
+      "dark_pixel_fraction": 0.0,
+      "dark_pixel_fraction_threshold": 0.01,
+      "dark_pixel_fraction_pass": true,
+      "visual_subject_intrusion": "advisory_review_required"
+    },
+    "details": {
+      "x": 80,
+      "y": 1240,
+      "width": 864,
+      "height": 216,
+      "blurred_canny_edge_density": 0.0971901,
+      "edge_density_threshold": 0.12,
+      "edge_density_pass": true,
+      "dark_pixel_fraction": 0.0,
+      "dark_pixel_fraction_threshold": 0.01,
+      "dark_pixel_fraction_pass": true,
+      "visual_subject_intrusion": "advisory_review_required"
+    }
+  },
+  "layout": {
+    "path": "output/poster-layout.svg",
+    "sha256": "db75fa624ef597052e1ecd2c1a8de6f16c4ddf5a3aae81283b1e7daa210254ab",
+    "byte_size": 1895,
+    "editable_text": true,
+    "generated_image_external_link": "text-free-background.png"
+  },
+  "preview": {
+    "path": "output/final-poster-preview.png",
+    "sha256": "f85d68360b1b2e73ecade3f7c98be1bbbae7d2bf0b0eef48d0149b5ec8ed61e9",
+    "byte_size": 1361427
+  },
+  "render_validation": {
+    "dimensions": {
+      "width": 1024,
+      "height": 1536
+    },
+    "opaque_pixels": 1572864,
+    "total_pixels": 1572864,
+    "fully_opaque": true,
+    "central_crop": {
+      "x": 0,
+      "y": 500,
+      "width": 1024,
+      "height": 700
+    },
+    "central_crop_mismatch_pixels": 0,
+    "central_crop_max_channel_delta": 0,
+    "text_ink_bounds": {
+      "event-name": {
+        "x_min": 116,
+        "y_min": 167,
+        "x_max": 930,
+        "y_max": 258,
+        "zone": "headline",
+        "left_margin": 36,
+        "right_margin": 13,
+        "top_margin": 87,
+        "bottom_margin": 221,
+        "inside_zone": true
+      },
+      "event-descriptor": {
+        "x_min": 126,
+        "y_min": 323,
+        "x_max": 796,
+        "y_max": 353,
+        "zone": "headline",
+        "left_margin": 46,
+        "right_margin": 147,
+        "top_margin": 243,
+        "bottom_margin": 126,
+        "inside_zone": true
+      },
+      "event-time": {
+        "x_min": 144,
+        "y_min": 1269,
+        "x_max": 617,
+        "y_max": 1312,
+        "zone": "details",
+        "left_margin": 64,
+        "right_margin": 326,
+        "top_margin": 29,
+        "bottom_margin": 143,
+        "inside_zone": true
+      },
+      "event-venue": {
+        "x_min": 143,
+        "y_min": 1372,
+        "x_max": 700,
+        "y_max": 1410,
+        "zone": "details",
+        "left_margin": 63,
+        "right_margin": 243,
+        "top_margin": 132,
+        "bottom_margin": 45,
+        "inside_zone": true
+      }
+    }
+  }
+}

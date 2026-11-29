@@ -1,0 +1,6 @@
+Finishing recipe (no generation prompt; deterministic local pipeline). Source: mica-transparent-source.png (gpt-image-1 render with background=transparent, native alpha).
+1. No keying needed (pre-masked alpha). Trim.
+2. Upscale 2x: -filter Lanczos -resize 200%.
+3. Composite onto brand-plate.png: -gravity East -geometry +110+30 (subject scaled to height 760).
+4. Grain: seeded (-seed 11) gaussian gray layer in soft-light; strip metadata.
+See assets/output/build_pipeline.py for the exact committed, reproducible script.

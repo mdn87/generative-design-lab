@@ -1,0 +1,3 @@
+# Preserve the byte hashes recorded in the review receipts on every checkout.
+*.md text eol=lf
+*.json text eol=lf

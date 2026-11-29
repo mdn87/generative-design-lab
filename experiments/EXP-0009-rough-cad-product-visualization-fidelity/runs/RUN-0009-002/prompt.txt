@@ -1,0 +1,11 @@
+Create a clean 1024 x 1024 square studio product visualization of the synthetic desktop air-quality sensor shown in the supplied rough-CAD reference. Interpret the reference as geometry evidence, not as a diagram to reproduce. Ignore all annotation text and do not render the product name or any text.
+
+Geometry contract: one rounded wedge enclosure, 160 mm wide, 100 mm deep, 28 mm high at the front and 52 mm high at the rear, with 18 mm plan corner radii. The rear must be visibly higher than the front; do not make a constant-height slab. Preserve the reference silhouette and relative proportions.
+
+Exact feature inventory: one blank recessed smoked-dark-glass display, 82 x 42 mm with rounded corners, positioned on the left side of the sloped top; one circular 24 mm burnt-orange anodized-aluminum rotary knob on the right side of the top; exactly five narrow vertical ventilation slots centered on the front face; one small USB-C port on the visible right side near the rear. No other controls, openings, lights, seams, speakers, vents, ports, buttons, knobs, or indicators.
+
+Camera and framing: match the reference target three-quarter front-right product view, approximately 50 mm equivalent lens, 35 degree azimuth, 22 degree elevation, zero roll. Show the top, front, and right faces. Keep the complete product centered with clear margin and no crop.
+
+Materials and lighting: matte warm-white polymer shell, blank smoked dark glass, burnt-orange anodized metal knob. Seamless warm light-gray studio sweep, large softbox upper-left, soft frontal fill, and a soft grounded shadow down-right. Clean production visualization, realistic but not glossy, no distress.
+
+Absolute exclusions: no diagram, callout, dimension line, text, letters, numbers, symbols, logos, display UI, labels, certification marks, watermark, cables, hands, people, packaging, props, room environment, duplicate feature, or extra function.

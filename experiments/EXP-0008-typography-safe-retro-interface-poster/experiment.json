@@ -1,0 +1,218 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0008",
+  "title": "Typography-Safe Retro Interface Poster",
+  "slug": "typography-safe-retro-interface-poster",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Does separating generated imagery from conventional typography produce a more legible, editable poster while preserving a predeclared headline and details zone?",
+  "design_problem": "Compare a whole-poster image generation request with an image-only generation and deterministic type composition workflow on one synthetic event brief.",
+  "intended_deliverable": "One whole-poster bitmap baseline, one text-free generated background, one editable typography layout, final poster preview, zone and contrast metrics, hashes, timing, and cross-review.",
+  "hypothesis": "Image-only generation constrained by protected type zones, followed by deterministic typography composition, will eliminate generated-text defects and preserve hierarchy without materially reducing visual integration.",
+  "baseline": {
+    "type": "none",
+    "description": "No external poster baseline was measured. RUN-0008-001 establishes an in-experiment whole-poster generation baseline using the same brief and exact copy as the separated workflow.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "RUN-0008-001 is a strong flattened baseline whose requested copy appears visually correct. No conventional design labor estimate is substituted."
+    },
+    "artifact_refs": [
+      {
+        "role": "whole-poster-bitmap-baseline",
+        "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+        "media_type": "image/png",
+        "status": "external",
+        "sha256": "5db22811e1f6a4786681682e3633f0395e94c3095f45035063f8945aa4f2f900",
+        "external_location": "Local experiment workspace; generated bitmap is retained outside git by default.",
+        "byte_size": 3402854,
+        "notes": "Strong within-experiment baseline for complete-poster delegation."
+      }
+    ],
+    "notes": "The comparison isolates typography ownership: the baseline delegates the whole poster to the image model; the tested method delegates only imagery and atmosphere."
+  },
+  "constraints": [
+    "Use only a synthetic Night Shift Systems event brief; no client, private, trademarked, or third-party poster material.",
+    "Use a 1024 x 1536 portrait canvas and the same SD-0003 v0.2.1 snapshot, palette, central abstract machine subject, and exact copy in both workflows.",
+    "Reserve headline zone x=80..944, y=80..480 and details zone x=80..944, y=1240..1456 before image generation.",
+    "RUN-0008-001 requests a complete poster with exact text from the image model and receives no conventional text repair.",
+    "RUN-0008-002 requests imagery only: no letters, words, numbers, glyphs, logos, labels, signage, captions, or watermarks anywhere in the generated bitmap.",
+    "Compose all RUN-0008-002 typography in a tracked editable SVG using installed system fonts, explicit text nodes, declared coordinates, and conventional solid surfaces when needed for contrast.",
+    "Do not edit the generated background pixels after generation; typography and layout additions remain separate and reproducible.",
+    "Record generated prompts, model-visible constraints, hashes, timings, cost availability, zone metrics, typography inventory, font environment, and advisory comparison."
+  ],
+  "variables": {
+    "independent": [
+      "Typography ownership: whole-poster image generation versus image-only generation plus deterministic SVG typography."
+    ],
+    "controlled": [
+      "Synthetic event concept and exact copy",
+      "1024 x 1536 portrait canvas",
+      "SD-0003 style-direction snapshot",
+      "Warm tactile retro-interface art direction",
+      "Central abstract machine subject",
+      "Headline and details zones",
+      "Advisory rubric"
+    ],
+    "dependent": [
+      "Exact text accuracy",
+      "Unexpected generated glyphs",
+      "Headline and details zone intrusion",
+      "Typographic hierarchy and contrast",
+      "Editable handoff",
+      "Visual integration",
+      "Generation and composition timing",
+      "Direct cost availability"
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "The separated final poster contains all required copy exactly once with no extra visible text.",
+      "category": "typography",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "The SVG text-node inventory exactly matches the four predeclared strings, automated parsing finds no additional text node, and advisory review finds no visible generated text artifact in the background.",
+      "evidence_needed": "Poster layout SVG, typography manifest, generated background, final preview, and advisory reviews.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "Generated imagery preserves the two planned typography zones.",
+      "category": "composition",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Headline and details zones contain no dominant subject, face, label, or high-salience object; zone edge density is measured and each zone remains at or below 0.12 after normalization.",
+      "evidence_needed": "Background bitmap, protected-zone definition, zone metrics, and advisory composition review.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "Conventional typography produces a clear, accessible hierarchy over the generated imagery.",
+      "category": "typography",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Headline is the dominant text element, event descriptor and details remain legible at full view, declared foreground/background color pairs meet at least 4.5:1 contrast, and reviewers score hierarchy at least 3 out of 4.",
+      "evidence_needed": "Final poster preview, SVG layout, typography manifest, contrast metrics, and advisory reviews.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "The separated workflow materially improves text correctness and editability over the whole-poster baseline.",
+      "category": "editability",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Separated text is represented by editable SVG text nodes with exact copy and coordinates; reviewers find no regression in overall intent and recommend the separated workflow over the flattened baseline for production handoff.",
+      "evidence_needed": "Both poster previews, both run records, SVG layout, typography manifest, and comparative reviews.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "The separated workflow preserves visual integration without asking the model to render type.",
+      "category": "style",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Reviewers score style control and composition at least 3 out of 4 and find the conventional type surfaces, colors, and spacing compatible with the SD-0003 imagery.",
+      "evidence_needed": "Style snapshot, background, final preview, layout SVG, and advisory reviews.",
+      "weight": null
+    },
+    {
+      "id": "C06",
+      "description": "The separated composition is reproducible from tracked source without hidden bitmap retouching.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Two composition executions from the same generated background produce identical layout and preview hashes; manual bitmap interventions are zero and timing and cost availability are recorded without estimates.",
+      "evidence_needed": "Composition source, hashes, timing, cost records, and manual intervention records.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0002",
+    "CAP-0007"
+  ],
+  "style_direction_ids": [
+    "SD-0003"
+  ],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "immutable-style-contract-snapshot",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/assets/reference/SD-0003-v0.2.1.snapshot.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "1c07ed1344cf9c178e5d6d115550ad2e589e58b396ca2152bfe31b928e5374fa",
+      "external_location": null,
+      "byte_size": 2136,
+      "notes": "Immutable snapshot captured before linking EXP-0008 to the live style-direction record."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Whole-poster bitmap generation",
+      "changed_variable": "Image model owns imagery and typography",
+      "purpose": "Establish the text accuracy, hierarchy, and editability baseline under one complete-poster request."
+    },
+    {
+      "sequence": 2,
+      "method": "Text-free bitmap generation plus deterministic SVG typography composition",
+      "changed_variable": "Typography ownership moves from the image model to tracked conventional layout",
+      "purpose": "Test whether protected zones and editable conventional typography improve correctness and handoff without weakening visual integration; preserve the renderer failure if the intended composition does not render."
+    },
+    {
+      "sequence": 3,
+      "method": "Renderer-compatible headline fitting without SVG textLength",
+      "changed_variable": "Replace unsupported automatic text fitting with a measured installed condensed font",
+      "purpose": "Correct headline clipping without changing the generated background and expose any remaining external-asset handoff failure."
+    },
+    {
+      "sequence": 4,
+      "method": "Self-contained SVG composition with a byte-identical same-directory background snapshot and render gates",
+      "changed_variable": "Replace the cross-run raster reference with a verified local-basename handoff",
+      "purpose": "Produce the intended complete poster, prove background integrity and rendered text bounds, and verify byte-level determinism."
+    },
+    {
+      "sequence": 5,
+      "method": "Strict lower-zone background regeneration after advisory semantic review",
+      "changed_variable": "Request an explicit subject-bottom boundary rather than relying on low edge density",
+      "purpose": "Correct machine intrusion identified by EVAL-0008-002 and preserve the generation if the model still treats the boundary approximately."
+    },
+    {
+      "sequence": 6,
+      "method": "Single-variable generated subject reframe plus deterministic typography composition",
+      "changed_variable": "Uniformly reduce and lift the generated machine while keeping both type zones as paper",
+      "purpose": "Satisfy semantic protected-zone clearance, add a dark-pixel gate, and recheck the full production handoff without post-generation bitmap retouching."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "The whole-poster image-generation baseline was visually excellent and its requested copy appeared correct. The separated workflow's demonstrated advantage is exact structural copy, deterministic layout, and safer revision—not a contrived spelling rescue.",
+    "Low protected-zone edge density did not prove semantic clearance. RUN-0008-004 passed the numeric threshold while broad machine panels and controls still occupied the details zone behind a translucent surface.",
+    "Independent strict review caught the metric blind spot. RUN-0008-005 then preserved a second control failure when an explicit y=1180 prompt still left 20.6474% dark pixels across the details zone.",
+    "RUN-0008-006 combined a generated subject reframe, full-resolution visual review, edge density, and a dark-pixel gate. Both protected zones contained zero dark pixels under the declared threshold and reviewers found a genuine paper gap before the details zone.",
+    "The final conventional layout contains exactly four editable text nodes, 11.4273:1 declared contrast, fully opaque rendering, and text bounds inside both zones; the narrowest rendered margin is 13 pixels.",
+    "Three RUN-0008-006 composition executions reproduced the SVG, preview, background snapshot, and manifest byte-identically. The hosted image edit itself has no exposed seed or model revision, so generative placement repeatability remains unproven.",
+    "RSVG 2.40.20 ignored textLength and then failed a cross-run relative raster link in preserved RUN-0008-002 and RUN-0008-003. Renderer-measured bounds and a same-directory basename-only image href corrected the production path.",
+    "The separated result is more sectional and slightly less organically integrated than the flattened baseline, but all three final reviewers accepted the hierarchy, style, artifact quality, and editable handoff.",
+    "No human verdict, capability advancement, or technique promotion follows from unanimous advisory consensus."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0008-typography-safe-retro-interface-poster/conclusion.md",
+  "next_action": "Repeat the separated workflow on a second meaningfully different poster brief, record protected-zone success frequency across generated candidates, and import the two-file handoff through at least one browser or design application using a redistribution-safe font strategy.",
+  "tags": [
+    "typography",
+    "poster",
+    "protected-zones",
+    "image-generation",
+    "svg-handoff",
+    "retro-interface",
+    "autonomous-cross-review"
+  ]
+}

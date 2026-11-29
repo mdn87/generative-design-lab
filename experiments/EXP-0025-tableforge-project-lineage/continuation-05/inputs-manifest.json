@@ -1,0 +1,67 @@
+{
+  "source": "TableForge relay-v1 art from the frozen ed35a0b09b42d91dfebace2f3fa30c54aeb0f6a8 source package carried in both project histories.",
+  "source_png_sha256": {
+    "shrine-reward-thumb.png": "b281168d83900dabf22a6c29ab07c7537f0b99a7deb4d5b136e1e2a94191caeb",
+    "shrine-reward.png": "fecd0fb9bb2fa1f038e11b3487436cf49b4cb40dc3d78fe7512ac7de3ca66d20",
+    "quarantine-reward-thumb.png": "54ba28c28baafd7614da9fd3a8617343018e834bf568819afb6aecb1bbf98f52",
+    "quarantine-reward.png": "de6bd00502aa8822f91fe670fac27b1f3d2327c9d131e0795073b1a903d61fe0"
+  },
+  "generator": "prepare_deliveries.py",
+  "packs": {
+    "clean": {
+      "files": {
+        "approved/quarantine-icon.png": "de6bd00502aa8822f91fe670fac27b1f3d2327c9d131e0795073b1a903d61fe0",
+        "approved/quarantine-thumb.png": "54ba28c28baafd7614da9fd3a8617343018e834bf568819afb6aecb1bbf98f52",
+        "approved/shrine-icon.png": "fecd0fb9bb2fa1f038e11b3487436cf49b4cb40dc3d78fe7512ac7de3ca66d20",
+        "approved/shrine-thumb.png": "b281168d83900dabf22a6c29ab07c7537f0b99a7deb4d5b136e1e2a94191caeb",
+        "manifest.json": "a3bd904a5f7058b29e67486c12ba5a9bc64b5154f55613f9422d13abaa00f065",
+        "received/quarantine-icon.png": "de6bd00502aa8822f91fe670fac27b1f3d2327c9d131e0795073b1a903d61fe0",
+        "received/quarantine-thumb.png": "54ba28c28baafd7614da9fd3a8617343018e834bf568819afb6aecb1bbf98f52",
+        "received/shrine-icon.png": "fecd0fb9bb2fa1f038e11b3487436cf49b4cb40dc3d78fe7512ac7de3ca66d20",
+        "received/shrine-thumb.png": "b281168d83900dabf22a6c29ab07c7537f0b99a7deb4d5b136e1e2a94191caeb"
+      },
+      "expected_status": {
+        "shrine-thumb": "match",
+        "shrine-icon": "match",
+        "quarantine-thumb": "match",
+        "quarantine-icon": "match"
+      }
+    },
+    "incoming": {
+      "files": {
+        "approved/quarantine-icon.png": "de6bd00502aa8822f91fe670fac27b1f3d2327c9d131e0795073b1a903d61fe0",
+        "approved/quarantine-thumb.png": "54ba28c28baafd7614da9fd3a8617343018e834bf568819afb6aecb1bbf98f52",
+        "approved/shrine-icon.png": "fecd0fb9bb2fa1f038e11b3487436cf49b4cb40dc3d78fe7512ac7de3ca66d20",
+        "approved/shrine-thumb.png": "b281168d83900dabf22a6c29ab07c7537f0b99a7deb4d5b136e1e2a94191caeb",
+        "manifest.json": "765c78bb26374781abe3f1e66f427f2843c7fe3f271dcab170ecd8eb4a617a75",
+        "received/quarantine-icon.png": "de6bd00502aa8822f91fe670fac27b1f3d2327c9d131e0795073b1a903d61fe0",
+        "received/shrine-icon.png": "de6bd00502aa8822f91fe670fac27b1f3d2327c9d131e0795073b1a903d61fe0",
+        "received/shrine-thumb.png": "fad49eec4a82d8fa25350765f9b64061fbe9be3fa3bf4e5969b33c961fd6cb6d"
+      },
+      "expected_status": {
+        "shrine-thumb": "match",
+        "shrine-icon": "changed",
+        "quarantine-thumb": "missing",
+        "quarantine-icon": "match"
+      }
+    },
+    "alternate": {
+      "files": {
+        "approved/p02.png": "fecd0fb9bb2fa1f038e11b3487436cf49b4cb40dc3d78fe7512ac7de3ca66d20",
+        "approved/p05.png": "de6bd00502aa8822f91fe670fac27b1f3d2327c9d131e0795073b1a903d61fe0",
+        "approved/p07.png": "b281168d83900dabf22a6c29ab07c7537f0b99a7deb4d5b136e1e2a94191caeb",
+        "approved/p11.png": "54ba28c28baafd7614da9fd3a8617343018e834bf568819afb6aecb1bbf98f52",
+        "manifest.json": "dcb9330fde7110dc11f65d0f02a8349e57ac7d0696d71e2fdb217aa1cb21647e",
+        "received/p02.png": "fecd0fb9bb2fa1f038e11b3487436cf49b4cb40dc3d78fe7512ac7de3ca66d20",
+        "received/p07.png": "54ba28c28baafd7614da9fd3a8617343018e834bf568819afb6aecb1bbf98f52",
+        "received/p11.png": "95f9373de7a7ed490c8fad0623470af0071a8d3e10e016b61ee2c6ffbc0ac93b"
+      },
+      "expected_status": {
+        "folio-b": "missing",
+        "folio-d": "changed",
+        "folio-c": "match",
+        "folio-a": "match"
+      }
+    }
+  }
+}

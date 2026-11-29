@@ -1,0 +1,158 @@
+{
+  "record_type": "pattern_metrics",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0007",
+  "run_id": "RUN-0007-002",
+  "renderer": "ImageMagick",
+  "field_size_pixels": 768,
+  "wrap_validation": {
+    "complete": true,
+    "required_case_count": 3,
+    "validated_case_count": 3,
+    "missing_counterparts": {},
+    "cases": {
+      "horizontal-edge-orbit": [
+        {
+          "x": 0,
+          "y": 78
+        },
+        {
+          "x": 256,
+          "y": 78
+        }
+      ],
+      "vertical-edge-capsule": [
+        {
+          "x": 142,
+          "y": 0
+        },
+        {
+          "x": 142,
+          "y": 256
+        }
+      ],
+      "four-corner-signal": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 256,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 256
+        },
+        {
+          "x": 256,
+          "y": 256
+        }
+      ]
+    }
+  },
+  "scale_metrics": {
+    "small": {
+      "horizontal_mismatch_pixels": 0,
+      "horizontal_max_channel_delta": 0,
+      "vertical_mismatch_pixels": 0,
+      "vertical_max_channel_delta": 0,
+      "vertical_seam_gradient_max": 0.0,
+      "vertical_internal_gradient_p95": 21.204861,
+      "vertical_seam_to_p95_ratio": 0.0,
+      "horizontal_seam_gradient_max": 6.274306,
+      "horizontal_internal_gradient_p95": 30.295139,
+      "horizontal_seam_to_p95_ratio": 0.207106,
+      "passes_predeclared_threshold": true,
+      "opaque_pixels": 589824,
+      "unique_rgba_colors": 811,
+      "repeat_size_pixels": 96,
+      "exact_periodicity_pass": true
+    },
+    "medium": {
+      "horizontal_mismatch_pixels": 0,
+      "horizontal_max_channel_delta": 0,
+      "vertical_mismatch_pixels": 0,
+      "vertical_max_channel_delta": 0,
+      "vertical_seam_gradient_max": 0.0,
+      "vertical_internal_gradient_p95": 12.645833,
+      "vertical_seam_to_p95_ratio": 0.0,
+      "horizontal_seam_gradient_max": 3.300347,
+      "horizontal_internal_gradient_p95": 17.779514,
+      "horizontal_seam_to_p95_ratio": 0.185626,
+      "passes_predeclared_threshold": true,
+      "opaque_pixels": 589824,
+      "unique_rgba_colors": 1059,
+      "repeat_size_pixels": 192,
+      "exact_periodicity_pass": true
+    },
+    "large": {
+      "horizontal_mismatch_pixels": 0,
+      "horizontal_max_channel_delta": 0,
+      "vertical_mismatch_pixels": 0,
+      "vertical_max_channel_delta": 0,
+      "vertical_seam_gradient_max": 0.003906,
+      "vertical_internal_gradient_p95": 9.347656,
+      "vertical_seam_to_p95_ratio": 0.000418,
+      "horizontal_seam_gradient_max": 2.457031,
+      "horizontal_internal_gradient_p95": 13.643229,
+      "horizontal_seam_to_p95_ratio": 0.180092,
+      "passes_predeclared_threshold": true,
+      "opaque_pixels": 589824,
+      "unique_rgba_colors": 1121,
+      "repeat_size_pixels": 256,
+      "exact_periodicity_pass": true
+    }
+  },
+  "all_exact_periodicity_pass": true,
+  "all_seam_prominence_pass": true,
+  "tracked_assets": [
+    {
+      "path": "output/source-tile.svg",
+      "sha256": "9995840c0d91d9d716cb4c66c9ca38ea88bc1f8400efd2e4b40d8cf47eb5f251",
+      "byte_size": 3938
+    },
+    {
+      "path": "output/repeat-small.svg",
+      "sha256": "9830764f35615171b66b9b502641bb08282af957f98f476eccf8ab28f9391ca6",
+      "byte_size": 4204
+    },
+    {
+      "path": "output/repeat-medium.svg",
+      "sha256": "1364d9468b728a1bb35b7c63e2f177d87281884144b875a1b2c81a89be3a07b9",
+      "byte_size": 4212
+    },
+    {
+      "path": "output/repeat-large.svg",
+      "sha256": "87d6482f38ea1d790c1c936f1fc5381f23ecd9a6c5a414bbba6bf9fc923b6e6d",
+      "byte_size": 4207
+    },
+    {
+      "path": "output/component-manifest.json",
+      "sha256": "d44c58a93781b6a8ede857a3c4a4aa78cfe313977f0193480fd15dff9a15fc79",
+      "byte_size": 3841
+    }
+  ],
+  "preview_assets": [
+    {
+      "path": "output/source-tile-preview.png",
+      "sha256": "a1c08d85fd02e1466672041fdd6793a87474391821391ae886d68b8b2425f6c0",
+      "byte_size": 19775
+    },
+    {
+      "path": "output/repeat-small-preview.png",
+      "sha256": "d21a68a2fa53f6fff9a57761f64fcb90ddb9dd4f70a0d6aa4993d2b279ad34f1",
+      "byte_size": 72791
+    },
+    {
+      "path": "output/repeat-medium-preview.png",
+      "sha256": "ec1c6c60f24341c102c9dc3ec4e1220afc67f32f732d94720619af0dfee51dc4",
+      "byte_size": 76147
+    },
+    {
+      "path": "output/repeat-large-preview.png",
+      "sha256": "cd32bea5b3e01031fa61c64c60a078adb97bc696243b500ced95f21c757a7755",
+      "byte_size": 73424
+    }
+  ]
+}

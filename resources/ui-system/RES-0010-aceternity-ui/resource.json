@@ -1,0 +1,81 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0010",
+  "name": "Aceternity UI",
+  "category": "ui-system",
+  "resource_type": "component-catalog",
+  "status": "watchlist",
+  "summary": "React, Tailwind, and Motion component catalog emphasizing animated landing pages, backgrounds, bento layouts, and visual effects.",
+  "roles": [
+    "style-direction-source",
+    "motion-reference",
+    "implementation-source"
+  ],
+  "modalities": [
+    "ui",
+    "web",
+    "motion"
+  ],
+  "access": {
+    "delivery": [
+      "copy-paste",
+      "web"
+    ],
+    "commercial_model": "mixed",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "mixed",
+    "code_license": "Item-specific",
+    "model_license": null,
+    "asset_license": "Free and commercial items differ; third-party terms may apply",
+    "requires_review": true,
+    "notes": "Record the license and origin of every copied component."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://ui.aceternity.com/",
+      "kind": "official"
+    },
+    {
+      "label": "Component catalog",
+      "url": "https://ui.aceternity.com/components",
+      "kind": "official"
+    },
+    {
+      "label": "License information",
+      "url": "https://ui.aceternity.com/licence",
+      "kind": "license"
+    }
+  ],
+  "candidate_use_cases": [
+    "High-energy landing-page reference capture.",
+    "Compare decorative motion against restrained systems."
+  ],
+  "known_risks": [
+    "Effects can be overused and harm performance, hierarchy, or accessibility.",
+    "License conditions vary across free, paid, and third-party items."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0001",
+      "role": "Optional reference source for AI Launch Motion",
+      "status": "candidate"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "component-catalog",
+    "motion",
+    "ui",
+    "ui-system",
+    "web"
+  ]
+}

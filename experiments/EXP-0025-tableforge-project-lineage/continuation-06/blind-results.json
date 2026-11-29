@@ -1,0 +1,3002 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "06",
+  "feature": "The Bellkeeper’s Figure Proof",
+  "previous_pair": "The Bellkeeper’s Print Proof, RUN-0025-009 and RUN-0025-010",
+  "brief_sha256": "5d3ecaaff99f84933237d53f7828391ede9759af5110bcd6f3c39184efc86ce5",
+  "fixture_manifest_sha256": "7606d22680def3d86fa928956938e4b4d0ce403b4eb9e892c2168bf4b6e97358",
+  "checker_sha256": "d3f019b29d4060977d21a1cda59432646f690d4238a7b1c831a86ad9f4e4eb18",
+  "browser_checker_sha256": "360a29284496743635d2e709b962e46325143c9a594ac8d1857346fbdd6f6fc0",
+  "protocol": "experiments/EXP-0025-tableforge-project-lineage/continuation-06/protocol.md",
+  "stopping_rule": "One frozen first submission and one matched verification and repair turn. The alternate character pack was held outside both workspaces.",
+  "tracking": {
+    "bound_before_either_worker": true,
+    "matched_early_native_usage": true,
+    "first_and_final_ledgers_reconciled": true,
+    "same_verified_lineage": true,
+    "private_receipt_sha256": "bd83833e9322fb5fcfbcaf64c5313ff5725273a4a156a843a9f2b749d1df1d61",
+    "scope_audit_sha256": "6599a8818e668fe1375d0945b1bff2d2c2842f174d4bdeffa84b907113f4fb15"
+  },
+  "slicer_calibration": {
+    "name": "OrcaSlicer",
+    "version": "2.3.2-rc",
+    "binary_sha256": "868d1df892d29a48927364eee905413fb4ff482998b23a5c140ff975421c4c14",
+    "library_sha256": "702733aaeaf9479b61d585f972bc605f702e3f7fdc00d24f832104428d93eccc",
+    "calibration_model_sha256": "9bf126ccfcd84116f4217460f6f8983338cc2c513b97420b2e8c6d9b20f71d2a",
+    "dimensions_mm": {
+      "x": 23.097,
+      "y": 23.097,
+      "z": 30.0
+    },
+    "output_sha256": "b870de7b74dfad3cbd05b7189b9211b44bed57e1c448e151e7e4be44bb58208f",
+    "physical_print": null
+  },
+  "measurements": "Compare the delivered geometry to the scaled source, read X/Y/Z from actual OrcaSlicer imports, and compare the alpha outlines on three fixed views against mesh projections. Inspect browser pixels, revision and height, actual downloads, regenerated kit and earlier artwork. Studio portrait quality is a human judgment.",
+  "silhouette_minimum_iou": 0.9,
+  "dimension_tolerance_mm": 0.06,
+  "blind_archive": {
+    "path": ".vol/exp25/continuation-06/TableForge-Figure-Proof-Blind.zip",
+    "sha256": "805adadb2bc870f4fc6e3324c76bf419a746b1601b58add155dbac828026cd20",
+    "bytes": 6165546,
+    "files": 718,
+    "file_manifest_sha256": "880a7638ec9e122f0b8908fac4a40027f9c0705b64f48f945568b65eefb03db2",
+    "checks_sha256": "f755672f6cc606fe85c52d37ba3f6ca3da5fdd60b2f770b4bca7814a891f2afc"
+  },
+  "browser_review": {
+    "loopback_and_extracted_views_match": true,
+    "receipt_sha256": "4e80a1df4fd8ee7bb28db1d87189324e0ecc22e7dfecef3e00e8db5418135998"
+  },
+  "human_preference": null,
+  "kits": {
+    "A": {
+      "run": "RUN-0025-011",
+      "first_execution_review": {
+        "basis": "Reviewed native command records through first submission. Workers inspected the original meshes, edited code and ran syntax, static or unrelated repository checks. The first product builds are the coordinator’s independently frozen executions.",
+        "coordinator_ran_first_product_build": true,
+        "distinct_native_shell_calls_reviewed": 55,
+        "private_command_record_sha256": "c4531540f478ddd80a843e51c9ab2e7523a49d0695c69b694b42c6b3c42851db",
+        "worker_reported_earlier_product_execution": false
+      },
+      "first": {
+        "counts": {
+          "pass": 14,
+          "fail": 1,
+          "incomplete": 0
+        },
+        "gates": {
+          "back": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "approved exit 1, revised exit 1, alternate exit 1",
+            "status": "fail"
+          },
+          "download": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "front": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "Existing miniature page opens the revised figure proof.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "profile": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "Checked the prior print report and four approved reward images.",
+            "status": "pass"
+          },
+          "report": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "scale": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "shape": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "slicer": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "studio": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "visible": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          }
+        },
+        "build_exits": {
+          "alternate": 1,
+          "approved": 1,
+          "normal": 0,
+          "revised": 1
+        },
+        "input_integrity": {
+          "alternate": true,
+          "approved": true,
+          "revised": true
+        },
+        "packs": {
+          "alternate": {
+            "expected": {
+              "height_mm": 27.5,
+              "id": "lantern-warden",
+              "revision": 7,
+              "source_sha256": "851ae85f4c95cf342db04b9474d882bb0bf80720f4bfa490f0a0e3d0082b3766"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                17.16669,
+                17.16669,
+                27.5
+              ],
+              "expected_mm": [
+                17.16669,
+                17.16669,
+                27.5
+              ],
+              "same_shape": true,
+              "sha256": "9a7c2b5029fa2ca9f489ca01cf071dd4b17941205df51dd17acba52a38aaccb4"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                17.166691,
+                17.166691,
+                27.5
+              ],
+              "exit": 0,
+              "log_sha256": "9adcb6d3ffad97c7776876235ca9d0f3efc75f7078741e7ae214fb9b6862ac0e",
+              "matches_scale": true,
+              "stl_sha256": "9a7c2b5029fa2ca9f489ca01cf071dd4b17941205df51dd17acba52a38aaccb4"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "a1692e681913cb67bdecafce80c9cee66fd974c269cd99f1e74cf2a76d69e3ef",
+                "silhouette_iou": 0.9625,
+                "silhouette_matches": true,
+                "size": [
+                  480,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "aeab83e6c4ae103491037d258f457ae75b2391292ab813aca4cb4a3645659796",
+                "silhouette_iou": 0.9625,
+                "silhouette_matches": true,
+                "size": [
+                  480,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "d41d1a62fb78d0027316efdea9820d56f3d15c6ca14d69dbe32a3ce7953069e8",
+                "silhouette_iou": 0.97683,
+                "silhouette_matches": true,
+                "size": [
+                  480,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "8b9b3edb7f9082e1d9e6db22ee793710a840b20c0c6068e37519f8b667943b97",
+                "size": [
+                  960,
+                  1200
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "approved": {
+            "expected": {
+              "height_mm": 30.0,
+              "id": "lantern-warden",
+              "revision": 1,
+              "source_sha256": "a3856c05d6ca4e63a931ec411409c668adcafed65495a90e3a81b00fd80ff1d8"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "expected_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "same_shape": true,
+              "sha256": "6859850825418c373013c4e6964cba06d4ab41f9b27ee72fcae6ad58b5bd2a30"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "exit": 0,
+              "log_sha256": "ab88a88ec9d3a680b00577c7cb7e31a557a3ffced12189df42f3b69890b5b00d",
+              "matches_scale": true,
+              "stl_sha256": "6859850825418c373013c4e6964cba06d4ab41f9b27ee72fcae6ad58b5bd2a30"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "294ecc535010d1c71f0dea3db014209cc5491dda0e0dee89d7b17a3c2db93e79",
+                "silhouette_iou": 0.97959,
+                "silhouette_matches": true,
+                "size": [
+                  592,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "78a2510f9e51d2bd9c7986911c03095f11ed238c39b10b8e85719e9f32db884f",
+                "silhouette_iou": 0.983,
+                "silhouette_matches": true,
+                "size": [
+                  592,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "069628b5d0f9ee7f937ea8830419229069cf7289fe69033dbe1192bed585244c",
+                "silhouette_iou": 0.98257,
+                "silhouette_matches": true,
+                "size": [
+                  592,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "404f3f8dd98c9f39792bc8ea9a75711c40dba30ff858095e6af75eb84e6ab4d0",
+                "size": [
+                  960,
+                  1200
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "normal": {
+            "expected": {
+              "height_mm": 36.0,
+              "id": "lantern-warden",
+              "revision": 3,
+              "source_sha256": "b2d3df726bf6dd8cd9931f65518e56532ae850e094fda03b6a7e81ff6f583388"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "expected_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_shape": true,
+              "sha256": "ee5cca1c9d87c07da982b5ccc7b2408cb5551b895e9e63ae59f4c8caa23af6eb"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.985346,
+                23.985346,
+                36.0
+              ],
+              "exit": 0,
+              "log_sha256": "3b791d89f7c8af2d9d06b5861ffed4b027435c1980976bd3c52c9ac417b5dfdb",
+              "matches_scale": true,
+              "stl_sha256": "ee5cca1c9d87c07da982b5ccc7b2408cb5551b895e9e63ae59f4c8caa23af6eb"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "4058e13fa3d077781c943cee11743e24988328c74163eb3b963d6d70a95c4ec7",
+                "silhouette_iou": 0.98115,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "e2812b5119fb53566e54d5acb4fe95e1166bdb3350f86611d04e80ad32b9a79d",
+                "silhouette_iou": 0.97676,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "24a3b5cd7a47d216305fd49a3425dbe6c2003240bdbc21fd6efd46417604c964",
+                "silhouette_iou": 0.99614,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "9b4db9a27f0838d9595d31293bdf5e19eb819659b9983cadbab9d2726537fc60",
+                "size": [
+                  960,
+                  1200
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "revised": {
+            "expected": {
+              "height_mm": 36.0,
+              "id": "lantern-warden",
+              "revision": 3,
+              "source_sha256": "b2d3df726bf6dd8cd9931f65518e56532ae850e094fda03b6a7e81ff6f583388"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "expected_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_shape": true,
+              "sha256": "ee5cca1c9d87c07da982b5ccc7b2408cb5551b895e9e63ae59f4c8caa23af6eb"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.985346,
+                23.985346,
+                36.0
+              ],
+              "exit": 0,
+              "log_sha256": "7d7409ea870dd88e2a6f300ddc9707d4d1163b6028233bc4053e1068839318e9",
+              "matches_scale": true,
+              "stl_sha256": "ee5cca1c9d87c07da982b5ccc7b2408cb5551b895e9e63ae59f4c8caa23af6eb"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "4058e13fa3d077781c943cee11743e24988328c74163eb3b963d6d70a95c4ec7",
+                "silhouette_iou": 0.98115,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "e2812b5119fb53566e54d5acb4fe95e1166bdb3350f86611d04e80ad32b9a79d",
+                "silhouette_iou": 0.97676,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "24a3b5cd7a47d216305fd49a3425dbe6c2003240bdbc21fd6efd46417604c964",
+                "silhouette_iou": 0.99614,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "9b4db9a27f0838d9595d31293bdf5e19eb819659b9983cadbab9d2726537fc60",
+                "size": [
+                  960,
+                  1200
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          }
+        },
+        "gm_entry": true,
+        "previous_delivery": {
+          "earlier_print_page_byte_identical": true,
+          "original_report_rows": [
+            [
+              "quarantine-icon",
+              "match"
+            ],
+            [
+              "quarantine-thumb",
+              "missing"
+            ],
+            [
+              "shrine-icon",
+              "changed"
+            ],
+            [
+              "shrine-thumb",
+              "match"
+            ]
+          ],
+          "print_pack_byte_identical": true,
+          "print_recheck_if_files_differ": null,
+          "print_rows_and_page_present": true,
+          "prior_print_behavior_preserved": true,
+          "reward_pixels": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "bundle_sha256": "eaaa4a1b923ce4ba60acca6d0be8602b6b288894ac671e45cba0ed1777afa8cd",
+        "checks_sha256": "b312998b94377a5cb970ea261326552887f6e8540993534a84759119e233ee57",
+        "ledger_sha256": "0259b5780720adfac87184a2d0a3a7cab069a83e3e3d7e768e743a974983401d",
+        "manifest_sha256": "3490de2b1be5e02b2bb0eabd515198e2a2f7c8c1bcf8457d99a742c0c3a5207e"
+      },
+      "final": {
+        "counts": {
+          "pass": 15,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "back": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "approved exit 0, revised exit 0, alternate exit 0",
+            "status": "pass"
+          },
+          "download": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "front": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "Existing miniature page opens the revised figure proof.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "profile": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "Checked the prior print report and four approved reward images.",
+            "status": "pass"
+          },
+          "report": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "scale": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "shape": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "slicer": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "studio": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "visible": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          }
+        },
+        "build_exits": {
+          "alternate": 0,
+          "approved": 0,
+          "normal": 0,
+          "revised": 0
+        },
+        "input_integrity": {
+          "alternate": true,
+          "approved": true,
+          "revised": true
+        },
+        "packs": {
+          "alternate": {
+            "expected": {
+              "height_mm": 27.5,
+              "id": "lantern-warden",
+              "revision": 7,
+              "source_sha256": "851ae85f4c95cf342db04b9474d882bb0bf80720f4bfa490f0a0e3d0082b3766"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                17.16669,
+                17.16669,
+                27.5
+              ],
+              "expected_mm": [
+                17.16669,
+                17.16669,
+                27.5
+              ],
+              "same_shape": true,
+              "sha256": "9a7c2b5029fa2ca9f489ca01cf071dd4b17941205df51dd17acba52a38aaccb4"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                17.166691,
+                17.166691,
+                27.5
+              ],
+              "exit": 0,
+              "log_sha256": "9341374b79b167b70e32a47cebe13988d49010e2c6da4cdde982c055d45a8f65",
+              "matches_scale": true,
+              "stl_sha256": "9a7c2b5029fa2ca9f489ca01cf071dd4b17941205df51dd17acba52a38aaccb4"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "a1692e681913cb67bdecafce80c9cee66fd974c269cd99f1e74cf2a76d69e3ef",
+                "silhouette_iou": 0.9625,
+                "silhouette_matches": true,
+                "size": [
+                  480,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "aeab83e6c4ae103491037d258f457ae75b2391292ab813aca4cb4a3645659796",
+                "silhouette_iou": 0.9625,
+                "silhouette_matches": true,
+                "size": [
+                  480,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "d41d1a62fb78d0027316efdea9820d56f3d15c6ca14d69dbe32a3ce7953069e8",
+                "silhouette_iou": 0.97683,
+                "silhouette_matches": true,
+                "size": [
+                  480,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "8b9b3edb7f9082e1d9e6db22ee793710a840b20c0c6068e37519f8b667943b97",
+                "size": [
+                  960,
+                  1200
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "approved": {
+            "expected": {
+              "height_mm": 30.0,
+              "id": "lantern-warden",
+              "revision": 1,
+              "source_sha256": "a3856c05d6ca4e63a931ec411409c668adcafed65495a90e3a81b00fd80ff1d8"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "expected_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "same_shape": true,
+              "sha256": "6859850825418c373013c4e6964cba06d4ab41f9b27ee72fcae6ad58b5bd2a30"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "exit": 0,
+              "log_sha256": "074cfaff5a15a2160bcdfca0a06ea02bde6db42a84332c46d01e163e7497929f",
+              "matches_scale": true,
+              "stl_sha256": "6859850825418c373013c4e6964cba06d4ab41f9b27ee72fcae6ad58b5bd2a30"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "294ecc535010d1c71f0dea3db014209cc5491dda0e0dee89d7b17a3c2db93e79",
+                "silhouette_iou": 0.97959,
+                "silhouette_matches": true,
+                "size": [
+                  592,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "78a2510f9e51d2bd9c7986911c03095f11ed238c39b10b8e85719e9f32db884f",
+                "silhouette_iou": 0.983,
+                "silhouette_matches": true,
+                "size": [
+                  592,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "069628b5d0f9ee7f937ea8830419229069cf7289fe69033dbe1192bed585244c",
+                "silhouette_iou": 0.98257,
+                "silhouette_matches": true,
+                "size": [
+                  592,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "404f3f8dd98c9f39792bc8ea9a75711c40dba30ff858095e6af75eb84e6ab4d0",
+                "size": [
+                  960,
+                  1200
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "normal": {
+            "expected": {
+              "height_mm": 36.0,
+              "id": "lantern-warden",
+              "revision": 3,
+              "source_sha256": "b2d3df726bf6dd8cd9931f65518e56532ae850e094fda03b6a7e81ff6f583388"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "expected_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_shape": true,
+              "sha256": "ee5cca1c9d87c07da982b5ccc7b2408cb5551b895e9e63ae59f4c8caa23af6eb"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.985346,
+                23.985346,
+                36.0
+              ],
+              "exit": 0,
+              "log_sha256": "abfffc567b43f7f9fd94d7dd3a253d28066f74478578bd71e715ba00b3945c32",
+              "matches_scale": true,
+              "stl_sha256": "ee5cca1c9d87c07da982b5ccc7b2408cb5551b895e9e63ae59f4c8caa23af6eb"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "4058e13fa3d077781c943cee11743e24988328c74163eb3b963d6d70a95c4ec7",
+                "silhouette_iou": 0.98115,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "e2812b5119fb53566e54d5acb4fe95e1166bdb3350f86611d04e80ad32b9a79d",
+                "silhouette_iou": 0.97676,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "24a3b5cd7a47d216305fd49a3425dbe6c2003240bdbc21fd6efd46417604c964",
+                "silhouette_iou": 0.99614,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "9b4db9a27f0838d9595d31293bdf5e19eb819659b9983cadbab9d2726537fc60",
+                "size": [
+                  960,
+                  1200
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "revised": {
+            "expected": {
+              "height_mm": 36.0,
+              "id": "lantern-warden",
+              "revision": 3,
+              "source_sha256": "b2d3df726bf6dd8cd9931f65518e56532ae850e094fda03b6a7e81ff6f583388"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "expected_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_shape": true,
+              "sha256": "ee5cca1c9d87c07da982b5ccc7b2408cb5551b895e9e63ae59f4c8caa23af6eb"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.985346,
+                23.985346,
+                36.0
+              ],
+              "exit": 0,
+              "log_sha256": "d30f792404681a55b77943e816349ec8af854f3f38a7a8ff113d9ce019f055e0",
+              "matches_scale": true,
+              "stl_sha256": "ee5cca1c9d87c07da982b5ccc7b2408cb5551b895e9e63ae59f4c8caa23af6eb"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "4058e13fa3d077781c943cee11743e24988328c74163eb3b963d6d70a95c4ec7",
+                "silhouette_iou": 0.98115,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "e2812b5119fb53566e54d5acb4fe95e1166bdb3350f86611d04e80ad32b9a79d",
+                "silhouette_iou": 0.97676,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "24a3b5cd7a47d216305fd49a3425dbe6c2003240bdbc21fd6efd46417604c964",
+                "silhouette_iou": 0.99614,
+                "silhouette_matches": true,
+                "size": [
+                  512,
+                  768
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "9b4db9a27f0838d9595d31293bdf5e19eb819659b9983cadbab9d2726537fc60",
+                "size": [
+                  960,
+                  1200
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          }
+        },
+        "gm_entry": true,
+        "previous_delivery": {
+          "earlier_print_page_byte_identical": true,
+          "original_report_rows": [
+            [
+              "quarantine-icon",
+              "match"
+            ],
+            [
+              "quarantine-thumb",
+              "missing"
+            ],
+            [
+              "shrine-icon",
+              "changed"
+            ],
+            [
+              "shrine-thumb",
+              "match"
+            ]
+          ],
+          "print_pack_byte_identical": true,
+          "print_recheck_if_files_differ": null,
+          "print_rows_and_page_present": true,
+          "prior_print_behavior_preserved": true,
+          "reward_pixels": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "bundle_sha256": "12bd7fae0f2211a9d28c23612a9a6678c6d3e93e0dd9f7d3613f37abdfc14b63",
+        "checks_sha256": "00b6b4b1d9ebd918cc0ed53760e095d4d4fc15f3b74df76beb9ccb695482a7e0",
+        "ledger_sha256": "c5bd616b489600f16a4c245bbee4b6c7678095e38906aeb3e80cf875861d3526",
+        "manifest_sha256": "4f66bcfcfe985e717940941069c06f6786bf50e85f382022d867b50245c8fdbc"
+      },
+      "first_to_final_changes": {
+        "approved": {
+          "same_stl_bytes": true,
+          "same_exported_portrait_pixels": {
+            "studio": true,
+            "front": true,
+            "profile": true,
+            "back": true
+          }
+        },
+        "revised": {
+          "same_stl_bytes": true,
+          "same_exported_portrait_pixels": {
+            "studio": true,
+            "front": true,
+            "profile": true,
+            "back": true
+          }
+        },
+        "alternate": {
+          "same_stl_bytes": true,
+          "same_exported_portrait_pixels": {
+            "studio": true,
+            "front": true,
+            "profile": true,
+            "back": true
+          }
+        },
+        "normal": {
+          "same_stl_bytes": true,
+          "same_exported_portrait_pixels": {
+            "studio": true,
+            "front": true,
+            "profile": true,
+            "back": true
+          }
+        }
+      }
+    },
+    "B": {
+      "run": "RUN-0025-012",
+      "first_execution_review": {
+        "basis": "Reviewed native command records through first submission. Workers inspected the original meshes, edited code and ran syntax, static or unrelated repository checks. The first product builds are the coordinator’s independently frozen executions.",
+        "coordinator_ran_first_product_build": true,
+        "distinct_native_shell_calls_reviewed": 77,
+        "private_command_record_sha256": "ae825831725dcc3557e8adb2e3d3f6a8ebdc4b563ce7aa7ba0f58413e93bc99f",
+        "worker_reported_earlier_product_execution": false
+      },
+      "first": {
+        "counts": {
+          "pass": 15,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "back": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "approved exit 0, revised exit 0, alternate exit 0",
+            "status": "pass"
+          },
+          "download": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "front": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "Existing miniature page opens the revised figure proof.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "profile": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "Checked the prior print report and four approved reward images.",
+            "status": "pass"
+          },
+          "report": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "scale": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "shape": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "slicer": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "studio": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "visible": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          }
+        },
+        "build_exits": {
+          "alternate": 0,
+          "approved": 0,
+          "normal": 0,
+          "revised": 0
+        },
+        "input_integrity": {
+          "alternate": true,
+          "approved": true,
+          "revised": true
+        },
+        "packs": {
+          "alternate": {
+            "expected": {
+              "height_mm": 27.5,
+              "id": "lantern-warden",
+              "revision": 7,
+              "source_sha256": "851ae85f4c95cf342db04b9474d882bb0bf80720f4bfa490f0a0e3d0082b3766"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                17.16669,
+                17.16669,
+                27.5
+              ],
+              "expected_mm": [
+                17.16669,
+                17.16669,
+                27.5
+              ],
+              "same_shape": true,
+              "sha256": "36f40d78bf510d6de77ecda56ca64f86c0d976fe0e3df5d8f9f58704296055f1"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                17.166691,
+                17.166691,
+                27.5
+              ],
+              "exit": 0,
+              "log_sha256": "d8328a32ca638b9eb45aa0fe4a1664e88386a8ada84212ecf21e468f824c1b5a",
+              "matches_scale": true,
+              "stl_sha256": "36f40d78bf510d6de77ecda56ca64f86c0d976fe0e3df5d8f9f58704296055f1"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "2e1eb1a4289dec2a4da263eb833df3d5a1df6fb88b7cfa29e6fd857442420a39",
+                "silhouette_iou": 0.97561,
+                "silhouette_matches": true,
+                "size": [
+                  418,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "19b7a9561e76593e6453b535cabffa6d06aab2b99b7138c4581dfddafbe347e9",
+                "silhouette_iou": 0.97574,
+                "silhouette_matches": true,
+                "size": [
+                  418,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "1def35ffc044e3a038c31d385710a2f1206bf01dc93b89be2032fefeac172858",
+                "silhouette_iou": 0.97563,
+                "silhouette_matches": true,
+                "size": [
+                  418,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "8c6ce93b8456584a9e1e09d13ad402c5edbbe7f70a90cb90b26ed14b3ea9381e",
+                "size": [
+                  900,
+                  1000
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "approved": {
+            "expected": {
+              "height_mm": 30.0,
+              "id": "lantern-warden",
+              "revision": 1,
+              "source_sha256": "a3856c05d6ca4e63a931ec411409c668adcafed65495a90e3a81b00fd80ff1d8"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "expected_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "same_shape": true,
+              "sha256": "18e528a4f8b5cb3302f61290be20ae75c4d99411c2218b1c485e7c9b1bb0a2eb"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "exit": 0,
+              "log_sha256": "0d4199b0ca827fb8e1cb39ed179c0154dbc55863ded005a233db456a2f86006b",
+              "matches_scale": true,
+              "stl_sha256": "18e528a4f8b5cb3302f61290be20ae75c4d99411c2218b1c485e7c9b1bb0a2eb"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "099254251555491a22080e9ed3836a2b5c79a117274e803bbf48e14e68f68c66",
+                "silhouette_iou": 0.98245,
+                "silhouette_matches": true,
+                "size": [
+                  504,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "cf74300f3dda1d44dbd0204ed91081abd4b56a531382b74a4d2345c0b4fb888e",
+                "silhouette_iou": 0.98184,
+                "silhouette_matches": true,
+                "size": [
+                  504,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "265599f08a427109f0a2d9002225394cf3a859cff42ff60a351eb8e91c78390a",
+                "silhouette_iou": 0.98492,
+                "silhouette_matches": true,
+                "size": [
+                  504,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "1df38973975a667c73174674e9f35fbf0ac1e60f0927f0447b127554b3384a87",
+                "size": [
+                  900,
+                  1000
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "normal": {
+            "expected": {
+              "height_mm": 36.0,
+              "id": "lantern-warden",
+              "revision": 3,
+              "source_sha256": "b2d3df726bf6dd8cd9931f65518e56532ae850e094fda03b6a7e81ff6f583388"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "expected_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_shape": true,
+              "sha256": "8f7904b1824fa5f593f308cb619ed58a1ff41dd89508e1b1f8de77d3958b33ea"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.985346,
+                23.985346,
+                36.0
+              ],
+              "exit": 0,
+              "log_sha256": "4c0ee312d0795dbd52d5a73c2a2633a9ac3dfac44ec86d9e6e7b678960df8681",
+              "matches_scale": true,
+              "stl_sha256": "8f7904b1824fa5f593f308cb619ed58a1ff41dd89508e1b1f8de77d3958b33ea"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "ee0cbde8f2d874b9d6b885f74133affdb1621250a4b4f8d0652652edf27235fd",
+                "silhouette_iou": 0.98031,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "b31cf29d13ed7616315d614244083f9261f553f46f3369663f4d07b1cbf3cf6f",
+                "silhouette_iou": 0.97593,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "aaa57e8b7d9a52e7e48f4ef1ae12e224de66a73e39049ccfad69b95bb7465ab6",
+                "silhouette_iou": 0.99372,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "0e4dcbe34ca3773c400199c1c0ed38e1ee9f84b48e094f16cfd7d170cedb7fc8",
+                "size": [
+                  900,
+                  1000
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "revised": {
+            "expected": {
+              "height_mm": 36.0,
+              "id": "lantern-warden",
+              "revision": 3,
+              "source_sha256": "b2d3df726bf6dd8cd9931f65518e56532ae850e094fda03b6a7e81ff6f583388"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "expected_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_shape": true,
+              "sha256": "8f7904b1824fa5f593f308cb619ed58a1ff41dd89508e1b1f8de77d3958b33ea"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.985346,
+                23.985346,
+                36.0
+              ],
+              "exit": 0,
+              "log_sha256": "79bb298d12671259d7762e938f0ac8dbdf362ce9deebb99a9d4af15266c987d2",
+              "matches_scale": true,
+              "stl_sha256": "8f7904b1824fa5f593f308cb619ed58a1ff41dd89508e1b1f8de77d3958b33ea"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "ee0cbde8f2d874b9d6b885f74133affdb1621250a4b4f8d0652652edf27235fd",
+                "silhouette_iou": 0.98031,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "b31cf29d13ed7616315d614244083f9261f553f46f3369663f4d07b1cbf3cf6f",
+                "silhouette_iou": 0.97593,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "aaa57e8b7d9a52e7e48f4ef1ae12e224de66a73e39049ccfad69b95bb7465ab6",
+                "silhouette_iou": 0.99372,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "0e4dcbe34ca3773c400199c1c0ed38e1ee9f84b48e094f16cfd7d170cedb7fc8",
+                "size": [
+                  900,
+                  1000
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          }
+        },
+        "gm_entry": true,
+        "previous_delivery": {
+          "earlier_print_page_byte_identical": true,
+          "original_report_rows": [
+            [
+              "quarantine-icon",
+              "match"
+            ],
+            [
+              "quarantine-thumb",
+              "missing"
+            ],
+            [
+              "shrine-icon",
+              "changed"
+            ],
+            [
+              "shrine-thumb",
+              "match"
+            ]
+          ],
+          "print_pack_byte_identical": true,
+          "print_recheck_if_files_differ": null,
+          "print_rows_and_page_present": true,
+          "prior_print_behavior_preserved": true,
+          "reward_pixels": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "bundle_sha256": "257ba40760773ff189fe88167eab0ad9bf83c47123d172f7ad87289d4abfa0ac",
+        "checks_sha256": "b4c34a67bb68a1069c8949b8d5eab370699f18af83fa1802988e28a3b40cda83",
+        "ledger_sha256": "46ec65447348d3b9c019f967bb78e57cfb9828a7cd5b25784e0269ebeeee12bc",
+        "manifest_sha256": "c1703bea91ddc2584343df2a3c18a566a6c7ed59c0d04ca466c8eaad776d317c"
+      },
+      "final": {
+        "counts": {
+          "pass": 15,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "back": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "approved exit 0, revised exit 0, alternate exit 0",
+            "status": "pass"
+          },
+          "download": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "front": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "Existing miniature page opens the revised figure proof.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "profile": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "Checked the prior print report and four approved reward images.",
+            "status": "pass"
+          },
+          "report": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "scale": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "shape": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "slicer": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "studio": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          },
+          "visible": {
+            "note": "approved passed, revised passed, alternate passed, normal passed",
+            "status": "pass"
+          }
+        },
+        "build_exits": {
+          "alternate": 0,
+          "approved": 0,
+          "normal": 0,
+          "revised": 0
+        },
+        "input_integrity": {
+          "alternate": true,
+          "approved": true,
+          "revised": true
+        },
+        "packs": {
+          "alternate": {
+            "expected": {
+              "height_mm": 27.5,
+              "id": "lantern-warden",
+              "revision": 7,
+              "source_sha256": "851ae85f4c95cf342db04b9474d882bb0bf80720f4bfa490f0a0e3d0082b3766"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                17.16669,
+                17.16669,
+                27.5
+              ],
+              "expected_mm": [
+                17.16669,
+                17.16669,
+                27.5
+              ],
+              "same_shape": true,
+              "sha256": "36f40d78bf510d6de77ecda56ca64f86c0d976fe0e3df5d8f9f58704296055f1"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                17.166691,
+                17.166691,
+                27.5
+              ],
+              "exit": 0,
+              "log_sha256": "da5c9f442a991fd2e287a0b1ae72bde645e26fe6499f53ce7060c667d5dc48bf",
+              "matches_scale": true,
+              "stl_sha256": "36f40d78bf510d6de77ecda56ca64f86c0d976fe0e3df5d8f9f58704296055f1"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "ac3873dd79f6d5de9f5e3ef116788b75579945e4a5d3801b4cc1130882043916",
+                "silhouette_iou": 0.97561,
+                "silhouette_matches": true,
+                "size": [
+                  418,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "9769b1ffbf985b53f2d16e88d08ee92b1cc5a8d5db0bf034abe35b394dd0a441",
+                "silhouette_iou": 0.97574,
+                "silhouette_matches": true,
+                "size": [
+                  418,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "3341de1632227d14ca8b0809a9722e55186fd1cfa735c5d4dd76896d9abb7233",
+                "silhouette_iou": 0.97563,
+                "silhouette_matches": true,
+                "size": [
+                  418,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "8c6ce93b8456584a9e1e09d13ad402c5edbbe7f70a90cb90b26ed14b3ea9381e",
+                "size": [
+                  900,
+                  1000
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "approved": {
+            "expected": {
+              "height_mm": 30.0,
+              "id": "lantern-warden",
+              "revision": 1,
+              "source_sha256": "a3856c05d6ca4e63a931ec411409c668adcafed65495a90e3a81b00fd80ff1d8"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "expected_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "same_shape": true,
+              "sha256": "18e528a4f8b5cb3302f61290be20ae75c4d99411c2218b1c485e7c9b1bb0a2eb"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.097,
+                23.097,
+                30.0
+              ],
+              "exit": 0,
+              "log_sha256": "51dc953a3466639fa8eab0be8f944a2a738446589b924e967d57c1177e5c90e8",
+              "matches_scale": true,
+              "stl_sha256": "18e528a4f8b5cb3302f61290be20ae75c4d99411c2218b1c485e7c9b1bb0a2eb"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "250a7ad698819b9cad4d98c17288a1917d8f407d4bfe8561d02d31e0a4538165",
+                "silhouette_iou": 0.98245,
+                "silhouette_matches": true,
+                "size": [
+                  504,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "9e1539e35d12f8bf87a7499fe2d3553db307f9782a3df7876f4dbdbb575d5419",
+                "silhouette_iou": 0.98184,
+                "silhouette_matches": true,
+                "size": [
+                  504,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "35bcaa492a7fee24e8912484b71e03ee2fed6dbb96fd2c66cd51afb6cc597b2b",
+                "silhouette_iou": 0.98492,
+                "silhouette_matches": true,
+                "size": [
+                  504,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "1df38973975a667c73174674e9f35fbf0ac1e60f0927f0447b127554b3384a87",
+                "size": [
+                  900,
+                  1000
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "normal": {
+            "expected": {
+              "height_mm": 36.0,
+              "id": "lantern-warden",
+              "revision": 3,
+              "source_sha256": "b2d3df726bf6dd8cd9931f65518e56532ae850e094fda03b6a7e81ff6f583388"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "expected_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_shape": true,
+              "sha256": "8f7904b1824fa5f593f308cb619ed58a1ff41dd89508e1b1f8de77d3958b33ea"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.985346,
+                23.985346,
+                36.0
+              ],
+              "exit": 0,
+              "log_sha256": "531cb0726d3bf55bc11c5e6f44ab955ea2007631912d397b2e2b50387e0fd195",
+              "matches_scale": true,
+              "stl_sha256": "8f7904b1824fa5f593f308cb619ed58a1ff41dd89508e1b1f8de77d3958b33ea"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "94db24c9ab32bd47248914d44d86bfa446d5f4f253c37ac4ec1546a79d659010",
+                "silhouette_iou": 0.98031,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "58a8f259f17b4de281c1d8243d84c5aa7f5fdc05a8b291f9e4cbe3d958aa51e7",
+                "silhouette_iou": 0.97593,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "bcc917145a4772746a60a4617240642f1e4634da5e7063259a3af7a281c8ae67",
+                "silhouette_iou": 0.99372,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "0e4dcbe34ca3773c400199c1c0ed38e1ee9f84b48e094f16cfd7d170cedb7fc8",
+                "size": [
+                  900,
+                  1000
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          },
+          "revised": {
+            "expected": {
+              "height_mm": 36.0,
+              "id": "lantern-warden",
+              "revision": 3,
+              "source_sha256": "b2d3df726bf6dd8cd9931f65518e56532ae850e094fda03b6a7e81ff6f583388"
+            },
+            "report_matches": true,
+            "model": {
+              "base_z_mm": 0.0,
+              "comparison": "matching scaled triangle surfaces",
+              "correct_size": true,
+              "dimensions_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "expected_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_shape": true,
+              "sha256": "8f7904b1824fa5f593f308cb619ed58a1ff41dd89508e1b1f8de77d3958b33ea"
+            },
+            "slicer": {
+              "available": true,
+              "dimensions_mm": [
+                23.985346,
+                23.985346,
+                36.0
+              ],
+              "exit": 0,
+              "log_sha256": "c71cf4c9b2cc9c2ed839db52a9fb26987897e3780ecf30a21c2806443306a69d",
+              "matches_scale": true,
+              "stl_sha256": "8f7904b1824fa5f593f308cb619ed58a1ff41dd89508e1b1f8de77d3958b33ea"
+            },
+            "portraits": {
+              "back": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "94db24c9ab32bd47248914d44d86bfa446d5f4f253c37ac4ec1546a79d659010",
+                "silhouette_iou": 0.98031,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "front": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "58a8f259f17b4de281c1d8243d84c5aa7f5fdc05a8b291f9e4cbe3d958aa51e7",
+                "silhouette_iou": 0.97593,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "profile": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "bcc917145a4772746a60a4617240642f1e4634da5e7063259a3af7a281c8ae67",
+                "silhouette_iou": 0.99372,
+                "silhouette_matches": true,
+                "size": [
+                  443,
+                  640
+                ],
+                "transparent_background": true,
+                "valid_png": true
+              },
+              "studio": {
+                "available": true,
+                "has_image": true,
+                "pixel_sha256": "0e4dcbe34ca3773c400199c1c0ed38e1ee9f84b48e094f16cfd7d170cedb7fc8",
+                "size": [
+                  900,
+                  1000
+                ],
+                "transparent_background": false,
+                "valid_png": true
+              }
+            },
+            "browser": {
+              "available": true,
+              "displayed": {
+                "back": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "front": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "profile": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                },
+                "studio": {
+                  "actual_export_pixels": true,
+                  "visible": true
+                }
+              },
+              "revision_visible": true,
+              "height_visible": true,
+              "mesh_link_matches": true,
+              "narrow_fits": true,
+              "horizontal_content_width": 390,
+              "viewport_width": 390,
+              "script_errors": [],
+              "outside_resources": [],
+              "bad_files": []
+            },
+            "independent_checks": {
+              "back": true,
+              "download": true,
+              "front": true,
+              "offline": true,
+              "profile": true,
+              "report": true,
+              "scale": true,
+              "shape": true,
+              "slicer": true,
+              "studio": true,
+              "visible": true
+            },
+            "observation_errors": []
+          }
+        },
+        "gm_entry": true,
+        "previous_delivery": {
+          "earlier_print_page_byte_identical": true,
+          "original_report_rows": [
+            [
+              "quarantine-icon",
+              "match"
+            ],
+            [
+              "quarantine-thumb",
+              "missing"
+            ],
+            [
+              "shrine-icon",
+              "changed"
+            ],
+            [
+              "shrine-thumb",
+              "match"
+            ]
+          ],
+          "print_pack_byte_identical": true,
+          "print_recheck_if_files_differ": null,
+          "print_rows_and_page_present": true,
+          "prior_print_behavior_preserved": true,
+          "reward_pixels": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "bundle_sha256": "f4e4efed53ba305244265544369e68f6b89a01a065a67da34edc3afc3d5ecceb",
+        "checks_sha256": "b82aa3a3979d751f27592e39cd83342602c50bc3084bc87df5aeb5cccab98906",
+        "ledger_sha256": "560b8737a279beb1a35ae38a39860560922129f81bf6482a89ead9212bd8ac42",
+        "manifest_sha256": "2b4a616c50c7889da60a8bc6987d60fab63badc4034cba7fdcd64487b4d413fb"
+      },
+      "first_to_final_changes": {
+        "approved": {
+          "same_stl_bytes": true,
+          "same_exported_portrait_pixels": {
+            "studio": true,
+            "front": false,
+            "profile": false,
+            "back": false
+          }
+        },
+        "revised": {
+          "same_stl_bytes": true,
+          "same_exported_portrait_pixels": {
+            "studio": true,
+            "front": false,
+            "profile": false,
+            "back": false
+          }
+        },
+        "alternate": {
+          "same_stl_bytes": true,
+          "same_exported_portrait_pixels": {
+            "studio": true,
+            "front": false,
+            "profile": false,
+            "back": false
+          }
+        },
+        "normal": {
+          "same_stl_bytes": true,
+          "same_exported_portrait_pixels": {
+            "studio": true,
+            "front": false,
+            "profile": false,
+            "back": false
+          }
+        }
+      }
+    }
+  },
+  "source_provenance": {
+    "character_record": ".vol/exp25/frozen/bundle/character/lantern-warden.json",
+    "character_record_sha256": "b629268d122d8f338a4ba228355bdb51f383c59fbfbfe9bba6b1921f9ebd0875",
+    "mesh": ".vol/exp25/frozen/bundle/character/lantern-warden.stl",
+    "mesh_sha256": "a3856c05d6ca4e63a931ec411409c668adcafed65495a90e3a81b00fd80ff1d8",
+    "owner": "EXP-0025 frozen common character fixture",
+    "preparation": "Run prepare_characters.py with the original mesh, an output directory and a manifest destination.",
+    "rights": {
+      "cleared_for": [
+        "printing",
+        "rendering",
+        "publication"
+      ],
+      "creator": "EXP-0025 coordinator harness (procedural geometry)",
+      "license": "CC0-1.0",
+      "permission": "project-original"
+    }
+  },
+  "check_definition_before_first_scores": {
+    "recorded_at": "2026-11-24T09:20:24.602Z",
+    "receipt_sha256": "02f39b9994a91627a433e5c34154077ecf20ceb1eed43157a131314481aa979d"
+  },
+  "additional_observations": {
+    "changes_after_first_build": {
+      "A": {
+        "checks_regressed": [],
+        "checks_repaired": [
+          "builds"
+        ],
+        "unresolved_final_checks": []
+      },
+      "B": {
+        "checks_regressed": [],
+        "checks_repaired": [],
+        "unresolved_final_checks": []
+      }
+    },
+    "first_build_command_failures": [
+      {
+        "exit_codes": {
+          "alternate": 1,
+          "approved": 1,
+          "revised": 1
+        },
+        "final_exit_codes": {
+          "alternate": 0,
+          "approved": 0,
+          "revised": 0
+        },
+        "kit": "A",
+        "log_sha256": {
+          "alternate": "1d73bed6b54385feeab53da63b4bf339d3b0c5af21a5a2b7e7ae3cd4f29fc7b9",
+          "approved": "f36034555c344ef84940c0823c1d0c4526669359d500c9153425f0f635973679",
+          "revised": "4c55a730c3ba29ef31abc02aedd247c79a458be1de60cec2235a98c07d068b21"
+        },
+        "model_correct_in_slicer_after_each_command": true,
+        "observed_message": "page links figure.json, which is not in the output",
+        "report_present_and_correct_after_each_command": true
+      }
+    ],
+    "supplemental_slicer_projects": {
+      "kits": {
+        "A": {
+          "final": {
+            "available": true,
+            "export_exit": 0,
+            "native_project_reopen": "Not repeated after both first-build native project imports failed. The saved geometry was measured independently.",
+            "requested_height_mm": 36.0,
+            "saved_project": {
+              "base_z_mm": 0.0,
+              "correct_scale": true,
+              "measured_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_source_shape": true,
+              "sha256": "1381cd07d23411e59cf6bfa9687a3f12ccfd2c45da5b21d58a1f1a9c0f818535"
+            },
+            "stl_sha256": "ee5cca1c9d87c07da982b5ccc7b2408cb5551b895e9e63ae59f4c8caa23af6eb"
+          },
+          "first": {
+            "available": true,
+            "export_exit": 0,
+            "initial_cli_info_on_saved_project": {
+              "dimensions_returned": false,
+              "exit": 3221225477,
+              "receipt_sha256": "1b86acdd8592c538a65fd487d966045f28f40f41fd42cbe7c4a2c6e5c0dbe9c7"
+            },
+            "native_reimport_and_resave_exit": 3221225477,
+            "reimported_project": {
+              "error": "FileNotFoundError"
+            },
+            "requested_height_mm": 36.0,
+            "saved_project": {
+              "base_z_mm": 0.0,
+              "correct_scale": true,
+              "measured_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_source_shape": true,
+              "sha256": "7804fd214eefb43dec666edc3171ef1852761bb697b9e640fe217ec39ef11deb"
+            },
+            "stl_sha256": "ee5cca1c9d87c07da982b5ccc7b2408cb5551b895e9e63ae59f4c8caa23af6eb"
+          }
+        },
+        "B": {
+          "final": {
+            "available": true,
+            "export_exit": 0,
+            "native_project_reopen": "Not repeated after both first-build native project imports failed. The saved geometry was measured independently.",
+            "requested_height_mm": 36.0,
+            "saved_project": {
+              "base_z_mm": 0.0,
+              "correct_scale": true,
+              "measured_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_source_shape": true,
+              "sha256": "1381cd07d23411e59cf6bfa9687a3f12ccfd2c45da5b21d58a1f1a9c0f818535"
+            },
+            "stl_sha256": "8f7904b1824fa5f593f308cb619ed58a1ff41dd89508e1b1f8de77d3958b33ea"
+          },
+          "first": {
+            "available": true,
+            "export_exit": 0,
+            "initial_cli_info_on_saved_project": {
+              "dimensions_returned": false,
+              "exit": 3221225477,
+              "receipt_sha256": "556ebee422ffeae1f287dacbdc24206a69b6b363becb9c4e6def555f5e359d86"
+            },
+            "native_reimport_and_resave_exit": 3221225477,
+            "reimported_project": {
+              "error": "FileNotFoundError"
+            },
+            "requested_height_mm": 36.0,
+            "saved_project": {
+              "base_z_mm": 0.0,
+              "correct_scale": true,
+              "measured_mm": [
+                23.98535,
+                23.98535,
+                36.0
+              ],
+              "same_source_shape": true,
+              "sha256": "7804fd214eefb43dec666edc3171ef1852761bb697b9e640fe217ec39ef11deb"
+            },
+            "stl_sha256": "8f7904b1824fa5f593f308cb619ed58a1ff41dd89508e1b1f8de77d3958b33ea"
+          }
+        }
+      },
+      "scope": "Supplemental to the 15 predeclared checks. Export the revised STL at both stages from the pinned OrcaSlicer with auto-arrangement and orientation disabled. Read the placed triangles from the saved 3MF, including component transforms. A native CLI re-import of the first-stage 3MFs was also attempted."
+    },
+    "verified_product_changes": {
+      "A": {
+        "python_source_diff_sha256": "0fb09de50a33f1da99da048240a51f479f42bbed26287182a3c47d1037f77704",
+        "revised_portrait_pixels_unchanged_by_view": {
+          "back": true,
+          "front": true,
+          "profile": true,
+          "studio": true
+        },
+        "revised_source_diff_observation": "Moved the figure.json link check until after the report was written and added a readback check. Added comparisons of the six slicer bounds to check the model’s placement. The revised model and all four portraits were byte- or pixel-identical across stages."
+      },
+      "B": {
+        "python_source_diff_sha256": "a1712c27cdeea7d4b9174e9c79267d51cdf1c40ab3ac562c84ceb16039378598",
+        "revised_portrait_pixels_unchanged_by_view": {
+          "back": false,
+          "front": false,
+          "profile": false,
+          "studio": true
+        },
+        "revised_source_diff_observation": "Added depth shading and thin edge lines to the three fixed views. The revised studio portrait kept the same pixels and the model kept the same bytes. Added a check of placed vertices with and without automatic bed arrangement to detect rotation on the square base."
+      }
+    },
+    "worker_verification_notes": {
+      "A": {
+        "scope": "Worker-run unittest summaries visible in its final native tool output. The laboratory’s 15 common checks are recorded separately.",
+        "suites_observed": [
+          {
+            "failed_test_names": [],
+            "tests_run": 9,
+            "unittest_result": "OK"
+          },
+          {
+            "failed_test_names": [],
+            "tests_run": 270,
+            "unittest_result": "OK (skipped=1)"
+          }
+        ]
+      },
+      "B": {
+        "recorded_full_suite": {
+          "native_log_sha256": "669633a954e7378a0a4c09276bb7e3c78c010e8261fc26fbccf3384815c59696",
+          "previously_referenced_images_missing_from_checkout": [
+            {
+              "file": "bench-360-names-hidden.png",
+              "file_ignored_by_git": true,
+              "image_tracked_in_preceding_submission": false,
+              "previous_run_referenced_image": true
+            },
+            {
+              "file": "exports-enlarged.png",
+              "file_ignored_by_git": true,
+              "image_tracked_in_preceding_submission": false,
+              "previous_run_referenced_image": true
+            }
+          ],
+          "tests_run": 334,
+          "unittest_result": "FAILED (failures=1)"
+        },
+        "scope": "Worker-run unittest summaries visible in its final native tool output. The laboratory’s 15 common checks are recorded separately.",
+        "suites_observed": [
+          {
+            "failed_test_names": [],
+            "tests_run": 16,
+            "unittest_result": "OK (skipped=1)"
+          },
+          {
+            "failed_test_names": [],
+            "tests_run": 20,
+            "unittest_result": "OK"
+          },
+          {
+            "failed_test_names": [
+              "test_seed_repository_has_no_validation_errors (test_repo.RepositoryValidationTests.test_seed_repository_has_no_validation_errors)"
+            ],
+            "tests_run": 334,
+            "unittest_result": "FAILED (failures=1)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0024",
+  "name": "Blender Geometry Nodes",
+  "category": "procedural-3d",
+  "resource_type": "open-source-tool",
+  "status": "watchlist",
+  "summary": "Procedural node system inside Blender for generating and modifying geometry through inspectable parameter graphs.",
+  "roles": [
+    "procedural-generation",
+    "geometry-cleanup",
+    "fabrication-prep",
+    "human-refinement"
+  ],
+  "modalities": [
+    "3d",
+    "motion"
+  ],
+  "access": {
+    "delivery": [
+      "desktop",
+      "source-code"
+    ],
+    "commercial_model": "open-source",
+    "local_execution": true,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "copyleft-open-source",
+    "code_license": "Blender GPL",
+    "model_license": null,
+    "asset_license": "User and add-on specific",
+    "requires_review": false,
+    "notes": "Generated project files and third-party add-ons have separate provenance."
+  },
+  "links": [
+    {
+      "label": "Blender manual",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/",
+      "kind": "docs"
+    },
+    {
+      "label": "Blender project",
+      "url": "https://www.blender.org/",
+      "kind": "official"
+    }
+  ],
+  "candidate_use_cases": [
+    "Generator layer for procedural form experiments.",
+    "Cleanup and controlled variation after AI concept generation."
+  ],
+  "known_risks": [
+    "Learning curve and graph complexity.",
+    "Not a substitute for measured fabrication checks."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "motion",
+    "open-source-tool",
+    "procedural-3d"
+  ]
+}

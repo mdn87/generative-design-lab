@@ -1,0 +1,36 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0005",
+  "name": "Product and Scene Visualization",
+  "slug": "product-and-scene-visualization",
+  "track": "visualization",
+  "status": "unseen",
+  "description": "Create controlled product or spatial visualizations while preserving required geometry and material cues.",
+  "success_definition": "At least two products or scenes meet geometry, camera, material, and production-usefulness gates.",
+  "prerequisite_ids": [
+    "CAP-0001"
+  ],
+  "evidence": {
+    "experiment_ids": [
+      "EXP-0002",
+      "EXP-0009",
+      "EXP-0010"
+    ],
+    "benchmark_ids": [],
+    "notes": "EXP-0002 concluded with a positive human verdict for both PNG outputs, while advisory review identified product-detail drift. EXP-0009 adds advisory evidence on a second synthetic product: rough-CAD conditioning narrowly improved visible wedge geometry over a strong text-only baseline while preserving feature, camera, material, and studio quality. EXP-0010 reproduced the boundary between semantic consistency and source-authoritative geometry: its whole-frame edit created a strong material and lighting concept but reconstructed protected contours. Status and confidence remain unchanged because EXP-0009 and EXP-0010 have no human verdict and neither raster workflow proves exact geometry."
+  },
+  "confidence": 0.0,
+  "last_practiced": null,
+  "next_review": null,
+  "gaps": [
+    "A human has not confirmed the EXP-0009 geometry preference or production usefulness.",
+    "One unseeded guided/text-only pair cannot establish reference-conditioning success frequency.",
+    "Perspective raster review cannot prove exact dimensions, radii, or camera angles without projected landmark evidence.",
+    "Flattened outputs do not support engineering edits or material separation.",
+    "Whole-frame material and lighting edits reconstruct protected product contours even when the visible feature inventory remains stable."
+  ],
+  "next_action": "Test the EXP-0010 material and lighting direction with hard masks or source-authoritative compositing, add projected geometry landmarks, repeat paired candidates, and obtain human confirmation before changing capability status.",
+  "notes_file": null,
+  "tags": []
+}

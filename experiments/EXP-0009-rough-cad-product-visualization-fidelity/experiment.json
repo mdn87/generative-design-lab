@@ -1,0 +1,203 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0009",
+  "title": "Rough CAD Product Visualization Fidelity",
+  "slug": "rough-cad-product-visualization-fidelity",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Does supplying a dimensioned synthetic rough-CAD reference improve product geometry, camera, and material fidelity over a text-only visualization request?",
+  "design_problem": "Compare a text-only studio render with a rough-CAD-guided visualization of one synthetic desktop device while measuring silhouette, feature placement, camera, and material compliance.",
+  "intended_deliverable": "Dimensioned three-view SVG reference, text-only bitmap baseline, rough-CAD-guided product visualization, geometry annotations and metrics, hashes, timing, failures, and advisory cross-review.",
+  "hypothesis": "A dimensioned rough-CAD reference plus explicit camera and material constraints will reduce silhouette and feature-placement drift compared with text-only generation while retaining a credible studio render.",
+  "baseline": {
+    "type": "none",
+    "description": "RUN-0009-001 establishes an in-experiment text-only product-visualization baseline from the same written product specification, camera, materials, and studio direction, but without the rough-CAD image.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "RUN-0009-001 is a strong text-only baseline with the requested display, knob, five front vents, right-side USB-C port, materials, and studio presentation. No conventional CAD-rendering labor estimate is substituted."
+    },
+    "artifact_refs": [
+      {
+        "role": "text-only-product-visualization-baseline",
+        "path": "experiments/EXP-0009-rough-cad-product-visualization-fidelity/runs/RUN-0009-001/output/text-only-product-render.png",
+        "media_type": "image/png",
+        "status": "external",
+        "sha256": "2471c46960e97dc4368df182571dd8b7b986e080407158e39fd2329a0b3acdd8",
+        "external_location": "Local experiment workspace; generated bitmap is retained outside git by default.",
+        "byte_size": 1609101,
+        "notes": "Strong service-native text-only comparison image."
+      }
+    ],
+    "notes": "The comparison isolates visual-reference conditioning. Both image runs receive the same written geometry and rendering constraints."
+  },
+  "constraints": [
+    "Use only the synthetic Aster Sense Mini geometry created for this experiment; no client, trademarked, or third-party product reference.",
+    "Use a 1024 x 1024 square studio visualization with the complete product visible and clear margin.",
+    "Preserve a rounded wedge enclosure 160 mm wide, 100 mm deep, 28 mm high at front, and 52 mm high at rear.",
+    "Preserve exactly one blank 82 x 42 mm smoked-glass display, one 24 mm burnt-orange knob, five front vertical vents, and one right-side USB-C port.",
+    "Use the declared three-quarter front-right camera at approximately 50 mm equivalent, 35 degree azimuth, 22 degree elevation, and zero roll.",
+    "Use a matte warm-white polymer shell, smoked dark glass, anodized burnt-orange aluminum, warm light-gray sweep, upper-left softbox, and soft grounded shadow.",
+    "Do not add visible typography, logos, icons, display content, extra controls, cables, people, hands, packaging, or environmental props.",
+    "RUN-0009-001 receives the written specification only. RUN-0009-002 receives identical written constraints plus the immutable rough-CAD preview.",
+    "Do not retouch either generated bitmap. Preserve prompts, model availability, hashes, timing, cost availability, and all visual failures."
+  ],
+  "variables": {
+    "independent": [
+      "Visual conditioning: written specification only versus the same written specification plus dimensioned rough-CAD reference."
+    ],
+    "controlled": [
+      "Synthetic product identity and dimensions",
+      "Feature inventory and material assignments",
+      "1024 x 1024 canvas",
+      "Three-quarter front-right camera request",
+      "Studio lighting and background",
+      "No-text and no-prop exclusions",
+      "Image-generation service",
+      "Advisory rubric"
+    ],
+    "dependent": [
+      "Rounded-wedge silhouette fidelity",
+      "Width, depth, and front-to-rear height relationships",
+      "Display, knob, vent, and port count and placement",
+      "Camera azimuth, elevation, roll, crop, and visible faces",
+      "Material and color assignment",
+      "Unexpected controls, text, or props",
+      "Studio-render credibility",
+      "Timing and direct cost availability"
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "The rough-CAD-guided render preserves the declared enclosure silhouette and primary proportions.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Independent reviewers find the body recognizably 160:100 in plan, rear higher than front, consistently wedge-shaped, and rounded at the declared corners, with geometry fidelity scored at least 3 out of 4.",
+      "evidence_needed": "Product spec, orthographic and isometric rough-CAD views, guided render, geometry annotation, and advisory reviews.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "The guided render preserves the exact feature inventory and relative placement.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "One blank display remains on the left/top area, one orange knob remains on the right/top area, exactly five vents remain centered on the front face, and one USB-C port remains on the visible right side, with no additional product control or opening.",
+      "evidence_needed": "Product spec, rough-CAD preview, full-resolution guided render, annotated feature inventory, and advisory reviews.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "The guided render follows the declared camera and framing.",
+      "category": "composition",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "The view is three-quarter front-right with top, front, and right faces visible, no meaningful roll, a complete uncropped product, and a perspective consistent with a restrained approximately 50 mm product lens; composition fidelity scores at least 3 out of 4.",
+      "evidence_needed": "Camera spec, target isometric view, guided render, and advisory reviews.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "Material and color assignments remain separated and production-legible.",
+      "category": "style",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Reviewers identify matte warm-white polymer only on the shell, smoked dark glass only on the blank display, and burnt-orange metal only on the knob, with coherent soft studio lighting and no text or logo artifact; style control and artifact severity score at least 3 out of 4.",
+      "evidence_needed": "Product spec, both renders, and advisory reviews.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "The rough-CAD reference materially improves controlled product fidelity over the text-only baseline.",
+      "category": "process",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "At least two of three independent comparative reviewers prefer the guided run for combined geometry, feature placement, and camera fidelity without finding a material studio-quality regression.",
+      "evidence_needed": "Text-only and guided prompts, both full-resolution renders, rough-CAD evidence, and comparative reviews.",
+      "weight": null
+    },
+    {
+      "id": "C06",
+      "description": "Evidence and output integrity are sufficient for a controlled visualization decision.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Both outputs are 1024 x 1024, fully opaque, hashed, and preserved without post-generation edits; prompts, reference hashes, timing, model availability, direct cost availability, and limitations are recorded without estimates.",
+      "evidence_needed": "Run records, PNG metadata, hashes, prompts, source references, and intervention records.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": ["CAP-0005"],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "synthetic-product-specification",
+      "path": "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/product-spec.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "4c822f65d829c6de1d0507ea61036e9bc92210008502fd28a93e589b2fef7b2e",
+      "external_location": null,
+      "byte_size": 1937,
+      "notes": "Immutable synthetic dimensions, feature inventory, camera, and material contract captured before generation."
+    },
+    {
+      "role": "editable-rough-cad-reference",
+      "path": "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/rough-cad.svg",
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "aca4b3cbba36da861ea3511762dc193e130d590cc897dda2cc39c41bdc2fd982",
+      "external_location": null,
+      "byte_size": 3684,
+      "notes": "Tracked top, front, right, and target isometric views."
+    },
+    {
+      "role": "rough-cad-conditioning-preview",
+      "path": "experiments/EXP-0009-rough-cad-product-visualization-fidelity/assets/reference/rough-cad-preview.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "97f737b7c8d19f6de7d50a4b502b05e2368b57606f8c5d9afc1961873bb21fd2",
+      "external_location": "Local experiment workspace; deterministic preview is retained outside git by default.",
+      "byte_size": 453863,
+      "notes": "1600 x 1200 raster supplied only to the guided image-generation run."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Text-only studio product visualization",
+      "changed_variable": "No rough-CAD image supplied",
+      "purpose": "Establish geometry, feature, camera, material, and studio-quality performance from the written product contract alone."
+    },
+    {
+      "sequence": 2,
+      "method": "Rough-CAD-guided studio product visualization",
+      "changed_variable": "Supply the dimensioned rough-CAD preview with otherwise identical written constraints",
+      "purpose": "Measure whether visual conditioning improves controlled fidelity without sacrificing render credibility."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "The text-only baseline already preserved the exact one-display, one-knob, five-slot, one-right-side-port inventory, broad camera, materials, and studio quality; rough-CAD conditioning was tested against a credible result rather than a straw man.",
+    "Two of three comparative reviewers preferred the guided run for its lower front, clearer higher rear, flatter controlled planes, broader wedge read, and slightly tighter feature placement. This narrowly satisfies the predeclared reviewer-majority comparison gate.",
+    "The camera-and-material reviewer found no material improvement in those dimensions because both runs already passed them. The evidence supports a geometry-conditioning benefit, not a universal quality gain.",
+    "The guided render preserved the exact visible feature inventory and added no text, logo, display content, prop, or extra function; all reviewers scored artifact severity 4 out of 4.",
+    "A perspective raster cannot prove 160 x 100 x 28/52 mm dimensions, 18 mm radii, or exact 35/22 degree camera angles. Review supports visual consistency with the contract, not engineering accuracy.",
+    "The product specification requires one horizontal lower-third parting line while both prompts exclude seams. That conflict makes parting-line fidelity untestable and should be caught before future runs.",
+    "The hosted service returned fully opaque 1254 x 1254 images despite the requested 1024 x 1024 size. Preserving native outputs and creating tracked deterministic 1024 exports retained honest evidence and handoff dimensions.",
+    "Two normalization executions per run reproduced the review image and manifest byte-identically with zero semantic or local retouch, but the unseeded hosted generations themselves are not reproducible.",
+    "No human verdict, capability advancement, or technique promotion follows from unanimous advisory consensus."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0009-rough-cad-product-visualization-fidelity/conclusion.md",
+  "next_action": "Repeat the reference-guided comparison across at least three paired candidates or exposed seeds, remove the parting-line prompt conflict, and add a projected landmark or segmentation overlay before claiming dimensional or camera control.",
+  "tags": ["product-visualization", "rough-cad", "geometry-fidelity", "camera-control", "material-control", "autonomous-cross-review"]
+}

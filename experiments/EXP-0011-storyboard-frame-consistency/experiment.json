@@ -1,0 +1,145 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0011",
+  "title": "Storyboard Frame Consistency",
+  "slug": "storyboard-frame-consistency",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Can one shared-canvas storyboard generation preserve a synthetic rover, greenhouse environment, screen direction, and narrative continuity across three designed stills?",
+  "design_problem": "Create a three-frame silent storyboard with stable subject and environment details while advancing one clear action without crossing the camera axis.",
+  "intended_deliverable": "Immutable storyboard sheet, deterministic panel crops, continuity manifest, timing and cost evidence, and advisory cross-review.",
+  "hypothesis": "Generating all frames together on one shared canvas with a locked continuity contract will preserve the rover identity, greenhouse landmarks, screen direction, palette, and action sequence across three frames.",
+  "baseline": {
+    "type": "manual_workflow",
+    "description": "A conventional storyboard artist uses a model sheet, location plan, thumbnail pass, three separate drawings, and a continuity review.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "No conventional labor, cost, or revision baseline was captured."
+    },
+    "artifact_refs": [],
+    "notes": "The experiment can assess the generated sequence on its own gates but cannot claim a speed, cost, or labor advantage."
+  },
+  "constraints": [
+    "Use only the synthetic continuity contract; do not introduce client or third-party reference material.",
+    "Generate one square sheet containing exactly three equal horizontal panels stacked top to bottom.",
+    "Preserve Mica as a low matte mustard-yellow trapezoid rover with one centered cyan circular lens, exactly two black tank treads, one red triangular front-left decal, and one folded black top-right antenna in every panel.",
+    "Do not add arms, legs, a face, wheels, cargo, text, or additional lights to Mica.",
+    "Preserve the abandoned glass-roof greenhouse, shallow aisle water, parallel overgrown planters, steel floodgate, red emergency strip, and cool blue-hour palette.",
+    "Keep the camera on the same side of the aisle and Mica moving left to right in every panel.",
+    "Show closed-gate approach, closed-gate latch scan, and open-gate exit in that order.",
+    "Do not add captions, panel numbers, logos, signs, legible text, speech balloons, people, animals, other vehicles, or a second rover.",
+    "Use one hosted generation with no aesthetic retry loop and no post-generation semantic retouch.",
+    "Preserve the native sheet and record deterministic crop evidence, hashes, dimensions, opacity, timing, and direct-cost availability."
+  ],
+  "variables": {
+    "independent": ["Shared-canvas three-panel storyboard generation under one structured continuity contract."],
+    "controlled": ["Subject invariants", "Environment invariants", "Frame order", "Camera-axis rule", "Screen direction", "Palette", "Rendering style", "Panel count", "Exclusions", "Evaluation rubric"],
+    "dependent": ["Subject-identity consistency", "Environment continuity", "Narrative legibility", "Camera and screen-direction continuity", "Artifact severity", "Per-frame handoff quality", "Timing and cost availability"]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "Mica retains its complete synthetic identity in all three frames.",
+      "category": "temporal",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Every panel shows one low mustard trapezoid rover with one cyan circular front lens, exactly two black tank treads, one red triangular front-left decal, and one folded top-right antenna, with no added limb, face, wheel, cargo, or light.",
+      "evidence_needed": "Native sheet, individual panel crops, continuity contract, and independent subject review.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "The greenhouse environment, palette, and gate landmarks remain continuous.",
+      "category": "temporal",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "All panels preserve a glass-roof greenhouse, shallow reflective aisle water, parallel overgrown planters, the same steel floodgate and red emergency strip, and coherent cool blue-hour lighting.",
+      "evidence_needed": "Native sheet, panel crops, continuity contract, and independent environment review.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "The silent three-beat narrative is legible in the declared order.",
+      "category": "intent_match",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "Review identifies, without captions, a closed-gate approach in frame 1, a latch scan while closed in frame 2, and an open-gate exit in frame 3, with no contradictory state.",
+      "evidence_needed": "Ordered panel crops, brief, and independent narrative review.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "Camera logic and screen direction remain coherent.",
+      "category": "composition",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "Mica travels left to right in all panels, the camera does not cross the aisle axis, and the wide-to-medium-to-medium-wide progression remains spatially understandable.",
+      "evidence_needed": "Ordered sheet, crops, continuity contract, and independent camera review.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "The sheet contains no blocking artifact, unwanted content, or panel-structure failure.",
+      "category": "defects",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Exactly three readable panels appear with no duplicated rover, new character, unwanted text, malformed repeated feature, or blocking border/crop defect; artifact severity scores at least 3 out of 4.",
+      "evidence_needed": "Full-resolution sheet, crops, image metadata, and independent artifact review.",
+      "weight": null
+    },
+    {
+      "id": "C06",
+      "description": "Native and derived storyboard evidence is traceable and reproducible.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Native dimensions, hash, opacity, timing, model availability, direct-cost availability, crop coordinates, crop hashes, and zero-retouch count are recorded; two crop executions reproduce all derived files byte-identically.",
+      "evidence_needed": "Run record, prompt, contract hash, native sheet, crop script, panel manifest, and hashes.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": ["CAP-0003", "CAP-0009"],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "synthetic-storyboard-continuity-contract",
+      "path": "experiments/EXP-0011-storyboard-frame-consistency/assets/reference/continuity-contract.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "6353d80421da62275ae42acc1e0f861259b1ff7f0333170280f82fb2f01b9261",
+      "external_location": null,
+      "byte_size": 2292,
+      "notes": "Structured subject, environment, camera, and three-frame state contract declared before generation."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Single shared-canvas three-panel storyboard generation with deterministic panel crops",
+      "changed_variable": "Use one joint canvas rather than separate per-frame generation",
+      "purpose": "Test whether joint visual context preserves subject, environment, camera logic, and narrative continuity."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "A single shared canvas strongly preserved Mica's mustard trapezoid body, cyan lens, two tread assemblies, red triangle, folded antenna, palette, rendering style, and broad greenhouse identity across all three frames.",
+    "The closed-gate approach, closed-gate scan, and open-gate resolution read clearly without captions, so shared context supported gate-state and narrative continuity.",
+    "Mica's lens-defined front points screen-left in every panel while its position advances toward screen-right; position progression alone does not satisfy directional continuity, and the scan beam appears to originate from the opposite body edge.",
+    "The generator produced three panels but not the required equal geometry: observed crops are 1226 x 476, 1226 x 329, and 1226 x 400 pixels.",
+    "Frames 1 and 3 render the red emergency strip as repeated pseudo-glyphs, violating the no-writing constraint; the tighter middle shot omits the strip and glass-roof landmark required by the strict environment gate.",
+    "Two repeated panel extractions reproduced all derived files and the manifest byte-identically with zero semantic retouch, while preserving the unequal source layout honestly.",
+    "All three reviewers recommended revision. No human verdict, capability advancement, or technique promotion follows from the advisory consensus."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0011-storyboard-frame-consistency/conclusion.md",
+  "next_action": "Use a source-authoritative Mica model sheet plus an explicit left-to-right orientation diagram to generate four separate equal-size stills, then compare identity, screen direction, environment coverage, and editable assembly against this shared-canvas baseline.",
+  "tags": ["storyboard", "frame-consistency", "subject-consistency", "environment-continuity", "camera-axis", "shared-canvas", "autonomous-cross-review"]
+}

@@ -1,0 +1,74 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0018",
+  "name": "Sloyd",
+  "category": "generative-3d",
+  "resource_type": "hosted-service",
+  "status": "watchlist",
+  "summary": "Browser-based text, image, and template-driven 3D generation with parametric controls and API access.",
+  "roles": [
+    "3d-generation-backend",
+    "parametric-template-source",
+    "api-backend"
+  ],
+  "modalities": [
+    "3d",
+    "image"
+  ],
+  "access": {
+    "delivery": [
+      "web",
+      "api",
+      "plugins"
+    ],
+    "commercial_model": "subscription",
+    "local_execution": false,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "commercial-proprietary",
+    "code_license": null,
+    "model_license": "Hosted service terms",
+    "asset_license": "Commercial rights depend on plan",
+    "requires_review": true,
+    "notes": "Its template-oriented approach should be tested separately from unconstrained generative meshes."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://www.sloyd.ai/",
+      "kind": "official"
+    },
+    {
+      "label": "API",
+      "url": "https://www.sloyd.ai/api",
+      "kind": "docs"
+    },
+    {
+      "label": "Documentation",
+      "url": "https://sloyd.gitbook.io/documentation",
+      "kind": "docs"
+    }
+  ],
+  "candidate_use_cases": [
+    "Controlled game-asset variants.",
+    "Potential bridge between generation and parametric editing."
+  ],
+  "known_risks": [
+    "Subscription and export limits can affect experiment cost.",
+    "Template-driven strengths may not generalize to arbitrary forms."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "generative-3d",
+    "hosted-service",
+    "image"
+  ]
+}

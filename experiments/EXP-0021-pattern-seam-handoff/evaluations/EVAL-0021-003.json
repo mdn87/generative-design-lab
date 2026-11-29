@@ -1,0 +1,48 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0021-003",
+  "experiment_id": "EXP-0021",
+  "run_id": "RUN-0021-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "human",
+    "name": "Matthew Newman",
+    "provider": null,
+    "model": null,
+    "version": null
+  },
+  "advisory_only": false,
+  "criteria": [
+    {
+      "criterion_id": "artifact-severity",
+      "score": null,
+      "verdict": "fail",
+      "observations": [
+        "One grey leaf in Pattern A looks clipped when the tile repeats."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0021-pattern-seam-handoff/evidence/human-review.json",
+        "experiments/EXP-0021-pattern-seam-handoff/evidence/overflow-A.json"
+      ]
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 1,
+    "summary": "Matt selected Pattern B because a grey leaf in A is clipped at the repeat.",
+    "blocking_failures": [
+      "Unmatched pale leaf at the right edge."
+    ]
+  },
+  "limitations": [
+    "Blind comparative judgment for this input."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0021-pattern-seam-handoff/evidence/human-review.json",
+    "experiments/EXP-0021-pattern-seam-handoff/evidence/overflow-A.json"
+  ],
+  "created_at": "2026-11-21T06:53:12.095Z"
+}

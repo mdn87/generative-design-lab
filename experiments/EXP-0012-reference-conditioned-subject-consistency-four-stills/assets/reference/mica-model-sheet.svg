@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#e9edf0"/>
+  <g fill="none" stroke="#c3cbd1" stroke-width="3">
+    <path d="M60 500H1540M980 60V940"/>
+  </g>
+  <g id="three-quarter">
+    <ellipse cx="515" cy="760" rx="390" ry="58" fill="#bcc5ca"/>
+    <path d="M190 460L665 400L880 535L760 700L275 720L145 610Z" fill="#c79a28" stroke="#263038" stroke-width="14"/>
+    <path d="M665 400L880 535L760 700L640 590Z" fill="#a87918" stroke="#263038" stroke-width="14"/>
+    <g fill="#171d21" stroke="#263038" stroke-width="12">
+      <rect x="210" y="640" width="480" height="145" rx="70"/>
+      <path d="M655 625L790 670L735 780L635 755Z"/>
+    </g>
+    <g fill="#39444b">
+      <circle cx="285" cy="713" r="40"/><circle cx="410" cy="713" r="40"/><circle cx="535" cy="713" r="40"/><circle cx="660" cy="713" r="40"/>
+      <circle cx="690" cy="704" r="35"/><circle cx="750" cy="720" r="31"/>
+    </g>
+    <circle cx="242" cy="545" r="78" fill="#202a30" stroke="#263038" stroke-width="12"/>
+    <circle cx="242" cy="545" r="48" fill="#43d5e6"/>
+    <circle cx="226" cy="529" r="16" fill="#d7fbff"/>
+    <path d="M335 585L372 650H298Z" fill="#b9382f"/>
+    <path d="M505 424L735 437" stroke="#1b2328" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="505" cy="424" r="13" fill="#1b2328"/>
+  </g>
+  <g id="front">
+    <path d="M1110 145L1410 145L1475 245L1418 415L1102 415L1045 245Z" fill="#c79a28" stroke="#263038" stroke-width="12"/>
+    <circle cx="1260" cy="270" r="78" fill="#202a30" stroke="#263038" stroke-width="10"/>
+    <circle cx="1260" cy="270" r="48" fill="#43d5e6"/>
+    <circle cx="1244" cy="254" r="16" fill="#d7fbff"/>
+    <path d="M1135 322L1170 385H1100Z" fill="#b9382f"/>
+    <rect x="1030" y="382" width="460" height="92" rx="44" fill="#171d21" stroke="#263038" stroke-width="10"/>
+    <path d="M1300 152L1420 157" stroke="#1b2328" stroke-width="18" stroke-linecap="round"/>
+  </g>
+  <g id="side">
+    <path d="M1075 615L1380 575L1490 665L1435 825L1080 825L1015 720Z" fill="#c79a28" stroke="#263038" stroke-width="12"/>
+    <rect x="1050" y="785" width="400" height="110" rx="54" fill="#171d21" stroke="#263038" stroke-width="10"/>
+    <g fill="#39444b"><circle cx="1115" cy="840" r="31"/><circle cx="1210" cy="840" r="31"/><circle cx="1305" cy="840" r="31"/><circle cx="1400" cy="840" r="31"/></g>
+    <circle cx="1072" cy="705" r="58" fill="#202a30" stroke="#263038" stroke-width="9"/>
+    <circle cx="1072" cy="705" r="35" fill="#43d5e6"/>
+    <path d="M1155 735L1184 785H1126Z" fill="#b9382f"/>
+    <path d="M1260 594L1430 603" stroke="#1b2328" stroke-width="18" stroke-linecap="round"/>
+  </g>
+</svg>

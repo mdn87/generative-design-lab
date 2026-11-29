@@ -1,0 +1,10 @@
+Use case: ads-marketing
+Asset type: 1024 x 1536 portrait event poster
+Primary request: Create a complete polished poster for the synthetic Night Shift Systems event.
+Subject: One abstract retro control machine made from dials, switches, signal arcs, punched shapes, and hard offset shadows; no people.
+Style/medium: Warm tactile screen-printed retro-interface poster, controlled mechanical hierarchy, restrained paper grain.
+Composition/framing: Reserve the upper area for the event title, place the abstract machine centrally, and reserve the bottom area for date and venue.
+Color palette: Warm paper neutral, deep ink navy, burnt orange, mustard, muted teal, and pale blue.
+Text (verbatim): "SIGNAL / NOISE"; "DESIGN SYSTEMS AFTER DARK"; "OCT 17 · 7 PM"; "ORBIT HALL · DETROIT".
+Constraints: Render every quoted string exactly once and verbatim; clear hierarchy; no other words, letters, numbers, logo, or watermark.
+Avoid: People, faces, low-contrast type, uncontrolled novelty fonts, fake distress over text, photographic realism.

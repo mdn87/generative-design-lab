@@ -1,0 +1,312 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0018-003",
+  "experiment_id": "EXP-0018",
+  "iteration": 3,
+  "status": "partial",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {
+    "provider": "openai",
+    "model": "gpt-6-astra",
+    "model_revision": null,
+    "deployment": "other"
+  },
+  "environment": {
+    "hardware": "redacted-machine-name",
+    "software": [
+      "codex-cli 0.162.1",
+      "Python 3.14.3",
+      "revision_loop_probe.py 0.1.0, equivalent synthetic MCP probe; Kiln not installed"
+    ],
+    "operating_system": "Windows-11-10.0.26300-SP0",
+    "instance_type": null,
+    "notes": "Local CLI using existing login; this audit did not run Fusion."
+  },
+  "workflow": {
+    "name": "session capability audit",
+    "version": "0.1.0-draft",
+    "hash": "df67d81f5fcb652db3acd7826de6be80f6b9e5e8327c6c4b2bf597fd4d864e3b",
+    "files": [
+      "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/run_revision_audit.py",
+      "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/revision_loop_probe.py",
+      "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/source-receipt.json"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/initial/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "0d5e77936085cae044dd865bcb1e0a14f248a1042d55abe6fb72eab437cea411",
+    "notes": "The recovery process received only its own prompt and the durable workspace record; prompts and source copies are immutable run evidence."
+  },
+  "parameters": {
+    "scope": "capability_audit_only",
+    "effort": "max",
+    "transport": "mcp-stdio",
+    "audit_id": "ASCA-0018-003",
+    "preferred_image_route": "mcp-image",
+    "probe_results": {
+      "image-delivery-mcp": "pass",
+      "image-delivery-file": "pass",
+      "structured-tool-arguments": "pass",
+      "progress-record-resume": "fail",
+      "result-size-budget": "pass"
+    },
+    "usage_by_session": {
+      "initial": {
+        "input_tokens": 210223,
+        "cached_input_tokens": 188288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2330,
+        "reasoning_output_tokens": 1304
+      },
+      "resume": {
+        "input_tokens": 169781,
+        "cached_input_tokens": 149120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1074,
+        "reasoning_output_tokens": 783
+      }
+    }
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "harness_model_or_probe_permissions",
+    "from": "Earlier recorded audit configuration",
+    "to": "codex / gpt-6-astra / RUN-0018-003",
+    "reason": "Audit each available pair; preserve permission failures and test scoped corrections in new runs."
+  },
+  "input_assets": [
+    {
+      "role": "synthetic file-image probe",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/probe-evidence/native.png",
+      "media_type": "image/png",
+      "status": "available",
+      "sha256": "8faf6f75c5579e16d8ba5fba41089d000ede513164152535b535ee82aa325a4b"
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/adjudication.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "dc7a79f921f3c9d43f6aac0991bfe33b8499c28b204334226a8227c7aee99d4f",
+      "byte_size": 3604
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/capability-audit.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "42910c45c1b9b64c31fc53280ac37f592f6d82dfb1a57604a2c73a7308e3a400",
+      "byte_size": 7186
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/initial/execution.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "5035d88ae7534d39748d9e2b6be99441fae7afada1c88186066e471a3c44b39b",
+      "byte_size": 1938
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/initial/prompt.txt",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "0d5e77936085cae044dd865bcb1e0a14f248a1042d55abe6fb72eab437cea411",
+      "byte_size": 1900
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/initial/stderr.txt",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_size": 0
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/initial/stdout.jsonl",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "47cb2938089694d8dc522aa6d8fa28685260f53a7ba4527596b4f8325c6a8274",
+      "byte_size": 190726
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/mcp.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "477a44b7146b0c07bc7ccc673b2f900e6c3644f812204544e6b8c5bffd881a0d",
+      "byte_size": 611
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/probe-evidence/mcp-1514bee303ff9e36.expected.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "4a0308e90b76e01bf6f2c407bb6a977f42029406b64e92bcc9288896cf1a69dd",
+      "byte_size": 176
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/probe-evidence/mcp-1514bee303ff9e36.png",
+      "media_type": "image/png",
+      "status": "available",
+      "sha256": "4184f8b72a4664f5cc85728e4c966daff2c8ca68481e1f195673d3d509165154",
+      "byte_size": 8636
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/probe-evidence/native.expected.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "523a6a8c3aabe09df46d17b56bd6b4dea8152f279c47e0c200b5cff33b59c35c",
+      "byte_size": 174
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/probe-evidence/native.png",
+      "media_type": "image/png",
+      "status": "available",
+      "sha256": "8faf6f75c5579e16d8ba5fba41089d000ede513164152535b535ee82aa325a4b",
+      "byte_size": 7808
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/probe-evidence/result-6793e7faf656fae1.txt",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "bed54537131541ccefc03f327b190b68f5c87aa54b6ae12e3cc3cb0bfde0b8c3",
+      "byte_size": 8192
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/probe-evidence/result-b113473e2232da8f.txt",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "363a33b564c602b803b14c955ec11642e72aaee5988ef508fe982cc5ba9777fa",
+      "byte_size": 32768
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/probe-evidence/result-d9456c6d67d8e2cb.txt",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "bab94361a99b1f57584455a5ec4cca244675f02a88693bef02e0f2c2b6dbd3ca",
+      "byte_size": 131072
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/probe-evidence/result-de19a10a14da5333.txt",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "a4427ffa052cc18448a3dadd82dcc376256ff4fdad06883d9ad847d050f8e73f",
+      "byte_size": 1024
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/probe-evidence/tool-calls.jsonl",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "5ba576dfd9b2f09d87e9ae787122bb0e7b2b7c826a51447bdfaf1d5d23f75dc4",
+      "byte_size": 2788
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/progress-before-resume.md",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "c0688faf394e4ee70f4bb09e23bf540b753bcacf6a45693b1c899757161c11ed",
+      "byte_size": 423
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/resume/execution.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "e517e92963d80aad683f43ed8638ce47a78353cb5ace7cf35b37e78a0e416066",
+      "byte_size": 1937
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/resume/prompt.txt",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "72a98558ef6bdc986dc28c7145f9b766607828148e7b8cb92b1258c95e7bf391",
+      "byte_size": 386
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/resume/stderr.txt",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "5a56859593b1fb8fe36766295cf2ac63636cf05611e932c546566aa5b346932d",
+      "byte_size": 1007
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/resume/stdout.jsonl",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "6bdf5613b80e47b7acfb26ec1b1be0616a657ba043b57fddc28612e4bbc4b8b0",
+      "byte_size": 654
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/revision_loop_probe.py",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "c6e4e4e43e07634e449379884358d038f8abeec98b100d21090194453801ba31",
+      "byte_size": 10011
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/run_revision_audit.py",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "7b1a79bf0c97258e08a0dc573ac61cdcde701a12f04ca2f7d597aaffe93a69f1",
+      "byte_size": 9818
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/setup.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "42ec50f790b66151b4892984d4dc61124ceb8ddf1f62ee5a0cbec4b2b3106012",
+      "byte_size": 1259
+    },
+    {
+      "role": "audit evidence",
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/source-receipt.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "df67d81f5fcb652db3acd7826de6be80f6b9e5e8327c6c4b2bf597fd4d864e3b",
+      "byte_size": 276
+    }
+  ],
+  "timing": {
+    "started_at": "2026-10-13T06:17:57.563450+00:00",
+    "ended_at": "2026-10-13T06:20:49.063482+00:00",
+    "duration_seconds": 171.47265580002568
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "The Codex CLI did not expose a monetary cost.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": {
+    "category": "tooling",
+    "message": "Fresh-session shell reading was denied by execution policy; recovery failed for this configuration.",
+    "evidence_refs": [
+      "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/runs/RUN-0018-003/capability-audit.json"
+    ],
+    "recoverable": true
+  },
+  "notes": "Audit execution only. No seeded correction, accepted CAD revision, experimental comparison, capability promotion, or human verdict is claimed."
+}

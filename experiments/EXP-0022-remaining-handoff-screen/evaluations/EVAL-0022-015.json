@@ -1,0 +1,46 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0022-015",
+  "experiment_id": "EXP-0022",
+  "run_id": "RUN-0022-015",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Frozen case evaluator",
+    "provider": null,
+    "model": null,
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "handoff",
+      "score": null,
+      "verdict": "pass",
+      "observations": [
+        "Checks that passed include frozen_check_01, frozen_check_02, frozen_check_03, frozen_check_04, frozen_check_05, frozen_check_06, frozen_check_07.",
+        "The evaluator left these checks unscored — frozen_check_08."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-015.json"
+      ],
+      "confidence": 1
+    }
+  ],
+  "overall": {
+    "recommendation": "inconclusive",
+    "confidence": 0,
+    "summary": "The automated check results describe the first submitted artifacts. Only the reviewer can judge visual preference.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "One attempt per method. The frozen evaluator cannot establish repeatability or human preference.",
+    "A null case check is unscored. Confidence in the criterion refers only to the reported gate states."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-015.json"
+  ],
+  "created_at": "2026-11-21T08:03:45.749295Z"
+}

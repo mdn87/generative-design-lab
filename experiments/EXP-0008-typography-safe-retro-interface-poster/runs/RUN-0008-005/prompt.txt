@@ -1,0 +1,9 @@
+Use case: ads-marketing
+Asset type: text-free 1024 x 1536 portrait poster background for later conventional typography
+Primary request: Regenerate only the imagery and atmosphere for the synthetic Night Shift Systems poster, correcting the lower protected-zone intrusion in RUN-0008-002.
+Subject: One abstract retro control machine made from dials, switches, signal arcs, punched shapes, and hard offset shadows; no people.
+Style/medium: Warm tactile screen-printed retro-interface illustration, controlled mechanical rhythm, restrained paper grain.
+Composition/framing: Keep headline zone x=80..944, y=80..480 as quiet warm paper negative space. Place the complete machine inside x=120..904, y=500..1180. Every machine body, panel, control, dial, slider, cable, arc, disk, shadow, and decorative shape must end above y=1200. Keep details zone x=80..944, y=1240..1456 genuinely empty warm paper negative space in the generated bitmap, not covered, blurred, or faded behind a panel. The bottom 19 percent of the canvas must contain only warm paper texture with no subject geometry. Leave a clear paper gap between the machine and the details zone.
+Color palette: Warm paper neutral, deep ink navy, burnt orange, mustard, muted teal, and pale blue.
+Constraints: No letters, words, numbers, glyphs, logos, labels, signage, captions, interface text, or watermark anywhere. Do not place any object, shadow, arc, line, disk, control, or decorative mark in either protected type zone.
+Avoid: People, faces, typography, text-like marks, fake distress in protected zones, photographic realism, any machine extension into the bottom fifth of the canvas.

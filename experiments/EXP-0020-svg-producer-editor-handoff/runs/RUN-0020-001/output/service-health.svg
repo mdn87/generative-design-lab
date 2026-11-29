@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-labelledby="title desc">
+<title id="title">Northstar Relay service health illustration</title>
+<desc id="desc">Three system status cards connected through a central pulse, with two success states and one attention state.</desc>
+<g id="canvas"><rect x="0" y="0" width="1254" height="1254" fill="#FCF9F4"/></g>
+<g id="service-health-asset">
+<g id="service-card-top">
+<g id="service-card-top-shell">
+<rect x="324" y="86" width="634" height="190" fill="#DCE7F3" rx="56" ry="56" id="service-card-top-shell-shadow"/>
+<rect x="310" y="70" width="634" height="190" fill="#FFFFFF" rx="56" ry="56" stroke="#123269" stroke-width="7" id="service-card-top-shell-surface"/>
+</g>
+<g id="status-success-406-165">
+<circle cx="406" cy="165" r="64" fill="#16A497"/>
+<circle cx="406" cy="165" r="42" fill="#FFFFFF"/>
+<circle cx="406" cy="165" r="36" fill="#16A497"/>
+<path d="M 382 165 L 401 184 L 436 140" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" id="check-406-165"/>
+</g>
+<g id="placeholder-bars-500-122">
+<rect x="500" y="122" width="195" height="20" fill="#16A497" rx="10" ry="10"/>
+<rect x="500" y="171" width="160" height="16" fill="#B9CBE1" rx="8" ry="8"/>
+<circle cx="511" cy="215" r="10" fill="#B9CBE1"/>
+<rect x="535" y="207" width="92" height="16" fill="#B9CBE1" rx="8" ry="8"/>
+</g>
+<g id="state-track-872-128">
+<rect x="829" y="93" width="86" height="118" fill="#E8F0F9" rx="22" ry="22"/>
+<circle cx="872" cy="128" r="13" fill="#16A497" stroke="#123269" stroke-width="5" id="state-success-terminal-1-872-128"/>
+<path d="M 872 141 L 872 158" fill="none" stroke="#123269" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" id="state-success-link-1-872-128"/>
+<circle cx="872" cy="171" r="13" fill="#16A497" stroke="#123269" stroke-width="5" id="state-success-terminal-2-872-128"/>
+<path d="M 872 184 L 872 201" fill="none" stroke="#123269" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" id="state-success-link-2-872-128"/>
+<circle cx="872" cy="214" r="13" fill="#16A497" stroke="#123269" stroke-width="5" id="state-success-terminal-3-872-128"/>
+</g>
+</g>
+<path d="M 627 260 L 627 312" fill="none" stroke="#123269" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" id="top-connector"/>
+<g id="central-pulse">
+<circle cx="639" cy="452" r="126" fill="#DCE7F3"/>
+<circle cx="627" cy="438" r="126" fill="#E8F0F9" stroke="#123269" stroke-width="7"/>
+<path d="M 492 438 L 558 438 L 579 405 L 608 476 L 642 358 L 674 492 L 705 414 L 726 438 L 762 438" fill="none" stroke="#123269" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" id="pulse-signal"/>
+</g>
+<path d="M 627 564 L 627 624" fill="none" stroke="#123269" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" id="middle-connector"/>
+<g id="service-card-attention">
+<g id="service-card-attention-shell">
+<rect x="324" y="640" width="634" height="190" fill="#DCE7F3" rx="56" ry="56" id="service-card-attention-shell-shadow"/>
+<rect x="310" y="624" width="634" height="190" fill="#FFFFFF" rx="56" ry="56" stroke="#123269" stroke-width="7" id="service-card-attention-shell-surface"/>
+</g>
+<g id="status-attention-406-719">
+<circle cx="406" cy="719" r="64" fill="#FFAB16"/>
+<circle cx="406" cy="719" r="42" fill="#FFFFFF"/>
+<circle cx="406" cy="719" r="36" fill="#FFAB16"/>
+<g id="attention-mark-406-719">
+<path d="M 406 689 L 406 729" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="406" cy="753" r="7" fill="#FFFFFF"/>
+</g>
+</g>
+<g id="placeholder-bars-500-676">
+<rect x="500" y="676" width="195" height="20" fill="#FFAB16" rx="10" ry="10"/>
+<rect x="500" y="725" width="160" height="16" fill="#B9CBE1" rx="8" ry="8"/>
+<circle cx="511" cy="769" r="10" fill="#B9CBE1"/>
+<rect x="535" y="761" width="92" height="16" fill="#B9CBE1" rx="8" ry="8"/>
+</g>
+<g id="state-track-872-682">
+<rect x="829" y="647" width="86" height="118" fill="#E8F0F9" rx="22" ry="22"/>
+<circle cx="872" cy="682" r="13" fill="#FFAB16" stroke="#123269" stroke-width="5" id="state-attention-terminal-1-872-682"/>
+<path d="M 872 695 L 872 712" fill="none" stroke="#123269" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" id="state-attention-link-1-872-682"/>
+<circle cx="872" cy="725" r="13" fill="#E8F0F9" stroke="#123269" stroke-width="5" id="state-attention-terminal-2-872-682"/>
+<path d="M 872 738 L 872 755" fill="none" stroke="#123269" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" id="state-attention-link-2-872-682"/>
+<circle cx="872" cy="768" r="13" fill="#E8F0F9" stroke="#123269" stroke-width="5" id="state-attention-terminal-3-872-682"/>
+</g>
+</g>
+<path d="M 627 814 L 627 868" fill="none" stroke="#123269" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" id="bottom-connector"/>
+<g id="service-card-bottom">
+<g id="service-card-bottom-shell">
+<rect x="324" y="884" width="634" height="190" fill="#DCE7F3" rx="56" ry="56" id="service-card-bottom-shell-shadow"/>
+<rect x="310" y="868" width="634" height="190" fill="#FFFFFF" rx="56" ry="56" stroke="#123269" stroke-width="7" id="service-card-bottom-shell-surface"/>
+</g>
+<g id="status-success-406-963">
+<circle cx="406" cy="963" r="64" fill="#16A497"/>
+<circle cx="406" cy="963" r="42" fill="#FFFFFF"/>
+<circle cx="406" cy="963" r="36" fill="#16A497"/>
+<path d="M 382 963 L 401 982 L 436 938" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" id="check-406-963"/>
+</g>
+<g id="placeholder-bars-500-920">
+<rect x="500" y="920" width="195" height="20" fill="#16A497" rx="10" ry="10"/>
+<rect x="500" y="969" width="160" height="16" fill="#B9CBE1" rx="8" ry="8"/>
+<circle cx="511" cy="1013" r="10" fill="#B9CBE1"/>
+<rect x="535" y="1005" width="92" height="16" fill="#B9CBE1" rx="8" ry="8"/>
+</g>
+<g id="state-track-872-926">
+<rect x="829" y="891" width="86" height="118" fill="#E8F0F9" rx="22" ry="22"/>
+<circle cx="872" cy="926" r="13" fill="#16A497" stroke="#123269" stroke-width="5" id="state-success-terminal-1-872-926"/>
+<path d="M 872 939 L 872 956" fill="none" stroke="#123269" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" id="state-success-link-1-872-926"/>
+<circle cx="872" cy="969" r="13" fill="#16A497" stroke="#123269" stroke-width="5" id="state-success-terminal-2-872-926"/>
+<path d="M 872 982 L 872 999" fill="none" stroke="#123269" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" id="state-success-link-2-872-926"/>
+<circle cx="872" cy="1012" r="13" fill="#16A497" stroke="#123269" stroke-width="5" id="state-success-terminal-3-872-926"/>
+</g>
+</g>
+</g>
+</svg>

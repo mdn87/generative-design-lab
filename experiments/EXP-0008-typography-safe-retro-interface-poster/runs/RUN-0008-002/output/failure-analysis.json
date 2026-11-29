@@ -1,0 +1,25 @@
+{
+  "record_type": "failure_analysis",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0008",
+  "run_id": "RUN-0008-002",
+  "classification": "renderer_typography_fitting",
+  "observed_behavior": "The SVG contained the exact headline text node, but the rendered poster clipped the end of SIGNAL / NOISE beyond the right canvas edge.",
+  "root_cause": "RSVG 2.40.20 ignored the SVG textLength fitting instruction. Arial Black at 126 points measured 1092 pixels before letter spacing, exceeding the available headline width even though textLength requested 790 pixels.",
+  "failed_artifacts": {
+    "poster-layout.svg": {
+      "sha256": "218dd36fa2bf227afaac2bd6b6176aa4832970c3fe7dc1061c28677940d69ea8",
+      "byte_size": 2130
+    },
+    "final-poster-preview.png": {
+      "sha256": "31b292afda04063f427f1cf31d194f934e4a3bfc705d2111e661426ab3e0177a",
+      "byte_size": 1540769
+    },
+    "typography-manifest.json": {
+      "sha256": "449b78bffbe258328f8d217231598beb82dd9f4a2a9b460cd8d3a382847f4d65",
+      "byte_size": 1990
+    }
+  },
+  "superseded_by": "RUN-0008-003",
+  "corrective_action": "Use the measured 800 pixel Arial Narrow Bold headline width and remove unsupported textLength fitting."
+}

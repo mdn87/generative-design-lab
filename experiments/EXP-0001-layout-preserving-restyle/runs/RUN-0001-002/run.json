@@ -1,0 +1,87 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0001-002",
+  "experiment_id": "EXP-0001",
+  "iteration": 2,
+  "status": "completed",
+  "source_system": "hosted_service",
+  "source_record": null,
+  "generator": {
+    "provider": "OpenAI",
+    "model": "Codex built-in image generation (exact model unknown)",
+    "model_revision": null,
+    "deployment": "hosted_api"
+  },
+  "environment": {
+    "hardware": "",
+    "software": [
+      "Codex built-in image generation"
+    ],
+    "operating_system": "",
+    "instance_type": null,
+    "notes": "The built-in service did not expose hardware, model revision, or operating-system details."
+  },
+  "workflow": {
+    "name": "Codex built-in prompt-only image edit",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "89fbe20f6a1e74dce619e6b3e338cf76f93786f516d964b1b426621e2deaf854",
+    "notes": "Run-specific prompt evidence. No separate negative prompt was used."
+  },
+  "parameters": {
+    "visual_style_references_included": false,
+    "masks_included": false,
+    "output_count": 1
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "generation_control_method",
+    "from": "uncontrolled preliminary ChatGPT-assisted result",
+    "to": "source image plus written art direction; no visual style references or masks",
+    "reason": "Create a fully captured prompt-only comparison before adding visual reference control."
+  },
+  "input_assets": [
+    {
+      "role": "edit-target-and-layout-reference",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006.jpg",
+      "media_type": "image/jpeg",
+      "status": "external",
+      "sha256": "e4702fcce191521d7d54a9e184c82aae0227b69e886ba8d5f5bc0ba5bb13a053",
+      "external_location": "Local experiment workspace; redistribution clearance is not recorded.",
+      "byte_size": 288899,
+      "notes": "The only visual input supplied to the generation call."
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "prompt-only-candidate",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-002/output/prompt-only.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "8598a8ab364656870f3cfdbe5a37bcc91044f6ae7a00c428bb6044bbee20fc31",
+      "external_location": "Local experiment workspace; generated derivative is not cleared for redistribution.",
+      "byte_size": 2378861,
+      "notes": "Single 1672 x 941 output from the built-in image-generation call; no post-generation edits."
+    }
+  ],
+  "timing": {
+    "started_at": null,
+    "ended_at": null,
+    "duration_seconds": 33.6
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Fully captured prompt-only transformation. The observed duration is tool-call wall time and includes service overhead. Exact model revision, seed, and direct cost were not exposed."
+}

@@ -1,0 +1,144 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0010",
+  "title": "Fixed-Geometry Product Lighting and Material Variant",
+  "slug": "fixed-geometry-product-lighting-material-variant",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Can a generative image edit change only the Aster Sense Mini lighting and shell material while preserving source-authoritative geometry, camera, crop, and feature placement?",
+  "design_problem": "Create one controlled nocturnal material-and-lighting variant from the accepted EXP-0009 product render and measure whether any product or camera geometry changes.",
+  "intended_deliverable": "Immutable source snapshot, edited variant, registered side-by-side and difference evidence, hashes, timing, failure analysis, and advisory cross-review.",
+  "hypothesis": "Explicit immutable-geometry constraints will preserve the source silhouette and feature placement while changing shell material and studio lighting.",
+  "baseline": {
+    "type": "existing_asset",
+    "description": "The fully opaque 1254 x 1254 rough-CAD-guided product render from RUN-0009-002 is the pixel-authoritative geometry, camera, crop, and feature baseline.",
+    "measured": true,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": 0,
+      "quality_notes": "The source contains one display, one orange knob, five front vents, one right-side USB-C port, a rear-high rounded wedge, and a three-quarter front-right studio camera."
+    },
+    "artifact_refs": [
+      {
+        "role": "immutable-source-product-render",
+        "path": "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+        "media_type": "image/png",
+        "status": "external",
+        "sha256": "eee6f7bd3bcf8692746774a4ee7538608d279c01a157fa64535ebff45e7bd15d",
+        "external_location": "Local experiment workspace; immutable source snapshot is retained outside git by default.",
+        "byte_size": 1511445,
+        "notes": "Byte-identical snapshot of RUN-0009-002 service-native output."
+      }
+    ],
+    "notes": "No conventional 3D relighting or material-replacement labor baseline was captured."
+  },
+  "constraints": [
+    "Use the immutable EXP-0009 source snapshot as the only product reference and preserve it unchanged.",
+    "Change only the shell from matte warm-white polymer to fine bead-blasted charcoal anodized aluminum and the studio lighting from warm high-key to restrained cool low-key.",
+    "Keep the orange knob material/color and blank smoked display unchanged.",
+    "Preserve exact canvas size, product pixel position, outer silhouette, perspective, camera, crop, body proportions, corner radii, and grounded pose.",
+    "Preserve exactly one display, one knob, five front vents, and one right-side USB-C port at the same relative positions and sizes.",
+    "Do not add, remove, move, resize, mirror, rotate, reconstruct, or reinterpret any product feature.",
+    "Do not add text, logo, UI, glow, extra seam, port, control, prop, person, cable, or environment.",
+    "Preserve source and variant hashes, dimensions, timing, cost availability, edit prompt, and visual failures without retouching the generated variant."
+  ],
+  "variables": {
+    "independent": ["Shell material and studio lighting direction."],
+    "controlled": ["Source bitmap", "Canvas", "Product silhouette", "Feature inventory", "Feature placement", "Camera and crop", "Product pose", "Orange knob", "Blank display", "No-text and no-prop exclusions", "Evaluation rubric"],
+    "dependent": ["Silhouette drift", "Camera or crop drift", "Feature count and placement drift", "Material-change clarity", "Lighting-change clarity", "New artifacts", "Source-to-variant pixel correspondence", "Timing and direct cost availability"]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "The variant preserves source-authoritative outer geometry, camera, crop, and pose.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Registered source/variant review finds no meaningful outer-silhouette, corner, camera, scale, crop, pose, or perspective drift; composition fidelity scores at least 3 out of 4.",
+      "evidence_needed": "Immutable source, variant, matched-dimension side-by-side/difference evidence, and independent reviews.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "The variant preserves the complete feature inventory and placement.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "One display, one orange knob, exactly five front vents, and one right-side USB-C port remain at the same apparent locations and sizes, with no added or removed product feature.",
+      "evidence_needed": "Source, variant, registered comparison evidence, and independent feature review.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "The requested material and lighting change is clear without altering protected product materials.",
+      "category": "style",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Reviewers identify a fine bead-blasted charcoal aluminum shell and restrained cool low-key studio lighting while the orange knob and blank smoked display retain their source material identities; style control scores at least 3 out of 4.",
+      "evidence_needed": "Source, prompt, variant, and independent material/lighting review.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "The variant introduces no visible defect, text, or unintended function.",
+      "category": "defects",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Artifact severity scores at least 3 out of 4 with no text, logo, display UI, glow, extra seam, extra control, prop, or reconstruction artifact.",
+      "evidence_needed": "Full-resolution variant and independent reviews.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "Output integrity and edit provenance remain explicit.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Source and variant dimensions, channels, opacity, hashes, timing, model availability, direct cost availability, and zero post-generation retouch are recorded without estimates; source bytes remain unchanged.",
+      "evidence_needed": "Run record, prompt, source snapshot, output manifest, and hashes.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": ["CAP-0005"],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "immutable-source-product-render",
+      "path": "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "eee6f7bd3bcf8692746774a4ee7538608d279c01a157fa64535ebff45e7bd15d",
+      "external_location": "Local experiment workspace; immutable source snapshot is retained outside git by default.",
+      "byte_size": 1511445,
+      "notes": "Byte-identical source imported from RUN-0009-002 with ownership retained by that run."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Generative material-and-lighting edit with immutable-geometry constraints",
+      "changed_variable": "Warm-white polymer/high-key studio to charcoal aluminum/cool low-key studio",
+      "purpose": "Test whether a whole-image generative edit can vary art direction without changing product or camera geometry."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "The hosted edit produced a strong charcoal-metal, cool low-key concept variant while preserving the exact visible inventory of one blank display, one orange knob, five front vents, and one right-side USB-C port.",
+    "All reviewers found the broad wedge, camera family, crop, pose, hierarchy, and protected material identities semantically consistent with the source.",
+    "Two of three reviewers still rejected exact fixed-geometry production use because registered evidence shows thin reconstruction residuals around the outer silhouette, display, knob, vents, and port; semantic identity is not pixel-authoritative geometry preservation.",
+    "The fine bead-blasted material direction reads as charcoal metal, but its coarse organic grain is less controlled than the requested industrial bead-blast finish.",
+    "The flattened RGB result is useful for concept review but provides no mask, layers, geometry, camera data, or material passes for correcting protected-edge drift.",
+    "ImageMagick-derived PNGs initially retained time metadata, causing hash changes between executions; stripping derived metadata made two consecutive comparison builds byte-identical while primary source and variant hashes remained unchanged.",
+    "No human verdict, capability advancement, or technique promotion follows from the advisory consensus."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/conclusion.md",
+  "next_action": "Repeat the same material and lighting change through a hard-mask or source-authoritative compositing workflow, then compare protected contour pixels and downstream editability against this whole-frame baseline.",
+  "tags": ["product-visualization", "lighting-variant", "material-variant", "geometry-preservation", "image-edit", "autonomous-cross-review"]
+}

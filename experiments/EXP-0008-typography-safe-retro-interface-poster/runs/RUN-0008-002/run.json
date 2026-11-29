@@ -1,0 +1,96 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0008-002",
+  "experiment_id": "EXP-0008",
+  "iteration": 2,
+  "status": "failed",
+  "source_system": "hosted_service",
+  "source_record": null,
+  "generator": {"provider": "OpenAI plus Python standard library and ImageMagick", "model": "built-in image generation plus deterministic SVG type composition", "model_revision": null, "deployment": "hosted_api"},
+  "environment": {
+    "hardware": "",
+    "software": ["Codex built-in image generation", "Python 3.14.3", "ImageMagick 7.1.2-0 Q16-HDRI x64", "RSVG 2.40.20 SVG delegate"],
+    "operating_system": "Windows 11 plus hosted service",
+    "instance_type": null,
+    "notes": "The generated background succeeded. The local renderer ignored SVG textLength during final composition, so the intended poster handoff failed."
+  },
+  "workflow": {
+    "name": "Image-only generation with conventional typography finish",
+    "version": "1.0.0",
+    "hash": "b620d7f8f8f7943f2a72cf7c2b7f8fad22f907e2ff30dc51ac5f135a42682296",
+    "files": ["experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/native/compose_poster.py"]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "14e5b875f81a9dcdcfa231a9b0a58277dc3153746899c95f2c37f006cb3d02d1",
+    "notes": "The exact image-only request belongs to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {"canvas_width_pixels": 1024, "canvas_height_pixels": 1536, "generation_tool_wall_time_seconds": 26.5, "composition_duration_seconds": 1.2880727, "headline_fit_mechanism": "SVG textLength", "bitmap_edits": 0},
+  "seed": null,
+  "changed_variable": {"name": "typography ownership", "from": "image model", "to": "deterministic SVG text layer", "reason": "Test protected type zones and editable conventional typography"},
+  "input_assets": [],
+  "output_assets": [
+    {
+      "role": "text-free-generated-background",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/text-free-background.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "bcde0380dabb1798f88d3b5556b0126afdeba71ef63f3d9e16039918f0888b90",
+      "external_location": "Local experiment workspace; generated bitmap is retained outside git by default.",
+      "byte_size": 2157892,
+      "notes": "Valid image-only source evidence preserved unchanged for the corrective runs."
+    },
+    {
+      "role": "failed-editable-layout",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/poster-layout.svg",
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "218dd36fa2bf227afaac2bd6b6176aa4832970c3fe7dc1061c28677940d69ea8",
+      "external_location": null,
+      "byte_size": 2130,
+      "notes": "Contains exact editable copy but relies on textLength, which the installed RSVG delegate ignored."
+    },
+    {
+      "role": "failed-preview",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/final-poster-preview.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "31b292afda04063f427f1cf31d194f934e4a3bfc705d2111e661426ab3e0177a",
+      "external_location": "Local experiment workspace; failed preview is retained outside git by default.",
+      "byte_size": 1540769,
+      "notes": "Headline clips beyond the right canvas edge even though the SVG text node is exact."
+    },
+    {
+      "role": "typography-manifest",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/typography-manifest.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "449b78bffbe258328f8d217231598beb82dd9f4a2a9b460cd8d3a382847f4d65",
+      "external_location": null,
+      "byte_size": 1990,
+      "notes": "Pre-render assumptions and typography inventory from the failed composition."
+    },
+    {
+      "role": "failure-analysis",
+      "path": "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/failure-analysis.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "da89d891c2069ad315e74c0e642006ba2c4a38cccdf89c135f04ec5390b31dfe",
+      "external_location": null,
+      "byte_size": 1210,
+      "notes": "Preserved diagnosis and corrective decision for RUN-0008-003."
+    }
+  ],
+  "timing": {"started_at": "2026-08-23T07:37:41.9149900Z", "ended_at": "2026-08-23T07:37:43.2030627Z", "duration_seconds": 1.2880727},
+  "cost": {"amount": null, "currency": "USD", "basis": "Direct built-in image-generation cost was not exposed; local composition used installed tooling.", "estimated": false},
+  "manual_interventions": [],
+  "error": {
+    "category": "production_integration",
+    "message": "RSVG 2.40.20 ignored SVG textLength, leaving the natural 126 pt Arial Black headline wider than its protected zone and clipping it beyond the canvas.",
+    "evidence_refs": ["experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/failure-analysis.json", "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/final-poster-preview.png"],
+    "recoverable": true
+  },
+  "notes": "The text-free background is useful source evidence, but the intended final poster failed its render gate. RUN-0008-003 supersedes only the composition attempt; the generated pixels were not changed."
+}

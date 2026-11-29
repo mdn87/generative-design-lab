@@ -1,0 +1,88 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0002-002",
+  "experiment_id": "EXP-0002",
+  "iteration": 2,
+  "status": "completed",
+  "source_system": "hosted_service",
+  "source_record": null,
+  "generator": {
+    "provider": "OpenAI",
+    "model": "Codex built-in image generation (exact model unknown)",
+    "model_revision": null,
+    "deployment": "hosted_api"
+  },
+  "environment": {
+    "hardware": "",
+    "software": [
+      "Codex built-in image generation"
+    ],
+    "operating_system": "",
+    "instance_type": null,
+    "notes": "The built-in service did not expose hardware, model revision, or operating-system details."
+  },
+  "workflow": {
+    "name": "Codex built-in preservation-first background replacement",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "93287369585aa49153c67de96be4cf8c9111c01dfdeab1ebd880b39c5c5ca1cc",
+    "notes": "Run-specific prompt evidence. No separate negative prompt was used."
+  },
+  "parameters": {
+    "source_image_count": 1,
+    "masks_included": false,
+    "output_count": 1,
+    "explicit_preservation_hierarchy": true
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "prompt_control_method",
+    "from": "general_background_replacement",
+    "to": "preservation_first_background_replacement",
+    "reason": "Test whether explicit source authority and feature constraints improve fidelity."
+  },
+  "input_assets": [
+    {
+      "role": "edit-target",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-004.jpg",
+      "media_type": "image/jpeg",
+      "status": "external",
+      "sha256": "2a427f1875bfdb85476cb8f807dba9383d837e9fbf399ed391f92c58baa2f5d0",
+      "external_location": "Local experiment workspace; redistribution clearance is not recorded.",
+      "byte_size": 231691,
+      "notes": "Source-authoritative Beni advertisement supplied in the existing input directory."
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "preservation-first-background-replacement-candidate",
+      "path": "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-002/output/preservation-first-background-replacement.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "672d7551b0bcb303807dd3ee931f7e52ab17288073483dc799fd92d1a05ff39a",
+      "external_location": "Local experiment workspace; generated derivative is not cleared for redistribution.",
+      "byte_size": 2240669,
+      "notes": "Single output from the built-in image-generation call; no post-generation edits."
+    }
+  ],
+  "timing": {
+    "started_at": null,
+    "ended_at": null,
+    "duration_seconds": 21.3
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "The observed duration is tool-call wall time and includes service overhead. Exact model revision, seed, and direct cost were not exposed."
+}

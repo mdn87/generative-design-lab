@@ -1,0 +1,32 @@
+{
+  "record_type": "technique",
+  "schema_version": "1.0.0",
+  "id": "TECH-0000",
+  "title": "Replace with technique title",
+  "slug": "replace-with-slug",
+  "status": "candidate",
+  "description": "",
+  "model_agnostic_principle": "",
+  "problem_classes": [],
+  "works_for": [],
+  "constraints": [],
+  "workflow_summary": [],
+  "implementation_variants": [],
+  "failure_modes": [],
+  "evidence": {
+    "experiment_ids": [],
+    "run_ids": [],
+    "evaluation_ids": []
+  },
+  "promotion": {
+    "requirements_met": [],
+    "approved_by": null,
+    "approved_at": null,
+    "rationale": ""
+  },
+  "human_approved": false,
+  "last_verified": null,
+  "next_retest": null,
+  "notes_file": "techniques/TECH-0000-replace-with-slug/notes.md",
+  "tags": []
+}

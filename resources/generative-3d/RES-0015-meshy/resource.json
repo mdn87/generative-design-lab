@@ -1,0 +1,78 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0015",
+  "name": "Meshy",
+  "category": "generative-3d",
+  "resource_type": "hosted-service",
+  "status": "planned-test",
+  "summary": "Hosted text-to-3D, image-to-3D, texturing, remeshing, rigging, animation, API, and agent integration platform.",
+  "roles": [
+    "3d-generation-backend",
+    "image-to-3d",
+    "text-to-3d",
+    "remesh",
+    "rigging",
+    "api-backend"
+  ],
+  "modalities": [
+    "3d",
+    "image"
+  ],
+  "access": {
+    "delivery": [
+      "web",
+      "api",
+      "mcp"
+    ],
+    "commercial_model": "credit-based",
+    "local_execution": false,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "commercial-proprietary",
+    "code_license": null,
+    "model_license": "Hosted service terms",
+    "asset_license": "Output rights depend on current plan and terms",
+    "requires_review": true,
+    "notes": "Record plan, model revision, retention policy, and current terms for every test."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://www.meshy.ai/",
+      "kind": "official"
+    },
+    {
+      "label": "Documentation",
+      "url": "https://docs.meshy.ai/en",
+      "kind": "docs"
+    },
+    {
+      "label": "API documentation",
+      "url": "https://docs.meshy.ai/en/api/image-to-3d",
+      "kind": "docs"
+    }
+  ],
+  "candidate_use_cases": [
+    "Fast 3D concept asset generation.",
+    "Compare downstream cleanup, topology, and print readiness.",
+    "Potential API backend for a future workbench."
+  ],
+  "known_risks": [
+    "Marketing claims do not establish production-ready topology.",
+    "Cloud upload, asset retention, and commercial terms require review."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "generative-3d",
+    "hosted-service",
+    "image"
+  ]
+}

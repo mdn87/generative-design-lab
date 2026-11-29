@@ -1,0 +1,6 @@
+Assembly recipe (no generation prompt; deterministic local pipeline). See assets/output/build_deliverable.py.
+1. Cover-crop the AI backdrop to 1600x900.
+2. Trim + scale the transparent AI subject to 700px height; add a soft synthetic drop shadow from its alpha.
+3. Render the conventional editable type-overlay.svg (real vector headline/subhead/CTA + legibility scrim).
+4. Composite: backdrop -> shadowed subject (SouthEast +80+24) -> type/scrim overlay (over). Strip metadata.
+Typography is finished conventionally, NOT AI-generated.

@@ -1,0 +1,272 @@
+{
+  "experiment_id": "EXP-0022",
+  "original_sources": [
+    "0008",
+    "0003",
+    "0004",
+    "0009",
+    "0010",
+    "0011",
+    "0012",
+    "0013",
+    "0018"
+  ],
+  "native_dispatch": "Pinned gpt-5.6-sol at medium effort. Each lane has a producer and a fresh editor. Each editor saw only its assigned handoff.",
+  "calibration": "One unrelated calibration child used a different model. Both original probe costs were kept, and both marker probes passed after the parent was instructed to name the exact model. Existing design submissions were never restarted for a quality failure.",
+  "review_order": "All first submissions are frozen before the combined human ballot. Methods and counts are held behind the local ballot.",
+  "common_cost": "Preparation agents, qualification probes and coordination through blind delivery are included. Ordinary and TORC share common costs evenly, with the unrounded allocation recorded per case.",
+  "end_to_end_ledger": {
+    "complete": true,
+    "unique_responses": 712,
+    "cutoff": "2026-11-21T08:05:39.085Z",
+    "comparison_receipt": {
+      "sha256": "9aa6da2c1964b6393fd08bad2c537fc87450bfd942cc9782dbdb9944515a46b7",
+      "bytes": 56338
+    },
+    "controller_receipt": {
+      "sha256": "ce9de75f686e10205e384f19a5f16aa4a0c8332537854431151a6dac4e043fe9",
+      "bytes": 12269
+    },
+    "tuan_version": "0.27.0"
+  },
+  "halo_qualification": "This is an exploratory handoff on the same native Fusion shade and seeded defects. It does not establish a result for the original Kiln-versus-runbook comparison. The provider did not expose a resolved build ID. One revision and replay were allowed per worker, with a 30-minute wall limit and one-million-token response-boundary cap for the native producer and descendants.",
+  "motion_qualification": "The two editors independently authored their motion settings. Each plan received one local SVD-XT inference. GPU rendering was serialized on the same hardware outside the native editing clock.",
+  "cases": {
+    "0008": {
+      "both_producers_overlap": true,
+      "first_submission_per_method": true,
+      "frozen_assessments": {
+        "sha256": "9a64515e0da0d536d05e85c91519ba67ef1507dc3bd32ee9d0d0cbb2787d6cb0",
+        "bytes": 1392
+      },
+      "native_delivery": {
+        "A": {
+          "production_receipt": {
+            "sha256": "0a027f712da865f7be111c60349e33afc389bf5a995bb440aa07cc307fddb51d",
+            "bytes": 3934
+          }
+        },
+        "B": {
+          "production_receipt": {
+            "sha256": "152749e8516d994938da849b95199c330fb0db45ebfea7cee0ec4aab35cd5874",
+            "bytes": 4467
+          }
+        }
+      }
+    },
+    "0003": {
+      "both_producers_overlap": true,
+      "first_submission_per_method": true,
+      "frozen_assessments": {
+        "sha256": "493fc4d69d6e2309b19783c4452825c9f544ac451e1ec703d54e15cf2ff32d95",
+        "bytes": 1084
+      },
+      "native_delivery": {
+        "A": {
+          "production_receipt": {
+            "sha256": "2e10c9732e697ea2378f940279b3458dab668b5226b237abc70022b38606bf6c",
+            "bytes": 4609
+          }
+        },
+        "B": {
+          "production_receipt": {
+            "sha256": "fd6335e210bb26b921ff2acee1012216390c668cf61b7179b73507757e50b51c",
+            "bytes": 4004
+          }
+        }
+      }
+    },
+    "0004": {
+      "both_producers_overlap": true,
+      "first_submission_per_method": true,
+      "frozen_assessments": {
+        "sha256": "ca609ae749cffe9fe5d3c814ed5d979808a3982f436f3f98a12596db4fef16b7",
+        "bytes": 1124
+      },
+      "native_delivery": {
+        "A": {
+          "production_receipt": {
+            "sha256": "5a8c6a1d673d817d8d53cb06dd15674233eeef9f394b2da75ef2a9cef79081b5",
+            "bytes": 3665
+          }
+        },
+        "B": {
+          "production_receipt": {
+            "sha256": "682eccced59daf45782a67ca6000f2399114f16a07eda08883cb1955d2685b2c",
+            "bytes": 3933
+          }
+        }
+      }
+    },
+    "0009": {
+      "both_producers_overlap": true,
+      "first_submission_per_method": true,
+      "frozen_assessments": {
+        "sha256": "0b4cc6b31caab4cf402bb7b566330a2cc5e69fab690526fd57c7e6b7deb65680",
+        "bytes": 1088
+      },
+      "native_delivery": {
+        "A": {
+          "production_receipt": {
+            "sha256": "148425ba1c8d6c0dbc5ad01a20259e0d1a4552b2eec86cfee34d2878ab28b8de",
+            "bytes": 4733
+          }
+        },
+        "B": {
+          "production_receipt": {
+            "sha256": "ac18ec5a98dac617029fd1ac0f515a26c32949f0c9dfc78138457569bcaaed61",
+            "bytes": 3931
+          }
+        }
+      }
+    },
+    "0010": {
+      "both_producers_overlap": true,
+      "first_submission_per_method": true,
+      "frozen_assessments": {
+        "sha256": "ce1f6bcd3f3c3d6da188fffa01c0a60663ffd34a6b502583ba7ba78d13d99096",
+        "bytes": 1361
+      },
+      "native_delivery": {
+        "A": {
+          "production_receipt": {
+            "sha256": "6e94237f1920646e8bfff6c73c0e5eed49d7b56688b3794a55bb968c4c467f3b",
+            "bytes": 3733
+          }
+        },
+        "B": {
+          "production_receipt": {
+            "sha256": "38fb5cb6f40f9ce9a1575cfddbf4ee06c8635a2d666568a48195bc15c259db91",
+            "bytes": 3869
+          }
+        }
+      }
+    },
+    "0011": {
+      "both_producers_overlap": true,
+      "first_submission_per_method": true,
+      "frozen_assessments": {
+        "sha256": "7c55f768843e3e95f5af652d46f6393d01c5356f55171c119a48fb8720bc7cbe",
+        "bytes": 1302
+      },
+      "native_delivery": {
+        "A": {
+          "production_receipt": {
+            "sha256": "bd0427be40f4ce6a75bf5c429b19d3965f8f75b15b82cea634f19eab3e9b6385",
+            "bytes": 3734
+          }
+        },
+        "B": {
+          "production_receipt": {
+            "sha256": "a95a4018ff0fc10a69b2a606054d5bcc0eed50c4de3d85e2f5e4c0f5bf83846b",
+            "bytes": 4068
+          }
+        }
+      }
+    },
+    "0012": {
+      "both_producers_overlap": true,
+      "first_submission_per_method": true,
+      "frozen_assessments": {
+        "sha256": "61f8ee6cf367e07d14207515ea177f02b7e9fd152e38bb3975a5691643abeb29",
+        "bytes": 1779
+      },
+      "native_delivery": {
+        "A": {
+          "production_receipt": {
+            "sha256": "c78ccd0d6e0b99e9f079e67be20932917c514bab9f717b60d29fcbeab02f9c5d",
+            "bytes": 3934
+          }
+        },
+        "B": {
+          "production_receipt": {
+            "sha256": "99541f18d24e670b04f4ed8d10112e77fe6ca3455b2220376366aecbcf246a07",
+            "bytes": 3871
+          }
+        }
+      }
+    },
+    "0013": {
+      "both_producers_overlap": true,
+      "first_submission_per_method": true,
+      "frozen_assessments": {
+        "sha256": "db6a0df2eaa2dee9f77a5104e1f22aed813da23998fe02b44b4ae28aca10f81a",
+        "bytes": 1454
+      },
+      "native_delivery": {
+        "A": {
+          "production_receipt": {
+            "sha256": "d128fcecfeb3170c1a6733b400288716fb37cf4ab97f3b813e55061d70f50530",
+            "bytes": 3464
+          },
+          "observed_native_image_blocks": 2,
+          "render_receipt": {
+            "sha256": "9b2326c4fddeb8479010536cfc20377f560146615d5aa0e8bd2cd3003980da08",
+            "bytes": 3162
+          },
+          "gpu_queue": {
+            "sha256": "e150cf08574580a03b8d8e1bdf67c9384d8d1d8fccbe385f4b631e477a676417",
+            "bytes": 70
+          },
+          "frozen_editor_plan": {
+            "sha256": "9c03a01ff1497e5d129d96ab2531a405d33f09dc46a8fa5882d5c07ad2f269aa",
+            "bytes": 140
+          }
+        },
+        "B": {
+          "production_receipt": {
+            "sha256": "1528c25ccb182bb4cafc02dcdaa5f80ffb5876d8d8dbeecbcac23a3fb4d821a0",
+            "bytes": 3927
+          },
+          "observed_native_image_blocks": 2,
+          "render_receipt": {
+            "sha256": "78f1327e302c5a0fd17ad72157d96ac329d9821b7e8606a8b50232ecf4d11533",
+            "bytes": 3162
+          },
+          "gpu_queue": {
+            "sha256": "e150cf08574580a03b8d8e1bdf67c9384d8d1d8fccbe385f4b631e477a676417",
+            "bytes": 70
+          },
+          "frozen_editor_plan": {
+            "sha256": "6f10d29844988aa76cb287a04d00187b5811bc3c2896fc7628af52d4880c814c",
+            "bytes": 140
+          }
+        }
+      }
+    },
+    "0018": {
+      "both_producers_overlap": true,
+      "first_submission_per_method": true,
+      "frozen_assessments": {
+        "sha256": "aaa4cb67495ec12b978b13b2680d268708c798d6254c906006867d5162ad84c3",
+        "bytes": 1950
+      },
+      "native_delivery": {
+        "A": {
+          "production_receipt": {
+            "sha256": "59792670f46b905add683cb3b10ff3d70a49d6a5bcec4b3ad4ed33913caeeb9f",
+            "bytes": 3734
+          },
+          "observed_native_image_blocks": 2,
+          "final_budget_checked": true,
+          "budget_proof": {
+            "sha256": "d93c502e98fdef18f190172000fadc371e7f45d4cfd19907dc3ee25c25cbfa85",
+            "bytes": 154
+          }
+        },
+        "B": {
+          "production_receipt": {
+            "sha256": "8bdf0a50c4c7a6aa80ad757ee376a7768c529f9cce7062edbcc0aced66251c8c",
+            "bytes": 3798
+          },
+          "observed_native_image_blocks": 2,
+          "final_budget_checked": true,
+          "budget_proof": {
+            "sha256": "e1a3170a60f07d6a1837fa5c9e70f3982b1798099370e5d886fb705df5673311",
+            "bytes": 154
+          }
+        }
+      }
+    }
+  }
+}

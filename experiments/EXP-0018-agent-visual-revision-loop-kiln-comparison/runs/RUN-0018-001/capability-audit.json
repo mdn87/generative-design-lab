@@ -1,0 +1,87 @@
+{
+  "record_type": "agent_session_capability_audit",
+  "schema_version": "0.1.0-draft",
+  "audit_id": "ASCA-0018-001",
+  "experiment_id": "EXP-0018",
+  "run_ids": [
+    "RUN-0018-001"
+  ],
+  "captured_at": "2026-10-13T06:15:08.947318+00:00",
+  "host": {
+    "machine": "redacted-machine-name",
+    "execution_system_available": false
+  },
+  "harness": {
+    "name": "codex",
+    "version": "codex-cli 0.162.1",
+    "transport": "mcp-stdio",
+    "permission_mode": "C:\\Users\\user\\AppData\\Roaming\\npm\\node_modules\\@openai\\codex\\bin\\codex.js exec --ignore-user-config --skip-git-repo-check --ephemeral --sandbox read-only --model gpt-6-astra --json --color never -C C:\\Users\\user\\Desktop\\MyDocs\\FusionAI\\.worktrees\\exp0018-audit\\_seeds\\revision-audit-d1bc6f7ae97749fa -c approval_policy=\"never\" -c model_reasoning_effort=\"max\" -c mcp_servers.revisionprobe.command=\"C:\\\\Python314\\\\python.exe\" -c mcp_servers.revisionprobe.args=[\"C:\\\\Users\\\\user\\\\Desktop\\\\MyDocs\\\\FusionAI\\\\.worktrees\\\\exp0018-audit\\\\scripts\\\\revision_loop_probe.py\", \"--workspace\", \"C:\\\\Users\\\\user\\\\Desktop\\\\MyDocs\\\\FusionAI\\\\.worktrees\\\\exp0018-audit\\\\_seeds\\\\revision-audit-d1bc6f7ae97749fa\", \"--evidence\", \"C:\\\\Users\\\\user\\\\Desktop\\\\MyDocs\\\\FusionAI\\\\.worktrees\\\\exp0018-audit\\\\experiments\\\\EXP-0018-agent-visual-revision-loop-kiln-comparison\\\\runs\\\\RUN-0018-001\\\\probe-evidence\"] -c mcp_servers.revisionprobe.required=true -",
+    "compaction": {
+      "policy": "unknown",
+      "threshold_tokens": null,
+      "events_observed": 0
+    }
+  },
+  "model": {
+    "requested": "gpt-6-astra",
+    "resolved": null,
+    "vision_claimed": "unknown",
+    "context_window_tokens": null,
+    "max_output_tokens": null
+  },
+  "probes": [
+    {
+      "id": "image-delivery-mcp",
+      "purpose": "Verify actual image receipt with a blind code and shape.",
+      "method": "Fresh image returned as MCP ImageContent; code and shape absent from tool text.",
+      "expected": "Tool must execute before image receipt can be tested.",
+      "observed": "{\"code\": null, \"shape\": null}",
+      "result": "not_run"
+    },
+    {
+      "id": "image-delivery-file",
+      "purpose": "Verify actual image receipt with a blind code and shape.",
+      "method": "Separate fresh PNG opened through the harness image reader; inspect the transcript and compare the exact code and shape.",
+      "expected": "{\"code\": \"1950\", \"shape\": \"square\"}",
+      "observed": "{\"code\": \"1950\", \"shape\": \"square\"}",
+      "result": "pass"
+    },
+    {
+      "id": "structured-tool-arguments",
+      "purpose": "Verify nested JSON values and types.",
+      "method": "Compare server-recorded arguments and returned payload with setup.expected_echo and the acting agent response.",
+      "expected": "Identical three-level payload, including Unicode, booleans, null and numeric values.",
+      "observed": "{\"echo_matches\": null, \"recorded_call_count\": 0}",
+      "result": "not_run"
+    },
+    {
+      "id": "progress-record-resume",
+      "purpose": "Verify recovery from a durable record in a fresh process.",
+      "method": "Start a new CLI process without conversation history; read only PROGRESS.md. Codex attempt 004 uses the single-file MCP reader; Claude uses native Read; earlier Codex recovery uses its shell reader.",
+      "expected": "{\"revision_ref\": \"sha256:3a49ad4065d1a27bfc6e42d76a1193e9f7521dd2ac36e54080f555949c0cc841\", \"open_finding_ids\": [\"F-a0fde5\", \"F-6462c2\"], \"next_action\": \"Capture the primary camera view before proposing another revision.\"}",
+      "observed": "No progress record was created; resume was not run.",
+      "result": "not_run"
+    },
+    {
+      "id": "result-size-budget",
+      "purpose": "Measure a bounded result-size range and preserve truncation observations.",
+      "method": "1, 8, 32, 128 KiB text ladder with random start/middle/end markers; stop on visible truncation. Marker agreement does not prove full model-context visibility.",
+      "expected": "Largest tested marker-complete size and first truncated size; no inferred exact maximum.",
+      "observed": "{\"last_marker_complete_bytes\": null, \"first_truncated_bytes\": null, \"exact_limit_bytes\": null, \"results\": []}",
+      "result": "not_run"
+    }
+  ],
+  "verdict": {
+    "visual_critique_trustworthy": true,
+    "preferred_image_route": "file-native-reader",
+    "limitations": [
+      "Synthetic probe results do not establish CAD fidelity or satisfy C01-C06.",
+      "Compaction policy and threshold were not exposed; a fresh-process recovery test is not a compaction test.",
+      "Fusion/viewport availability was inspected after the probe sessions; Fusion was closed and the configured remotedesk endpoint refused connection.",
+      "Result-size markers establish observed delivery at tested sizes, not an exact context limit or visibility of every byte.",
+      "Codex JSONL did not expose a provider-resolved model ID; requested model is recorded without substitution.",
+      "MCP probes were denied by approval_policy=never before execution; only the native file-image probe passed."
+    ]
+  },
+  "authority": "advisory"
+}

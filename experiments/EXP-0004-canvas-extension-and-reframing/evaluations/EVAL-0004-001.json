@@ -1,0 +1,132 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0004-001",
+  "experiment_id": "EXP-0004",
+  "run_id": "RUN-0004-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Strict Fidelity Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The output is a 1254 x 1254 square and still communicates a dark studio advertisement for two portable monitors with the original broad subject, copy, and visual mood.",
+        "The defining intent was to retain the complete source as an unchanged horizontal band and add pixels only above and below it; instead, the service generated a new full-frame rendition of the advertisement."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0004-canvas-extension-and-reframing/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/run.json",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The broad left-monitor, right-monitor, and lower-left-copy arrangement is recognizable, but it is reconstructed rather than preserved from the source pixels.",
+        "Both monitors change size, tilt, bezel shape, stand geometry, screen imagery, and reflection detail; the left monitor, right monitor, and text zone also sit higher than they would in a centered, proportionally scaled 1024 x 576 source band.",
+        "The source crop relationships and exact horizontal center-band boundary are absent, so satisfying the experiment requires a different compositing or masked-outpainting method rather than localized cleanup."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0004-canvas-extension-and-reframing/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The vivid monitor screens remain the primary focal area, with the brand and two-line product message clearly legible as the secondary read.",
+        "The added dark space remains subordinate and introduces no competing product, text, badge, or decorative object."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The generated background and surface are visually continuous at normal viewing size, with no obvious extension seam, repeated patch, hard band, or unrelated invented object.",
+        "Full-resolution comparison exposes pervasive source-fidelity defects: altered car and abstract screen images, changed bezel and stand contours, new surface reflections, and regenerated type edges and spacing.",
+        "These defects are distributed through the purported immutable region, so correction requires replacing the reconstructed center with registered source content rather than ordinary spot cleanup."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The dark blue-black studio palette, restrained central glow, glossy surface, colorful screens, and clean commercial product-rendering style remain coherent with the source direction.",
+        "The square extension does not introduce an incompatible aesthetic, although stylistic consistency does not satisfy the exact-preservation requirement."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The only deliverable is a flattened PNG with no mask, source-registered center band, layers, editable typography, or isolated top and bottom extension regions.",
+        "A fidelity-safe handoff would require manual registration and compositing of the original source over the generated rendition, plus boundary repair, which is effectively a reconstruction of the intended workflow."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/run.json",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "reject",
+    "confidence": 0.99,
+    "summary": "The general instruction produces a visually coherent square advertisement with appropriate hierarchy, background continuity, and art direction. It fails the experiment's central requirement because it redraws the full source instead of preserving an immutable 1024 x 576 center band. The pervasive product, screen, typography, placement, and reflection changes cannot be repaired as a simple outpaint, and the flattened handoff provides no boundaries or layers for safe correction. This is advisory evidence only and is not a human verdict.",
+    "blocking_failures": [
+      "The complete source is regenerated rather than retained as an unchanged horizontal center band.",
+      "Both products, screen imagery, stands, typography, reflections, and spatial relationships differ materially from the source.",
+      "The flattened PNG contains no mask, layers, or isolated extension regions for a fidelity-safe production handoff."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "No pixel-registration overlay or editable source document was supplied; the review uses full-resolution visual comparison of the source JPEG and output PNG.",
+    "The source is a compressed JPEG and the output uses different dimensions, so minor sampling differences alone are not treated as semantic failures; the reported failures are visible structural and content changes.",
+    "No conventional manual-extension baseline, cleanup time, or direct cost was captured."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0004-canvas-extension-and-reframing/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/run.json",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/prompt.txt",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-001/output/general-square-extension.png"
+  ],
+  "created_at": "2026-08-23T06:48:43Z"
+}

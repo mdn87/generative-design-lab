@@ -1,0 +1,45 @@
+{
+  "run_id": "RUN-0022-010",
+  "source_experiment_id": "EXP-0010",
+  "blind_label": "B",
+  "status": "partial",
+  "first_results_at": "2026-11-21T07:15:55.696186Z",
+  "worker_exit": 0,
+  "evaluation_exit": 0,
+  "worker_timed_out": false,
+  "quality_assessment_receipt": {
+    "sha256": "70bf5e8e0ac37eba97ec668e0b2df7c9e588f62346a3aaeda2f93df7216d31bc",
+    "byte_size": 2094
+  },
+  "native_start_receipt": {
+    "sha256": "fd0db12e6b9cc0a91017e4e0a79eac4dd2ecbed8a6445e55277e89862b6e1314",
+    "byte_size": 334
+  },
+  "native_end_receipt": {
+    "sha256": "324933a3a3d6970c4dd8ea716738a1afbc1dfbb45d5e1e8c470838a478cbc740",
+    "byte_size": 105
+  },
+  "native_reconciliation_receipt": {
+    "sha256": "38fb5cb6f40f9ce9a1575cfddbf4ee06c8635a2d666568a48195bc15c259db91",
+    "byte_size": 3869
+  },
+  "native_reconciliation_qualified": true,
+  "frozen_checks": {
+    "registered_opaque_render": true,
+    "registered_silhouette_samples": true,
+    "registered_glass_knob_vent_and_port_samples": true,
+    "charcoal_shell_direction": true,
+    "deep_cool_studio_sweep": true,
+    "orange_knob_and_dark_glass": true,
+    "isolated_registered_shell_mask": false,
+    "fine_finish_rim_grounding_and_full_contours": null
+  },
+  "failed_checks": [
+    "isolated_registered_shell_mask"
+  ],
+  "unscored_checks": [
+    "fine_finish_rim_grounding_and_full_contours"
+  ],
+  "submitted_deliverables": 2,
+  "retained_working_artifacts": 0
+}

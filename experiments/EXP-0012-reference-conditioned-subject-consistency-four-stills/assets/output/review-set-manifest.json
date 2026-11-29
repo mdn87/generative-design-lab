@@ -1,0 +1,85 @@
+{
+  "record_type": "four_still_review_set_manifest",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0012",
+  "runs": [
+    {
+      "run_id": "RUN-0012-001",
+      "native": {
+        "path": "runs/RUN-0012-001/output/native.png",
+        "sha256": "fc37881eee1c2bb359d0264b3ba27c5b19214eb941f4d2a2b9f3e72254da298f",
+        "byte_size": 1656328,
+        "width": 1254,
+        "height": 1254
+      },
+      "review": {
+        "path": "runs/RUN-0012-001/output/review-1024.png",
+        "sha256": "e978c0954dc27030ee9a3f8641988207f7b00946293cd07156a870c8c8b8f8dc",
+        "byte_size": 1055129,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "run_id": "RUN-0012-002",
+      "native": {
+        "path": "runs/RUN-0012-002/output/native.png",
+        "sha256": "2edccd735fb915b9518d2a682be880cadca6a362e5cb1d4ea587fc0a93f93607",
+        "byte_size": 1354666,
+        "width": 1254,
+        "height": 1254
+      },
+      "review": {
+        "path": "runs/RUN-0012-002/output/review-1024.png",
+        "sha256": "c26c098f98f6fc99fb1391e71a8146d9f31da340c96268e9f1eb62f85e11700d",
+        "byte_size": 887558,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "run_id": "RUN-0012-003",
+      "native": {
+        "path": "runs/RUN-0012-003/output/native.png",
+        "sha256": "e2f687393173a2c903d917b31c8c7fb6072129aefa45517afe99841ea36101e0",
+        "byte_size": 1629673,
+        "width": 1254,
+        "height": 1254
+      },
+      "review": {
+        "path": "runs/RUN-0012-003/output/review-1024.png",
+        "sha256": "75641f457c94bed737cbdb0fdb7bba612bcc558a207bc018af23ed52f53cf704",
+        "byte_size": 1053569,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "run_id": "RUN-0012-004",
+      "native": {
+        "path": "runs/RUN-0012-004/output/native.png",
+        "sha256": "53eee6a43ffbd7336e7591f9c84aede52359671a611430d9ceb68fd467a98965",
+        "byte_size": 1620809,
+        "width": 1254,
+        "height": 1254
+      },
+      "review": {
+        "path": "runs/RUN-0012-004/output/review-1024.png",
+        "sha256": "13f15fd869be4438202b722d5eecf1ed024b20782f50c7a2c56d1f26de4c2f75",
+        "byte_size": 1050501,
+        "width": 1024,
+        "height": 1024
+      }
+    }
+  ],
+  "contact_sheet": {
+    "path": "assets/output/four-up-contact-sheet.png",
+    "sha256": "79e98bbcb716b2778c35e40516e4e3e4158aec28ebb7e5ff80bb935bdc30795c",
+    "byte_size": 4064488,
+    "width": 2048,
+    "height": 2048,
+    "order": "row_major"
+  },
+  "transform": "Lanczos resize to 1024 square, metadata strip, deterministic 2 x 2 assembly",
+  "post_generation_semantic_retouch_operations": 0
+}

@@ -1,0 +1,70 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0022",
+  "name": "TripoSR",
+  "category": "generative-3d",
+  "resource_type": "open-source-model",
+  "status": "watchlist",
+  "summary": "Older lightweight single-image-to-3D reconstruction model released by VAST AI Research and Stability AI; a speed reference, not a likely quality winner.",
+  "roles": [
+    "local-3d-generation",
+    "image-to-3d",
+    "legacy-lightweight-baseline"
+  ],
+  "modalities": [
+    "3d",
+    "image"
+  ],
+  "access": {
+    "delivery": [
+      "model-weights",
+      "source-code"
+    ],
+    "commercial_model": "open-source",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "permissive-open-source",
+    "code_license": "MIT",
+    "model_license": "MIT",
+    "asset_license": "Input rights remain use-case dependent",
+    "requires_review": false,
+    "notes": "Distinguish TripoSR from the hosted Tripo AI product."
+  },
+  "links": [
+    {
+      "label": "Official repository",
+      "url": "https://github.com/VAST-AI-Research/TripoSR",
+      "kind": "repository"
+    },
+    {
+      "label": "Release announcement",
+      "url": "https://stability.ai/news-updates/triposr-3d-generation",
+      "kind": "official"
+    }
+  ],
+  "candidate_use_cases": [
+    "Older speed reference for reconstruction, kept for historical comparison.",
+    "Measure speed versus mesh usefulness against newer point-cloud-conditioned models such as SPAR3D (RES-0029)."
+  ],
+  "known_risks": [
+    "Single-image reconstruction may hallucinate unseen geometry.",
+    "Fast output is not equivalent to production topology or print readiness.",
+    "Superseded on quality by newer reconstruction models; treat as a lightweight baseline, not a quality candidate."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "generative-3d",
+    "image",
+    "open-source-model",
+    "legacy-lightweight-baseline"
+  ]
+}

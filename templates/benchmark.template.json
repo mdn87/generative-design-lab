@@ -1,0 +1,34 @@
+{
+  "record_type": "benchmark",
+  "schema_version": "1.0.0",
+  "id": "BM-0000",
+  "title": "Replace with benchmark title",
+  "slug": "replace-with-slug",
+  "version": "0.1.0",
+  "status": "draft",
+  "design_problem": "",
+  "capability_ids": [
+    "CAP-0000"
+  ],
+  "fixed_inputs": [],
+  "baseline": {
+    "type": "manual_workflow",
+    "reference_experiment_id": null,
+    "notes": ""
+  },
+  "protocol": {
+    "steps": [
+      "Define at least one step."
+    ],
+    "fixed_conditions": [],
+    "allowed_variations": [],
+    "required_evidence": []
+  },
+  "rubric_ids": [
+    "RUBRIC-STILL-IMAGE"
+  ],
+  "comparison_policy": "",
+  "rerun_triggers": [],
+  "change_log": [],
+  "tags": []
+}

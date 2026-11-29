@@ -1,0 +1,30 @@
+{
+  "record_type": "product_render_manifest",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0009",
+  "run_id": "RUN-0009-002",
+  "source": {
+    "path": "output/rough-cad-guided-render.png",
+    "sha256": "eee6f7bd3bcf8692746774a4ee7538608d279c01a157fa64535ebff45e7bd15d",
+    "byte_size": 1511445,
+    "width": 1254,
+    "height": 1254,
+    "channels": "srgb  3.0",
+    "fully_opaque": true
+  },
+  "review_export": {
+    "path": "output/rough-cad-guided-render-1024.png",
+    "sha256": "cac5845fecc2b9a4ea740366531e1ebcf1d2cf3d9bb773d01282952b6058e2cd",
+    "byte_size": 972412,
+    "width": 1024,
+    "height": 1024,
+    "channels": "srgb  3.0",
+    "fully_opaque": true
+  },
+  "transform": {
+    "operation": "deterministic delivery resize",
+    "filter": "Lanczos",
+    "source_pixels_modified": false,
+    "post_generation_retouch_operations": 0
+  }
+}

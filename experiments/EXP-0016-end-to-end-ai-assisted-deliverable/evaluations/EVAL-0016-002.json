@@ -1,0 +1,177 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0016-002",
+  "experiment_id": "EXP-0016",
+  "run_id": "RUN-0016-003",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Typographer/production lens",
+    "provider": "Anthropic",
+    "model": "Claude Opus 4.8 workflow subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Brief asks for a premium, confident product-launch hero communicating 'Mica: autonomous ground scout - preorder'; the deliverable states exactly that via headline MICA, subhead AUTONOMOUS GROUND SCOUT, and a Preorder CTA.",
+        "Dark navy/teal atmosphere with mustard/cyan subject and mustard accents matches the specified palette and 'dark tech launch hero' art direction.",
+        "Reads as a finished marketing hero, not an experiment output - the value-prop body copy ('Reference-conditioned. Studio-lit. Built once, rendered anywhere.') adds a layer of messaging above a bare baseline, so it is richer than a minimal name+CTA hero."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Left-type / right-subject split respects the declared 700px type-safe zone; the rover sits fully right of center and never intrudes on the type block (manifest type_safe_zone x0 w700).",
+        "Required 1600x900 16:9 canvas confirmed by PIL (final RGB 1600x900).",
+        "Balanced zones: type mass on the left is weight-matched by the sizeable subject on the right; negative space in the upper-right lets the teal rim light breathe rather than reading as empty.",
+        "Subject is grounded on the backdrop's implied floor plane with a synthetic drop shadow anchoring it - no floating look."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.88
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Reading order is unambiguous: 150px bold white MICA dominates, then the cyan subhead, then the subject draws the eye right, then body copy, then the high-chroma mustard Preorder pill terminates the scan - matches the brief's headline -> subject -> subhead/CTA intent.",
+        "The mustard CTA pill is the single most saturated element in the left column, correctly making the action the visual endpoint.",
+        "Brand tick + rule divider segment the type block cleanly so no two elements compete at the same weight."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Headline close-up shows clean, sharp vector edges with correct anti-aliasing - open counters in M/C/A, no JPEG ringing, no garbled or hallucinated glyphs (type is real vector, confirmed in type-overlay.svg).",
+        "No visible matte/halo line at the subject's alpha edge in the composite; subject-shadowed.png is preserved RGBA and the trim+soft-shadow step reads cleanly against the backdrop.",
+        "Subject studio lighting (upper-left key) is consistent with the backdrop's right-side teal rim/haze - no jarring light-direction mismatch.",
+        "Minor, in-tolerance nit only: cyan subhead (#37c6d6) is the lowest-contrast text element over the mid-tone scrim, but it clears legibility comfortably at 40px."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Coherent, distinctive dark-tech identity: consistent mustard accent system (brand tick, CTA, subject body) tied to a teal secondary (subhead, lens, rim light).",
+        "Because typography lives in an editable SVG with explicit font-size, letter-spacing, and fill tokens, the piece is trivially art-directable - restyle, recolor, or retype without regeneration.",
+        "Tracking on the subhead (letter-spacing 6) and headline (4) gives a deliberate, premium spacing rhythm rather than default kerning."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.82
+    },
+    {
+      "criterion_id": "editability",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Verified byte-for-byte: sha256 of ai-background.png, ai-subject-transparent.png, and type-overlay.svg all match deliverable-manifest.json inputs; the derived backdrop/subject/type-overlay artifact hashes also match.",
+        "Layers are genuinely separable: final launch-hero-final.png is flattened RGB (no alpha), while subject-shadowed.png and type-overlay.png are preserved RGBA and type-overlay.svg is fully live editable text.",
+        "All copy, colors, spacing, and CTA are editable vector strings in the SVG (headline, subhead, two body lines, pill + label) - a designer can re-version headline/CTA/language with zero re-generation, which simplifies rather than merely permits production handoff.",
+        "Deterministic ImageMagick assembly script (build_deliverable.py) plus manifest means the composite is reproducible from the preserved layers."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+        "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+        "rubrics/still-image-design-v1.json"
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.88,
+    "summary": "From a typography/production standpoint this is a clean, production-ready launch hero: the MICA headline and subhead are genuine editable vector text with crisp anti-aliased edges, generous deliberate tracking, and strong contrast over a self-contained legibility scrim - no garbled AI text anywhere. Composition respects the left type-safe zone, the AI subject is grounded with a matching-direction studio light and no visible matte line against the AI backdrop, and hierarchy resolves cleanly to the mustard Preorder CTA. The editability claim is fully verified: all three source-layer hashes match the manifest, the final is flattened RGB while subject and type persist as separable RGBA/SVG layers, and copy/color/spacing are trivially re-editable. All five gates pass and the style preference is met with distinction; I recommend advancing.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "The reviewer inspected the finished deliverable and the AI inputs; editability was judged from the preserved-layers manifest, not by opening the layers in an editor.",
+    "can_see_images was reported as True."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/experiment.json",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/design-brief.md",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/deliverable-manifest.json",
+    "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/runs/RUN-0016-003/run.json",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T14:21:13Z"
+}

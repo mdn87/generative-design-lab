@@ -1,0 +1,80 @@
+{
+  "record_type": "style_direction",
+  "schema_version": "1.0.0",
+  "id": "SD-0006",
+  "name": "Analytics Console",
+  "slug": "analytics-console",
+  "status": "candidate",
+  "summary": "Data-forward console direction with strong metric hierarchy, restrained chart color, dense comparison views, and explicit operational context.",
+  "source_resource_ids": [
+    "RES-0009",
+    "RES-0001"
+  ],
+  "applicable_outputs": [
+    "dashboard",
+    "web-ui",
+    "raster-study"
+  ],
+  "visual_traits": [
+    "precise",
+    "data-forward",
+    "measured",
+    "compact",
+    "calm"
+  ],
+  "avoid": [
+    "chartjunk",
+    "color without semantic meaning",
+    "equal visual weight for all metrics",
+    "decorative dashboards with no decision path"
+  ],
+  "layout_contract": {
+    "fixed": [
+      "metric definitions",
+      "comparison periods",
+      "chart scales",
+      "alert prominence",
+      "table ordering"
+    ],
+    "changeable": [
+      "chart treatment",
+      "surface grouping",
+      "density",
+      "annotation style",
+      "accent palette"
+    ]
+  },
+  "token_guidance": {
+    "color": "neutral surfaces with limited semantic chart palette",
+    "type": "tabular numerals and compact labels",
+    "radius": "small",
+    "shadow": "none or minimal",
+    "spacing": "dense but aligned",
+    "border": "grid and grouping separators"
+  },
+  "motion_guidance": {
+    "intensity": "low",
+    "rules": [
+      "transitions must preserve scale context",
+      "avoid animated chart decoration"
+    ]
+  },
+  "reference_capture": {
+    "status": "not_started",
+    "required_files": [
+      "references/full-view.png",
+      "references/components.png",
+      "references/typography.png",
+      "references/provenance.json"
+    ],
+    "notes": "Capture only what is needed to communicate the direction. Record source URL, date, license, and the specific property taken from each reference."
+  },
+  "linked_experiment_ids": [],
+  "last_verified": "2026-08-22",
+  "tags": [
+    "style-direction",
+    "dashboard",
+    "web-ui",
+    "raster-study"
+  ]
+}

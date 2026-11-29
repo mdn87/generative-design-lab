@@ -1,0 +1,132 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0003-003",
+  "experiment_id": "EXP-0003",
+  "run_id": "RUN-0003-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Codex production-retouch review",
+    "provider": "OpenAI",
+    "model": "Codex session model (exact revision unknown)",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The large center jewelry bust, necklace, pendant, base contact, and obvious cast shadow are absent, and no replacement prop occupies the cleared area.",
+        "The exposed left side of the CNC enclosure and the tabletop form a visually plausible continuation, but the requested precise edit is only partially met because the service regenerated the entire advertisement rather than changing only the occluded patch."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The headline, supporting copy, machine, remaining two busts, chess-piece row, tabletop, and three-part footer remain in the same broad reading order.",
+        "The source is 680 x 870 while the output is 1119 x 1405, changing both dimensions and the portrait aspect ratio; the machine, remaining objects, tabletop crop, and background were redrawn rather than held pixel-stable.",
+        "Chess-piece shapes and spacing, jewelry on the two retained busts, small tabletop objects, machine proportions, and fine interface details visibly differ from the source outside the permitted removal region."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/run.json",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The headline remains the first read, followed by the CNC machine, supporting copy, tabletop demonstration objects, and footer claims.",
+        "Removing the large bust increases the CNC enclosure's visual dominance without obscuring the remaining advertisement structure."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The cleared region has no obvious bust remnant, necklace fragment, hard patch edge, repeated wood pattern, or floating target shadow at full-output inspection.",
+        "The invented enclosure continuation and tabletop are locally plausible, but full-frame regeneration creates nontrivial production defects: machine screen and control details are softened or changed, the M5 micro-label is re-rendered, retained jewelry and chess pieces are altered, and small source objects are replaced or displaced.",
+        "The main headline, supporting sentence, and footer wording remain readable, but their raster edges, spacing, and exact rendering are not source-authoritative."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The warm product-photography lighting, dark domestic background, pale CNC enclosure, wood surface, blue accent line, and white-and-blue typography remain coherent with the source art direction.",
+        "The output does not introduce a conflicting aesthetic, although stylistic coherence does not compensate for the prohibited global redraw."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The deliverable is a single flattened PNG with no mask, layers, editable typography, native edit record, or source-resolution patch.",
+        "Its changed dimensions and full-frame redraw prevent a direct production replacement; using only the reconstructed area would require manual geometric registration, resampling, masking, edge cleanup, and source-image compositing."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/run.json",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.97,
+    "summary": "The general instruction removes the intended bust and yields a locally plausible enclosure-and-table reconstruction, but it fails the production-retouch requirement to preserve everything outside the target region. The aspect change, unrelated redraw, altered product details, changed small objects, re-rendered typography, and flattened handoff make this unsuitable as a direct production edit. This advisory finding cannot create the experiment's human verdict or advance a capability.",
+    "blocking_failures": [
+      "Pixels and design details outside the target occlusion were regenerated instead of preserved.",
+      "The 1119 x 1405 output does not preserve the source's 680 x 870 dimensions or exact aspect ratio.",
+      "The flattened PNG provides no mask, layers, editable type, or aligned patch for a controlled handoff."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict, promote a technique, or advance a capability.",
+    "No pixel-registered difference map or source-aligned overlay was available; unrelated redraw findings are based on original-detail visual comparison and recorded dimensions.",
+    "The original layered advertisement and the true geometry hidden behind the removed bust were unavailable, so reconstruction plausibility can be assessed but not proven accurate.",
+    "No conventional retouch baseline, manual cleanup time, direct cost, print proof, or downstream production test was available."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/run.json",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/prompt.txt",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+  ],
+  "created_at": "2026-08-23T06:38:22Z"
+}

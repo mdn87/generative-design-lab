@@ -1,0 +1,189 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0014-005",
+  "experiment_id": "EXP-0014",
+  "run_id": "RUN-0014-002",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Production and handoff lens",
+    "provider": "Anthropic",
+    "model": "Claude Opus 4.8 workflow subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "cleanup-burden",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Reviewed run2-final.png directly: the rover shows crisp native-alpha edges with no keying halo, no matte line, no shadow smear, and none of the white track/dust streaks that plague the keyed run.",
+        "Direct A/B against run1-final.png (opaque-source-keyed): run1 has heavy white track-streaks smeared across the plate plus a bright keying-residue blob under the left track. Measured run2 lower-band stddev is only 0.046, consistent with a clean plate, not residue.",
+        "run.json records manual_interventions: [] and manual_masking_required: false. The transparent-source path removes the entire 20-40 min pen-tool/select-subject + edge/shadow cleanup step the brief calls the baseline, and does it with zero manual retouch.",
+        "This removes meaningful work rather than merely staying under threshold: the whole point of RUN-002 is that keying is skipped, and the delivered image confirms nothing was left to clean."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "repeatability",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Independently re-ran the grain step on run2-composite.png with the same -seed 11 recipe and produced a byte-identical SHA256 (5b9602c1...) matching both the delivered run2-final.png and the manifest entry. This is direct, reproduced evidence of determinism, not a claimed number.",
+        "The pipeline is fully scripted (build_pipeline.py) with a fixed grain seed, fixed geometry, and -strip metadata removal, so it is operator-independent, not a hand-selection.",
+        "The transparent-source path is also more robust across inputs than the keyed path: it depends on native alpha rather than a fuzz-key tuned to one gradient backdrop, so it should reach threshold reliably across differently-lit sources."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "cost-latency",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "run.json confirms finishing cost 0.0 USD (local ImageMagick) with the only spend being the upstream transparent source at $0.04302 (gpt-image-1 medium).",
+        "Finishing runs locally with no network call and sub-second latency per the run record; I confirmed ImageMagick 7.1.2 is present and the grain step completed near-instantly when I reproduced it.",
+        "Against a 20-40 minute skilled-retouch baseline, replacing that with a few cents of generation plus a zero-cost sub-second script is a material cost and speed advantage, not merely budget-fitting."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Deliverable is correct for drop-in: 1600x1000 srgba (magick identify confirmed), matching the brief exactly; the editable brand-plate.svg is committed and the type-safe zone is documented in both the manifest and run.json.",
+        "The subject was composited non-destructively over an editable plate and the recipe (gravity East +110+30, subject height 760, seed 11) is captured, so a designer can re-place or re-run without reconstruction.",
+        "Residual that blocks a 4: build_pipeline.py and pipeline-manifest.json are currently git-untracked (git status shows '??') and all PNGs are gitignored via experiments/**/*.png. The docstring and run.json call the script+manifest the committed reproducible record, but they are not committed yet, so the 'reproducible record' spine must actually be checked in before handoff. Rebuildable and deterministic, so this is routine cleanup, not reconstruction."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.85
+    },
+    {
+      "criterion_id": "policy-license",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Subject is a synthetic, unbranded rover with no text or logos; I saw no readable typography or third-party marks in run2-final.png.",
+        "The brand plate is original (rendered from a committed brand-plate.svg) and there is no baked-in headline type, only a reserved zone, per the brief's no-baked-in-type constraint.",
+        "No manual retouch and no external stock assets are involved; provenance (source SHAs, plate SVG SHA, workflow hash) is fully recorded in run.json and the manifest, making the license posture clearer than a typical stock/retouch baseline."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "criterion_id": "decision-value",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "The comparison-sheet.png plus the two finals directly answer the brief's decision question: generate-with-transparent-background clearly beats generate-on-studio-then-key. The keyed run's streak/halo failure is shown honestly rather than hidden.",
+        "Type-safe-zone integrity is demonstrable, not asserted: the declared zone (x96..600) has stddev 0.036 and the headline sub-area (x140..600) stddev 0.0063 (flat clean plate), while a strip at x580..620 reads dark navy (maxB>maxR) with zero mustard subject intrusion, confirming subject and shadow stay out of the type zone.",
+        "The run exposes both the recommended path and the concrete risk of the alternative (keying residue on graduated backdrops), giving the production team an actionable workflow choice with its failure mode named."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+        "rubrics/production-readiness-v1.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+        "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+      ],
+      "confidence": 0.9
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.88,
+    "summary": "RUN-0014-002 is a clean, production-ready 1600x1000 product-hero: crisp native-alpha subject on the brand plate with no keying halo, streaks, or shadow residue, and a verifiably clear type-safe headline zone (headline area stddev 0.0063; no subject intrusion past x=600). All five gates pass: I independently reproduced the finishing step to a byte-identical SHA (determinism confirmed), verified 1600x1000 sizing, and confirmed near-zero finishing cost/sub-second latency versus a 20-40 min retouch baseline, with an unbranded synthetic subject and original plate. The only residual is a handoff cleanup item, not a gate failure: build_pipeline.py and pipeline-manifest.json are currently git-untracked while the PNGs are gitignored, so the 'committed reproducible record' the docs claim must actually be committed before pipeline handoff.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "The reviewer inspected the still source, intermediate layers, and final composite PNGs plus the comparison sheet; it did not perform manual retouch or interactive editing.",
+    "can_see_images was reported as True by the reviewer."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/experiment.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/design-brief.md",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/pipeline-manifest.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/comparison-sheet.png",
+    "rubrics/production-readiness-v1.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/run.json",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png",
+    "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png"
+  ],
+  "created_at": "2026-08-23T13:47:53Z"
+}

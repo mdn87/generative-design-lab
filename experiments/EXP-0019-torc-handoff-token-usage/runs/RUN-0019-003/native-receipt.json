@@ -1,0 +1,46 @@
+{
+  "run_id": "RUN-0019-003",
+  "opaque_id": "WF776C",
+  "session_ref_sha256": "2de0b440c3a4731a4dabab0bbd7ecadfdb5031fcd4e55e8553266d3c9db24a09",
+  "turn_ref_sha256": "66a87ec6eb62c1bfa61c0823e5f7cbd06c8b800cac9a007e5390497a585be877",
+  "model": "gpt-5.6-sol",
+  "effort": "medium",
+  "cli_version": "0.171.0",
+  "sandbox": "workspace-write",
+  "approval_policy": "never",
+  "parent": null,
+  "observed_descendants": 0,
+  "initial_input_hashes": {
+    "handoff": {
+      "received": "b4d1a2c3163e5487057a2eb0e3bf65a676bb1b403b22efa169455f3fd2985dbc",
+      "expected": "b4d1a2c3163e5487057a2eb0e3bf65a676bb1b403b22efa169455f3fd2985dbc"
+    },
+    "brief": {
+      "received": "c78fd9130e40a1d1db844922cfb53dc5f6d26a86fd4b49ee34bad36f4a92cc96",
+      "expected": "c78fd9130e40a1d1db844922cfb53dc5f6d26a86fd4b49ee34bad36f4a92cc96"
+    }
+  },
+  "full_packet_sha256": "bb9cf0181a84b204575fb8f92dc1af53d910e1ff2c19cd4ce5a60f3a18f31686",
+  "complete_native_prefix_byte_end": 571885,
+  "complete_native_prefix_sha256": "31a4d76d340f49afd7034a3589638795796f3eb70b205212bf00c23ae810d761",
+  "provider_responses": 19,
+  "native_terminal": {
+    "input_tokens": 765216,
+    "cached_input_tokens": 732416,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 12854,
+    "reasoning_output_tokens": 3835
+  },
+  "tuan_each_response_matched": true,
+  "tuan_acquisition_sha256": "55a9e7ffb512a6e609e1df8afc5d4af234f692f07789dfe0377d516c2f40d6c3",
+  "tuan_reconciliation_sha256": "697b8c48b4728802756cdc2d1eb977743e28d82954e2efe6706fda89acf41e82",
+  "native_cli_stream_sha256": "9b13965a338c3ea4ec4ec499fe1d0ac45d7c3765d987ace106591acf9f861195",
+  "native_task_started_utc": "2026-11-21T05:36:06.158Z",
+  "ended_at": "2026-11-21T05:41:08.374518+00:00",
+  "elapsed_seconds": 303.202,
+  "exit": 0,
+  "timed_out": false,
+  "input_access_audit_sha256": "bba6caab8e85a1cb02fd5430c91ba785cba9778af6beb30fb77896a4ee9d7dec",
+  "submitted_inventory_sha256": "a7647b956830ee667935cdda16e50ef1ea09c8642a7fb7e73cf17d87e039939c",
+  "qa_sha256": "43ca623af7340f1d6873c92821cee51d444c152f5a9a1447437ffa2851953781"
+}

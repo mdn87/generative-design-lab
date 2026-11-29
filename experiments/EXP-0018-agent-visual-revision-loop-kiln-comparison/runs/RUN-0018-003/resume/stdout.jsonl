@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"sha256:6a0e0f6dbcd51ba72319a98d45de49d3b17bcf61bc4a4741ade9cfa2fc9cc9d7"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"I’ll read only `PROGRESS.md` and return the three requested fields.\n"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"{\"error\":\"Reading PROGRESS.md was blocked by execution policy, so the requested fields could not be retrieved.\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":169781,"cached_input_tokens":149120,"cache_write_input_tokens":0,"output_tokens":1074,"reasoning_output_tokens":783}}

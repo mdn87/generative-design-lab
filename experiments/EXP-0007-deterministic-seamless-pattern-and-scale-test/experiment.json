@@ -1,0 +1,165 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0007",
+  "title": "Deterministic Seamless Pattern and Scale Test",
+  "slug": "deterministic-seamless-pattern-and-scale-test",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Can a deterministic editable SVG motif system produce a seamless repeat whose edge continuity and visual density remain stable across multiple output scales?",
+  "design_problem": "Create and verify a reusable seamless pattern tile without hidden seam repair, raster-only delivery, or subjective-only acceptance.",
+  "intended_deliverable": "An editable SVG source tile, repeated SVG field, multi-scale raster previews, quantitative seam metrics, hashes, timing, and advisory cross-review.",
+  "hypothesis": "Wrapping motif geometry across opposite tile edges and verifying the repeated render numerically will produce zero repeat-boundary mismatch while preserving a coherent pattern at small, medium, and large scales.",
+  "baseline": {
+    "type": "manual_workflow",
+    "description": "Conventional vector pattern construction places motifs on a tile, duplicates every boundary-crossing element to the opposite edge, previews a repeated field, and repairs visible seams manually.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "No timed conventional baseline was captured. The experiment evaluates whether the repository-tracked generator can make the same boundary duplication explicit and numerically verifiable."
+    },
+    "artifact_refs": [],
+    "notes": "Baseline time, cost, and revision count remain null because they were not measured; no estimate is substituted."
+  },
+  "constraints": [
+    "Generate one 256 x 256 editable SVG source tile and three 768 x 768 repeated SVG fields at 96, 192, and 256 pixel repeat sizes.",
+    "Include motifs that cross left/right edges, top/bottom edges, and all four corners; every crossing instance must have explicit periodic counterparts.",
+    "Use one tracked Python standard-library generator, semantic color tokens, named SVG groups, reusable definitions, and editable vector primitives.",
+    "Use solid fills and strokes only; do not embed rasters, fonts, visible text, scripts, filters, masks, external resources, or fabricated material texture.",
+    "Render previews with the installed ImageMagick binary and verify direct-field pixel periodicity at every repeat interval.",
+    "Record exact hashes, element inventories, wrap mappings, seam metrics, timing, cost, environment, and manual interventions.",
+    "Preserve failed metrics or visual findings; advisory review cannot set human_verdict or advance capabilities."
+  ],
+  "variables": {
+    "independent": [
+      "Repeat scale: 96, 192, and 256 pixels using one normalized wrapped motif system."
+    ],
+    "controlled": [
+      "Normalized source geometry",
+      "Palette and stroke ratios",
+      "768 x 768 review canvas",
+      "ImageMagick renderer",
+      "SVG pattern construction",
+      "Evaluation rubric",
+      "No-raster and no-visible-text constraints"
+    ],
+    "dependent": [
+      "Horizontal and vertical periodic pixel mismatch",
+      "Boundary gradient relative to internal gradients",
+      "Visual seam detection",
+      "Motif legibility and density across scales",
+      "Structural editability",
+      "Deterministic output hashes",
+      "Generation and verification time"
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "Every rendered field is exactly periodic at its declared repeat interval.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "automated_metric",
+      "threshold": "Zero RGBA channel mismatch when pixels are compared at one horizontal or vertical repeat offset within the common field area.",
+      "evidence_needed": "Rendered field pixels, declared repeat sizes, and metrics.json.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "The source tile contains explicit periodic counterparts for all boundary-crossing motifs.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "automated_metric",
+      "threshold": "Manifest wrap validation reports complete left/right, top/bottom, and four-corner counterpart sets with no missing mapping.",
+      "evidence_needed": "Generator source, source-tile.svg, component-manifest.json, and metrics.json.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "No visible seam or discontinuity dominates the repeated fields.",
+      "category": "defects",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "For each scale, horizontal and vertical boundary gradients do not exceed the 95th percentile of corresponding internal adjacent-pixel gradients, and advisory reviewers report no meaningful visible seam.",
+      "evidence_needed": "Three repeated previews, metrics.json, and advisory evaluations.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "The pattern remains coherent at small, medium, and large repeat scales.",
+      "category": "composition",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Independent reviewers score composition fidelity and visual hierarchy at least 3 out of 4 for the three-scale set.",
+      "evidence_needed": "Small, medium, and large rendered previews plus the design brief.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "The handoff remains editable and color-controllable from tracked source.",
+      "category": "editability",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Source tile and fields use named groups, reusable internal definitions, vector primitives, and semantic source tokens with no embedded raster or external dependency.",
+      "evidence_needed": "SVG files, generator source, component manifest, and advisory handoff review.",
+      "weight": null
+    },
+    {
+      "id": "C06",
+      "description": "The complete workflow is deterministic, locally reproducible, and zero-cost.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Two complete executions produce identical tracked-output and preview hashes, direct cost is zero, and no manual artifact edit is recorded.",
+      "evidence_needed": "Run hashes, timing, cost, environment, and intervention records.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0003",
+    "CAP-0006"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "SVG2 href wrapped-motif generation through the installed ImageMagick renderer",
+      "changed_variable": "Initial renderer path",
+      "purpose": "Test one normalized pattern at three repeat sizes and expose any renderer or verification failure before accepting seam metrics."
+    },
+    {
+      "sequence": 2,
+      "method": "Renderer-compatible xlink:href generation with mandatory render-sanity and numerical repeat verification",
+      "changed_variable": "Internal SVG reference syntax and pre-metric render validation",
+      "purpose": "Correct the blank-render failure without changing pattern geometry, then measure exact periodicity, seam prominence, scale behavior, editability, and determinism."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "Explicit opposite-edge and four-corner counterparts produced exact periodicity at 96, 192, and 256 pixel repeat sizes, with zero horizontal or vertical RGBA mismatch.",
+    "A structural SVG pass is insufficient evidence of a valid rendered asset; RUN-0007-001 produced fully transparent output that initially looked perfect to seam metrics until an opaque-pixel and color-count sanity gate was added.",
+    "Renderer compatibility is part of reproducibility. The installed RSVG 2.40.20 delegate required xlink:href for reusable SVG components even though the SVG2 href form was structurally valid.",
+    "Three advisory reviewers found no visible seams or scale collapse. The 96 pixel repeat is dense, 192 pixels is the most balanced, and 256 pixels is clearest but exposes quiet corridors.",
+    "The aligned hubs and orbit motifs make the orthogonal lattice perceptible at medium and large scales; reviewers accepted it as intentional mechanical cadence rather than a blocking artifact.",
+    "The corrected workflow reproduced all tracked outputs and previews byte-identically across two executions in 5.5707245 seconds at zero direct cost.",
+    "No human verdict, capability advancement, or technique promotion follows from advisory consensus."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/conclusion.md",
+  "next_action": "Test the 192 pixel repeat in one representative screen layout and one print-sized export, add arbitrary-crop and cross-renderer checks, and compare an offset or half-drop layout if the orthogonal lattice is undesirable.",
+  "tags": [
+    "seamless-pattern",
+    "svg",
+    "deterministic",
+    "scale-test",
+    "production-handoff",
+    "autonomous-cross-review"
+  ]
+}

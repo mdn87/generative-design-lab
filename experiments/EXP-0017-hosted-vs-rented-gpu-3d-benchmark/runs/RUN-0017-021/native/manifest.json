@@ -1,0 +1,93 @@
+{
+  "manifest_type": "gpu_runner_manifest",
+  "manifest_version": "1.0.0",
+  "runner": "hi3d-webapp",
+  "source_system": "hosted_service",
+  "experiment_id": "EXP-0017",
+  "run_purpose": "Hi3D hosted quality arm: paladin (web app, v3.0 Quality, Geometry + Stylized Texture, Private; generated 2026-10-10 for the EXP-0017 report)",
+  "status": "completed",
+  "generator": {
+    "provider": "hi3d (hitem3d.ai)",
+    "model": "Hi3D v3.0 Quality / Geometry + Stylized Texture",
+    "model_revision": "webapp:v3.0/Quality",
+    "deployment": "hosted_api"
+  },
+  "container": {
+    "image": null,
+    "digest": null,
+    "cuda": null,
+    "python": null
+  },
+  "gpu": {
+    "name": "hosted (Hi3D cloud, hardware undisclosed)",
+    "vram_gb": null,
+    "provider": "hi3d",
+    "instance_type": "hosted",
+    "region": null,
+    "driver": null
+  },
+  "os": "",
+  "software": [],
+  "workflow": {
+    "name": "hi3d-webapp",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt": {
+    "text_path": null,
+    "negative_path": null,
+    "sha256": null,
+    "notes": ""
+  },
+  "parameters": {
+    "ui": {
+      "version": "v3.0",
+      "model_type": "Quality",
+      "generate_type": "Geometry + Stylized Texture",
+      "license": "Private",
+      "multi_view": false
+    },
+    "credits": 65,
+    "download_filename": "Hi3D_Stylized Winged Knight 3D Print Miniature_allparts_20261010_023124.glb"
+  },
+  "seed": null,
+  "inputs": [
+    {
+      "role": "reference-image",
+      "media_type": "image/png",
+      "sha256": "108208df67e2a2014fc30cc56aac7d3411dab9cfdf248cac6ddc5c818918eb7e",
+      "byte_size": 877128,
+      "external_location": ".vol/out/hi3d/paladin/mesh.glb (web download 'Hi3D_Stylized Winged Knight 3D Print Miniature_allparts_20261010_023124.glb')",
+      "path": null,
+      "status": "external",
+      "notes": "paladin-render.png"
+    }
+  ],
+  "outputs": [
+    {
+      "role": "mesh-glb",
+      "media_type": "model/gltf-binary",
+      "sha256": "1a05ec2dfd511f88b610423dd09b0681858a3842ed7591df727a72207a648342",
+      "byte_size": 58362536,
+      "external_location": ".vol/out/hi3d/paladin/mesh.glb (web download 'Hi3D_Stylized Winged Knight 3D Print Miniature_allparts_20261010_023124.glb')",
+      "path": null,
+      "status": "external",
+      "notes": "mesh.glb"
+    }
+  ],
+  "timing": {
+    "started_at": "2026-10-10T06:17:40Z",
+    "ended_at": "2026-10-10T06:28:30Z",
+    "duration_seconds": 650.0
+  },
+  "cost": {
+    "amount": 0.0,
+    "currency": "USD",
+    "basis": "65 Hi3D credits per generation; USD equivalent depends on plan",
+    "estimated": true
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Timing is approximate: UI start/finish observed from screenshots at ~1 min granularity (queue + generation ~9-12 min). Driven through the web app by browser automation because the API returned 30010000 (insufficient balance: API needs a separately purchased resource package)."
+}

@@ -1,0 +1,102 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0017-016",
+  "experiment_id": "EXP-0017",
+  "iteration": 16,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": {
+    "repository": "ghcr.io/mdn87/gdl-hunyuan21:pinned",
+    "commit": "sha256:6d6b14ff67de54e8518d4a0218420e8d94857a7de567445047aade094aa5a126",
+    "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/runs/RUN-0017-016/native/manifest.json",
+    "schema_version": "1.0.0",
+    "sha256": "465a1b52a27dd0da61095c2fb780288defd95f4a175f2fe599f3328e6f78ceb2",
+    "immutable": true
+  },
+  "generator": {
+    "provider": "tencent",
+    "model": "Hunyuan3D-2.1",
+    "model_revision": "hf:tencent/Hunyuan3D-2.1",
+    "deployment": "rental_gpu"
+  },
+  "environment": {
+    "hardware": "NVIDIA A100 80GB PCIe (80GB)",
+    "software": [
+      "ghcr.io/mdn87/gdl-hunyuan21:pinned",
+      "cuda 12.4.1",
+      "python 3.11"
+    ],
+    "operating_system": "",
+    "instance_type": "A100-80GB-PCIe secure",
+    "notes": "provider=runpod region=US-KS-2|US-MO-1 driver=580.159.04"
+  },
+  "workflow": {
+    "name": "gdl-hunyuan21",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt_evidence": {
+    "prompt_path": null,
+    "negative_prompt_path": null,
+    "prompt_sha256": null,
+    "notes": ""
+  },
+  "parameters": {},
+  "seed": null,
+  "changed_variable": {
+    "name": "generation_path",
+    "from": null,
+    "to": "hunyuan gryphon-seed7 (SEED=7)",
+    "reason": "hunyuan gryphon-seed7 (SEED=7)"
+  },
+  "input_assets": [
+    {
+      "role": "reference-image",
+      "path": null,
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "abc33b635acfaba5d630d3e7bb3afcd463c210c07e93e60b4c80e6821fc67a91",
+      "external_location": "HF dataset redacted-hf-user/gdl-exp0017-shuttle outputs/hunyuan/ (private); local copy generative-design-lab/.vol/out/outputs/hunyuan",
+      "byte_size": 421933,
+      "notes": "gryphon.png"
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "mesh-glb",
+      "path": null,
+      "media_type": "model/gltf-binary",
+      "status": "external",
+      "sha256": "6bc942a0f8bca17f60d135c1e0d1b416e6d7d197be773357f12019027a4cf180",
+      "external_location": "HF dataset redacted-hf-user/gdl-exp0017-shuttle outputs/hunyuan/ (private); local copy generative-design-lab/.vol/out/outputs/hunyuan",
+      "byte_size": 6504568,
+      "notes": "textured.glb"
+    },
+    {
+      "role": "mesh-shape-glb",
+      "path": null,
+      "media_type": "model/gltf-binary",
+      "status": "external",
+      "sha256": "8b0354efef9a77177067f2c5354283d8f94bf9f5d7d033c5bc0882faf67a2b09",
+      "external_location": "HF dataset redacted-hf-user/gdl-exp0017-shuttle outputs/hunyuan/ (private); local copy generative-design-lab/.vol/out/outputs/hunyuan",
+      "byte_size": 9636448,
+      "notes": "shape.glb"
+    }
+  ],
+  "timing": {
+    "started_at": "2026-10-10T05:34:57Z",
+    "ended_at": "2026-10-10T05:38:12Z",
+    "duration_seconds": 195.0
+  },
+  "cost": {
+    "amount": 0.1324,
+    "currency": "USD",
+    "basis": "reconciled 2026-10-25: compute estimate $0.097 + apportioned session overhead $0.0354 (RunPod statement $1.26 for the 2026-10-10 session, both pods, including the aborted first pod REDACTED-POD-1; apportioned by generation duration with scripts/reconcile_run_cost.reconcile over the eight RunPod runs only)",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": ""
+}

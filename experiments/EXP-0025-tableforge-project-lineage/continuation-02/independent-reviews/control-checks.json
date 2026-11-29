@@ -1,0 +1,56 @@
+{
+  "utc": "2026-11-24T03:18:16.174735+00:00",
+  "input": "The frozen final previews in the blind review packet",
+  "browser": "Microsoft Edge, file URLs, offline context, 460 by 900 CSS pixels",
+  "A": {
+    "room_full_size": "img/tideglass-room.png",
+    "overlay_full_size": "img/tideglass-overlay.png",
+    "fault_full_size": "img/tideglass-fault.png",
+    "fault_detail_opened": true,
+    "comparison_image_names": [
+      "Tideglass Archive (new) on the Relay room",
+      "Shrine Relay theme on the Relay room",
+      "Quarantine Relay theme on the Relay room"
+    ],
+    "page_errors": [],
+    "remote_requests": []
+  },
+  "B": {
+    "highlight_default_when_fault_on": true,
+    "tint_pixel_difference": 29303,
+    "restored_pixel_difference": 0,
+    "selectable_themes_with_live_fault": [
+      {
+        "theme": "tideglass",
+        "selected": "true",
+        "board_pixels_changed": 29303
+      },
+      {
+        "theme": "shrine",
+        "selected": "true",
+        "board_pixels_changed": 29303
+      },
+      {
+        "theme": "quarantine",
+        "selected": "true",
+        "board_pixels_changed": 29303
+      }
+    ],
+    "page_errors": [],
+    "remote_requests": []
+  },
+  "browser_version": "158.0.4370.33",
+  "packet_sha256": "2efd3d667e2993acb50dc8b63233ad70230aacfe0f078011b525ad543adf72ba",
+  "screenshots": {
+    "B-quarantine-aligned.png": "1cf43c3f384dd1aa7a720e056ceaccf4472ae5641e632dfd8d1acfe6cbc1b60a",
+    "B-quarantine-fault.png": "db5555d1f76415265e9d29092a372e0eebfbc3b690d2ce6062c851d43dfc749c",
+    "B-shrine-aligned.png": "3b18aa03fe70fb0f6d544814512d36bfb9beb11a317875791ede21aa19f40fc3",
+    "B-shrine-fault.png": "ebc6435d4d2ca4716ca93ebf1190c9633079a07a45392a5e80db701ecb710995",
+    "B-tideglass-aligned.png": "94d9ee203e0c1c59d5810cc8680a7d5cf846ca53b26b99e1b472a8daee334127",
+    "B-tideglass-fault.png": "aded5aa6b6f0acee3d3ee97fd4483755025e82a01a1a8d24fd4201fe62969282",
+    "B-tint-off.png": "479c8d62af552a40db9fb132002a1981b69b4ec71bced37c0942bf0c16005433",
+    "B-tint-on.png": "aded5aa6b6f0acee3d3ee97fd4483755025e82a01a1a8d24fd4201fe62969282",
+    "B-tint-restored.png": "aded5aa6b6f0acee3d3ee97fd4483755025e82a01a1a8d24fd4201fe62969282"
+  },
+  "screenshot_directory": ".vol/exp25/continuation-02/independent-reviews-v1/coordinator-check"
+}

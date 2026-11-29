@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "kind": "family",
+  "id": "halo-fin-ladder",
+  "version": 1,
+  "name": "Halo stacking profiled-fin density ladder",
+  "capability_id": "compact_conformal_curve_pattern",
+  "route": {"id": "fusion-v2-replay", "version": 1},
+  "template_spec": {
+    "path": "incubators/shade-reference/candidates/halo-stacking/halo-stacking.profiled-fin-48.json",
+    "sha256": "762a5b32943510e2511f1a5308433d523e446ad323c6cef62b3a878d2437ae1c"
+  },
+  "reference_eval_manifest": {
+    "path": "incubators/shade-reference/reference-evals/halo-stacking-profiled-fin.json",
+    "sha256": "36c34893dd835a49a7f7bf886302873cf06e797ed5a3bb955de663b5e821f07f"
+  },
+  "manufacturing": {
+    "printer": "Centauri Carbon",
+    "material": "PLA",
+    "nozzle_mm": 0.4,
+    "min_wall_mm": 0.8
+  },
+  "parameters": [
+    {
+      "logical_id": "param:fin_count",
+      "label": "Fin count",
+      "unit": "count",
+      "binding": {"operation_id": "fins", "field": "count"},
+      "domain": {"kind": "int", "min": 8, "max": 120},
+      "stage_owner": "functional"
+    }
+  ],
+  "locks": [
+    {
+      "logical_id": "interface:host_silhouette",
+      "description": "Five-section hourglass host silhouette shared by the loft and the fin field",
+      "bindings": [
+        {"operation_id": "shade_blank", "field": "sections"},
+        {"operation_id": "fins", "field": "host_sections"}
+      ]
+    },
+    {
+      "logical_id": "param:wall_mm",
+      "description": "Shell wall thickness locked at the family level",
+      "bindings": [
+        {"operation_id": "shade", "field": "thickness"}
+      ]
+    }
+  ],
+  "printability_bindings": [
+    {
+      "check_id": "shade_shell_wall",
+      "binding": {"operation_id": "shade", "field": "thickness"},
+      "requirement": "min_wall_mm",
+      "description": "Shell wall thickness must satisfy the family minimum wall"
+    },
+    {
+      "check_id": "fin_profile_width",
+      "binding": {"operation_id": "fins", "field": "profile_width"},
+      "requirement": "min_wall_mm",
+      "description": "Fin blade width must satisfy the family minimum wall"
+    }
+  ],
+  "expectation_rules": [
+    {"check": "operation.fins.debug.count", "value_from": "param:fin_count"},
+    {"check": "operation.fins.debug.total_instances", "value_from": "param:fin_count"}
+  ],
+  "baseline": {
+    "values": {"param:fin_count": 48}
+  },
+  "planned_matrix": {
+    "vary": ["param:fin_count"],
+    "cells": [
+      {"cell_id": "profiled-fin-24", "values": {"param:fin_count": 24}, "purpose": "fidelity"},
+      {"cell_id": "profiled-fin-48", "values": {"param:fin_count": 48}, "purpose": "fidelity"},
+      {"cell_id": "profiled-fin-96", "values": {"param:fin_count": 96}, "purpose": "robustness"},
+      {"cell_id": "profiled-fin-112", "values": {"param:fin_count": 112}, "purpose": "robustness"}
+    ]
+  },
+  "controls": [
+    {
+      "cell_id": "smooth-control",
+      "run_role": "known_bad_control",
+      "expected_outcome": "fail",
+      "rejection_check": "operation.fins.present",
+      "spec": {
+        "path": "incubators/shade-reference/candidates/halo-stacking/halo-stacking.smooth-control.json",
+        "sha256": "00e1823b247996233ba6f722fca8f297e48c123cd71e4051118e793e6793aa7d"
+      }
+    }
+  ],
+  "default_suite": {"id": "halo-legacy-evidence", "version": 1},
+  "default_rubric": {"id": "halo-fin-ladder", "version": 1}
+}

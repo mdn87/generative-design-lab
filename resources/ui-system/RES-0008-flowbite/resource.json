@@ -1,0 +1,80 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0008",
+  "name": "Flowbite",
+  "category": "ui-system",
+  "resource_type": "open-source-library",
+  "status": "watchlist",
+  "summary": "Tailwind component ecosystem with React components and a corresponding Figma design kit.",
+  "roles": [
+    "style-direction-source",
+    "implementation-source",
+    "figma-reference"
+  ],
+  "modalities": [
+    "ui",
+    "web"
+  ],
+  "access": {
+    "delivery": [
+      "npm",
+      "source-code",
+      "figma"
+    ],
+    "commercial_model": "mixed",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "mixed",
+    "code_license": "Open-source core; verify package-specific license",
+    "model_license": null,
+    "asset_license": "Open Figma kit is published separately; Pro assets are commercial",
+    "requires_review": true,
+    "notes": "Verify the exact component package and Figma asset terms used."
+  },
+  "links": [
+    {
+      "label": "Official introduction",
+      "url": "https://flowbite.com/docs/getting-started/introduction/",
+      "kind": "docs"
+    },
+    {
+      "label": "Flowbite React",
+      "url": "https://flowbite-react.com/",
+      "kind": "official"
+    },
+    {
+      "label": "Figma design system",
+      "url": "https://flowbite.com/figma/",
+      "kind": "official"
+    }
+  ],
+  "candidate_use_cases": [
+    "Conventional dashboard and account-interface references.",
+    "Design-code parity comparisons."
+  ],
+  "known_risks": [
+    "Free and commercial layers are interleaved.",
+    "Default Tailwind appearance can remain generic without custom tokens."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0001",
+      "role": "Supporting source for Enterprise Application direction",
+      "status": "candidate"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "open-source-library",
+    "ui",
+    "ui-system",
+    "web"
+  ]
+}

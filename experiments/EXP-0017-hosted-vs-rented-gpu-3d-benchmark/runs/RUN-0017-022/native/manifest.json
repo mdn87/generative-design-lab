@@ -1,0 +1,83 @@
+{
+  "manifest_type": "gpu_runner_manifest",
+  "manifest_version": "1.0.0",
+  "runner": "hi3d-webapp",
+  "source_system": "hosted_service",
+  "experiment_id": "EXP-0017",
+  "run_purpose": "Hi3D hosted quality arm: warrior (generated 2026-10-09 in the Hi3D web app during the FusionAI character trials; raw provider GLB reused)",
+  "status": "completed",
+  "generator": {
+    "provider": "hi3d (hitem3d.ai)",
+    "model": "Hi3D v3.0 Quality / Geometry + Stylized Texture",
+    "model_revision": "webapp:v3.0/Quality",
+    "deployment": "hosted_api"
+  },
+  "container": {
+    "image": null,
+    "digest": null,
+    "cuda": null,
+    "python": null
+  },
+  "gpu": {
+    "name": "hosted (Hi3D cloud, hardware undisclosed)",
+    "vram_gb": null,
+    "provider": "hi3d",
+    "instance_type": "hosted",
+    "region": null,
+    "driver": null
+  },
+  "os": "",
+  "software": [],
+  "workflow": {
+    "name": "hi3d-webapp",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt": {
+    "text_path": null,
+    "negative_path": null,
+    "sha256": null,
+    "notes": ""
+  },
+  "parameters": {},
+  "seed": null,
+  "inputs": [
+    {
+      "role": "reference-image",
+      "media_type": "image/png",
+      "sha256": "a31a740c6f82003a8465309750e42756440bdbe09cce14fb5c9592cc064dd882",
+      "byte_size": 821091,
+      "external_location": "FusionAI/character-shared-image-20261009/hi3d-original.glb (copy at .vol/out/hi3d/warrior/mesh.glb)",
+      "path": null,
+      "status": "external",
+      "notes": "warrior-lowpoly.png"
+    }
+  ],
+  "outputs": [
+    {
+      "role": "mesh-glb",
+      "media_type": "model/gltf-binary",
+      "sha256": "8f8b28b577b741ead9ce9ddb25287e0cdda1ac35110309d9b1187cc8635b4a5f",
+      "byte_size": 60404056,
+      "external_location": "FusionAI/character-shared-image-20261009/hi3d-original.glb (copy at .vol/out/hi3d/warrior/mesh.glb)",
+      "path": null,
+      "status": "external",
+      "notes": "mesh.glb"
+    }
+  ],
+  "timing": {
+    "started_at": null,
+    "ended_at": null,
+    "duration_seconds": null
+  },
+  "cost": {
+    "amount": 0.0,
+    "currency": "USD",
+    "basis": "65 Hi3D credits (USD equivalent not recorded)",
+    "estimated": true
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Provider generation observed in the web UI on 2026-10-09: settings {'mode': 'General', 'multi_view': False, 'version': 'v3.0', 'model_type': 'Quality', 'generation_type': 'Geometry + Stylized Texture', 'license_selection': 'Private'}, credits_used=65, original download Hi3D_Untitled_allparts_20261009_020612.glb sha256 8f8b28b577b741ead9ce9ddb25287e0cdda1ac35110309d9b1187cc8635b4a5f. End-to-end timing was not measured. Input to Hi3D was the pre-cutout RGB reference (reference-lowpoly.png sha256 1ec71f694e33873ccb55950610050c90e56b081c484105ff8f63e244a501e6b2); EXP-0017's cutout derives from the same art."
+}

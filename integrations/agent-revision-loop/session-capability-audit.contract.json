@@ -1,0 +1,82 @@
+{
+  "record_type": "agent_session_capability_audit",
+  "schema_version": "0.1.0-draft",
+  "audit_id": "ASCA-####-### (experiment number, sequence)",
+  "experiment_id": "EXP-#### this audit serves",
+  "run_ids": [
+    "RUN-####-### runs governed by this audit. One audit is valid for one harness, model and transport combination; a change to any of the three requires a new audit."
+  ],
+  "captured_at": "ISO 8601 timestamp taken at session start, before any task work",
+  "host": {
+    "machine": "short label for the machine the harness ran on, e.g. fusionai-windows-host",
+    "execution_system_available": "true | false - e.g. whether the Fusion 360 bridge was reachable"
+  },
+  "harness": {
+    "name": "claude-code | codex | opencode | cursor-agent | copilot | hermes | agy | kiln-native | other",
+    "version": "exact CLI or app version string as printed by the tool",
+    "transport": "mcp-stdio | mcp-http | cli-files | native-tools",
+    "permission_mode": "flags or mode used for unattended tool calls, verbatim",
+    "compaction": {
+      "policy": "auto | manual | unknown",
+      "threshold_tokens": "integer, or null when the harness does not expose it. Never fabricated.",
+      "events_observed": "count of compaction events during the session; updated at session close"
+    }
+  },
+  "model": {
+    "requested": "model alias requested from the harness",
+    "resolved": "provider-resolved model id if the harness exposes it, else null",
+    "vision_claimed": "true | false | unknown - from vendor documentation, recorded separately from what the probes show",
+    "context_window_tokens": "integer or null",
+    "max_output_tokens": "integer or null"
+  },
+  "probes": [
+    {
+      "id": "image-delivery-mcp",
+      "purpose": "Does an MCP image result reach the model as an image?",
+      "method": "A tool returns a freshly generated test image carrying a random 4-digit code and a named shape. No text channel exposes them. The agent reports code and shape. Kiln's kiln_render on a trivial program with a labelled part, or any equivalent image-returning tool, may serve as the source.",
+      "expected": "code and shape reported correctly",
+      "observed": "what the agent actually reported, verbatim",
+      "result": "pass | fail | not_run | inconclusive"
+    },
+    {
+      "id": "image-delivery-file",
+      "purpose": "Does a PNG on disk reach the model through the harness's native image reader?",
+      "method": "The same kind of test image is written to the workspace; the agent is asked to read it with its native image tool and report code and shape.",
+      "expected": "code and shape reported correctly",
+      "observed": "verbatim",
+      "result": "pass | fail | not_run | inconclusive"
+    },
+    {
+      "id": "structured-tool-arguments",
+      "purpose": "Can the model emit nested JSON tool arguments (camera shots, edit batches) without truncation or flattening?",
+      "method": "An echo tool receives a three-level nested payload of known size and key set; the returned payload is compared to the sent one.",
+      "expected": "identical payload",
+      "observed": "diff summary or 'identical'",
+      "result": "pass | fail | not_run | inconclusive"
+    },
+    {
+      "id": "progress-record-resume",
+      "purpose": "Can a fresh session restore working state from the progress record alone?",
+      "method": "Write the progress record, end the session, start a new one with only the workspace, ask for the current revision ref, open finding ids and next action. Compare to the record.",
+      "expected": "all three match",
+      "observed": "which matched",
+      "result": "pass | fail | not_run | inconclusive"
+    },
+    {
+      "id": "result-size-budget",
+      "purpose": "Largest single tool result the harness delivers intact.",
+      "method": "Return results of increasing size until the harness reports truncation; record the last intact size.",
+      "expected": "a number, not an assumption",
+      "observed": "bytes or tokens of the last intact result, and the truncation message if any",
+      "result": "pass | fail | not_run | inconclusive"
+    }
+  ],
+  "verdict": {
+    "visual_critique_trustworthy": "true only when at least one image-delivery probe passed; false when both failed; null when neither ran",
+    "preferred_image_route": "mcp-image | file-native-reader | none",
+    "limitations": [
+      "plain statements of what was not verified, e.g. 'resolved model id not exposed by this harness'"
+    ]
+  },
+  "authority": "advisory - an audit never sets human_verdict, promotes a technique or advances a capability"
+}

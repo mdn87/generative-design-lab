@@ -1,0 +1,126 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0002-001",
+  "experiment_id": "EXP-0002",
+  "run_id": "RUN-0002-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Codex visual review",
+    "provider": "OpenAI",
+    "model": "Codex session model (exact revision unknown)",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "The orange studio track is completely replaced by a legible moonlike volcanic setting with basalt, rust-orange mineral light, distant ridges, and a star field.",
+        "The result reads immediately as a finished product-ad direction."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0002-controlled-product-background-replacement/design-brief.md",
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-001/output/general-background-replacement.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The left-copy and right-product structure remains, but the robot grows and shifts downward relative to the source.",
+        "The text block is enlarged and the original relative spacing is not preserved closely enough for a background-only edit."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-004.jpg",
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-001/output/general-background-replacement.png"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The robot and Beni name remain the primary focal points, followed by the subtitle.",
+        "The bright lava accent on the far left competes slightly with the copy but does not overturn the reading order."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-001/output/general-background-replacement.png"
+      ],
+      "confidence": 0.94
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The copy is exact and clean, and the robot has convincing ground contact and shadow.",
+        "The robot is regenerated rather than preserved: body proportions, wheel construction, right-side arm, panel details, seams, and fin geometry differ visibly from the source.",
+        "Those changes are blocking defects for a product-fidelity task even though the image is visually polished."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-004.jpg",
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-001/output/general-background-replacement.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "The volcanic environment, restrained orange accents, star field, and warm product lighting form a coherent cinematic direction.",
+        "The environment feels purpose-built rather than pasted behind the subject."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0002-controlled-product-background-replacement/design-brief.md",
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-001/output/general-background-replacement.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The output is a flattened PNG with no mask, product cutout, layers, or editable type.",
+        "Correcting product geometry would require source compositing or substantial reconstruction."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-001/run.json",
+        "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-001/output/general-background-replacement.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "reject",
+    "confidence": 0.97,
+    "summary": "The general edit is a strong visual concept but fails as controlled background replacement because it redraws the product and drifts the approved composition. It is usable only as art-direction imagery, not as evidence of product-preserving editing. This advisory recommendation is not the human verdict.",
+    "blocking_failures": [
+      "Product geometry and small mechanical details are visibly redesigned.",
+      "Product scale, vertical placement, and text proportions drift from the source.",
+      "The flattened output provides no mask or layer for conventional fidelity repair."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict.",
+    "No pixel mask, source product specification, or automated feature correspondence measurement was available.",
+    "Direct cost and conventional cleanup time were not exposed or measured."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0002-controlled-product-background-replacement/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-004.jpg",
+    "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-001/run.json",
+    "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-001/prompt.txt",
+    "experiments/EXP-0002-controlled-product-background-replacement/runs/RUN-0002-001/output/general-background-replacement.png"
+  ],
+  "created_at": "2026-08-23T04:12:59Z"
+}

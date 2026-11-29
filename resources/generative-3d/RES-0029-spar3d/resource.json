@@ -1,0 +1,88 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0029",
+  "name": "SPAR3D",
+  "category": "generative-3d",
+  "resource_type": "open-weight-model",
+  "status": "planned-test",
+  "summary": "Point-cloud-conditioned single-image 3D reconstruction model from Stability AI producing fast textured meshes with editable complete structure.",
+  "roles": [
+    "local-3d-generation",
+    "image-to-3d",
+    "reconstruction-baseline"
+  ],
+  "modalities": [
+    "3d",
+    "image"
+  ],
+  "access": {
+    "delivery": [
+      "model-weights",
+      "source-code",
+      "api"
+    ],
+    "commercial_model": "community-license",
+    "local_execution": true,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "community-license",
+    "code_license": "MIT",
+    "model_license": "Stability AI Community License",
+    "asset_license": "Input rights remain use-case dependent",
+    "requires_review": true,
+    "notes": "Free for commercial and non-commercial use under the Stability AI Community License; organizations above USD 1,000,000 annual revenue need an enterprise license. Also offered through the Stability AI Developer Platform API."
+  },
+  "links": [
+    {
+      "label": "Project page",
+      "url": "https://spar3d.github.io/",
+      "kind": "official"
+    },
+    {
+      "label": "Official repository",
+      "url": "https://github.com/Stability-AI/stable-point-aware-3d",
+      "kind": "repository"
+    },
+    {
+      "label": "Model card",
+      "url": "https://huggingface.co/stabilityai/stable-point-aware-3d",
+      "kind": "docs"
+    },
+    {
+      "label": "Paper",
+      "url": "https://arxiv.org/abs/2501.04689",
+      "kind": "paper"
+    }
+  ],
+  "candidate_use_cases": [
+    "Inexpensive reconstruction baseline arm for the hosted-versus-rented 3D benchmark (EXP-0017).",
+    "Fast single-image mesh plus point cloud on a 24GB-class rented GPU (gdl-3d-recon container).",
+    "Measure point-cloud conditioning against older single-view baselines for unseen-side plausibility and editable structure."
+  ],
+  "known_risks": [
+    "Single-image reconstruction still infers unseen geometry; point-cloud conditioning reduces but does not remove ambiguity.",
+    "Community-license revenue threshold and enterprise terms require review before commercial use.",
+    "Fast feedforward output is not equivalent to production topology, UV, or print readiness."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0017",
+      "role": "Inexpensive reconstruction baseline in the four-way 3D benchmark.",
+      "status": "planned"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-24",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "generative-3d",
+    "image",
+    "open-weight-model",
+    "reconstruction-baseline"
+  ]
+}

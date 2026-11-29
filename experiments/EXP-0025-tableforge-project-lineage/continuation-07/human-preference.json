@@ -1,0 +1,17 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "07",
+  "reviewer": "Matthew Newman",
+  "source": "Matt’s blind comparison in the TableForge project chat",
+  "observed_at": "2026-11-25T02:59:03.208Z",
+  "received_while_blind": true,
+  "scope": "Overall preference for the asset production cost review. Matt identified the layout as the reason it was easier to follow.",
+  "overall_preference": "B",
+  "verbatim": "i like b better on this one its just easier to follow because of the layout",
+  "criterion_feedback": {
+    "layout": "B preferred",
+    "ease_of_following_the_review": "Matt found Kit B easier to follow because of its layout."
+  },
+  "blind_results_sha256": "1d2293e0bd7a4afb52cf6e462cd065f5bb7bc7679b234d26be4b7a07cf6aae24",
+  "review_archive_sha256": "e1695ad1abc989b8bd9bbb56275864632268e21ef03332828a13a5bf37b31e77"
+}

@@ -1,0 +1,167 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0006-003",
+  "experiment_id": "EXP-0006",
+  "run_id": "RUN-0006-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Comparative Production Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The service-health preview clearly presents three connected status cards, a central pulse, two teal success states, and one amber attention state without visible text.",
+        "The coordinated-response preview presents three connected abstract nodes feeding an amber workflow and a directional transition to a teal success workflow, preserving the baseline subject without person glyphs.",
+        "The three-dot team symbols can also read as generic share, molecule, or network icons, so the nonhuman abstraction introduces some metaphor ambiguity even though the coordinated-response sequence remains understandable."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/design-brief.md",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Both 1254 x 1254 assets retain their required subject structures, generous outer margins, centered primary concepts, and comparable component density without tracing the raster baselines.",
+        "Service health preserves the three-card and central-pulse relationship, while coordinated response preserves two workflow panels, three team nodes, and an attention-to-success path.",
+        "The service-health composition is more top-weighted than its raster baseline, leaving noticeably more unused space below the final card; the coordinated-response transition uses a stepped rightward bend and offset lower card that feel less resolved than the raster's smoother path.",
+        "These spacing regressions are refinements rather than structural failures because all required relationships remain legible and inside safe margins."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/design-brief.md",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Service health directs attention from the large pulse to the teal and amber state cards, and coordinated response directs attention from the amber card through the arrow to the teal resolution card.",
+        "Solid semantic colors, consistent navy strokes, sparse placeholder bars, and restrained shadows keep both concepts clear at thumbnail size.",
+        "Compared with the raster pair, the hierarchy is more predictable but also more mechanical and less visually polished; repeated component geometry creates a utilitarian template feel rather than the softer illustrative cadence of the baseline."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Both previews render cleanly at original resolution with crisp curves, solid fills, consistent strokes, intact rounded corners, and no malformed marks, clipping, transparency, or visible text.",
+        "The SVG inventory contains no text, image, linearGradient, radialGradient, filter, script, foreignObject, mask, pattern, or external-reference element; the three coordinated-response nodes are visibly nonhuman circles and dots.",
+        "This eliminates the raster baseline's person-like glyphs and tonal gradients and materially improves negative-constraint compliance.",
+        "Minor visual cleanup remains desirable around the coordinated-response arrow bend and overall spacing, but no defect requires reconstruction because the relevant paths and positions are directly editable."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-012.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "One shared token set fixes warm off-white, white, navy, teal, amber, pale blue, muted blue, and shadow roles across both outputs; one geometry set fixes stroke widths, radius, shadow offset, and safe margin.",
+        "The same card shell, status ring, placeholder bars, state track, shadow treatment, and abstraction level make the code-native pair more internally consistent than the separately generated raster baseline pair.",
+        "Solid fills and exact component reuse improve art-direction control, but the result is flatter, more generic, and less polished than the raster illustrations; small optical adjustments and more graceful spacing would improve character without weakening the system."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/assets/reference/SD-0002-v0.2.1.snapshot.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/generate_assets.py",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-007.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-012.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Both masters are compact SVGs built from named groups and standard rect, circle, and path primitives with no embedded raster, font, filter, mask, script, or external dependency.",
+        "The shared Python source exposes semantic color and geometry tokens and reusable functions for card shells, state marks, bars, tracks, status cards, and abstract team nodes; changing a token or component can update both assets coherently.",
+        "The machine-readable manifest records tokens, geometry, reusable components, element inventories, exclusions, and asset hashes, creating a materially stronger production handoff than the flattened EXP-0005 PNGs.",
+        "The complete local generation-and-preview pipeline ran twice with identical SVG, manifest, and PNG hashes in 0.5065228 seconds at zero direct cost and with no manual artifact edits, materially improving reproducibility as well as editability."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/run.json",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/generate_assets.py",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/render_previews.ps1",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+        "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-007.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-012.json"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.99,
+    "summary": "RUN-0006-001 materially improves every declared production-system target over the EXP-0005 raster baseline: exact shared tokens and components strengthen family consistency; visible inspection and SVG inventory enforce the no-people, no-text, no-gradient, no-raster, and no-external-resource constraints; named primitives and generator functions make both masters structurally editable; repeated byte-identical execution establishes reproducibility; and the manifest, hashes, renderer, timing, and zero-cost record create a credible handoff. The tradeoff is reduced visual polish: the code-native pair feels more generic and mechanical, service health is slightly top-heavy, the coordinated-response arrow bends awkwardly, and the abstract team-node metaphor is less immediate than a person glyph. Those are non-blocking refinements because the system makes them cheap and coherent to adjust. This advisory recommendation cannot set the human verdict, promote a technique, or advance a capability.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "Visual review used the recorded ImageMagick previews; SVG behavior was not tested across browsers, design applications, color-managed print workflows, or accessibility tools.",
+    "The generator was rerun twice on one recorded Windows environment; cross-platform byte identity and renderer parity were not tested.",
+    "No measured conventional illustration baseline exists, so the zero-cost and 0.5065228-second local run support reproducibility evidence but not a labor-productivity claim."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/experiment.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/design-brief.md",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/assets/reference/SD-0002-v0.2.1.snapshot.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/run.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/prompt.txt",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/generate_assets.py",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/native/render_previews.ps1",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health.svg",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response.svg",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/component-manifest.json",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/service-health-preview.png",
+    "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/runs/RUN-0006-001/output/coordinated-response-preview.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-007.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/evaluations/EVAL-0005-012.json",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T07:13:59Z"
+}

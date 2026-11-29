@@ -1,0 +1,27 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0008",
+  "name": "Image-to-Video Motion",
+  "slug": "image-to-video-motion",
+  "track": "motion",
+  "status": "unseen",
+  "description": "Add intentional movement to a designed still while preserving art direction and subject identity.",
+  "success_definition": "At least two clips meet motion-intent, endpoint, and temporal-consistency gates.",
+  "prerequisite_ids": [
+    "CAP-0002",
+    "CAP-0003"
+  ],
+  "evidence": {
+    "experiment_ids": [],
+    "benchmark_ids": [],
+    "notes": ""
+  },
+  "confidence": 0.0,
+  "last_practiced": null,
+  "next_review": null,
+  "gaps": [],
+  "next_action": "Create a subtle-motion benchmark from a controlled still.",
+  "notes_file": null,
+  "tags": []
+}

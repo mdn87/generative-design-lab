@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "technique.schema.json",
+  "title": "Generative Design Technique",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "schema_version",
+    "id",
+    "title",
+    "slug",
+    "status",
+    "description",
+    "model_agnostic_principle",
+    "problem_classes",
+    "works_for",
+    "constraints",
+    "workflow_summary",
+    "implementation_variants",
+    "failure_modes",
+    "evidence",
+    "promotion",
+    "human_approved",
+    "last_verified",
+    "next_retest",
+    "notes_file",
+    "tags"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "technique"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^TECH-[0-9]{4}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "status": {
+      "enum": [
+        "candidate",
+        "provisional",
+        "reproducible",
+        "production_useful",
+        "retired"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "model_agnostic_principle": {
+      "type": "string"
+    },
+    "problem_classes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "works_for": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "workflow_summary": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "implementation_variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "systems",
+          "model_families",
+          "notes",
+          "evidence_run_ids"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "systems": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "model_families": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "notes": {
+            "type": "string"
+          },
+          "evidence_run_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^RUN-[0-9]{4}-[0-9]{3}$"
+            }
+          }
+        }
+      }
+    },
+    "failure_modes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "experiment_ids",
+        "run_ids",
+        "evaluation_ids"
+      ],
+      "properties": {
+        "experiment_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^EXP-[0-9]{4}$"
+          },
+          "uniqueItems": true
+        },
+        "run_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^RUN-[0-9]{4}-[0-9]{3}$"
+          },
+          "uniqueItems": true
+        },
+        "evaluation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^EVAL-[0-9]{4}-[0-9]{3}$"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "promotion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requirements_met",
+        "approved_by",
+        "approved_at",
+        "rationale"
+      ],
+      "properties": {
+        "requirements_met": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "approved_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "approved_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "rationale": {
+          "type": "string"
+        }
+      }
+    },
+    "human_approved": {
+      "type": "boolean"
+    },
+    "last_verified": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "next_retest": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "notes_file": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    }
+  }
+}

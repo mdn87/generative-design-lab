@@ -1,0 +1,75 @@
+{
+  "record_type": "deliverable_manifest",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0016",
+  "canvas": [
+    1600,
+    900
+  ],
+  "type_safe_zone": {
+    "x": 0,
+    "y": 0,
+    "w": 700,
+    "h": 900,
+    "note": "left third reserved for conventional type + scrim"
+  },
+  "ai_contribution_ledger": {
+    "subject": "AI (gpt-image-1 high, background=transparent) - clean hero subject, no cutout needed",
+    "backdrop": "AI (gpt-image-1 medium) - atmosphere; left negative space respected but a conventional scrim was still added for guaranteed legibility",
+    "typography": "conventional - editable vector text (type-overlay.svg); NOT AI-generated, because hosted image models are unreliable for text",
+    "layout_and_composite": "conventional - deterministic ImageMagick assembly (this script)",
+    "grounding_shadow": "conventional - synthetic drop shadow from the subject alpha",
+    "color_and_legibility_pass": "conventional - left scrim gradient"
+  },
+  "inputs": {
+    "backdrop_sha256": "aaca339e11def01b2a00001d232784efe73827b0330be7cf594c901ab50f42dc",
+    "subject_sha256": "0c5f9f49d365c035200f5452ab70d4114caee7ac583163bb7310449b5e44d6ce",
+    "type_svg_sha256": "f889377d095c20d236d13e7e33ea97ffc5fce4384815a040cc09f9134f2250d9"
+  },
+  "artifacts": [
+    {
+      "role": "backdrop",
+      "path": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/backdrop-1600x900.png",
+      "step": "cover-crop AI backdrop to 1600x900",
+      "origin": "AI (gpt-image-1)",
+      "sha256": "44a9826ecec548f91c7ffe476f3a995938ee0a0fd41a74eb7f15d3560fc14731",
+      "byte_size": 1213129,
+      "width": 1600,
+      "height": 900,
+      "channels": "srgb  3.0"
+    },
+    {
+      "role": "subject",
+      "path": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/subject-shadowed.png",
+      "step": "trim + scale to 700px + soft drop shadow",
+      "origin": "AI (gpt-image-1, transparent)",
+      "sha256": "2a87007570c97e97e8bcd036651741ae71a4cc0e2b2fb3bbca4494c9c7cb4151",
+      "byte_size": 345036,
+      "width": 704,
+      "height": 764,
+      "channels": "srgba 4.0"
+    },
+    {
+      "role": "type-overlay",
+      "path": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/type-overlay.png",
+      "step": "render editable type-overlay.svg",
+      "origin": "conventional (vector text)",
+      "sha256": "b830a09c00e0353c093b1663bea0b23ae54e0c7e187a8153955abe9b895d4297",
+      "byte_size": 94755,
+      "width": 1600,
+      "height": 900,
+      "channels": "srgba 4.0"
+    },
+    {
+      "role": "deliverable",
+      "path": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/launch-hero-final.png",
+      "step": "composite backdrop + subject + type layer",
+      "origin": "integrated",
+      "sha256": "930417ee53ad22ec86f78a22eb61c3b3e95b2ae14806fa9c44adb99884848549",
+      "byte_size": 1228843,
+      "width": 1600,
+      "height": 900,
+      "channels": "srgb  3.0"
+    }
+  ]
+}

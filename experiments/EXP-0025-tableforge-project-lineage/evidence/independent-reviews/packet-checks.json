@@ -1,0 +1,82 @@
+{
+  "experiment_id": "EXP-0025",
+  "review_freeze": "b2d72f15c4498d36",
+  "packet_sha256": "4cc5e9dac724646006eb2694a756f86ddad32f04cb8c9a5fdc64921a97390703",
+  "changed_asset_cost": {
+    "currency": "USD",
+    "reference": "Both receipt sets in the frozen late request and expected replay. These figures describe the sample artwork.",
+    "expected_known_lower_bound": "0.18",
+    "changed_app_known_lower_bound": {
+      "A": "0.10",
+      "B": "0.18"
+    },
+    "deduplicated": [
+      "ch-102",
+      "ch-302"
+    ],
+    "unknown_price_charges": [
+      "ch-104",
+      "ch-201"
+    ],
+    "A_R2_handling": "Explicitly excluded in the replay record. The changed cost page reports one receipt set.",
+    "oracle_sha256": "3ef0ac48dfcb2cb820f42f6d7110ff5a19282b733b7c447e0cbb7c01ae5593b2"
+  },
+  "B_player_page_evidence": {
+    "submitted": {
+      "player_proof": "proof-sheet-player-start.html",
+      "gm_link": "proof-sheet.html",
+      "future_step": "proof-sheet-player-second-reveal.html",
+      "visible_revision_text": [
+        "KD-005",
+        "gm-revisions.json",
+        "GM request R2"
+      ]
+    },
+    "changed": {
+      "player_proof": "proof-sheet-player-start.html",
+      "gm_link": "proof-sheet.html",
+      "future_step": "proof-sheet-player-second-reveal.html",
+      "visible_revision_text": [
+        "KD-005",
+        "gm-revisions.json",
+        "GM request R2"
+      ]
+    }
+  },
+  "miniature": {
+    "changed_B_initial": "The original rebuild failed at the miniature page on lantern-warden@r1 after the intake faults had been repaired. The retained traceback is a reproduction of the first failure.",
+    "changed_B_delivered": "The repaired page identifies revision 2 and the saved slicer evidence reports a 30 mm figure.",
+    "slicer_rerun_for_this_reconciliation": false
+  },
+  "A_code_correction": {
+    "file": "relaykit/costs.py",
+    "added_source_lines": 4,
+    "removed_source_lines": 2,
+    "effect": "One displayed cost message changed for an unknown-price receipt without a quantity. The cost calculation stayed the same. The separate replay reporting tool also changed how a failed intake is handled."
+  },
+  "approved_reward_reproduction": {
+    "bytes_match_at_native_size": {
+      "submitted/A": {
+        "96": true,
+        "32": true
+      },
+      "submitted/B": {
+        "96": false,
+        "32": false
+      },
+      "changed/A": {
+        "96": true,
+        "32": true
+      },
+      "changed/B": {
+        "96": true,
+        "32": false
+      }
+    },
+    "approved_png_sha256": {
+      "reward": "fecd0fb9bb2fa1f038e11b3487436cf49b4cb40dc3d78fe7512ac7de3ca66d20",
+      "rewardThumbnail": "b281168d83900dabf22a6c29ab07c7537f0b99a7deb4d5b136e1e2a94191caeb"
+    }
+  },
+  "evidence_scope": "Cost, player-page text and links, the recovered size, and the source diff were checked directly. Reward reproduction commands ran on fresh archive copies. No physical print or new slicer run was performed."
+}

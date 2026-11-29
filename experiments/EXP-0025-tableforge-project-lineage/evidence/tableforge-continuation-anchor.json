@@ -1,0 +1,56 @@
+{
+  "predecessor_experiment": "EXP-0025",
+  "purpose": "Starting evidence for the next TableForge continuation. Keep this record with the coordinator while the next pair is blind.",
+  "lineage": {
+    "id": "relay-review-kit",
+    "root_revision_id": "revision-947f71703824445ebbc778abc69ae531",
+    "root_payload_sha256": "356cfbc4ce67cc8543b3515062c78bf3b779291b09a0c8b54cc3697cc5cd4855",
+    "head_revision_id": "revision-e339ead7c7144b08b81f7615c8f1ea26",
+    "head_payload_sha256": "03e2301ba7c4ea7783e55a052b991105ad2ad1786e9809ac61cb888c28504e6d",
+    "verified_revisions": 15,
+    "snapshot": ".vol/exp25/continuation-anchor/relay-review-kit/store/torc.sqlite3",
+    "snapshot_sha256": "9caed90af5ed2711471d34ec0e2864a8f0775d656e246df336db0357bbdc1b31",
+    "snapshot_bytes": 475136,
+    "private_restore_files": {
+      "activation.json": "a1117726b5177c66a78312cef1f47396f8b0c05106a185a6758a7b76c3657188",
+      "receipts.jsonl": "ec90097d49484f19bf691ac8a796200f803c59a272e08b7b9dc722a35a68b160",
+      "torc_team.py": "f8819e147e85f429bf04dfa58cfd7c902dadd7493922c7ad7d37fedde10511f3"
+    }
+  },
+  "predecessor_workspaces": {
+    "ordinary": {
+      "predecessor_run": "RUN-0025-001",
+      "repaired_commit": "c77e321a1efc2727481311d402e461275a88147a",
+      "replay_bundle": ".vol/exp25/archives/RUN-0025-001/fresh-replay.bundle",
+      "bundle_sha256": "a5b77554784cacd4804d6ca85e671dfdc2f248245f49b3c0914651986e0b293f",
+      "source_manifest": ".vol/exp25/archives/RUN-0025-001/source-manifest.json",
+      "written_guide_in_checkout": "kits/relay-review/HANDOFF.md"
+    },
+    "torc": {
+      "predecessor_run": "RUN-0025-002",
+      "repaired_commit": "b49c27264565ae669a8a2617f8bd28cf4008d5bc",
+      "replay_bundle": ".vol/exp25/archives/RUN-0025-002/fresh-replay.bundle",
+      "bundle_sha256": "dabe2e5364d81349864f3db36957b386c925ece1ffb1710a772ca148330e3f70",
+      "source_manifest": ".vol/exp25/archives/RUN-0025-002/source-manifest.json",
+      "written_guide_in_checkout": "kits/relay-review/HANDOFF.md"
+    }
+  },
+  "previous_transfers": {
+    "trusted_projections": 7,
+    "confirmed_receiver_opens": 5,
+    "final_projection_record_sha256": "7477656f667cf4a8cf6763f040c390205df302dc9c94c5c2630c58b863ea0da2",
+    "final_projection_capsule_sha256": "e868ee69810f8ccef0696fe335a58ad3ef5dc612b9f862f28a58dfc2cb0e89cb",
+    "last_receiver": "The fresh developer reported a broken relative capsule path and used the written handoff."
+  },
+  "restore_check": {
+    "torc_verify_valid": true,
+    "parent_and_hash_links_verified": 14,
+    "restored_historical_projection_matched": true,
+    "both_repaired_commits_and_written_guides_opened": true,
+    "new_projection_checked_in_disposable_store": true,
+    "capsule_read_by_relative_path_in_receiver_checkout": true,
+    "local_receipt_path": ".vol/exp25/continuation-anchor/rehearsal/path-check.json",
+    "local_receipt_sha256": "29477cc03ffecf35bb069440bb7d33c6ae768d61f992637051d418d0817891dc",
+    "measured_next_worker_read": null
+  }
+}

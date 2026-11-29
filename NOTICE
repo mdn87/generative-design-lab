@@ -1,0 +1,20 @@
+Generative Design Lab
+Copyright (c) 2026 Matthew Newman
+
+The MIT licence in LICENSE covers the code, schemas, templates and experiment
+records written for this repository.
+
+It does not cover material that derives from other people's work. That
+material keeps its own terms:
+
+- Outputs of third-party generative models and hosted services that are
+  recorded as experiment evidence. Each record under resources/ states the
+  licence or terms found for that model or service.
+- Model weights, upstream code and container base images that the Dockerfiles
+  and scripts download at build or run time. None of them is committed here.
+- Product names, advertisements and designs that experiments describe or use
+  as subjects. They belong to their owners and are named only to identify
+  them.
+
+Some evidence files were edited or left out before publication.
+docs/publication-redactions.md lists what changed.

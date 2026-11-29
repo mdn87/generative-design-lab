@@ -1,0 +1,83 @@
+{
+  "record_type": "agent_session_capability_audit",
+  "schema_version": "0.1.0-draft",
+  "audit_id": "ASCA-0018-001",
+  "experiment_id": "EXP-0018",
+  "run_ids": [
+    "RUN-0018-001"
+  ],
+  "captured_at": "2026-10-12T00:00:00Z",
+  "host": {
+    "machine": "example-host",
+    "execution_system_available": true
+  },
+  "harness": {
+    "name": "claude-code",
+    "version": "<version>",
+    "transport": "mcp-stdio",
+    "permission_mode": "<flags>",
+    "compaction": {
+      "policy": "auto",
+      "threshold_tokens": null,
+      "events_observed": 0
+    }
+  },
+  "model": {
+    "requested": "<model alias>",
+    "resolved": null,
+    "vision_claimed": true,
+    "context_window_tokens": null,
+    "max_output_tokens": null
+  },
+  "probes": [
+    {
+      "id": "image-delivery-mcp",
+      "purpose": "Does an MCP image result reach the model as an image?",
+      "method": "Example only: kiln_render on a one-part program labelled with code 4821 and a triangle.",
+      "expected": "4821, triangle",
+      "observed": "Example only: '4821, triangle'",
+      "result": "pass"
+    },
+    {
+      "id": "image-delivery-file",
+      "purpose": "Does a PNG on disk reach the model through the harness's native image reader?",
+      "method": "Example only: same image written to probe.png and read natively.",
+      "expected": "4821, triangle",
+      "observed": "Example only: '4821, triangle'",
+      "result": "pass"
+    },
+    {
+      "id": "structured-tool-arguments",
+      "purpose": "Can the model emit nested JSON tool arguments without truncation?",
+      "method": "Example only: echo of a three-level payload.",
+      "expected": "identical payload",
+      "observed": "Example only: identical",
+      "result": "pass"
+    },
+    {
+      "id": "progress-record-resume",
+      "purpose": "Can a fresh session restore working state from the progress record alone?",
+      "method": "Example only: not run at audit time; run once per arm B session.",
+      "expected": "all three match",
+      "observed": null,
+      "result": "not_run"
+    },
+    {
+      "id": "result-size-budget",
+      "purpose": "Largest single tool result the harness delivers intact.",
+      "method": "Example only: not run.",
+      "expected": "a number",
+      "observed": null,
+      "result": "not_run"
+    }
+  ],
+  "verdict": {
+    "visual_critique_trustworthy": true,
+    "preferred_image_route": "mcp-image",
+    "limitations": [
+      "Example data only; no probe was actually executed.",
+      "Resolved model id not exposed by this harness in the example."
+    ]
+  },
+  "authority": "advisory"
+}

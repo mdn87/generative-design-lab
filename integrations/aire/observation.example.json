@@ -1,0 +1,25 @@
+{
+  "record_type": "observation",
+  "schema_version": "1.0.0",
+  "id": "OBS-0001-001",
+  "experiment_id": "EXP-0001",
+  "run_id": "RUN-0001-001",
+  "observer": {
+    "system": "aire",
+    "version": "<commit-or-release>"
+  },
+  "observed_at": "2026-08-22T00:00:00Z",
+  "observation_type": "completion",
+  "state_before": "GENERATING",
+  "state_after": "TURN_ENDED",
+  "facts": [
+    "A fresh frame showed the target application no longer generating.",
+    "The expected result region changed after the run."
+  ],
+  "evidence_refs": [
+    "external://aire/evidence/session/frame-after.png"
+  ],
+  "confidence": 0.9,
+  "design_judgment": false,
+  "notes": "This verifies a process transition, not design quality."
+}

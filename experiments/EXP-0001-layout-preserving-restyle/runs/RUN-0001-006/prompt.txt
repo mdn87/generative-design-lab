@@ -1,0 +1,11 @@
+Use case: precise-object-edit
+Asset type: portrait consumer-technology launch advertisement, one bounded transfer-correction run
+Input images: Image 1 is the edit target and must remain unchanged except for the source-layout fidelity corrections below. Image 2 is authoritative for the original portrait product scale, product placement, negative space, dock geometry, media-screen subject, and footer proportions. Images 3 and 4 remain style references only for palette, lighting, texture, pixel-interface language, and tactile staging; never import their products, brands, characters, badges, layouts, or objects.
+Primary request: Correct only the source-layout fidelity failures in Image 1.
+Required correction 1: Remove every recognizable pixel character, arcade enemy, ghost, mascot, or sprite silhouette from the background. Replace them with sparse abstract pixel-grid texture and small neutral geometric light blocks that cannot be read as characters.
+Required correction 2: Reduce the dock and display to match Image 2's original relative scale and centered-lower placement, restoring comparable negative space around the product. Keep the product roughly within x=17% to 81% and y=49% to 85% of the portrait canvas rather than extending toward the right edge.
+Required correction 3: Preserve the dock silhouette, screen angle, bezel, silver base, circular control dial, camera perspective, and original media-screen subject from Image 2.
+Invariants: Keep Image 1's successful portrait aspect ratio, co-branding, headline, proposition, date footer, warm tabletop, deep eggplant/navy/magenta/coral palette, studio lighting, pixel headline character, and vertical hierarchy unchanged.
+Text (verbatim): "CABLETIME"; "KICKSTARTER"; "SCREEN DOCK"; "Most docks only connect. This one shows."; "August 6, 2026 at 8:00 AM PDT"
+Constraints: Do not add new objects or copy distinctive artwork. Change only the background motif leakage and source-relative product scale named above.
+Avoid: recognizable arcade sprites, ghosts, mascots, reference products, new logos, badges, new calls to action, crowdfunding marks beyond the existing Kickstarter co-brand, new copy, watermarks, or changing the established art direction.

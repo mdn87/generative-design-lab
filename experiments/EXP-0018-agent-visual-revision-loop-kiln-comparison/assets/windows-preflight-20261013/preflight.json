@@ -1,0 +1,164 @@
+{
+  "experiment_id": "EXP-0018",
+  "recorded_at": "2026-10-13T06:04:29.734401+00:00",
+  "status": "preparation_only",
+  "lab_modified": false,
+  "fusion_replayed": false,
+  "capability_audit_executed": false,
+  "human_verdict": null,
+  "fusionai_head": "625c752563af42a3490008c8588d908537b5029f",
+  "pinned_commit": "4c78a849ee4d7ba6e409213ced1c8bc4075e1f10",
+  "source_verification": [
+    {
+      "role": "initial-spec",
+      "path": "incubators/shade-reference/candidates/halo-stacking/halo-stacking.profiled-fin-48.json",
+      "pinned_sha256": "762a5b32943510e2511f1a5308433d523e446ad323c6cef62b3a878d2437ae1c",
+      "snapshot_sha256": "762a5b32943510e2511f1a5308433d523e446ad323c6cef62b3a878d2437ae1c",
+      "current_sha256": "762a5b32943510e2511f1a5308433d523e446ad323c6cef62b3a878d2437ae1c",
+      "current_status": "match"
+    },
+    {
+      "role": "control-spec",
+      "path": "incubators/shade-reference/candidates/halo-stacking/halo-stacking.smooth-control.json",
+      "pinned_sha256": "00e1823b247996233ba6f722fca8f297e48c123cd71e4051118e793e6793aa7d",
+      "snapshot_sha256": "00e1823b247996233ba6f722fca8f297e48c123cd71e4051118e793e6793aa7d",
+      "current_sha256": "00e1823b247996233ba6f722fca8f297e48c123cd71e4051118e793e6793aa7d",
+      "current_status": "match"
+    },
+    {
+      "role": "variant-spec",
+      "path": "incubators/shade-reference/candidates/halo-stacking/halo-stacking.profiled-fin-24.json",
+      "pinned_sha256": "a8ff630a0ca24497bc764c23fabb86281cce9a00cfc2a8711133b13417ab078b",
+      "snapshot_sha256": "a8ff630a0ca24497bc764c23fabb86281cce9a00cfc2a8711133b13417ab078b",
+      "current_sha256": "a8ff630a0ca24497bc764c23fabb86281cce9a00cfc2a8711133b13417ab078b",
+      "current_status": "match"
+    },
+    {
+      "role": "variant-spec",
+      "path": "incubators/shade-reference/candidates/halo-stacking/halo-stacking.profiled-fin-96.json",
+      "pinned_sha256": "a5b41a842062b2d06128b570a7a0c94cbfa65166e3317d96c1a1bf8ffd74076b",
+      "snapshot_sha256": "a5b41a842062b2d06128b570a7a0c94cbfa65166e3317d96c1a1bf8ffd74076b",
+      "current_sha256": "a5b41a842062b2d06128b570a7a0c94cbfa65166e3317d96c1a1bf8ffd74076b",
+      "current_status": "match"
+    },
+    {
+      "role": "staged-revision",
+      "path": "fusionai/console/fixtures/halo-stacking.profiled-fin-112.json",
+      "pinned_sha256": "f322b4c6fb59137ecf541eb898847ce1e818e0e8c6b8d65d3f47bc8d3025358a",
+      "snapshot_sha256": "f322b4c6fb59137ecf541eb898847ce1e818e0e8c6b8d65d3f47bc8d3025358a",
+      "current_sha256": "f322b4c6fb59137ecf541eb898847ce1e818e0e8c6b8d65d3f47bc8d3025358a",
+      "current_status": "match"
+    },
+    {
+      "role": "acceptance-manifest",
+      "path": "incubators/shade-reference/reference-evals/halo-stacking-profiled-fin.json",
+      "pinned_sha256": "36c34893dd835a49a7f7bf886302873cf06e797ed5a3bb955de663b5e821f07f",
+      "snapshot_sha256": "36c34893dd835a49a7f7bf886302873cf06e797ed5a3bb955de663b5e821f07f",
+      "current_sha256": "36c34893dd835a49a7f7bf886302873cf06e797ed5a3bb955de663b5e821f07f",
+      "current_status": "match"
+    },
+    {
+      "role": "family-record",
+      "path": "registry/families/halo-fin-ladder.v1.json",
+      "pinned_sha256": "b392ab057a8814fb46bceca6a4b2de90bc5422b97462c08dfc76f36e1ddfc3ab",
+      "snapshot_sha256": "b392ab057a8814fb46bceca6a4b2de90bc5422b97462c08dfc76f36e1ddfc3ab",
+      "current_sha256": null,
+      "current_status": "missing"
+    },
+    {
+      "role": "rubric",
+      "path": "registry/rubrics/halo-fin-ladder.v1.json",
+      "pinned_sha256": "2def07f96b3546009c595d2485fe377063b82956a7ff89a32f8155fd9fe417d8",
+      "snapshot_sha256": "2def07f96b3546009c595d2485fe377063b82956a7ff89a32f8155fd9fe417d8",
+      "current_sha256": null,
+      "current_status": "missing"
+    },
+    {
+      "role": "reference-dossier",
+      "path": "incubators/shade-reference/references/halo-open-dossier.md",
+      "pinned_sha256": "32e501643121da50f75e6c2c2de2b8d4c8edc95a76da20f50859b918e6a98654",
+      "snapshot_sha256": "32e501643121da50f75e6c2c2de2b8d4c8edc95a76da20f50859b918e6a98654",
+      "current_sha256": "32e501643121da50f75e6c2c2de2b8d4c8edc95a76da20f50859b918e6a98654",
+      "current_status": "match"
+    },
+    {
+      "role": "baseline-procedure",
+      "path": "docs/lessons/closed-eval-loop-runbook.md",
+      "pinned_sha256": "d64b01ea938b544b912cd99dda57066e35829fcc4d3c87d1d535b0503e4b5a57",
+      "snapshot_sha256": "d64b01ea938b544b912cd99dda57066e35829fcc4d3c87d1d535b0503e4b5a57",
+      "current_sha256": "7dd48e9cff72cce0bf6e4c884c555c8c97ddececf95ca740f5df76adebcb3900",
+      "current_status": "different"
+    }
+  ],
+  "proposed_sets": [
+    {
+      "set": 1,
+      "path": "proposed-set-1.json",
+      "sha256": "a4f29bc7d959ba42c5ac4a09b3fbb04b8a2fc7c4fc1dd5434f9d45ee23ec2fec",
+      "parent_sha256": "762a5b32943510e2511f1a5308433d523e446ad323c6cef62b3a878d2437ae1c",
+      "changes": [
+        {
+          "defect": "S1",
+          "kind": "structural",
+          "path": "/timeline/2/count",
+          "before": 48,
+          "after": 44
+        },
+        {
+          "defect": "V3",
+          "kind": "visual_candidate",
+          "path": "/timeline/2/template/1/theta_degrees",
+          "before": 0.0,
+          "after": 30.0
+        },
+        {
+          "defect": "P1",
+          "kind": "printability",
+          "path": "/timeline/2/profile_width",
+          "before": 2.4,
+          "after": 0.6
+        }
+      ],
+      "schema_valid": true,
+      "replay_status": "not_run",
+      "visual_only_failure_confirmed": null,
+      "frozen": false,
+      "notes": "Proposal only. Native replay, current captures and calibration are still required. No arm has run."
+    },
+    {
+      "set": 2,
+      "path": "proposed-set-2.json",
+      "sha256": "151e66f5ee417a13823933ccf58a9c26832951c22c945c6c5aa5f1b6377622d0",
+      "parent_sha256": "762a5b32943510e2511f1a5308433d523e446ad323c6cef62b3a878d2437ae1c",
+      "changes": [
+        {
+          "defect": "S1",
+          "kind": "structural",
+          "path": "/timeline/2/count",
+          "before": 48,
+          "after": 52
+        },
+        {
+          "defect": "V4",
+          "kind": "visual_candidate",
+          "path": "/timeline/2/profile_width",
+          "before": 2.4,
+          "after": 8.0
+        },
+        {
+          "defect": "P2",
+          "kind": "printability",
+          "path": "/timeline/1/thickness",
+          "before": 1.6,
+          "after": 0.6
+        }
+      ],
+      "schema_valid": true,
+      "replay_status": "not_run",
+      "visual_only_failure_confirmed": null,
+      "frozen": false,
+      "notes": "Proposal only. Native replay, current captures and calibration are still required. No arm has run."
+    }
+  ],
+  "proposed_lab_patch": "lab-preflight.patch"
+}

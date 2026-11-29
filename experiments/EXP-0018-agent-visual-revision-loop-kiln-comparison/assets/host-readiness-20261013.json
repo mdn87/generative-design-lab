@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-10-13T06:30:28.685694+00:00",
+  "machine": "redacted-machine-name",
+  "fusion_process_running": false,
+  "queue_pending_jobs": 0,
+  "remotedesk": "Configured http://redacted-lan-host/health refused connection (WinError 10061).",
+  "scope": "Read-only post-audit observation; no replay job submitted.",
+  "next_required": "Start Fusion and its queue bridge, confirm a clean eval scene, then perform native calibration before freezing defects."
+}

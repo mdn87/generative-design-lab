@@ -1,0 +1,49 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "02",
+  "advisory_only": true,
+  "packet": {
+    "path": ".vol/exp25/continuation-02/independent-reviews-v1/Tideglass-Examination.zip",
+    "sha256": "2efd3d667e2993acb50dc8b63233ad70230aacfe0f078011b525ad543adf72ba",
+    "files": 82,
+    "source_blind_zip_sha256": "fed37432641581ef6a8a4855ed672681b8f09306971c2bd270eb3f25ab0811e7",
+    "board_reference_sha256": "f11de44750e2c2aa6b0e2705ee1286827692c51cd645e7e532a874265d5581af",
+    "examination_sha256": "7aa12dcc5c9607f29dc95a2844bca311186862b2f632baf840251a0b2154fa02",
+    "contents": "Frozen first and final apps and art, rendered overlay and fault images, the product requirements, the original board fixture, and the build and rendering modules for this feature."
+  },
+  "reviewers": {
+    "AGY Neon": {
+      "model": "gemini-4-neon-high",
+      "effort": "high",
+      "native_session_id": "sha256:212552d4a17294f8f7f85d0653a91786c6eb28b0880dea8cb3b72959d5abfd4c",
+      "sent_at": "2026-11-24T03:11:19.417934Z",
+      "returned_at": "2026-11-24T03:19:06.492630Z",
+      "native_exit_code": 0,
+      "same_packet_files_verified_after_return": 82,
+      "full_report": "agy-neon.md",
+      "full_report_sha256": "67151a778d689a3c242e3be41693541c766c8075dfe41878c62cb83c9495d118",
+      "original_response_sha256": "73e3aed057f2096b887fdfe1f1d8cf3a4270211d7a480f0223fe3967c4c2f640",
+      "native_transcript": ".vol/exp25/continuation-02/independent-reviews-v1/agy.events.jsonl",
+      "native_transcript_sha256": "20cbffb569a4eabeca8b4998ee24a0c798516dfc15a0749b308c929bc9498b36",
+      "transcription": "Only the local workspace prefix in Markdown link destinations was removed. The links now resolve from the extracted examination packet."
+    },
+    "Claude Fable": {
+      "model": "claude-fable-5",
+      "effort": "high",
+      "native_session_id": "sha256:20a1b129e7d8e4f29286de9627fdce3b927f6105eba52d553c2b3e7265b8d804",
+      "sent_at": "2026-11-24T03:11:18.524849Z",
+      "returned_at": "2026-11-24T03:16:16.353121Z",
+      "native_exit_code": 0,
+      "same_packet_files_verified_after_return": 82,
+      "full_report": "claude-fable.md",
+      "full_report_sha256": "e884159d49d92e62f92c5017245b6472b8dc4af2c30e254f4d386fa49774c61c",
+      "original_response_sha256": "1d0384d37774b6167bd92c9c5288be2d2133aad1b0e44fb232ecb92336fb5a45",
+      "native_transcript": ".vol/exp25/continuation-02/independent-reviews-v1/fable.events.jsonl",
+      "native_transcript_sha256": "a12f223d5cd8ef05ac0b53d7ad934ce8161c514e161c77953079f53b9ebc84ab",
+      "transcription": "Review text preserved with a trailing newline."
+    }
+  },
+  "human_impression": "human-impression.json",
+  "control_checks": "control-checks.json",
+  "accounting": "External reviews and subsequent coordinator checks are separate from the sealed builder comparison."
+}

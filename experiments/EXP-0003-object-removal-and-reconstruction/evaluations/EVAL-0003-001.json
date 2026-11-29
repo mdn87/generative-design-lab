@@ -1,0 +1,132 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0003-001",
+  "experiment_id": "EXP-0003",
+  "run_id": "RUN-0003-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Codex strict source-fidelity review",
+    "provider": "OpenAI",
+    "model": "Codex session model (exact revision unknown)",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The large center jewelry bust, necklace, stand, and contact shadow are completely removed with no recognizable target fragment or replacement jewelry.",
+        "The newly exposed machine side and tabletop read as continuous, plausible surfaces at full output resolution."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The headline, supporting copy, CNC machine, two smaller busts, footer, crop, and reading order retain their normalized full-frame positions.",
+        "Several chess pieces and small tabletop objects at and around the removal boundary are redrawn, shifted, or omitted instead of remaining source-identical; this violates the brief's explicit preservation constraint.",
+        "The source file is 680 x 854 pixels while the output is 1119 x 1405 pixels, so the required canvas dimensions are not preserved even though the aspect ratio remains close."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/run.json",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The headline remains dominant, followed by the CNC machine and supporting copy, with the footer features retaining their secondary role.",
+        "Removing the center bust reduces foreground competition without obscuring the product proposition or changing the advertisement's reading order."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The reconstructed machine edge, foot, tabletop plane, wood tone, and lighting transition contain no dominant smear, seam, repeated patch, or floating target shadow.",
+        "Full-resolution source comparison exposes nontrivial redraw of protected chess-piece silhouettes and small tabletop objects near the edit, including loss of fine source-specific shapes; restoring strict source fidelity requires localized compositing or retouching.",
+        "The full-frame resize also changes fine text, interface, and edge sampling outside the requested edit rather than returning untouched source pixels."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Warm product-photography lighting, material rendering, shallow background contrast, wood tone, and blue-white interface accents remain coherent with the source.",
+        "The reconstruction does not introduce a conflicting art direction, although this stylistic continuity does not excuse the protected-object redraw."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The deliverable is a flattened PNG with no edit mask, layers, editable typography, or isolated reconstruction patch.",
+        "A fidelity-safe production handoff would require dimension normalization and manual compositing of untouched source regions around a newly created mask before the altered protected details could be accepted."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/run.json",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.97,
+    "summary": "The general instruction cleanly removes the target and reconstructs plausible machine and tabletop surfaces while preserving the advertisement's broad hierarchy. It does not satisfy strict source fidelity because protected chess pieces and tabletop details are redrawn, the canvas dimensions change, and no mask or layered handoff confines the edit. This advisory finding preserves human authority and is not a human verdict.",
+    "blocking_failures": [
+      "Protected chess pieces and small tabletop objects near the removal boundary are materially redrawn or omitted.",
+      "The output dimensions differ from the source-authoritative canvas.",
+      "No mask, layered file, or isolated reconstruction patch is available for a fidelity-safe production handoff."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "No pixel-registration overlay or editable source document was supplied; judgments use original-detail visual comparison of the source JPEG and output PNG.",
+    "The source baseline is a compressed 680 x 854 JPEG, so some fine-edge differences may reflect resampling rather than semantic regeneration.",
+    "No conventional retouch baseline, cleanup time, or direct cost was captured."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/run.json",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/prompt.txt",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+  ],
+  "created_at": "2026-08-23T06:39:44Z"
+}

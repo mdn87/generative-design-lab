@@ -1,0 +1,133 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0005-008",
+  "experiment_id": "EXP-0005",
+  "run_id": "RUN-0005-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Advisory cross-review consensus",
+    "provider": "codex-team",
+    "model": "deterministic review aggregation",
+    "version": "1.0.0"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Cross-review inputs EVAL-0005-002, EVAL-0005-004, EVAL-0005-006 reported verdicts ['partial', 'partial', 'pass'] and scores [2, 2, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/prompt.txt",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.66
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0005-002, EVAL-0005-004, EVAL-0005-006 reported verdicts ['pass', 'partial', 'pass'] and scores [3, 2, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.65
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Cross-review inputs EVAL-0005-002, EVAL-0005-004, EVAL-0005-006 reported verdicts ['partial', 'pass', 'pass'] and scores [2, 3, 3]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.64
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "Cross-review inputs EVAL-0005-002, EVAL-0005-004, EVAL-0005-006 reported verdicts ['fail', 'partial', 'fail'] and scores [1, 2, 1]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.66
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Cross-review inputs EVAL-0005-002, EVAL-0005-004, EVAL-0005-006 reported verdicts ['fail', 'partial', 'partial'] and scores [1, 2, 2]."
+      ],
+      "evidence_refs": [
+        "style-directions/SD-0002-corporate-utility/style-direction.json",
+        "style-directions/SD-0002-corporate-utility/DESIGN.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.66
+    },
+    {
+      "criterion_id": "editability",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Cross-review inputs EVAL-0005-002, EVAL-0005-004, EVAL-0005-006 reported verdicts ['fail', 'partial', 'partial'] and scores [1, 2, 2]."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.66
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.66,
+    "summary": "Aggregated independent advisory reviews EVAL-0005-002, EVAL-0005-004, EVAL-0005-006. This is not a human verdict.",
+    "blocking_failures": [
+      "Three illustrated people directly violate the explicit no-people constraint.",
+      "The background is transparent rather than warm off-white, and pervasive gradients, bevels, and dimensional shadows violate the flat/no-gradient/no-3D constraints.",
+      "The abstraction level and rendering mode differ materially from the paired service-health asset, so the cross-asset family gate is not met.",
+      "The flattened PNG offers no component separation for efficiently rebuilding the noncompliant content.",
+      "Three illustrated people directly violate the no-people constraint and replace the requested abstract circular team nodes.",
+      "The transparent field, stronger gradient and 3D treatment, and greater detail density prevent the pair from reading as one controlled brand system.",
+      "The flattened raster has no native components or layers, so the required corrections demand substantial reconstruction.",
+      "Three illustrated people violate the explicit no-people constraint and replace the requested abstract team nodes.",
+      "The transparent background omits the required warm off-white field.",
+      "Heavy gradients, glossy highlights, dimensional shadows, and increased detail density break the flat restrained family established more successfully by RUN-0005-001."
+    ]
+  },
+  "limitations": [
+    "Agreement among advisory reviewers does not replace human final authority.",
+    "The aggregation preserves majority agreement and reports ties as inconclusive."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/experiment.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+    "style-directions/SD-0002-corporate-utility/style-direction.json",
+    "style-directions/SD-0002-corporate-utility/DESIGN.md",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/prompt.txt",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T06:59:03Z"
+}

@@ -1,0 +1,130 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "06",
+  "feature": "The Bellkeeper’s Figure Proof",
+  "released_at": "2026-11-25T01:32:08.728Z",
+  "release": "Matt explicitly selected Kit A overall after giving separate feedback on its layout, studio portrait and fixed proof views. Both statements preceded the reveal.",
+  "human_preference": {
+    "kit": "A",
+    "scope": "Overall preference for the miniature and portrait proof, with separate feedback on the layout, studio portrait and readability of the fixed views.",
+    "receipt": "experiments/EXP-0025-tableforge-project-lineage/continuation-06/human-preference.json"
+  },
+  "kits": {
+    "A": {
+      "method": "torc",
+      "run_id": "RUN-0025-011",
+      "predecessor_run": "RUN-0025-009",
+      "first_submission_team_tokens": 4890288,
+      "additional_verification_and_repair_team_tokens": 5262445,
+      "final_team_tokens": 10152733,
+      "shared_coordination_tokens": 13578687,
+      "pair_06_total_tokens": 23731420,
+      "pair_01_total_tokens": 99894938,
+      "pair_02_total_tokens": 26316323,
+      "pair_03_total_tokens": 20886387,
+      "pair_04_total_tokens": 17514770,
+      "pair_05_total_tokens": 21041520,
+      "all_six_pairs_total_tokens": 209385358,
+      "first_worker_responses": 60,
+      "final_worker_responses": 105
+    },
+    "B": {
+      "method": "ordinary",
+      "run_id": "RUN-0025-012",
+      "predecessor_run": "RUN-0025-010",
+      "first_submission_team_tokens": 7395785,
+      "additional_verification_and_repair_team_tokens": 9530551,
+      "final_team_tokens": 16926336,
+      "shared_coordination_tokens": 13578686,
+      "pair_06_total_tokens": 30505022,
+      "pair_01_total_tokens": 131504059,
+      "pair_02_total_tokens": 25168500,
+      "pair_03_total_tokens": 29287988,
+      "pair_04_total_tokens": 20648025,
+      "pair_05_total_tokens": 27077997,
+      "all_six_pairs_total_tokens": 264191591,
+      "first_worker_responses": 73,
+      "final_worker_responses": 169
+    }
+  },
+  "comparison": {
+    "pair_01": {
+      "torc_tokens": 99894938,
+      "ordinary_tokens": 131504059,
+      "tokens_across_both_lanes": 231398997,
+      "torc_minus_ordinary_tokens": -31609121,
+      "percent_change_relative_to_ordinary": -24.04
+    },
+    "pair_02": {
+      "torc_tokens": 26316323,
+      "ordinary_tokens": 25168500,
+      "tokens_across_both_lanes": 51484823,
+      "torc_minus_ordinary_tokens": 1147823,
+      "percent_change_relative_to_ordinary": 4.56
+    },
+    "pair_03": {
+      "torc_tokens": 20886387,
+      "ordinary_tokens": 29287988,
+      "tokens_across_both_lanes": 50174375,
+      "torc_minus_ordinary_tokens": -8401601,
+      "percent_change_relative_to_ordinary": -28.69
+    },
+    "pair_04": {
+      "torc_tokens": 17514770,
+      "ordinary_tokens": 20648025,
+      "tokens_across_both_lanes": 38162795,
+      "torc_minus_ordinary_tokens": -3133255,
+      "percent_change_relative_to_ordinary": -15.17
+    },
+    "pair_05": {
+      "torc_tokens": 21041520,
+      "ordinary_tokens": 27077997,
+      "tokens_across_both_lanes": 48119517,
+      "torc_minus_ordinary_tokens": -6036477,
+      "percent_change_relative_to_ordinary": -22.29
+    },
+    "pair_06": {
+      "torc_tokens": 23731420,
+      "ordinary_tokens": 30505022,
+      "tokens_across_both_lanes": 54236442,
+      "torc_minus_ordinary_tokens": -6773602,
+      "percent_change_relative_to_ordinary": -22.2
+    },
+    "cumulative": {
+      "torc_tokens": 209385358,
+      "ordinary_tokens": 264191591,
+      "tokens_across_both_lanes": 473576949,
+      "torc_minus_ordinary_tokens": -54806233,
+      "percent_change_relative_to_ordinary": -20.74
+    }
+  },
+  "lineage": {
+    "kit": "A",
+    "id": "relay-review-kit",
+    "inherited_revisions": 23,
+    "final_revisions": 25,
+    "predecessor_revision": "revision-558e20dc52d24de28b861f99c2f9b1d9",
+    "final_revision": "revision-c13be9d55e204ab29af118c33c2e8ce5"
+  },
+  "accounting": {
+    "scope": "Production totals include worker input, cache reads, cache creation, output and the allocated coordination through verified blind delivery. The later review and reveal fall outside the measurement.",
+    "pair_06_shared_tokens": 27157373,
+    "shared_allocation": "Split equally. The first anonymous label received the one unpaired token.",
+    "pair_06_measured_through": "2026-11-24T10:04:16.061Z",
+    "worker_and_coordinator_response_ids_disjoint_across_pairs": true,
+    "worker_usage_matches_native_at_first_and_final": true,
+    "cost_usd": null
+  },
+  "evidence": {
+    "pair_01_reveal": "experiments/EXP-0025-tableforge-project-lineage/evidence/method-reveal.json",
+    "pair_02_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-02/method-reveal.json",
+    "pair_03_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-03/method-reveal.json",
+    "pair_04_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-04/method-reveal.json",
+    "pair_05_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-05/method-reveal.json",
+    "pair_06_sealed_ledger_sha256": "bd83833e9322fb5fcfbcaf64c5313ff5725273a4a156a843a9f2b749d1df1d61",
+    "pair_06_shared_ledger_sha256": "dcb8dde68d44f6c89fa06819be840ec22a7896fd127ef2de0728ef9d080c883f",
+    "blind_builds": "experiments/EXP-0025-tableforge-project-lineage/continuation-06/blind-results.json",
+    "blind_builds_sha256": "6e5d71502ac1157b40e62e50238bd85161808f55c7adf8c7192aa6e63359eb89",
+    "human_preference_sha256": "ba06edc8de6841c9d5d4e8d1e719dc5617e19b7786b6b2fb9df23f0b7d252620"
+  }
+}

@@ -1,0 +1,3 @@
+# Run hashes describe exact evidence bytes, including on Windows checkouts.
+* -text
+** -text

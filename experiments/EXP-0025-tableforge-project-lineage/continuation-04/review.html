@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Bellkeeper’s Reward Bench · Blind comparison</title>
+<style>
+:root{color-scheme:light;--paper:#f5f5ee;--ink:#253331;--line:#c5cfc5;--accent:#215b50;font-family:"Inter","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}main{max-width:1800px;margin:auto;padding:14px clamp(8px,2vw,30px) 24px}header,.options,.pane-head,fieldset,.pair{display:flex}
+header{align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}h1{font-family:"Spectral",Georgia,serif;font-size:clamp(23px,3vw,36px);line-height:1.12;margin:0;font-weight:550}h2{font-size:1rem;margin:0}
+.options{gap:9px 18px;flex-wrap:wrap;margin:12px 0}fieldset{margin:0;padding:0;border:0;gap:3px;align-items:center}legend{float:left;margin-right:5px;color:#485b55;font-size:.8rem;font-weight:600}
+button,summary,a{font:inherit}button{border:1px solid var(--line);border-radius:4px;padding:6px 9px;cursor:pointer;background:#fff;color:var(--ink);font-size:.82rem}button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
+:focus-visible{outline:3px solid #af6324;outline-offset:2px}a{color:var(--accent);text-underline-offset:2px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(5px,1.4vw,18px)}.kit{min-width:0;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.pane-head{align-items:center;justify-content:space-between;padding:8px 10px;background:#e7eee7;border-bottom:1px solid var(--line)}.pane-head a{font-size:.77rem}iframe{display:block;width:100%;border:0;height:clamp(430px,70vh,985px)}
+.warning{background:#fff1d6;color:#623f1e;margin:0;padding:7px 10px;font-size:.8rem}.missing{margin:18px}details{border-block:1px solid var(--line);margin-top:14px;padding:10px 0;font-size:.87rem}summary{cursor:pointer;font-weight:600;width:fit-content}
+table{border-collapse:collapse;width:100%;margin:10px 0}th,td{padding:6px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}thead th{background:#e9eee7}.note{display:block;font-size:.78rem;color:#4c5a52;margin-top:2px;overflow-wrap:anywhere}.pass{color:#21594b}.fail,.incomplete{color:#803b24}.raw{padding:18px 10px}
+.raw h3{margin:0 0 8px;font-size:.85rem}.swatches{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 20px}.swatch{display:grid;place-items:center;min-width:64px;min-height:64px;border:1px solid var(--line);background-color:#f6f4ec;background-image:repeating-conic-gradient(#e6e5db 0% 25%,transparent 0% 50%);background-size:14px 14px}.swatch img{display:block}.large{min-width:110px;min-height:110px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}
+@media(max-width:550px){main{padding:8px 4px}.options{gap:6px;margin:8px 0}.pane-head{padding:6px 4px}.pair{gap:4px}button{padding:5px;font-size:.75rem}iframe{height:68vh}.swatches{gap:5px}.large{min-height:102px;min-width:102px}}
+</style></head><body><main>
+<header><h1>The Bellkeeper’s Reward Bench</h1><button id="reset" type="button">Reset both views</button></header>
+<div class="options">
+<fieldset><legend>Build</legend><button data-stage="first">First build</button><button data-stage="final">Final delivery</button></fieldset>
+<fieldset><legend>Input</legend><button data-spec="approved">Approved</button><button data-spec="revision">Revised</button><button data-spec="normal">Normal kit</button></fieldset>
+<fieldset><legend>View</legend><button data-mode="app">App</button><button data-mode="art">PNG artwork</button></fieldset></div>
+<div class="pair" aria-label="Anonymous apps">
+<section class="kit" id="kit-A"><div class="pane-head"><h2>Kit A</h2><a data-open rel="noopener" target="_blank">Open separately</a></div><p class="warning" data-warning hidden></p><div data-area></div></section>
+<section class="kit" id="kit-B"><div class="pane-head"><h2>Kit B</h2><a data-open rel="noopener" target="_blank">Open separately</a></div><p class="warning" data-warning hidden></p><div data-area></div></section></div>
+<p class="sr" id="state" role="status"></p><details><summary>Show build and artwork checks</summary><p>Checks cover both inputs, the approved replay and the integrated kit. The thumbnail designs and the clarity of the ribbon change are yours to judge. <a href="checks.json" target="_blank" rel="noopener">Open the anonymous evidence</a>.</p><div id="checks"></div></details>
+</main><script>
+const manifest=null /* public manifest */;
+const params=new URLSearchParams(location.search);
+let stage=params.get("stage")==="first"?"first":"final",spec=["approved","revision","normal"].includes(params.get("spec"))?params.get("spec"):"revision",mode=params.get("mode")==="art"?"art":"app";
+function el(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}
+function press(group,value){document.querySelectorAll("[data-"+group+"]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset[group]===value)))}
+function render(){
+ press("stage",stage);press("spec",spec);press("mode",mode);
+ for(const label of ["A","B"]){
+  const kit=manifest.stages[stage][label],item=kit.views[spec],box=document.getElementById("kit-"+label),area=box.querySelector("[data-area]"),open=box.querySelector("[data-open]"),warn=box.querySelector("[data-warning]");
+  area.replaceChildren();open.hidden=!item.entry; if(item.entry)open.href=item.entry;else open.removeAttribute("href");warn.textContent=item.notice||"";warn.hidden=!warn.textContent;
+  if(mode==="app" && item.entry){const fr=el("iframe");fr.title="Kit "+label+" reward bench";fr.setAttribute("sandbox","allow-scripts allow-same-origin allow-popups allow-downloads allow-modals");fr.referrerPolicy="no-referrer";fr.src=item.entry;area.append(fr)}
+  else if(mode==="app"){area.append(el("p","This build did not publish the bench.","missing"))}
+  else {const sheet=el("div",null,"raw");area.append(sheet);for(const size of [32,96]){sheet.append(el("h3",size+" × "+size+(size===32?" thumbnails":" icons")));const row=el("div",null,"swatches");sheet.append(row);
+    ["seal","lantern"].forEach((id,i)=>{const a=el("a",null,"swatch"+(size===96?" large":"")),p=item.art[id+"-"+size];if(p){a.href=p;a.target="_blank";a.rel="noopener";const img=el("img");img.width=size;img.height=size;img.src=p;img.alt="Reward "+(i+1)+" at "+size+" pixels";a.append(img)}else{a.textContent="Missing"}row.append(a)})}}
+ }
+ const table=el("table"),head=table.createTHead().insertRow();["Check","Kit A","Kit B"].forEach(t=>head.append(el("th",t)));const body=table.createTBody();
+ for(const [key,title] of manifest.gates){const row=body.insertRow();const name=el("th",title);name.scope="row";row.append(name);for(const k of ["A","B"]){const r=manifest.stages[stage][k].gates[key],td=row.insertCell();td.append(el("strong",({pass:"Pass",fail:"Fail",incomplete:"Incomplete"})[r.status],r.status),el("span",r.note,"note"))}}
+ document.getElementById("checks").replaceChildren(table);document.getElementById("state").textContent=stage+" build, "+spec+" input, "+mode+" view";
+ if(location.protocol!=="file:")history.replaceState(null,"","?stage="+stage+"&spec="+spec+"&mode="+mode);
+}
+document.querySelectorAll("[data-stage]").forEach(b=>b.onclick=()=>{stage=b.dataset.stage;render()});document.querySelectorAll("[data-spec]").forEach(b=>b.onclick=()=>{spec=b.dataset.spec;render()});document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;render()});document.getElementById("reset").onclick=render;render();
+</script></body></html>

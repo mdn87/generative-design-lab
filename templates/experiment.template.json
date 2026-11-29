@@ -1,0 +1,69 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0000",
+  "title": "Replace with experiment title",
+  "slug": "replace-with-slug",
+  "status": "proposed",
+  "owner": "Matthew Newman",
+  "created_at": "YYYY-MM-DD",
+  "updated_at": "YYYY-MM-DD",
+  "question": "What decision should this experiment answer?",
+  "design_problem": "Describe the real design problem.",
+  "intended_deliverable": "Describe the production artifact or decision.",
+  "hypothesis": "State the expected outcome and why.",
+  "baseline": {
+    "type": "manual_workflow",
+    "description": "Describe the conventional or previous-best method.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": ""
+    },
+    "artifact_refs": [],
+    "notes": ""
+  },
+  "constraints": [],
+  "variables": {
+    "independent": [
+      "Name the tested variable."
+    ],
+    "controlled": [],
+    "dependent": [
+      "Name the measured outcome."
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "Define one required outcome.",
+      "category": "other",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "Define the threshold before running.",
+      "evidence_needed": "Define the evidence.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": [],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Baseline",
+      "changed_variable": "Baseline method",
+      "purpose": "Measure the current method."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0000-replace-with-slug/conclusion.md",
+  "next_action": "Measure the baseline.",
+  "tags": []
+}

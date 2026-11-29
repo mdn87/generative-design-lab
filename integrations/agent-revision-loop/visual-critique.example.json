@@ -1,0 +1,86 @@
+{
+  "record_type": "visual_critique",
+  "schema_version": "0.1.0-draft",
+  "critique_id": "VC-0018-001-01",
+  "experiment_id": "EXP-0018",
+  "run_id": "RUN-0018-001",
+  "iteration": 1,
+  "audit_ref": "ASCA-0018-001",
+  "author": {
+    "role": "acting-agent",
+    "harness": "claude-code",
+    "model": "<model alias> / <resolved id or null>"
+  },
+  "subject": {
+    "system": "fusionai",
+    "revision_ref": "example://sha256-of-revised-spec",
+    "parent_revision_ref": "example://sha256-of-seeded-spec",
+    "build_status": "ok",
+    "build_ref": "example://runs/RUN-0018-001/iteration-01/replay.result.json"
+  },
+  "capture": {
+    "path": "example://runs/RUN-0018-001/iteration-01/primary.png",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "camera": "templates/fusion-eval-camera.f3d",
+    "viewport_conditions": {
+      "template_opened": true,
+      "camera_applied": true,
+      "visual_style": "shaded",
+      "warning_count": 0,
+      "contamination_checked": true
+    },
+    "delivery": {
+      "route": "mcp-image",
+      "verified": true,
+      "notes": "Example only: route matches the passing audit probe and the response describes the rim region, which the structural report does not mention."
+    },
+    "additional_captures": [
+      "example://runs/RUN-0018-001/iteration-01/secondary-top.png"
+    ]
+  },
+  "requirement_refs": [
+    "dossier:halo-open-dossier#base-slab-continuous-rim",
+    "family:halo-fin-ladder.v1#lock:interface:host_silhouette",
+    "family:halo-fin-ladder.v1#expectation:operation.fins.debug.count"
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "kind": "visual_observation",
+      "statement": "Example only: blade tips cut through the bottom rim; the base slab edge is not continuous in the primary view.",
+      "evidence_location": "primary.png, lower edge, roughly the bottom tenth of the frame",
+      "requirement_ref": "dossier:halo-open-dossier#base-slab-continuous-rim",
+      "severity": "major",
+      "confidence": 0.8,
+      "proposed_correction": {
+        "target": "operations.fins.z_start",
+        "change": "Example only: raise the fin start above the rim by one wall thickness.",
+        "preserves": [
+          "lock:interface:host_silhouette",
+          "lock:param:wall_mm",
+          "param:fin_count"
+        ]
+      }
+    }
+  ],
+  "failure_class": "visual_defect",
+  "decision": {
+    "action": "revise",
+    "selected_finding_ids": [
+      "F1"
+    ],
+    "rationale": "Example only: the structural report passes, so the rim break is visible-only and is the only major finding."
+  },
+  "comparison": {
+    "note": null,
+    "before_revision_ref": "example://sha256-of-seeded-spec",
+    "after_revision_ref": "example://sha256-of-revised-spec",
+    "same_camera": true,
+    "before_capture_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "after_capture_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "resolved_finding_ids": [],
+    "regressions": [],
+    "structural_delta": "Example only: no change in expectation or lock outcomes."
+  },
+  "authority": "advisory"
+}

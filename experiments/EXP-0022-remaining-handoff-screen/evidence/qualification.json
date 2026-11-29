@@ -1,0 +1,1448 @@
+{
+  "study_id": "EXP-0022",
+  "stage": "first-submission blind delivery",
+  "queue_origin": "The archived coordinator proposed the individual workloads.",
+  "user_selection": "Matt requested the remaining batch. He has not selected individual follow-ups.",
+  "rights_policy": "Publication covers the neutral records and checksums. Media, working files, input text and case-specific qualification narratives remain private. No redistribution rights are inferred.",
+  "blind_labels": "A and B apply within one case; each case has its own random assignment.",
+  "cases": [
+    {
+      "source_experiment_id": "EXP-0008",
+      "selection_origin": "agent-proposed",
+      "follow_up_selected_by_user": false,
+      "status": "qualified",
+      "qualified": true,
+      "missing_measured_pair": false,
+      "qualification_receipt": {
+        "sha256": "4780778d488885d6f598fc1f6bbb81c6887f9ac5f609305682f7de610eb04df2",
+        "byte_size": 816
+      },
+      "frozen_case_files": {
+        "job.json": {
+          "sha256": "fcc6001742a5ebda65d37907fb4341bab97fddde97ea331fdb18f2cb0bf7f9db",
+          "byte_size": 1777
+        },
+        "brief.md": {
+          "sha256": "87e57353229fa440d0c0795d10b0bdde55bc4e7acceee320ae5aced0532f5b98",
+          "byte_size": 1543
+        },
+        "handoff.md": {
+          "sha256": "580efd3137fbd5d987979dbfd8b0f8cf836aeafe9b2553ec775358054064c529",
+          "byte_size": 848
+        },
+        "evaluate.py": {
+          "sha256": "41c1da26c008504d722cac8a17f2a28397303d2258e70d8b3543732fe36452d7",
+          "byte_size": 9939
+        },
+        "ready.json": {
+          "sha256": "4780778d488885d6f598fc1f6bbb81c6887f9ac5f609305682f7de610eb04df2",
+          "byte_size": 816
+        }
+      },
+      "dispatch_receipt": {
+        "sha256": "07bb378f829c62f7eb3923251c8f7ed9ec8b59f4d978e76996c0aa07e21e63f5",
+        "byte_size": 2123
+      },
+      "first_results_receipt": {
+        "sha256": "9a64515e0da0d536d05e85c91519ba67ef1507dc3bd32ee9d0d0cbb2787d6cb0",
+        "byte_size": 1392
+      },
+      "common_source_assets": [
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/f2666bcb6208c8ffa8cc12f06becaa442c1332c4a07b4b1c6d611a3323c45adb.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "f2666bcb6208c8ffa8cc12f06becaa442c1332c4a07b4b1c6d611a3323c45adb",
+          "byte_size": 2060927,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/f2666bcb6208c8ffa8cc12f06becaa442c1332c4a07b4b1c6d611a3323c45adb.png"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/1c07ed1344cf9c178e5d6d115550ad2e589e58b396ca2152bfe31b928e5374fa.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "1c07ed1344cf9c178e5d6d115550ad2e589e58b396ca2152bfe31b928e5374fa",
+          "byte_size": 2136,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/1c07ed1344cf9c178e5d6d115550ad2e589e58b396ca2152bfe31b928e5374fa.json"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/f2666bcb6208c8ffa8cc12f06becaa442c1332c4a07b4b1c6d611a3323c45adb.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "f2666bcb6208c8ffa8cc12f06becaa442c1332c4a07b4b1c6d611a3323c45adb",
+          "byte_size": 2060927,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/f2666bcb6208c8ffa8cc12f06becaa442c1332c4a07b4b1c6d611a3323c45adb.png"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/1c07ed1344cf9c178e5d6d115550ad2e589e58b396ca2152bfe31b928e5374fa.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "1c07ed1344cf9c178e5d6d115550ad2e589e58b396ca2152bfe31b928e5374fa",
+          "byte_size": 2136,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/1c07ed1344cf9c178e5d6d115550ad2e589e58b396ca2152bfe31b928e5374fa.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/078278706120e086564e2d667e91bd1677a757c62e9a090f1b90683a368d5bc9.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "078278706120e086564e2d667e91bd1677a757c62e9a090f1b90683a368d5bc9",
+          "byte_size": 3402,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/078278706120e086564e2d667e91bd1677a757c62e9a090f1b90683a368d5bc9.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/55fb63390ce5f49693ea04b4d145dd542acb5495016afec518365fbd02fd1279.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "55fb63390ce5f49693ea04b4d145dd542acb5495016afec518365fbd02fd1279",
+          "byte_size": 5251,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/55fb63390ce5f49693ea04b4d145dd542acb5495016afec518365fbd02fd1279.md"
+        }
+      ],
+      "shared_native_prompts": {
+        "producer_sha256": "4448547f533ae0329ef2213a8544df033ea5c50d5daafe32526b2f22502ee1a0",
+        "fresh_editor_sha256": "6223f2d91a950194157274cfbc4d899d2758d1bd436e072fe099d14b09ba7635"
+      },
+      "source_handling": "All source data and case-specific notes remain in the local evidence store. The publication grants no asset rights.",
+      "submissions": [
+        {
+          "label": "A",
+          "run_id": "RUN-0022-001",
+          "evaluation_id": "EVAL-0022-001",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-001.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "b99c6c5beffb6caaae06cd1a66bbbe12511ae67fa302488ae37ec4c1f2dc9d6f",
+            "byte_size": 1391,
+            "external_location": null
+          }
+        },
+        {
+          "label": "B",
+          "run_id": "RUN-0022-002",
+          "evaluation_id": "EVAL-0022-002",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-002.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "35a2257939b4ab7199e54c1e7bd6dd9e2418c40e17240acfe011b0efc9585238",
+            "byte_size": 1391,
+            "external_location": null
+          }
+        }
+      ]
+    },
+    {
+      "source_experiment_id": "EXP-0003",
+      "selection_origin": "agent-proposed",
+      "follow_up_selected_by_user": false,
+      "status": "qualified",
+      "qualified": true,
+      "missing_measured_pair": false,
+      "qualification_receipt": {
+        "sha256": "cd6f5089c1c213e8e163e4eec19590d435f4659d5d0f125b993ee1beceff620c",
+        "byte_size": 799
+      },
+      "frozen_case_files": {
+        "job.json": {
+          "sha256": "8417ff954b3b18a1ff024b79f81a9a731fb156886554f6e46232b12ede3f4e81",
+          "byte_size": 1509
+        },
+        "brief.md": {
+          "sha256": "aab3390f96ad0f39c8ccf3295acd8aa576c33dbabd4564e7326184c4d2e1b268",
+          "byte_size": 1336
+        },
+        "handoff.md": {
+          "sha256": "99713ef9d1bff74f23a3c882024020f6dee9f941292ed850885f5fd814ec2624",
+          "byte_size": 913
+        },
+        "evaluate.py": {
+          "sha256": "38fc810ca38dbb9f7fc74ec2c33ea69e9985be38d2e2dd63d0ed8eedf037fd20",
+          "byte_size": 5904
+        },
+        "ready.json": {
+          "sha256": "cd6f5089c1c213e8e163e4eec19590d435f4659d5d0f125b993ee1beceff620c",
+          "byte_size": 799
+        }
+      },
+      "dispatch_receipt": {
+        "sha256": "d6a9f57db910c108298ab48aff7b8901cb3e439b60f0071be3a135f33b559096",
+        "byte_size": 2072
+      },
+      "first_results_receipt": {
+        "sha256": "493fc4d69d6e2309b19783c4452825c9f544ac451e1ec703d54e15cf2ff32d95",
+        "byte_size": 1084
+      },
+      "common_source_assets": [
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/009fdde31bd89d450fa07bf4fe143c4ad823f655e758fcf8d98efadb2cd8dcef.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "009fdde31bd89d450fa07bf4fe143c4ad823f655e758fcf8d98efadb2cd8dcef",
+          "byte_size": 1364,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/009fdde31bd89d450fa07bf4fe143c4ad823f655e758fcf8d98efadb2cd8dcef.png"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/2a10676367a8649fe9831250a9441d7cb8ad0fb31116146a31901d9f3de274b9.jpg",
+          "media_type": "image/jpeg",
+          "status": "external",
+          "sha256": "2a10676367a8649fe9831250a9441d7cb8ad0fb31116146a31901d9f3de274b9",
+          "byte_size": 242088,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/2a10676367a8649fe9831250a9441d7cb8ad0fb31116146a31901d9f3de274b9.jpg"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/2a10676367a8649fe9831250a9441d7cb8ad0fb31116146a31901d9f3de274b9.jpg",
+          "media_type": "image/jpeg",
+          "status": "external",
+          "sha256": "2a10676367a8649fe9831250a9441d7cb8ad0fb31116146a31901d9f3de274b9",
+          "byte_size": 242088,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/2a10676367a8649fe9831250a9441d7cb8ad0fb31116146a31901d9f3de274b9.jpg"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/201988c5940a4c87c06935b33346b734e91edc1f107adbef39cfdfd55a3e7225.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "201988c5940a4c87c06935b33346b734e91edc1f107adbef39cfdfd55a3e7225",
+          "byte_size": 2165,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/201988c5940a4c87c06935b33346b734e91edc1f107adbef39cfdfd55a3e7225.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/d740eedb4783614501df16cd96d6a6eaa435ab0823d4aa4dc5f14c99d466c6c2.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "d740eedb4783614501df16cd96d6a6eaa435ab0823d4aa4dc5f14c99d466c6c2",
+          "byte_size": 2931,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/d740eedb4783614501df16cd96d6a6eaa435ab0823d4aa4dc5f14c99d466c6c2.md"
+        }
+      ],
+      "shared_native_prompts": {
+        "producer_sha256": "4448547f533ae0329ef2213a8544df033ea5c50d5daafe32526b2f22502ee1a0",
+        "fresh_editor_sha256": "6223f2d91a950194157274cfbc4d899d2758d1bd436e072fe099d14b09ba7635"
+      },
+      "source_handling": "All source data and case-specific notes remain in the local evidence store. The publication grants no asset rights.",
+      "submissions": [
+        {
+          "label": "A",
+          "run_id": "RUN-0022-003",
+          "evaluation_id": "EVAL-0022-003",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-003.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "ebbbd296ce122a6831969da65187297d56186fee7e62e500f5747fb6e942da67",
+            "byte_size": 1272,
+            "external_location": null
+          }
+        },
+        {
+          "label": "B",
+          "run_id": "RUN-0022-004",
+          "evaluation_id": "EVAL-0022-004",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-004.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "c55c397e8c0c070c73e643b372228cfb68511345cb51fb164be96da090246f86",
+            "byte_size": 1272,
+            "external_location": null
+          }
+        }
+      ]
+    },
+    {
+      "source_experiment_id": "EXP-0004",
+      "selection_origin": "agent-proposed",
+      "follow_up_selected_by_user": false,
+      "status": "qualified",
+      "qualified": true,
+      "missing_measured_pair": false,
+      "qualification_receipt": {
+        "sha256": "d05c06a5e79fe5189078e40ee5acf868926dcf0439483aa59c429a1a2cbc2452",
+        "byte_size": 698
+      },
+      "frozen_case_files": {
+        "job.json": {
+          "sha256": "f1fbd88485f81be8a871bd3ba4734038ea33c0c76690593eafd0d45363f1a8f8",
+          "byte_size": 1344
+        },
+        "brief.md": {
+          "sha256": "dd469e9eef2ce175fbad9cba9a399773868d8fa7e7fef8c6bdcc5bdbfa57c63b",
+          "byte_size": 1078
+        },
+        "handoff.md": {
+          "sha256": "942f3f9e6d2c1f1c5c102bb96fe791b16b21a54eb3450aa835751daec5df2d4b",
+          "byte_size": 786
+        },
+        "evaluate.py": {
+          "sha256": "fbe5f8e020c06ba9f0cbdbf2842c06e4055d0cc42aa3ee4a4d352827feeea794",
+          "byte_size": 4935
+        },
+        "ready.json": {
+          "sha256": "d05c06a5e79fe5189078e40ee5acf868926dcf0439483aa59c429a1a2cbc2452",
+          "byte_size": 698
+        }
+      },
+      "dispatch_receipt": {
+        "sha256": "9450d57d49288a1751337ac0cfd590f0d5a68bb5bea62d8aaec4603e5c3298b0",
+        "byte_size": 1772
+      },
+      "first_results_receipt": {
+        "sha256": "ca609ae749cffe9fe5d3c814ed5d979808a3982f436f3f98a12596db4fef16b7",
+        "byte_size": 1124
+      },
+      "common_source_assets": [
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/9aed01889d04e0a1a3c21f3841fe930e3cf4886e1d21a2bc3f675b74a354b29a.jpg",
+          "media_type": "image/jpeg",
+          "status": "external",
+          "sha256": "9aed01889d04e0a1a3c21f3841fe930e3cf4886e1d21a2bc3f675b74a354b29a",
+          "byte_size": 94636,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/9aed01889d04e0a1a3c21f3841fe930e3cf4886e1d21a2bc3f675b74a354b29a.jpg"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/9aed01889d04e0a1a3c21f3841fe930e3cf4886e1d21a2bc3f675b74a354b29a.jpg",
+          "media_type": "image/jpeg",
+          "status": "external",
+          "sha256": "9aed01889d04e0a1a3c21f3841fe930e3cf4886e1d21a2bc3f675b74a354b29a",
+          "byte_size": 94636,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/9aed01889d04e0a1a3c21f3841fe930e3cf4886e1d21a2bc3f675b74a354b29a.jpg"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/1214a419427ae852af3e87c1b413c80e74a5f71f39b9f08c7a93e90d3a1057d2.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "1214a419427ae852af3e87c1b413c80e74a5f71f39b9f08c7a93e90d3a1057d2",
+          "byte_size": 2113,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/1214a419427ae852af3e87c1b413c80e74a5f71f39b9f08c7a93e90d3a1057d2.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/920553af5c8960ae6d66f9b0c8f7058a2fecf9adb96e51ebfe04e5dc00245419.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "920553af5c8960ae6d66f9b0c8f7058a2fecf9adb96e51ebfe04e5dc00245419",
+          "byte_size": 3377,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/920553af5c8960ae6d66f9b0c8f7058a2fecf9adb96e51ebfe04e5dc00245419.md"
+        }
+      ],
+      "shared_native_prompts": {
+        "producer_sha256": "4448547f533ae0329ef2213a8544df033ea5c50d5daafe32526b2f22502ee1a0",
+        "fresh_editor_sha256": "6223f2d91a950194157274cfbc4d899d2758d1bd436e072fe099d14b09ba7635"
+      },
+      "source_handling": "All source data and case-specific notes remain in the local evidence store. The publication grants no asset rights.",
+      "submissions": [
+        {
+          "label": "A",
+          "run_id": "RUN-0022-005",
+          "evaluation_id": "EVAL-0022-005",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-005.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "f07bcee4ab457698b34c97ca2578df3efba644e05aa3ceef06ec2f2cf3c2a67d",
+            "byte_size": 1266,
+            "external_location": null
+          }
+        },
+        {
+          "label": "B",
+          "run_id": "RUN-0022-006",
+          "evaluation_id": "EVAL-0022-006",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-006.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "c9c4a0aae7b180f960db48a892d98215aca1ec83ae7d0aeea27c0ec33297522c",
+            "byte_size": 1266,
+            "external_location": null
+          }
+        }
+      ]
+    },
+    {
+      "source_experiment_id": "EXP-0009",
+      "selection_origin": "agent-proposed",
+      "follow_up_selected_by_user": false,
+      "status": "qualified",
+      "qualified": true,
+      "missing_measured_pair": false,
+      "qualification_receipt": {
+        "sha256": "baa1d7608336e8c4d85872fc6525547a950975f03e54d69433dc2c3255f6aee2",
+        "byte_size": 1262
+      },
+      "frozen_case_files": {
+        "job.json": {
+          "sha256": "5340575c0539a5d94379e21a27b14097177ff70992089d373f209077b3f97072",
+          "byte_size": 1919
+        },
+        "brief.md": {
+          "sha256": "e4871df1f255baf58593e09262aa2381b126417beea88e7b22448e229e3b0f24",
+          "byte_size": 1994
+        },
+        "handoff.md": {
+          "sha256": "e654f7d10a0d07056b39ee1afb111636fb654c39a11f36ee16450638e039cef5",
+          "byte_size": 771
+        },
+        "evaluate.py": {
+          "sha256": "b5cca20fb283b33cfb4df9a13e8fdfa0b68605f6fa887f38e286c544096c99cc",
+          "byte_size": 4438
+        },
+        "ready.json": {
+          "sha256": "baa1d7608336e8c4d85872fc6525547a950975f03e54d69433dc2c3255f6aee2",
+          "byte_size": 1262
+        }
+      },
+      "dispatch_receipt": {
+        "sha256": "ca441980a547f5f696a59633382a2f0faae47e3719efe71566e597143fc2708b",
+        "byte_size": 2708
+      },
+      "first_results_receipt": {
+        "sha256": "0b4cc6b31caab4cf402bb7b566330a2cc5e69fab690526fd57c7e6b7deb65680",
+        "byte_size": 1088
+      },
+      "common_source_assets": [
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/4c822f65d829c6de1d0507ea61036e9bc92210008502fd28a93e589b2fef7b2e.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "4c822f65d829c6de1d0507ea61036e9bc92210008502fd28a93e589b2fef7b2e",
+          "byte_size": 1937,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/4c822f65d829c6de1d0507ea61036e9bc92210008502fd28a93e589b2fef7b2e.json"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/3d9516565617fa8fa054b8be4094a81c8b39f790ec5f7a16d91cfda5be5b5323.py",
+          "media_type": "text/x-python",
+          "status": "external",
+          "sha256": "3d9516565617fa8fa054b8be4094a81c8b39f790ec5f7a16d91cfda5be5b5323",
+          "byte_size": 926,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/3d9516565617fa8fa054b8be4094a81c8b39f790ec5f7a16d91cfda5be5b5323.py"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/97f737b7c8d19f6de7d50a4b502b05e2368b57606f8c5d9afc1961873bb21fd2.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "97f737b7c8d19f6de7d50a4b502b05e2368b57606f8c5d9afc1961873bb21fd2",
+          "byte_size": 453863,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/97f737b7c8d19f6de7d50a4b502b05e2368b57606f8c5d9afc1961873bb21fd2.png"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/aca4b3cbba36da861ea3511762dc193e130d590cc897dda2cc39c41bdc2fd982.svg",
+          "media_type": "image/svg+xml",
+          "status": "external",
+          "sha256": "aca4b3cbba36da861ea3511762dc193e130d590cc897dda2cc39c41bdc2fd982",
+          "byte_size": 3684,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/aca4b3cbba36da861ea3511762dc193e130d590cc897dda2cc39c41bdc2fd982.svg"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/cb79988d271f00fe127990874cbd20cb581873f7dd9b71455bab380706a5e7fb.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "cb79988d271f00fe127990874cbd20cb581873f7dd9b71455bab380706a5e7fb",
+          "byte_size": 3981,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/cb79988d271f00fe127990874cbd20cb581873f7dd9b71455bab380706a5e7fb.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/9796adb7261cffbd16aa31d0d0e2723fab2339ad7da10b2c636527ec8f27e43f.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "9796adb7261cffbd16aa31d0d0e2723fab2339ad7da10b2c636527ec8f27e43f",
+          "byte_size": 5191,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/9796adb7261cffbd16aa31d0d0e2723fab2339ad7da10b2c636527ec8f27e43f.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/4c822f65d829c6de1d0507ea61036e9bc92210008502fd28a93e589b2fef7b2e.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "4c822f65d829c6de1d0507ea61036e9bc92210008502fd28a93e589b2fef7b2e",
+          "byte_size": 1937,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/4c822f65d829c6de1d0507ea61036e9bc92210008502fd28a93e589b2fef7b2e.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/aca4b3cbba36da861ea3511762dc193e130d590cc897dda2cc39c41bdc2fd982.svg",
+          "media_type": "image/svg+xml",
+          "status": "external",
+          "sha256": "aca4b3cbba36da861ea3511762dc193e130d590cc897dda2cc39c41bdc2fd982",
+          "byte_size": 3684,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/aca4b3cbba36da861ea3511762dc193e130d590cc897dda2cc39c41bdc2fd982.svg"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/97f737b7c8d19f6de7d50a4b502b05e2368b57606f8c5d9afc1961873bb21fd2.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "97f737b7c8d19f6de7d50a4b502b05e2368b57606f8c5d9afc1961873bb21fd2",
+          "byte_size": 453863,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/97f737b7c8d19f6de7d50a4b502b05e2368b57606f8c5d9afc1961873bb21fd2.png"
+        }
+      ],
+      "shared_native_prompts": {
+        "producer_sha256": "4448547f533ae0329ef2213a8544df033ea5c50d5daafe32526b2f22502ee1a0",
+        "fresh_editor_sha256": "6223f2d91a950194157274cfbc4d899d2758d1bd436e072fe099d14b09ba7635"
+      },
+      "source_handling": "All source data and case-specific notes remain in the local evidence store. The publication grants no asset rights.",
+      "submissions": [
+        {
+          "label": "A",
+          "run_id": "RUN-0022-007",
+          "evaluation_id": "EVAL-0022-007",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-007.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "adf50b8acb1f9f532a95256462439b753b4b1576f1a309ac7cccd157afc83c3d",
+            "byte_size": 1248,
+            "external_location": null
+          }
+        },
+        {
+          "label": "B",
+          "run_id": "RUN-0022-008",
+          "evaluation_id": "EVAL-0022-008",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-008.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "749dbe679f63a87f27bcfa79fa198b9a72dab0600d690547d73dc2297ef7e18b",
+            "byte_size": 1248,
+            "external_location": null
+          }
+        }
+      ]
+    },
+    {
+      "source_experiment_id": "EXP-0010",
+      "selection_origin": "agent-proposed",
+      "follow_up_selected_by_user": false,
+      "status": "qualified",
+      "qualified": true,
+      "missing_measured_pair": false,
+      "qualification_receipt": {
+        "sha256": "846f89ac6f88a95b70294cb1068ec1152261f7837efa33e5af75ca0006ddd270",
+        "byte_size": 704
+      },
+      "frozen_case_files": {
+        "job.json": {
+          "sha256": "b08d73a40aad9548a4bbe390a1515b8350783f967e5286fb9717e3cd02216a45",
+          "byte_size": 1651
+        },
+        "brief.md": {
+          "sha256": "46aff167369c2c5cb28d3c5dd7493f20f86a04c1f0abb8db05081356fc4d809d",
+          "byte_size": 1353
+        },
+        "handoff.md": {
+          "sha256": "e99a58ac793d5d97049a22a164d3d701ba68bf6392d84f75c381290ff0eb895f",
+          "byte_size": 895
+        },
+        "evaluate.py": {
+          "sha256": "3dc4a2633680f77dbc35e1640b53f9e543cf6fc03e0a12b8a888b7c01161057b",
+          "byte_size": 9639
+        },
+        "ready.json": {
+          "sha256": "846f89ac6f88a95b70294cb1068ec1152261f7837efa33e5af75ca0006ddd270",
+          "byte_size": 704
+        }
+      },
+      "dispatch_receipt": {
+        "sha256": "e963056b7840d76fb56facc393be54180e595adb485654b82a0baf265e56ee0e",
+        "byte_size": 1790
+      },
+      "first_results_receipt": {
+        "sha256": "ce1f6bcd3f3c3d6da188fffa01c0a60663ffd34a6b502583ba7ba78d13d99096",
+        "byte_size": 1361
+      },
+      "common_source_assets": [
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/eee6f7bd3bcf8692746774a4ee7538608d279c01a157fa64535ebff45e7bd15d.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "eee6f7bd3bcf8692746774a4ee7538608d279c01a157fa64535ebff45e7bd15d",
+          "byte_size": 1511445,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/eee6f7bd3bcf8692746774a4ee7538608d279c01a157fa64535ebff45e7bd15d.png"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/eee6f7bd3bcf8692746774a4ee7538608d279c01a157fa64535ebff45e7bd15d.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "eee6f7bd3bcf8692746774a4ee7538608d279c01a157fa64535ebff45e7bd15d",
+          "byte_size": 1511445,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/eee6f7bd3bcf8692746774a4ee7538608d279c01a157fa64535ebff45e7bd15d.png"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/42faa587f5f73e64e1dc11b38a1edfdda3ac61a1b54d3b431f749fcac63072fa.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "42faa587f5f73e64e1dc11b38a1edfdda3ac61a1b54d3b431f749fcac63072fa",
+          "byte_size": 2014,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/42faa587f5f73e64e1dc11b38a1edfdda3ac61a1b54d3b431f749fcac63072fa.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/6e9d98e92647f260ea08001f9be7a0adb138cf30370729298c820bd58a6fecfb.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "6e9d98e92647f260ea08001f9be7a0adb138cf30370729298c820bd58a6fecfb",
+          "byte_size": 4032,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/6e9d98e92647f260ea08001f9be7a0adb138cf30370729298c820bd58a6fecfb.md"
+        }
+      ],
+      "shared_native_prompts": {
+        "producer_sha256": "4448547f533ae0329ef2213a8544df033ea5c50d5daafe32526b2f22502ee1a0",
+        "fresh_editor_sha256": "6223f2d91a950194157274cfbc4d899d2758d1bd436e072fe099d14b09ba7635"
+      },
+      "source_handling": "All source data and case-specific notes remain in the local evidence store. The publication grants no asset rights.",
+      "submissions": [
+        {
+          "label": "A",
+          "run_id": "RUN-0022-009",
+          "evaluation_id": "EVAL-0022-009",
+          "status": "partial",
+          "failed_checks": [
+            "registered_silhouette_samples",
+            "isolated_registered_shell_mask"
+          ],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-009.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "ba64cb18ed518d24241eda00b2897021d8e24029fb0e4f657f2427ed95d80c50",
+            "byte_size": 1466,
+            "external_location": null
+          }
+        },
+        {
+          "label": "B",
+          "run_id": "RUN-0022-010",
+          "evaluation_id": "EVAL-0022-010",
+          "status": "partial",
+          "failed_checks": [
+            "isolated_registered_shell_mask"
+          ],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-010.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "50c3aeeae8f2b8f1e78ebd2b4e39bd7cb3ce86549b669dc406d000e3f0d0c1a8",
+            "byte_size": 1428,
+            "external_location": null
+          }
+        }
+      ]
+    },
+    {
+      "source_experiment_id": "EXP-0011",
+      "selection_origin": "agent-proposed",
+      "follow_up_selected_by_user": false,
+      "status": "qualified",
+      "qualified": true,
+      "missing_measured_pair": false,
+      "qualification_receipt": {
+        "sha256": "363e050a670474ab29e9a9c9d11bda9f4f5ec6d02ede578f36beee1544718743",
+        "byte_size": 1833
+      },
+      "frozen_case_files": {
+        "job.json": {
+          "sha256": "bc1292329ce7d5d07b2dbd7c38ef98f48b8cdd26658f3d6dfa51d66187c03645",
+          "byte_size": 2362
+        },
+        "brief.md": {
+          "sha256": "ddade90437bbb1a39689b9a8b339395cc579fb862e7a5c06eb2a685f799a344c",
+          "byte_size": 2253
+        },
+        "handoff.md": {
+          "sha256": "60b8e5de38d712962c99f1fb16ec79a6167d4e5a3ecf2e51a9c7d7a13e940ece",
+          "byte_size": 851
+        },
+        "evaluate.py": {
+          "sha256": "ba60c1c8fc2781e52a05eea758e2699fbd2d423ee50c8d5eb5c01f7c692824a4",
+          "byte_size": 5000
+        },
+        "ready.json": {
+          "sha256": "363e050a670474ab29e9a9c9d11bda9f4f5ec6d02ede578f36beee1544718743",
+          "byte_size": 1833
+        }
+      },
+      "dispatch_receipt": {
+        "sha256": "00188472c73083ea989afae7c9eed28adaa11d1d7aa46427a16683758da5b289",
+        "byte_size": 4025
+      },
+      "first_results_receipt": {
+        "sha256": "7c55f768843e3e95f5af652d46f6393d01c5356f55171c119a48fb8720bc7cbe",
+        "byte_size": 1302
+      },
+      "common_source_assets": [
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/c8e0b217d33472908e2d889bb04fb18ff92bf6ecfa5cd941405fcd9f5244b9cd.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "c8e0b217d33472908e2d889bb04fb18ff92bf6ecfa5cd941405fcd9f5244b9cd",
+          "byte_size": 509,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/c8e0b217d33472908e2d889bb04fb18ff92bf6ecfa5cd941405fcd9f5244b9cd.json"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/6353d80421da62275ae42acc1e0f861259b1ff7f0333170280f82fb2f01b9261.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "6353d80421da62275ae42acc1e0f861259b1ff7f0333170280f82fb2f01b9261",
+          "byte_size": 2292,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/6353d80421da62275ae42acc1e0f861259b1ff7f0333170280f82fb2f01b9261.json"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/48f9c46ca0d4084464db97cec973a616d1b88fa5ad5325fcdad9c2726ce32473.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "48f9c46ca0d4084464db97cec973a616d1b88fa5ad5325fcdad9c2726ce32473",
+          "byte_size": 61566,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/48f9c46ca0d4084464db97cec973a616d1b88fa5ad5325fcdad9c2726ce32473.png"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/5efa4c1b9c683eef83d51176c08818f6c945d84e45e68fa4546f32259584d1f9.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "5efa4c1b9c683eef83d51176c08818f6c945d84e45e68fa4546f32259584d1f9",
+          "byte_size": 1002885,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/5efa4c1b9c683eef83d51176c08818f6c945d84e45e68fa4546f32259584d1f9.png"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/285588699ecd5232d1ec9d3389ca61e77fba86dce5b4b73d6104efb86fba8118.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "285588699ecd5232d1ec9d3389ca61e77fba86dce5b4b73d6104efb86fba8118",
+          "byte_size": 627531,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/285588699ecd5232d1ec9d3389ca61e77fba86dce5b4b73d6104efb86fba8118.png"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/7e4b63e7a99b28c061b395a75f46635a80c8e6491cd63cdbe0045abcd5420850.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "7e4b63e7a99b28c061b395a75f46635a80c8e6491cd63cdbe0045abcd5420850",
+          "byte_size": 803238,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/7e4b63e7a99b28c061b395a75f46635a80c8e6491cd63cdbe0045abcd5420850.png"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/ac54a6fc9031993d668785a4fd47523cf03ffa9998fac76cee991245d5772ee4.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "ac54a6fc9031993d668785a4fd47523cf03ffa9998fac76cee991245d5772ee4",
+          "byte_size": 950698,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/ac54a6fc9031993d668785a4fd47523cf03ffa9998fac76cee991245d5772ee4.png"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/96e417686c7f1452012d002e1783eb4d1bf3cc1c8ade94c2041ce21b2f11556c.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "96e417686c7f1452012d002e1783eb4d1bf3cc1c8ade94c2041ce21b2f11556c",
+          "byte_size": 955592,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/96e417686c7f1452012d002e1783eb4d1bf3cc1c8ade94c2041ce21b2f11556c.png"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/64a0832cc645b8b993d0e70bcc1643fc7041bdd018ee5dd6a4f8f2c955a93807.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "64a0832cc645b8b993d0e70bcc1643fc7041bdd018ee5dd6a4f8f2c955a93807",
+          "byte_size": 4093,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/64a0832cc645b8b993d0e70bcc1643fc7041bdd018ee5dd6a4f8f2c955a93807.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/426daa7c19ab61fd1682153f02d1fadb6f3cecfb1eab20f162726db4cd530a96.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "426daa7c19ab61fd1682153f02d1fadb6f3cecfb1eab20f162726db4cd530a96",
+          "byte_size": 3683,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/426daa7c19ab61fd1682153f02d1fadb6f3cecfb1eab20f162726db4cd530a96.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/4d9ee662e7d38f2f83c6532cce87ae08dda178b7f9d79a67f249057b30ece3c4.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "4d9ee662e7d38f2f83c6532cce87ae08dda178b7f9d79a67f249057b30ece3c4",
+          "byte_size": 2016,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/4d9ee662e7d38f2f83c6532cce87ae08dda178b7f9d79a67f249057b30ece3c4.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/6353d80421da62275ae42acc1e0f861259b1ff7f0333170280f82fb2f01b9261.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "6353d80421da62275ae42acc1e0f861259b1ff7f0333170280f82fb2f01b9261",
+          "byte_size": 2292,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/6353d80421da62275ae42acc1e0f861259b1ff7f0333170280f82fb2f01b9261.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/5efa4c1b9c683eef83d51176c08818f6c945d84e45e68fa4546f32259584d1f9.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "5efa4c1b9c683eef83d51176c08818f6c945d84e45e68fa4546f32259584d1f9",
+          "byte_size": 1002885,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/5efa4c1b9c683eef83d51176c08818f6c945d84e45e68fa4546f32259584d1f9.png"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/285588699ecd5232d1ec9d3389ca61e77fba86dce5b4b73d6104efb86fba8118.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "285588699ecd5232d1ec9d3389ca61e77fba86dce5b4b73d6104efb86fba8118",
+          "byte_size": 627531,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/285588699ecd5232d1ec9d3389ca61e77fba86dce5b4b73d6104efb86fba8118.png"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/7e4b63e7a99b28c061b395a75f46635a80c8e6491cd63cdbe0045abcd5420850.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "7e4b63e7a99b28c061b395a75f46635a80c8e6491cd63cdbe0045abcd5420850",
+          "byte_size": 803238,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/7e4b63e7a99b28c061b395a75f46635a80c8e6491cd63cdbe0045abcd5420850.png"
+        }
+      ],
+      "shared_native_prompts": {
+        "producer_sha256": "4448547f533ae0329ef2213a8544df033ea5c50d5daafe32526b2f22502ee1a0",
+        "fresh_editor_sha256": "6223f2d91a950194157274cfbc4d899d2758d1bd436e072fe099d14b09ba7635"
+      },
+      "source_handling": "All source data and case-specific notes remain in the local evidence store. The publication grants no asset rights.",
+      "submissions": [
+        {
+          "label": "A",
+          "run_id": "RUN-0022-011",
+          "evaluation_id": "EVAL-0022-011",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-011.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "16bb00ecd9c2f4676052dcadef8e3a87ff6af6b5fcb8d6d7aa6c036ad17149d3",
+            "byte_size": 1399,
+            "external_location": null
+          }
+        },
+        {
+          "label": "B",
+          "run_id": "RUN-0022-012",
+          "evaluation_id": "EVAL-0022-012",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-012.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "7eca5d37fbef330f4ff5c9cf92ebc9abb9a2db737adc60c2eb2bc9370780d5ab",
+            "byte_size": 1399,
+            "external_location": null
+          }
+        }
+      ]
+    },
+    {
+      "source_experiment_id": "EXP-0012",
+      "selection_origin": "agent-proposed",
+      "follow_up_selected_by_user": false,
+      "status": "qualified",
+      "qualified": true,
+      "missing_measured_pair": false,
+      "qualification_receipt": {
+        "sha256": "383ae137a1ba52ef3087f99cac13ad71241bf3951faec8125b561050c7419a92",
+        "byte_size": 1509
+      },
+      "frozen_case_files": {
+        "job.json": {
+          "sha256": "b3191b90b33b01ab1c820f3a73c15abb161b9bdbb773e929925c9fc926c5139d",
+          "byte_size": 2202
+        },
+        "brief.md": {
+          "sha256": "6c63088452d097ba4a6880a249c28394a6a72f50da45f64f302c95c2827a8419",
+          "byte_size": 2182
+        },
+        "handoff.md": {
+          "sha256": "652c7b8e050d6cd46aac106117165530280a557f598e46309dafa0ccd6fb18c7",
+          "byte_size": 933
+        },
+        "evaluate.py": {
+          "sha256": "fa15e7e13b06bcdfe2a2399a22f47d33d5ef36d55ac40b812b7f85b922de48c2",
+          "byte_size": 7705
+        },
+        "ready.json": {
+          "sha256": "383ae137a1ba52ef3087f99cac13ad71241bf3951faec8125b561050c7419a92",
+          "byte_size": 1509
+        }
+      },
+      "dispatch_receipt": {
+        "sha256": "498197722c80fd85c06481dcc32420e2fe12675bcc4d5b7b5fcc4b1dab26e533",
+        "byte_size": 2735
+      },
+      "first_results_receipt": {
+        "sha256": "61f8ee6cf367e07d14207515ea177f02b7e9fd152e38bb3975a5691643abeb29",
+        "byte_size": 1779
+      },
+      "common_source_assets": [
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/702c1caced44c20363b47e95e38eb5087a368758080391a13d4dca7c2b64cfa5.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "702c1caced44c20363b47e95e38eb5087a368758080391a13d4dca7c2b64cfa5",
+          "byte_size": 2526,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/702c1caced44c20363b47e95e38eb5087a368758080391a13d4dca7c2b64cfa5.md"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/258210655b779386950cc5a71aeef02addd5db2a53b0c98807db99df45c00b0e.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "258210655b779386950cc5a71aeef02addd5db2a53b0c98807db99df45c00b0e",
+          "byte_size": 96129,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/258210655b779386950cc5a71aeef02addd5db2a53b0c98807db99df45c00b0e.png"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/bd70672264cd3b4beb10ceef75d22820b5a95420a77418046a028d222354caf8.svg",
+          "media_type": "image/svg+xml",
+          "status": "external",
+          "sha256": "bd70672264cd3b4beb10ceef75d22820b5a95420a77418046a028d222354caf8",
+          "byte_size": 2713,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/bd70672264cd3b4beb10ceef75d22820b5a95420a77418046a028d222354caf8.svg"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/1076de2e284070357ef3b379a5021f9546fcd76de090c51f6f33f8a7a83ad5d8.py",
+          "media_type": "text/x-python",
+          "status": "external",
+          "sha256": "1076de2e284070357ef3b379a5021f9546fcd76de090c51f6f33f8a7a83ad5d8",
+          "byte_size": 10022,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/1076de2e284070357ef3b379a5021f9546fcd76de090c51f6f33f8a7a83ad5d8.py"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/5b12a6f35e0ae8812e9b3e45f25439721879e691a7411579829b855695173aea.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "5b12a6f35e0ae8812e9b3e45f25439721879e691a7411579829b855695173aea",
+          "byte_size": 2412,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/5b12a6f35e0ae8812e9b3e45f25439721879e691a7411579829b855695173aea.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/5bb44946c4b530e75a0366ffb6165c4698dfb193bb9cc463f4a977a6dccb78db.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "5bb44946c4b530e75a0366ffb6165c4698dfb193bb9cc463f4a977a6dccb78db",
+          "byte_size": 2109,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/5bb44946c4b530e75a0366ffb6165c4698dfb193bb9cc463f4a977a6dccb78db.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/7b68b9a2fdda79e0ec43614e202d163f3306011f4dcb752a1c858aaa6a4b77a6.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "7b68b9a2fdda79e0ec43614e202d163f3306011f4dcb752a1c858aaa6a4b77a6",
+          "byte_size": 594,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/7b68b9a2fdda79e0ec43614e202d163f3306011f4dcb752a1c858aaa6a4b77a6.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/bd70672264cd3b4beb10ceef75d22820b5a95420a77418046a028d222354caf8.svg",
+          "media_type": "image/svg+xml",
+          "status": "external",
+          "sha256": "bd70672264cd3b4beb10ceef75d22820b5a95420a77418046a028d222354caf8",
+          "byte_size": 2713,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/bd70672264cd3b4beb10ceef75d22820b5a95420a77418046a028d222354caf8.svg"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/258210655b779386950cc5a71aeef02addd5db2a53b0c98807db99df45c00b0e.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "258210655b779386950cc5a71aeef02addd5db2a53b0c98807db99df45c00b0e",
+          "byte_size": 96129,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/258210655b779386950cc5a71aeef02addd5db2a53b0c98807db99df45c00b0e.png"
+        }
+      ],
+      "shared_native_prompts": {
+        "producer_sha256": "4448547f533ae0329ef2213a8544df033ea5c50d5daafe32526b2f22502ee1a0",
+        "fresh_editor_sha256": "6223f2d91a950194157274cfbc4d899d2758d1bd436e072fe099d14b09ba7635"
+      },
+      "source_handling": "All source data and case-specific notes remain in the local evidence store. The publication grants no asset rights.",
+      "submissions": [
+        {
+          "label": "A",
+          "run_id": "RUN-0022-013",
+          "evaluation_id": "EVAL-0022-013",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-013.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "274f0a06044269fce4a1d4ebfd23fa2afe6235e8fa39ffa3dd12b60602efde21",
+            "byte_size": 1593,
+            "external_location": null
+          }
+        },
+        {
+          "label": "B",
+          "run_id": "RUN-0022-014",
+          "evaluation_id": "EVAL-0022-014",
+          "status": "partial",
+          "failed_checks": [
+            "front_lens_visible_and_occluded_from_rear"
+          ],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-014.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "51249f2ae8ba0c9152edda037c616d1f04b13210481dc8d9b5307e044dd94d74",
+            "byte_size": 1643,
+            "external_location": null
+          }
+        }
+      ]
+    },
+    {
+      "source_experiment_id": "EXP-0013",
+      "selection_origin": "agent-proposed",
+      "follow_up_selected_by_user": false,
+      "status": "qualified",
+      "qualified": true,
+      "missing_measured_pair": false,
+      "qualification_receipt": {
+        "sha256": "e86d4d554d75ef02ee184f6588ab40b27bceeeefc8b823ba0d1054cdc328b0f7",
+        "byte_size": 212
+      },
+      "frozen_case_files": {
+        "job.json": {
+          "sha256": "976c27bc5e72dbe7a1ee55cf2ad0e22d2dc57db9aa932f645b0aa255abaec285",
+          "byte_size": 3378
+        },
+        "brief.md": {
+          "sha256": "dd9f51506943b952f721a8a438d360fb64245cfd6aee030557eee43c8fc9623a",
+          "byte_size": 1504
+        },
+        "handoff.md": {
+          "sha256": "6307764b6089cc0b531548280db06d0230ba6cb8569115756c8be07cc21f41d8",
+          "byte_size": 1112
+        },
+        "evaluate.py": {
+          "sha256": "d77914e1934383b8a5c4e32ec1eecc8317e2b5fe5ee540a8ff0578bd3fdd0db8",
+          "byte_size": 7865
+        },
+        "ready.json": {
+          "sha256": "e86d4d554d75ef02ee184f6588ab40b27bceeeefc8b823ba0d1054cdc328b0f7",
+          "byte_size": 212
+        }
+      },
+      "dispatch_receipt": {
+        "sha256": "0daf48dfb15a7e26a904826b705de226fb447e76795b54893c137ec54320a03b",
+        "byte_size": 2096
+      },
+      "first_results_receipt": {
+        "sha256": "db6a0df2eaa2dee9f77a5104e1f22aed813da23998fe02b44b4ae28aca10f81a",
+        "byte_size": 1454
+      },
+      "common_source_assets": [
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d",
+          "byte_size": 958249,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d.png"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/059c888a861172a361655576feff9fa3b8881dcedf5373743683760f77dd65d1.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "059c888a861172a361655576feff9fa3b8881dcedf5373743683760f77dd65d1",
+          "byte_size": 384426,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/059c888a861172a361655576feff9fa3b8881dcedf5373743683760f77dd65d1.png"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/e00e85466904146ed92f002bc403d40d17add6938b56693d44bfc701f0508238.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "e00e85466904146ed92f002bc403d40d17add6938b56693d44bfc701f0508238",
+          "byte_size": 9094,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/e00e85466904146ed92f002bc403d40d17add6938b56693d44bfc701f0508238.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/766c67b12d3f79ffc5ff9c0b6cf31e2fe2292314f5fd4a4ec3d3ae83f17e527c.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "766c67b12d3f79ffc5ff9c0b6cf31e2fe2292314f5fd4a4ec3d3ae83f17e527c",
+          "byte_size": 3292,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/766c67b12d3f79ffc5ff9c0b6cf31e2fe2292314f5fd4a4ec3d3ae83f17e527c.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/bb425082984f4429d377f1e47eda17ab0f047b1b285c9a70cbb93be931faa917.txt",
+          "media_type": "text/plain",
+          "status": "external",
+          "sha256": "bb425082984f4429d377f1e47eda17ab0f047b1b285c9a70cbb93be931faa917",
+          "byte_size": 820,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/bb425082984f4429d377f1e47eda17ab0f047b1b285c9a70cbb93be931faa917.txt"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d",
+          "byte_size": 958249,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d.png"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/a556e5a2dbfe87d23cdf6e4d5c8a6b75ef38e29493ddd35d41e1d979bf7371cf.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "a556e5a2dbfe87d23cdf6e4d5c8a6b75ef38e29493ddd35d41e1d979bf7371cf",
+          "byte_size": 1842082,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/a556e5a2dbfe87d23cdf6e4d5c8a6b75ef38e29493ddd35d41e1d979bf7371cf.png"
+        }
+      ],
+      "shared_native_prompts": {
+        "producer_sha256": "4448547f533ae0329ef2213a8544df033ea5c50d5daafe32526b2f22502ee1a0",
+        "fresh_editor_sha256": "6223f2d91a950194157274cfbc4d899d2758d1bd436e072fe099d14b09ba7635"
+      },
+      "source_handling": "All source data and case-specific notes remain in the local evidence store. The publication grants no asset rights.",
+      "submissions": [
+        {
+          "label": "A",
+          "run_id": "RUN-0022-015",
+          "evaluation_id": "EVAL-0022-015",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-015.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "bf8224755a92ce5a5fda927936552768d765df4f07deb9f2ee5c16a3dbebe08b",
+            "byte_size": 1240,
+            "external_location": null
+          }
+        },
+        {
+          "label": "B",
+          "run_id": "RUN-0022-016",
+          "evaluation_id": "EVAL-0022-016",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-016.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "d4fc1a889fe626131ca87aa4e7017be8fc06806d314abbee6bca7a4c764820df",
+            "byte_size": 1240,
+            "external_location": null
+          }
+        }
+      ]
+    },
+    {
+      "source_experiment_id": "EXP-0018",
+      "selection_origin": "agent-proposed",
+      "follow_up_selected_by_user": false,
+      "status": "qualified",
+      "qualified": true,
+      "missing_measured_pair": false,
+      "qualification_receipt": {
+        "sha256": "d6a2a7f73b2a765885bcfaf6c995468100caaebe4f991bc4d365dc77db3bec00",
+        "byte_size": 241
+      },
+      "frozen_case_files": {
+        "job.json": {
+          "sha256": "906ee3421a602b3c3db71f714fc5e948ef1409216c97c46145ee675722ff92ec",
+          "byte_size": 7681
+        },
+        "brief.md": {
+          "sha256": "ada8602f20fa7244858df9b8b073dbe5a3d3511d7874c59c436a895d05fd4863",
+          "byte_size": 1701
+        },
+        "handoff.md": {
+          "sha256": "655bcff40f92a905041d16b2d54a922d5f1d2d2c2c37a3a975bb4681c83b4552",
+          "byte_size": 969
+        },
+        "evaluate.py": {
+          "sha256": "d6126ee7a6b972449aa1bde89b8ad4bd4191b2256bb9f3b03f1366bb1c16e09c",
+          "byte_size": 5091
+        },
+        "ready.json": {
+          "sha256": "d6a2a7f73b2a765885bcfaf6c995468100caaebe4f991bc4d365dc77db3bec00",
+          "byte_size": 241
+        }
+      },
+      "dispatch_receipt": {
+        "sha256": "af29829700be93fe9a04c17233b00aeb028f4a549d405b68a5d5405cf110d26d",
+        "byte_size": 2357
+      },
+      "first_results_receipt": {
+        "sha256": "aaa4cb67495ec12b978b13b2680d268708c798d6254c906006867d5162ad84c3",
+        "byte_size": 1950
+      },
+      "common_source_assets": [
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/a4f29bc7d959ba42c5ac4a09b3fbb04b8a2fc7c4fc1dd5434f9d45ee23ec2fec.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "a4f29bc7d959ba42c5ac4a09b3fbb04b8a2fc7c4fc1dd5434f9d45ee23ec2fec",
+          "byte_size": 1704,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/a4f29bc7d959ba42c5ac4a09b3fbb04b8a2fc7c4fc1dd5434f9d45ee23ec2fec.json"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/548fee10b9b611867f447750968fb02039b26efed509cab904c52c077ff20b9b.png",
+          "media_type": "image/png",
+          "status": "external",
+          "sha256": "548fee10b9b611867f447750968fb02039b26efed509cab904c52c077ff20b9b",
+          "byte_size": 283279,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/548fee10b9b611867f447750968fb02039b26efed509cab904c52c077ff20b9b.png"
+        },
+        {
+          "role": "common-input",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/4fffe65c02a624b62c3a616946e5f8a1b03a2eb42acd10937dd802b3b78b15cd.py",
+          "media_type": "text/x-python",
+          "status": "external",
+          "sha256": "4fffe65c02a624b62c3a616946e5f8a1b03a2eb42acd10937dd802b3b78b15cd",
+          "byte_size": 1065,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/4fffe65c02a624b62c3a616946e5f8a1b03a2eb42acd10937dd802b3b78b15cd.py"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/33c862fa4336992f1316d5ab49e933cb335f564cb3d80c6d337472d58a665d3a.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "33c862fa4336992f1316d5ab49e933cb335f564cb3d80c6d337472d58a665d3a",
+          "byte_size": 19939,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/33c862fa4336992f1316d5ab49e933cb335f564cb3d80c6d337472d58a665d3a.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/fa21aeddcf0b1f0bba28cf8f0f75935384e540a617f4dfb7904d9022f321b969.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "fa21aeddcf0b1f0bba28cf8f0f75935384e540a617f4dfb7904d9022f321b969",
+          "byte_size": 5049,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/fa21aeddcf0b1f0bba28cf8f0f75935384e540a617f4dfb7904d9022f321b969.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/add16dd54a3410c218affff6e353f8c27d9177474b1a66a9b7c704855670d559.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "add16dd54a3410c218affff6e353f8c27d9177474b1a66a9b7c704855670d559",
+          "byte_size": 17699,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/add16dd54a3410c218affff6e353f8c27d9177474b1a66a9b7c704855670d559.md"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/a4f29bc7d959ba42c5ac4a09b3fbb04b8a2fc7c4fc1dd5434f9d45ee23ec2fec.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "a4f29bc7d959ba42c5ac4a09b3fbb04b8a2fc7c4fc1dd5434f9d45ee23ec2fec",
+          "byte_size": 1704,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/a4f29bc7d959ba42c5ac4a09b3fbb04b8a2fc7c4fc1dd5434f9d45ee23ec2fec.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/151e66f5ee417a13823933ccf58a9c26832951c22c945c6c5aa5f1b6377622d0.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "151e66f5ee417a13823933ccf58a9c26832951c22c945c6c5aa5f1b6377622d0",
+          "byte_size": 1703,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/151e66f5ee417a13823933ccf58a9c26832951c22c945c6c5aa5f1b6377622d0.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/ad9a5dc40d0c45bbcd9d7a1ff5e9e2427ae3b8d05cdd5436da416b7b6978c16d.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "ad9a5dc40d0c45bbcd9d7a1ff5e9e2427ae3b8d05cdd5436da416b7b6978c16d",
+          "byte_size": 1799,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/ad9a5dc40d0c45bbcd9d7a1ff5e9e2427ae3b8d05cdd5436da416b7b6978c16d.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/eeae8d0393ec696a9abd8e619da2d52f1455ba1d30b0d47a76cd71bd43ae73b4.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "eeae8d0393ec696a9abd8e619da2d52f1455ba1d30b0d47a76cd71bd43ae73b4",
+          "byte_size": 1798,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/eeae8d0393ec696a9abd8e619da2d52f1455ba1d30b0d47a76cd71bd43ae73b4.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/762a5b32943510e2511f1a5308433d523e446ad323c6cef62b3a878d2437ae1c.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "762a5b32943510e2511f1a5308433d523e446ad323c6cef62b3a878d2437ae1c",
+          "byte_size": 1219,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/762a5b32943510e2511f1a5308433d523e446ad323c6cef62b3a878d2437ae1c.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/36c34893dd835a49a7f7bf886302873cf06e797ed5a3bb955de663b5e821f07f.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "36c34893dd835a49a7f7bf886302873cf06e797ed5a3bb955de663b5e821f07f",
+          "byte_size": 3402,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/36c34893dd835a49a7f7bf886302873cf06e797ed5a3bb955de663b5e821f07f.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/b392ab057a8814fb46bceca6a4b2de90bc5422b97462c08dfc76f36e1ddfc3ab.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "b392ab057a8814fb46bceca6a4b2de90bc5422b97462c08dfc76f36e1ddfc3ab",
+          "byte_size": 3360,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/b392ab057a8814fb46bceca6a4b2de90bc5422b97462c08dfc76f36e1ddfc3ab.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/2def07f96b3546009c595d2485fe377063b82956a7ff89a32f8155fd9fe417d8.json",
+          "media_type": "application/json",
+          "status": "external",
+          "sha256": "2def07f96b3546009c595d2485fe377063b82956a7ff89a32f8155fd9fe417d8",
+          "byte_size": 583,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/2def07f96b3546009c595d2485fe377063b82956a7ff89a32f8155fd9fe417d8.json"
+        },
+        {
+          "role": "historical-source-reference",
+          "path": ".vol/exp22-batch/control/publish-scratch/assets/32e501643121da50f75e6c2c2de2b8d4c8edc95a76da20f50859b918e6a98654.md",
+          "media_type": "text/markdown",
+          "status": "external",
+          "sha256": "32e501643121da50f75e6c2c2de2b8d4c8edc95a76da20f50859b918e6a98654",
+          "byte_size": 5208,
+          "external_location": ".vol/exp22-batch/control/publish-scratch/assets/32e501643121da50f75e6c2c2de2b8d4c8edc95a76da20f50859b918e6a98654.md"
+        }
+      ],
+      "shared_native_prompts": {
+        "producer_sha256": "4448547f533ae0329ef2213a8544df033ea5c50d5daafe32526b2f22502ee1a0",
+        "fresh_editor_sha256": "6223f2d91a950194157274cfbc4d899d2758d1bd436e072fe099d14b09ba7635"
+      },
+      "source_handling": "All source data and case-specific notes remain in the local evidence store. The publication grants no asset rights.",
+      "submissions": [
+        {
+          "label": "A",
+          "run_id": "RUN-0022-017",
+          "evaluation_id": "EVAL-0022-017",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-017.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "d575809a0be1e4f4b774924fd06cadf2e4c3e40251cbe19c9856cf14a0d2a491",
+            "byte_size": 1321,
+            "external_location": null
+          }
+        },
+        {
+          "label": "B",
+          "run_id": "RUN-0022-018",
+          "evaluation_id": "EVAL-0022-018",
+          "status": "completed",
+          "failed_checks": [],
+          "receipt": {
+            "role": "neutral-first-submission-receipt",
+            "path": "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-018.json",
+            "media_type": "application/json",
+            "status": "available",
+            "sha256": "2b9dac2f05df5e62ef4d1f869ffadde3508d1914c7379105ee91357161cbdcc1",
+            "byte_size": 1321,
+            "external_location": null
+          }
+        }
+      ]
+    }
+  ]
+}

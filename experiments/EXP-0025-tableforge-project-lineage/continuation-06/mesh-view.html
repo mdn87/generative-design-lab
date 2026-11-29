@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Delivered miniature · STL inspection</title>
+<style>
+:root{font-family:Inter,"Segoe UI",sans-serif;background:#ecf1ef;color:#253833}*{box-sizing:border-box}body{margin:0}
+main{margin:0 auto;max-width:880px;padding:clamp(12px,3.5vw,28px)}h1{font:500 clamp(22px,4.2vw,32px)/1.1 Spectral,Georgia,serif;margin:.2rem 0}
+p{font-size:.84rem;line-height:1.45;margin:.6rem 0}canvas{display:block;width:100%;height:clamp(240px,63vh,720px);background:#f6f8f5;border:1px solid #bac9c2;border-radius:6px;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}canvas:focus-visible,a:focus-visible{outline:3px solid #965021;outline-offset:2px}a{color:#20594a}
+</style></head><body><main><h1>Delivered miniature</h1><p id="dimensions"></p><canvas id="model" tabindex="0" aria-label="Delivered STL model. Drag or use the arrow keys to rotate."></canvas>
+<p>Drag or use the arrow keys to rotate. <a id="download" download>Download the STL</a></p></main>
+<script>
+const mesh=null /* published mesh */;
+const canvas=document.querySelector("canvas"),ctx=canvas.getContext("2d");
+const dims=mesh.bounds.map(([lo,hi])=>hi-lo);
+const centre=mesh.bounds.map(([lo,hi])=>(lo+hi)/2);
+document.querySelector("#dimensions").textContent=dims.map(s=>s.toFixed(2)).join(" × ")+" mm · X × Y × Z";
+document.querySelector("#download").href=mesh.href;
+const camera={studio:[-.54,.25],front:[0,0],profile:[Math.PI/2,0],back:[Math.PI,0]};
+const requested=new URLSearchParams(location.search).get("angle");
+let [yaw,pitch]=camera[requested]||camera.studio;
+const faces=mesh.faces.map(f=>f.map(v=>v.map((x,i)=>x-centre[i])));
+function draw(){
+  const width=Math.max(24,canvas.clientWidth),height=Math.max(24,canvas.clientHeight),dpr=Math.min(2,window.devicePixelRatio||1);
+  canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,width,height);
+  const sx=Math.sin(yaw),cx=Math.cos(yaw),sp=Math.sin(pitch),cp=Math.cos(pitch),scale=Math.min(width/44,height/47);
+  function projected(v){const [x,y,z]=v,near=x*sx-y*cx;return [width/2+scale*(x*cx+y*sx),height*.51-scale*(z*cp-near*sp),near*cp+z*sp];}
+  const items=faces.map(f=>{const p=f.map(projected);const a=f[1].map((x,i)=>x-f[0][i]),b=f[2].map((x,i)=>x-f[0][i]);
+    const n=[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],len=Math.hypot(...n)||1;
+    const lum=Math.max(0,(-.48*n[0]-.57*n[1]+.66*n[2])/len);return {p,z:p.reduce((r,x)=>r+x[2],0),lum};}).sort((a,b)=>a.z-b.z);
+  for(const {p,lum} of items){const light=Math.round(lum*78);ctx.fillStyle="rgb("+[96+light,117+light,114+light].join(",")+")";ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=.8;ctx.beginPath();ctx.moveTo(...p[0].slice(0,2));ctx.lineTo(...p[1].slice(0,2));ctx.lineTo(...p[2].slice(0,2));ctx.closePath();ctx.fill();ctx.stroke();}
+  canvas.dataset.facets=String(mesh.faces.length);
+}
+let drag=null;
+canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);canvas.focus();};
+canvas.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.012;pitch=Math.max(-1,Math.min(1,pitch+(e.clientY-drag[1])*.009));drag=[e.clientX,e.clientY];draw();};
+canvas.onpointerup=canvas.onpointercancel=()=>{drag=null;};
+canvas.onkeydown=e=>{if(!e.key.startsWith("Arrow"))return;e.preventDefault();if(e.key==="ArrowLeft")yaw-=.16;if(e.key==="ArrowRight")yaw+=.16;if(e.key==="ArrowUp")pitch=Math.min(1,pitch+.12);if(e.key==="ArrowDown")pitch=Math.max(-1,pitch-.12);draw();};
+new ResizeObserver(draw).observe(canvas);draw();
+</script></body></html>

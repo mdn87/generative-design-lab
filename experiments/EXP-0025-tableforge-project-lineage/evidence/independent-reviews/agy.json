@@ -1,0 +1,120 @@
+{
+  "experiment_id": "EXP-0025",
+  "review_freeze": "b2d72f15c4498d36",
+  "packet_sha256": "4cc5e9dac724646006eb2694a756f86ddad32f04cb8c9a5fdc64921a97390703",
+  "advisory_only": true,
+  "reviewer": "AGY",
+  "source": {
+    "owner_project": "tableforge",
+    "path": "docs/plans/TableForge-Blind-Review-Findings.md",
+    "snapshot": ".vol/exp25/independent-reviews/v1/sources/TableForge-Blind-Review-Findings.md",
+    "sha256": "4a319ebc6791777a17253876051cfb046ec998d37d84d621910d2ff190780416",
+    "observed_file_mtime_utc": "2026-11-23T23:03:16Z"
+  },
+  "judgment": {
+    "recommendation": "A",
+    "visual_preference": "B",
+    "confidence": "high",
+    "fitness": {
+      "A": "fit with revisions",
+      "B": "fit with revisions"
+    }
+  },
+  "ratings": [
+    {
+      "task": "trace",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Followed the plan to the proof sheet and checked the declared source, hash, dimensions and audience."
+      },
+      "B": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "The same reward, hash, native size and audience appear with a row anchor."
+      }
+    },
+    {
+      "task": "integrity",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "The intake command independently named the missing thumbnail and the replaced scene."
+      },
+      "B": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "The first command stopped at profile binding. Creating a profile then refused both faulty assets by name."
+      }
+    },
+    {
+      "task": "reward",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Reproduced the approved 96 px and 32 px PNGs byte for byte from the editable history in both builds."
+      },
+      "B": {
+        "submitted": "fail",
+        "changed": "fail",
+        "observation": "The named upstream revision was refused. The first submitted redraw matched neither approved export. In the replay only the 96 px icon matched."
+      }
+    },
+    {
+      "task": "layout",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "The geometry masks matched and the one-cell controls registered. The themes nearly merge in greyscale."
+      },
+      "B": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Geometry matched, the control moves registered, and the materials remained visually distinct in greyscale."
+      }
+    },
+    {
+      "task": "reveal",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "The clue first appeared after the beacon. The inspected player pages contained no GM or later-stage navigation."
+      },
+      "B": {
+        "submitted": "fail",
+        "changed": "fail",
+        "observation": "The clue image appears on cue, but the player proof pages expose GM revision notes and link to the GM view and later stages. The kit’s own check passed."
+      }
+    },
+    {
+      "task": "miniature",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Portraits, model identity and the slicer record agree on a 30 mm figure at 1:60. The evidence is a CLI log."
+      },
+      "B": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "The repaired app names revision 2 and its GUI and CLI evidence show the 30 mm figure. The first replay build crashed. AGY graded the delivered repair."
+      }
+    },
+    {
+      "task": "cost",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Accepted both modes. The reviewer described the changed app counting the base receipts once and treating the original 0.08 USD revision receipts as inapplicable."
+      },
+      "B": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Confirmed deduplication, inclusion of rejected attempts and repairs, and a changed lower bound of 0.18 USD with both missing prices open."
+      }
+    }
+  ],
+  "evidence_scope": [
+    "The reviewer reports running both kits’ intake and reproduction commands and all four build checks on isolated copies without Git, inspecting PNGs, HTML and source, and verifying 1,097 packet checksums.",
+    "AGY judged the delivered miniature after repair and separately recorded the original crash. The slicer observations use the runs and captures in the packet."
+  ]
+}

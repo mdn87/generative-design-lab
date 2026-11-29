@@ -1,0 +1,134 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0024",
+  "title": "Independent problem solving from a rejected rover video",
+  "slug": "independent-video-workflows",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-11-21",
+  "updated_at": "2026-11-21",
+  "question": "What do two independent teams do to turn a previously rejected video into a usable shot, and how much does each complete workflow cost?",
+  "design_problem": "Both prior clips appeared as blur instead of useful movement. Matt requested two independent investigations from the original failure.",
+  "intended_deliverable": "Two anonymously reviewed final videos or documented failures, a side-by-side comparison of the teams’ actual production decisions, and reconciled resource use.",
+  "hypothesis": "Teams can reach different diagnoses, tests, creative directions and repair paths starting from the same failure. A single pair can describe the observed processes.",
+  "baseline": {
+    "type": "existing_asset",
+    "description": "Two rejected video submissions from the previous motion screen.",
+    "measured": true,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "Matt saw blur instead of movement. The baseline clips used the same motion settings and the same seed."
+    },
+    "artifact_refs": [],
+    "notes": "EXP-0022 recorded neither. Both native MP4 hashes and all 25 decoded-image source hashes agreed."
+  },
+  "constraints": [
+    "Both leads receive the identical starting problem and raw assets, without the earlier guided pilot material.",
+    "Teams decide their own methods and iterations. One local GPU is available to both.",
+    "The ordinary or verified TORC transfer carries that team’s own authored checkpoint to a fresh finisher.",
+    "Matt makes the quality and usability judgments before method disclosure."
+  ],
+  "variables": {
+    "independent": [
+      "Ordinary note or verified TORC transfer at the team-authored checkpoint."
+    ],
+    "controlled": [
+      "Original inputs and brief, model and reasoning effort, isolated workspaces, stock tools and compute access."
+    ],
+    "dependent": [
+      "Observed investigation and revision history, accepted output or failure, elapsed and resource use."
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "category": "process",
+      "required_gate": true,
+      "description": "Preserve independent investigations from common starting materials.",
+      "method": "measured",
+      "threshold": "Matched raw inputs, fresh native histories and an actual authored checkpoint per available result.",
+      "evidence_needed": "Input freeze, native workspaces, author and receiver receipts."
+    },
+    {
+      "id": "C02",
+      "category": "temporal",
+      "required_gate": true,
+      "description": "Matt can recognize useful movement at normal playback speed and judge each finished shot.",
+      "method": "human_review",
+      "threshold": "Matt records usability independently for each submitted clip.",
+      "evidence_needed": "Decoded final footage and sealed human ballot."
+    },
+    {
+      "id": "C03",
+      "category": "cost_latency",
+      "required_gate": true,
+      "description": "Measure the resource use of the full process.",
+      "method": "measured",
+      "threshold": "Reconciled native provider responses and observed timings, or an explicit missing component.",
+      "evidence_needed": "Tuan reconciliation, lifecycle and local resource receipts."
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0008"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "approved synthetic still",
+      "path": ".vol/exp22-batch/jobs/0013/input/base/mica-hero-720.png",
+      "external_location": ".vol/exp22-batch/jobs/0013/input/base/mica-hero-720.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d",
+      "byte_size": 958249
+    },
+    {
+      "role": "rejected first-submission A",
+      "path": ".vol/exp22-batch/control/cases/0013/quality/A/preview.mp4",
+      "external_location": ".vol/exp22-batch/control/cases/0013/quality/A/preview.mp4",
+      "media_type": "video/mp4",
+      "status": "external",
+      "sha256": "381c69b743cb6f5f5d32a26a1658cd0bda04b9af9c1c091351408218d156f4fa",
+      "byte_size": 775162
+    },
+    {
+      "role": "rejected first-submission B",
+      "path": ".vol/exp22-batch/control/cases/0013/quality/B/preview.mp4",
+      "external_location": ".vol/exp22-batch/control/cases/0013/quality/B/preview.mp4",
+      "media_type": "video/mp4",
+      "status": "external",
+      "sha256": "381c69b743cb6f5f5d32a26a1658cd0bda04b9af9c1c091351408218d156f4fa",
+      "byte_size": 775162
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Independent team A",
+      "changed_variable": "Team-authored handoff and independent production trajectory.",
+      "purpose": "Solve the original problem and submit an honest outcome."
+    },
+    {
+      "sequence": 2,
+      "method": "Independent team B",
+      "changed_variable": "Team-authored handoff and independent production trajectory.",
+      "purpose": "Solve the original problem and submit an honest outcome."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0024-independent-video-workflows/conclusion.md",
+  "next_action": "Matt reviews the anonymous outputs and the observed approaches, chooses usability and preference, and can then compare the methods and measured cost.",
+  "tags": [
+    "video",
+    "problem-solving",
+    "blind-review",
+    "handoff"
+  ]
+}

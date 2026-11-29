@@ -1,0 +1,110 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "04",
+  "feature": "The Bellkeeper’s Reward Bench",
+  "released_at": "2026-11-24T07:06:24.436Z",
+  "release": "Matt chose Kit A before the method key and token totals were opened.",
+  "human_preference": {
+    "kit": "A",
+    "scope": "Overall preference for the reward bench pair.",
+    "receipt": "experiments/EXP-0025-tableforge-project-lineage/continuation-04/human-preference.json"
+  },
+  "kits": {
+    "A": {
+      "method": "ordinary",
+      "run_id": "RUN-0025-007",
+      "predecessor_run": "RUN-0025-005",
+      "first_submission_team_tokens": 5410046,
+      "additional_verification_and_repair_team_tokens": 6758023,
+      "final_team_tokens": 12168069,
+      "shared_coordination_tokens": 8479956,
+      "pair_04_total_tokens": 20648025,
+      "pair_01_total_tokens": 131504059,
+      "pair_02_total_tokens": 25168500,
+      "pair_03_total_tokens": 29287988,
+      "all_four_pairs_total_tokens": 206608572,
+      "first_worker_responses": 58,
+      "final_worker_responses": 123
+    },
+    "B": {
+      "method": "torc",
+      "run_id": "RUN-0025-008",
+      "predecessor_run": "RUN-0025-006",
+      "first_submission_team_tokens": 5233945,
+      "additional_verification_and_repair_team_tokens": 3800869,
+      "final_team_tokens": 9034814,
+      "shared_coordination_tokens": 8479956,
+      "pair_04_total_tokens": 17514770,
+      "pair_01_total_tokens": 99894938,
+      "pair_02_total_tokens": 26316323,
+      "pair_03_total_tokens": 20886387,
+      "all_four_pairs_total_tokens": 164612418,
+      "first_worker_responses": 56,
+      "final_worker_responses": 92
+    }
+  },
+  "comparison": {
+    "pair_01": {
+      "torc_tokens": 99894938,
+      "ordinary_tokens": 131504059,
+      "tokens_across_both_lanes": 231398997,
+      "torc_minus_ordinary_tokens": -31609121,
+      "percent_change_relative_to_ordinary": -24.04
+    },
+    "pair_02": {
+      "torc_tokens": 26316323,
+      "ordinary_tokens": 25168500,
+      "tokens_across_both_lanes": 51484823,
+      "torc_minus_ordinary_tokens": 1147823,
+      "percent_change_relative_to_ordinary": 4.56
+    },
+    "pair_03": {
+      "torc_tokens": 20886387,
+      "ordinary_tokens": 29287988,
+      "tokens_across_both_lanes": 50174375,
+      "torc_minus_ordinary_tokens": -8401601,
+      "percent_change_relative_to_ordinary": -28.69
+    },
+    "pair_04": {
+      "torc_tokens": 17514770,
+      "ordinary_tokens": 20648025,
+      "tokens_across_both_lanes": 38162795,
+      "torc_minus_ordinary_tokens": -3133255,
+      "percent_change_relative_to_ordinary": -15.17
+    },
+    "cumulative": {
+      "torc_tokens": 164612418,
+      "ordinary_tokens": 206608572,
+      "tokens_across_both_lanes": 371220990,
+      "torc_minus_ordinary_tokens": -41996154,
+      "percent_change_relative_to_ordinary": -20.33
+    }
+  },
+  "lineage": {
+    "kit": "B",
+    "id": "relay-review-kit",
+    "inherited_revisions": 19,
+    "final_revisions": 21,
+    "predecessor_revision": "revision-97ff98584ee34c5e8fd0f87040cf95cd",
+    "final_revision": "revision-0c170424ad6140459cbc2f3919816121"
+  },
+  "accounting": {
+    "scope": "Production through verified blind delivery. Worker totals count input, cache reads, cache creation and output. Each pair total adds the lane’s share of coordination. The later judgment and reveal fall outside the measured interval.",
+    "pair_04_shared_tokens": 16959912,
+    "shared_allocation": "Split equally between the two kits.",
+    "pair_04_measured_through": "2026-11-24T06:33:18.378Z",
+    "worker_and_coordinator_response_ids_disjoint_across_pairs": true,
+    "worker_usage_matches_native_at_first_and_final": true,
+    "cost_usd": null
+  },
+  "evidence": {
+    "pair_01_reveal": "experiments/EXP-0025-tableforge-project-lineage/evidence/method-reveal.json",
+    "pair_02_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-02/method-reveal.json",
+    "pair_03_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-03/method-reveal.json",
+    "pair_04_sealed_ledger_sha256": "4098cc9b4bc3220850d96b5e38641e45c9a3a4a77b738b8bf0d5779698ce4146",
+    "pair_04_shared_ledger_sha256": "c262711297d91f260477f14cb5352371128eedc040efb080e17d8038fcae2f11",
+    "blind_builds": "experiments/EXP-0025-tableforge-project-lineage/continuation-04/blind-results.json",
+    "blind_builds_sha256": "2db3dc4ecc7c40430f263ce16ea86bf329444442df0066f27413c1078db4d953",
+    "human_preference_sha256": "f172a22e63d65e51dc6591ac9b6d1391256b54658ae223e3107d840fee69a23a"
+  }
+}

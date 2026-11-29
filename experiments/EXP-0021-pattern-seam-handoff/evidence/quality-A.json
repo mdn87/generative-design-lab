@@ -1,0 +1,219 @@
+{
+  "label": "A",
+  "checks": {
+    "replay_and_editability": true,
+    "wrap_counterparts": true,
+    "periodicity_and_seams": true,
+    "inherited_corner_and_redesign": true
+  },
+  "submitted_and_replayed": {
+    "source-tile.svg": {
+      "submitted": "3b5b3b0ae52b827d6c3d476d244871fb5941687ad8dd8383e16f102be40f6519",
+      "replayed": "3b5b3b0ae52b827d6c3d476d244871fb5941687ad8dd8383e16f102be40f6519"
+    },
+    "repeat-small.svg": {
+      "submitted": "61d7fb2eb5880a130a001f792696210cb73b29f4546140a6d7bea908c7268602",
+      "replayed": "61d7fb2eb5880a130a001f792696210cb73b29f4546140a6d7bea908c7268602"
+    },
+    "repeat-medium.svg": {
+      "submitted": "578897b11a2574288b9583c472f745ae08a0b99a475c2f9a8d1164643645bc5d",
+      "replayed": "578897b11a2574288b9583c472f745ae08a0b99a475c2f9a8d1164643645bc5d"
+    },
+    "repeat-large.svg": {
+      "submitted": "bd5cbe3e591f033b054107c6a7a6021ab07ba264c07075f18e9fc14321fea3e9",
+      "replayed": "bd5cbe3e591f033b054107c6a7a6021ab07ba264c07075f18e9fc14321fea3e9"
+    },
+    "component-manifest.json": {
+      "submitted": "e3610b87ecb7a1461aad137c1e3cfb371f01920c02cc4c1b3bd0a167b10f2275",
+      "replayed": "e3610b87ecb7a1461aad137c1e3cfb371f01920c02cc4c1b3bd0a167b10f2275"
+    }
+  },
+  "png_sha256": {
+    "A-source-tile.png": "eba5e88aa1d683f1482546f133de872fdb6e880351dc13d0b919f184c7957635",
+    "A-repeat-small.png": "d2a596f025376a4c83fd39370752af22a682aa9e0254cc310469b34d2eb773a2",
+    "A-repeat-medium.png": "8119f67bf0f9a4430b63047ccafcae66031042c4be1d2a363b7795bead7793b1",
+    "A-repeat-large.png": "d40257bc8b680278100648b9202478f3c350299ad1746485e0472f1e1cee1602"
+  },
+  "repeat_render_bytes_stable": {
+    "source-tile": true,
+    "repeat-small": true,
+    "repeat-medium": true,
+    "repeat-large": true
+  },
+  "dimensions_height_width": {
+    "source-tile": [
+      256,
+      256
+    ],
+    "repeat-small": [
+      768,
+      768
+    ],
+    "repeat-medium": [
+      768,
+      768
+    ],
+    "repeat-large": [
+      768,
+      768
+    ]
+  },
+  "wrap_geometry": {
+    "wrap-horizontal-edge-orbit": {
+      "matched": true,
+      "positions": [
+        [
+          [
+            0.0,
+            104.0
+          ],
+          [
+            256.0,
+            104.0
+          ]
+        ]
+      ]
+    },
+    "wrap-vertical-edge-capsule": {
+      "matched": true,
+      "positions": [
+        [
+          [
+            164.0,
+            0.0
+          ],
+          [
+            164.0,
+            256.0
+          ]
+        ]
+      ]
+    },
+    "wrap-four-corner-signal": {
+      "matched": true,
+      "positions": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            256.0,
+            0.0
+          ],
+          [
+            0.0,
+            256.0
+          ],
+          [
+            256.0,
+            256.0
+          ]
+        ]
+      ]
+    }
+  },
+  "scale_metrics": {
+    "small": {
+      "fully_opaque": true,
+      "colors": 632,
+      "axes": {
+        "x": {
+          "offset_mismatch_pixels": 0,
+          "maximum_join_gradient": 4.739583333333333,
+          "internal_p95": 15.340277777777779,
+          "join_within_p95": true
+        },
+        "y": {
+          "offset_mismatch_pixels": 0,
+          "maximum_join_gradient": 13.208333333333334,
+          "internal_p95": 19.17361111111111,
+          "join_within_p95": true
+        }
+      }
+    },
+    "medium": {
+      "fully_opaque": true,
+      "colors": 904,
+      "axes": {
+        "x": {
+          "offset_mismatch_pixels": 0,
+          "maximum_join_gradient": 3.3784722222222223,
+          "internal_p95": 10.946180555555555,
+          "join_within_p95": true
+        },
+        "y": {
+          "offset_mismatch_pixels": 0,
+          "maximum_join_gradient": 7.920138888888889,
+          "internal_p95": 12.395833333333334,
+          "join_within_p95": true
+        }
+      }
+    },
+    "large": {
+      "fully_opaque": true,
+      "colors": 1034,
+      "axes": {
+        "x": {
+          "offset_mismatch_pixels": 0,
+          "maximum_join_gradient": 2.8671875,
+          "internal_p95": 8.954427083333334,
+          "join_within_p95": true
+        },
+        "y": {
+          "offset_mismatch_pixels": 0,
+          "maximum_join_gradient": 5.99609375,
+          "internal_p95": 9.283854166666666,
+          "join_within_p95": true
+        }
+      }
+    }
+  },
+  "corner": {
+    "paper_centre": true,
+    "rays_with_amber": 32,
+    "tested_rays": 32,
+    "first_amber_radius_by_ray": [
+      7.0,
+      7.25,
+      6.5,
+      7.25,
+      7.25,
+      7.25,
+      6.5,
+      7.25,
+      7.0,
+      7.25,
+      6.5,
+      7.25,
+      7.25,
+      7.25,
+      6.5,
+      7.25,
+      7.25,
+      7.25,
+      6.5,
+      7.25,
+      7.25,
+      7.25,
+      6.5,
+      7.25,
+      7.25,
+      7.25,
+      6.5,
+      7.25,
+      7.25,
+      7.25,
+      6.5,
+      7.25
+    ],
+    "passed": true
+  },
+  "change_outside_join": {
+    "comparison_pixels": 534996,
+    "changed_pixels": 145305,
+    "percent_changed": 27.16
+  },
+  "generator_sha256": "a353bcb3586494d9acd16518b6857bcfa31375f02e60a14e389a5054368403c9",
+  "replay_exit": 0
+}

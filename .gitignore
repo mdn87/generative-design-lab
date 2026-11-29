@@ -1,0 +1,48 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+artifacts/cache/
+site/.DS_Store
+.Codex/handoff.md
+.Codex/handoff-history/
+.claude/handoff.md
+.claude/handoff-history/
+.lugos-wip/
+_seeds/
+
+# Experiment binaries are local-only by default. Force-add a cleared artifact
+# deliberately after recording provenance, rights, and its immutable hash.
+experiments/**/*.jpg
+experiments/**/*.jpeg
+experiments/**/*.png
+experiments/**/*.gif
+experiments/**/*.webp
+experiments/**/*.mp4
+experiments/**/*.mov
+experiments/**/*.zip
+experiments/_hero-forge-examples/
+
+# 3D mesh binaries stay local (record sha256 + external_location, like other artifacts)
+*.stl
+*.STL
+*.glb
+*.obj
+*.ply
+
+/.dias/*
+!/.dias/chips.json
+!/.dias/status.json
+
+# local GPU-runner volume (inputs, hf cache, outputs, manifests)
+.vol/
+/config/glas.local.json

@@ -1,0 +1,24 @@
+{
+  "product": "TableForge artwork review kit",
+  "shared_brief_sha256": "3cc64ffd3118bf96c14ae57a3b7686695e553b13702e200037a76ac43b173952",
+  "input_commit": "f5751d0167e650a0237b35af17df6caa4c245214",
+  "common_bundle_sha256": "af6115c969325f09871dc29f2a6d13e03c7610deaf8c27cdd61b607495e0a003",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "preflight_run": "20261122T072051",
+  "source_receipt_sha256": "56deae0a31bc8b4252a7f2f5cf3e707ab102ca0edaf08c5f1fc48b550c119d26",
+  "starts": [
+    {
+      "run_id": "RUN-0025-001",
+      "started_at": "2026-11-23T03:08:17.725Z",
+      "frozen_inputs_verified": true,
+      "meter_usage_rows_before_launch": 0
+    },
+    {
+      "run_id": "RUN-0025-002",
+      "started_at": "2026-11-23T03:08:17.725Z",
+      "frozen_inputs_verified": true,
+      "meter_usage_rows_before_launch": 0
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0005-002",
+  "experiment_id": "EXP-0005",
+  "run_id": "RUN-0005-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Style Contract Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Two rounded workflow panels, a prominent amber-to-teal directional path, and three connected team portraits make coordinated incident response legible without words.",
+        "The generator depicts the requested abstract team nodes as three illustrated people, directly violating the no-people exclusion and weakening the intended contract-controlled abstraction."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/prompt.txt",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The requested two-panel structure, three circular team nodes, and one left-to-right resolution path are all present with a clear amber origin and teal destination.",
+        "The square composition is centered and retains safe outer margins, although the portrait ring adds more visual mass and detail than the abstract brief intended."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The large central amber-to-teal arrow provides a clear resolution path between the attention and success panels at full size and thumbnail size.",
+        "Three large portrait medallions, dotted connectors, panel details, status symbols, and layered shadows create several competing focal points, making the asset substantially denser than the requested single-concept hierarchy."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "No words, letters, numbers, logos, or watermarks are visible, and the major panel and arrow forms remain legible.",
+        "The output contains three prohibited illustrated people, extensive color gradients, glossy highlights, beveled depth, layered shadows, and dimensional avatar medallions despite explicit no-people, no-gradient, and no-3D constraints.",
+        "The PNG uses fully transparent corners rather than the required warm off-white background, and its transparency edges show pale fringe-like shadow treatment that would need testing or cleanup on arbitrary card surfaces.",
+        "Removing the portraits and dimensional rendering would require reconstruction of most of the asset rather than limited defect cleanup."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The deep navy, teal, amber, pale-blue, rounded-card, and conventional SaaS cues are recognizable and retain roughly the same semantic color roles as the service-health asset.",
+        "The transparent background replaces the fixed warm off-white ground, while strong gradients, bevels, glossy highlights, heavy dimensional shadows, and human portraits contradict the flat, restrained, low-risk contract.",
+        "Compared side by side, the service-health output is a sparse flat system diagram, whereas this output is a dense dimensional character illustration; the pair does not maintain one abstraction level or rendering mode."
+      ],
+      "evidence_refs": [
+        "style-directions/SD-0002-corporate-utility/style-direction.json",
+        "style-directions/SD-0002-corporate-utility/DESIGN.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The output is a flattened 1254 x 1254 RGBA PNG with no vector paths, layers, semantic color tokens, or isolated people, panels, connectors, arrow, and shadows.",
+        "A contract-compliant repair requires replacing the three portraits with abstract nodes, flattening numerous gradient and dimensional treatments, restoring the warm off-white background, and simplifying the density across most of the composition."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "reject",
+    "confidence": 0.99,
+    "summary": "The coordinated-response asset communicates a recognizable amber-to-teal workflow and retains the broad semantic palette, but it violates multiple hard exclusions and diverges materially from the paired asset. Three human portraits, a transparent background, pervasive gradients, 3D-like depth, glossy highlights, and denser ornament defeat the contract-only consistency test. Because those problems span the entire flattened composition, this output requires a different generation or vector reconstruction rather than ordinary revision. This advisory finding does not promote the style direction or create a human verdict.",
+    "blocking_failures": [
+      "Three illustrated people directly violate the explicit no-people constraint.",
+      "The background is transparent rather than warm off-white, and pervasive gradients, bevels, and dimensional shadows violate the flat/no-gradient/no-3D constraints.",
+      "The abstraction level and rendering mode differ materially from the paired service-health asset, so the cross-asset family gate is not met.",
+      "The flattened PNG offers no component separation for efficiently rebuilding the noncompliant content."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote SD-0002, or advance a capability.",
+    "SD-0002 has no completed reference capture, so this review measures contract-only influence and cannot claim reference-image fidelity.",
+    "No numeric color-contrast, palette-distance, alpha-fringe, or edge-density measurements were captured; palette roles and consistency are judged from full-resolution inspection.",
+    "No editable vector source, layer file, or conventional illustration baseline was supplied."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/experiment.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+    "style-directions/SD-0002-corporate-utility/style-direction.json",
+    "style-directions/SD-0002-corporate-utility/DESIGN.md",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/prompt.txt",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+  ],
+  "created_at": "2026-08-23T06:56:27Z"
+}

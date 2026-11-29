@@ -1,0 +1,110 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0001-001",
+  "experiment_id": "EXP-0001",
+  "iteration": 1,
+  "status": "completed",
+  "source_system": "hosted_service",
+  "source_record": null,
+  "generator": {
+    "provider": "OpenAI",
+    "model": "ChatGPT (exact model unknown)",
+    "model_revision": null,
+    "deployment": "other"
+  },
+  "environment": {
+    "hardware": "",
+    "software": [
+      "ChatGPT (interface and version unknown)",
+      "Adobe Photoshop (version unknown)"
+    ],
+    "operating_system": "",
+    "instance_type": null,
+    "notes": "Environment details were not captured with the submitted artifact."
+  },
+  "workflow": {
+    "name": "ChatGPT generation with Photoshop finishing",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0001-layout-preserving-restyle/runs/RUN-0001-001/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "058dfd032f35dbfca4cb26296ca394bdd888b8b83f7b94e61ae072b833dc1da7",
+    "notes": "The actual prompt was not retained. The prompt evidence file records that absence."
+  },
+  "parameters": {},
+  "seed": null,
+  "changed_variable": {
+    "name": "generation_control_method",
+    "from": "planned conventional manual baseline",
+    "to": "AI-assisted ChatGPT generation with Photoshop finishing",
+    "reason": "Submitted artifact provenance showed ChatGPT did most of the work; reclassified to preserve evidence integrity."
+  },
+  "input_assets": [
+    {
+      "role": "source-layout",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-006.jpg",
+      "media_type": "image/jpeg",
+      "status": "external",
+      "sha256": "e4702fcce191521d7d54a9e184c82aae0227b69e886ba8d5f5bc0ba5bb13a053",
+      "external_location": "Local experiment workspace; redistribution clearance is not recorded.",
+      "byte_size": 288899,
+      "notes": "Assumed source based on the experiment context; the exact ChatGPT attachment sequence was not retained."
+    },
+    {
+      "role": "style-reference",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/reference/retrograde-arcade-reference.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "d68b8024f71e00fb97543a6737cee26dac76e6395dec799b0907cde627199730",
+      "external_location": "Local experiment workspace; supplied as a style reference and not cleared for redistribution.",
+      "byte_size": 996075,
+      "notes": "Reference availability is known, but whether it was attached to this ChatGPT generation was not recorded."
+    },
+    {
+      "role": "style-reference",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/reference/ap30-product-launch-reference.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "7af37f7739f1e702b1635179b3500cd6c4954c63180915e90e8a73174ed5a502",
+      "external_location": "Local experiment workspace; supplied as a style reference and not cleared for redistribution.",
+      "byte_size": 1107679,
+      "notes": "Reference availability is known, but whether it was attached to this ChatGPT generation was not recorded."
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "ai-assisted-preliminary-comp",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/reference/manual-baseline.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "db4a56e7e26b88463d34fd8109381a216105126ddd0f1ac308c3bd29004a0d7c",
+      "external_location": "Local experiment workspace; output is not cleared for redistribution.",
+      "byte_size": 3034824,
+      "notes": "Originally submitted as a manual baseline, then reclassified after disclosure that ChatGPT did most of the work. No editable source was retained."
+    }
+  ],
+  "timing": {
+    "started_at": null,
+    "ended_at": null,
+    "duration_seconds": null
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "",
+    "estimated": false
+  },
+  "manual_interventions": [
+    {
+      "action": "Prompted ChatGPT and completed Photoshop handling or finishing",
+      "active_minutes": 15,
+      "reason": "Produce the submitted retro-arcade landscape comp."
+    }
+  ],
+  "error": null,
+  "notes": "Uncontrolled preliminary AI-assisted result. The user reported that ChatGPT did most of the work, total active effort was 15 minutes, there were zero revisions, and no editable source path was retained. Exact model, prompt, timestamps, elapsed time, direct cost, Photoshop steps, and whether both style references were attached are unknown. This run cannot serve as the conventional manual baseline or reproducible prompt-only comparison."
+}

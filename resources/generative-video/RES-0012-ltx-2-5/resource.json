@@ -1,0 +1,82 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0012",
+  "name": "LTX-2.5",
+  "category": "generative-video",
+  "resource_type": "open-weight-model",
+  "status": "planned-test",
+  "summary": "Open-weight synchronized audio-video model family supporting text, image, and video inputs, local execution, and fine-tuning.",
+  "roles": [
+    "video-generation-backend",
+    "image-to-video",
+    "text-to-video",
+    "motion-experiment"
+  ],
+  "modalities": [
+    "video",
+    "audio"
+  ],
+  "access": {
+    "delivery": [
+      "model-weights",
+      "python",
+      "comfyui",
+      "api"
+    ],
+    "commercial_model": "mixed",
+    "local_execution": true,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "community-license",
+    "code_license": "Repository-specific",
+    "model_license": "LTX-2.x Community License Agreement",
+    "asset_license": "Input and output rights remain use-case dependent",
+    "requires_review": true,
+    "notes": "Do not label the weights as permissively open source. Review use restrictions and transparency obligations."
+  },
+  "links": [
+    {
+      "label": "Open-source overview",
+      "url": "https://docs.ltx.io/open-source-model/getting-started/overview",
+      "kind": "docs"
+    },
+    {
+      "label": "Quick start",
+      "url": "https://docs.ltx.io/open-source-model/getting-started/quick-start",
+      "kind": "docs"
+    },
+    {
+      "label": "Official repository",
+      "url": "https://github.com/Lightricks/LTX-2",
+      "kind": "repository"
+    },
+    {
+      "label": "License",
+      "url": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE",
+      "kind": "license"
+    }
+  ],
+  "candidate_use_cases": [
+    "Image-to-video motion studies.",
+    "First-last-frame and multishot continuity tests.",
+    "Rented-GPU workflow evaluation."
+  ],
+  "known_risks": [
+    "Hardware, workflow revision, and quantization materially affect results.",
+    "Community license terms require legal review before production deployment."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "audio",
+    "generative-video",
+    "open-weight-model",
+    "video"
+  ]
+}

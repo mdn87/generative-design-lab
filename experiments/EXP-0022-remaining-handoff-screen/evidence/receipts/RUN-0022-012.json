@@ -1,0 +1,44 @@
+{
+  "run_id": "RUN-0022-012",
+  "source_experiment_id": "EXP-0011",
+  "blind_label": "B",
+  "status": "completed",
+  "first_results_at": "2026-11-21T07:18:57.918657Z",
+  "worker_exit": 0,
+  "evaluation_exit": 0,
+  "worker_timed_out": false,
+  "quality_assessment_receipt": {
+    "sha256": "67f626e0286f1de95c775d3627f4a1c567a6c19387df75675d56e0d3a7f94a11",
+    "byte_size": 1678
+  },
+  "native_start_receipt": {
+    "sha256": "adf0183d832f6602112a6efbbf834ed855e27b532649c06a29c13bff34a10bfd",
+    "byte_size": 334
+  },
+  "native_end_receipt": {
+    "sha256": "f6a65f2ed166e6d5725899cad1e0337694301dd50911076307e8a0169771970b",
+    "byte_size": 105
+  },
+  "native_reconciliation_receipt": {
+    "sha256": "a95a4018ff0fc10a69b2a606054d5bcc0eed50c4de3d85e2f5e4c0f5bf83846b",
+    "byte_size": 4068
+  },
+  "native_reconciliation_qualified": true,
+  "frozen_checks": {
+    "four_opaque_960x384": true,
+    "four_distinct_images": true,
+    "exact_row_major_contact": true,
+    "editable_assembly": true,
+    "lens_faces_right_all_frames": true,
+    "left_center_hold_right_progression": true,
+    "beam_from_lens_to_latch_and_gate_state": null,
+    "identity_environment_and_no_writing": null
+  },
+  "failed_checks": [],
+  "unscored_checks": [
+    "beam_from_lens_to_latch_and_gate_state",
+    "identity_environment_and_no_writing"
+  ],
+  "submitted_deliverables": 6,
+  "retained_working_artifacts": 0
+}

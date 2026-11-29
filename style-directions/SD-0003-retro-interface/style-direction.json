@@ -1,0 +1,83 @@
+{
+  "record_type": "style_direction",
+  "schema_version": "1.0.0",
+  "id": "SD-0003",
+  "name": "Retro Interface",
+  "slug": "retro-interface",
+  "status": "candidate",
+  "summary": "Warm tactile interface direction using muted retro color, heavier outlines, physical controls, and playful but controlled hierarchy.",
+  "source_resource_ids": [
+    "RES-0003"
+  ],
+  "applicable_outputs": [
+    "web-ui",
+    "poster",
+    "product-visual",
+    "raster-study"
+  ],
+  "visual_traits": [
+    "warm",
+    "tactile",
+    "playful",
+    "printed",
+    "mechanical"
+  ],
+  "avoid": [
+    "nostalgia without functional hierarchy",
+    "fake distress over type-safe zones",
+    "uncontrolled novelty fonts",
+    "low text contrast"
+  ],
+  "layout_contract": {
+    "fixed": [
+      "layout geometry",
+      "headline zone",
+      "subject silhouette",
+      "primary action prominence"
+    ],
+    "changeable": [
+      "palette",
+      "texture",
+      "outline weight",
+      "control styling",
+      "surface material"
+    ]
+  },
+  "token_guidance": {
+    "color": "warm paper-like neutrals with saturated secondary accents",
+    "type": "display face paired with highly legible body sans",
+    "radius": "small to medium",
+    "shadow": "hard or offset",
+    "spacing": "moderate",
+    "border": "strong"
+  },
+  "motion_guidance": {
+    "intensity": "medium",
+    "rules": [
+      "mechanical or stepped transitions",
+      "avoid fake frame-rate degradation on text"
+    ]
+  },
+  "reference_capture": {
+    "status": "not_started",
+    "required_files": [
+      "references/full-view.png",
+      "references/components.png",
+      "references/typography.png",
+      "references/provenance.json"
+    ],
+    "notes": "Capture only what is needed to communicate the direction. Record source URL, date, license, and the specific property taken from each reference."
+  },
+  "linked_experiment_ids": [
+    "EXP-0001",
+    "EXP-0008"
+  ],
+  "last_verified": "2026-08-23",
+  "tags": [
+    "style-direction",
+    "web-ui",
+    "poster",
+    "product-visual",
+    "raster-study"
+  ]
+}

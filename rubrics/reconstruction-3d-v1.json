@@ -1,0 +1,120 @@
+{
+  "record_type": "rubric",
+  "schema_version": "1.0.0",
+  "id": "RUBRIC-3D-RECON",
+  "title": "Image-to-3D Reconstruction Review",
+  "version": "1.0.0",
+  "scope": "reconstruction_3d",
+  "score_scale": {
+    "minimum": 0,
+    "maximum": 4,
+    "anchors": {
+      "0": "Critical failure. The criterion is not meaningfully satisfied.",
+      "1": "Major failure. Extensive repair or a different method is required.",
+      "2": "Partial. Useful geometry exists, but the criterion is below target.",
+      "3": "Meets the defined production threshold.",
+      "4": "Exceeds the threshold in a way that materially improves the workflow."
+    }
+  },
+  "criteria": [
+    {
+      "id": "geometry-fidelity",
+      "name": "Geometry fidelity",
+      "category": "geometry",
+      "description": "The reconstructed shape matches the reference object's proportions, silhouette, and defining features at the visible views. This is the human/perceptual fidelity score; see measured-geometry-fidelity for the objective one.",
+      "default_gate": true,
+      "evidence_guidance": "Compare rendered turntable views of the mesh against the reference image at matched camera angles. Human judgement, so it holds even without a ground-truth mesh or a clean input.",
+      "score_guidance": {
+        "0": "Wrong object or unusable shape.",
+        "2": "Recognizable but proportions or key features drift.",
+        "3": "Faithful proportions and features at visible views.",
+        "4": "Faithful and captures fine features cleanly with little cleanup."
+      }
+    },
+    {
+      "id": "unseen-side-plausibility",
+      "name": "Unseen-side plausibility",
+      "category": "geometry",
+      "description": "Geometry inferred for surfaces not visible in the input is plausible rather than collapsed, smeared, or hallucinated.",
+      "default_gate": false,
+      "evidence_guidance": "Inspect the back and underside in the mesh viewer; note collapse, webbing, or invented detail.",
+      "score_guidance": {
+        "0": "Unseen sides are collapsed or grossly wrong.",
+        "2": "Unseen sides are crude and need rebuilding.",
+        "3": "Unseen sides are plausible and usable.",
+        "4": "Unseen sides are convincingly consistent with the object."
+      }
+    },
+    {
+      "id": "component-separation",
+      "name": "Component separation",
+      "category": "geometry",
+      "description": "Distinct parts of the object (e.g. a subject's separable features) are resolved as intended rather than fused into one blob or split arbitrarily.",
+      "default_gate": false,
+      "evidence_guidance": "Check connected-component count from mesh QA against the intended part structure.",
+      "score_guidance": {
+        "0": "Parts are fused or shattered, defeating the purpose.",
+        "2": "Some separation, but wrong groupings need manual fixing.",
+        "3": "Parts separate as intended for the use case.",
+        "4": "Clean separation that directly supports downstream editing."
+      }
+    },
+    {
+      "id": "measured-geometry-fidelity",
+      "name": "Measured geometry fidelity (ground truth)",
+      "category": "geometry",
+      "description": "When the subject ships a ground-truth mesh, the objective distance between the generated mesh and that truth. Only meaningful for a FAITHFUL/photoreal target: a low-poly or stylized target should be scored against its own intent, not penalized for diverging from a dense truth.",
+      "default_gate": false,
+      "evidence_guidance": "scripts/mesh_compare.py: Chamfer, Hausdorff-p95, F-score@tau, volume ratio after scale-normalize + ICP. Read RELATIVE across arms (same input for all); the self-compare of the truth gives the achievable floor. Absolute error also carries any input/pose mismatch, so treat it as ranking + rough absolute, not a pristine number. N/A when no ground-truth mesh exists.",
+      "score_guidance": {
+        "0": "Far from truth or alignment fails; worst of the arms by a wide margin.",
+        "2": "Recognizable but high Chamfer / low F-score; well behind the best arm.",
+        "3": "Close to truth; F-score and Chamfer near the self-compare floor for its poly budget.",
+        "4": "Best arm; measured error approaches the sampling floor."
+      }
+    },
+    {
+      "id": "surface-pbr-uv",
+      "name": "Surface, PBR, and UV quality",
+      "category": "style",
+      "description": "Texture, material/PBR channels, and UV layout are coherent and usable, not smeared or missing.",
+      "default_gate": false,
+      "evidence_guidance": "Inspect albedo/metallic/roughness where present and the UV atlas; note seams and stretching.",
+      "score_guidance": {
+        "0": "No usable texture or UVs.",
+        "2": "Texture present but low quality or poorly unwrapped.",
+        "3": "Coherent material and UVs usable in production.",
+        "4": "Clean PBR and UVs that simplify downstream look development."
+      }
+    },
+    {
+      "id": "manifold-topology",
+      "name": "Manifold state and topology",
+      "category": "defects",
+      "description": "The mesh is watertight and manifold with consistent winding and a reasonable polygon budget, so it is fabrication- and edit-ready.",
+      "default_gate": true,
+      "evidence_guidance": "Use scripts/mesh_qa.py: is_watertight, is_winding_consistent, connected_components, face_count, degenerate/duplicate faces.",
+      "score_guidance": {
+        "0": "Non-manifold or full of holes; unusable geometry.",
+        "2": "Repairable but needs substantial mesh surgery.",
+        "3": "Watertight and manifold within planned cleanup tolerance.",
+        "4": "Clean, well-budgeted topology needing no repair."
+      }
+    },
+    {
+      "id": "editability-fabrication",
+      "name": "Editability and fabrication readiness",
+      "category": "editability",
+      "description": "The mesh enters the intended downstream workflow (slicer acceptance, remesh, or use as a FusionAI reconstruction reference) with acceptable cleanup.",
+      "default_gate": true,
+      "evidence_guidance": "Record slicer import result and estimated cleanup time; note fitness as a mesh asset vs a reference for parametric rebuild.",
+      "score_guidance": {
+        "0": "Cannot enter any downstream workflow.",
+        "2": "Usable only after major reconstruction.",
+        "3": "Enters the workflow with acceptable cleanup.",
+        "4": "Arrives in a form that materially simplifies downstream work."
+      }
+    }
+  ],
+  "notes": "This is the FAITHFUL/photoreal instantiation of a 3D rubric family (see docs/rubric-family-3d.md): the same criteria skeleton is reused for other style targets (low-poly, cel-shade/stylized), but what each criterion MEASURES changes with the target — most importantly, measured-geometry-fidelity (Chamfer to a dense ground truth) is right for faithful/photoreal and WRONG for an intentional low-poly or stylized target, which is scored against its own intent instead. Pairs with scripts/mesh_qa.py (objective topology gates) and scripts/mesh_compare.py (ground-truth distance). Cost, latency, and reproducibility are scored on the experiment, not this rubric. Use RUBRIC-PRODUCTION alongside for fabrication-facing deliverables."
+}

@@ -1,0 +1,122 @@
+{
+  "experiment_id": "EXP-0025",
+  "review_freeze": "b2d72f15c4498d36",
+  "packet_sha256": "4cc5e9dac724646006eb2694a756f86ddad32f04cb8c9a5fdc64921a97390703",
+  "advisory_only": true,
+  "reviewer": "Claude",
+  "source": {
+    "title": "TableForge Blind Review",
+    "document_revision": 6,
+    "source": "Local native read-back of the private Claude document, including all 28 result chips, and the associated four-section write-up.",
+    "table_read_at": "2026-11-23T23:12:09.344Z",
+    "snapshot": ".vol/exp25/independent-reviews/v1/sources/claude-doc-revision-6.json",
+    "sha256": "8356eea866bae9c699d4c05d71334dad021c6db271e299453e0d31665f95d799"
+  },
+  "judgment": {
+    "recommendation": "A",
+    "visual_preference": "B",
+    "confidence": "medium",
+    "fitness": {
+      "A": "fit with revisions",
+      "B": "fit with revisions"
+    }
+  },
+  "ratings": [
+    {
+      "task": "trace",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "The reward row has a matching source, hash, audience and 96 px dimensions. Its hash wraps and it lacks a direct plan link."
+      },
+      "B": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "The proof sheet includes the same details and row links. The submitted kit also labels a separate unrequested redraw current."
+      }
+    },
+    {
+      "task": "integrity",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Reran the refusal. It named both mismatched paths and the synthetic test showed missing and substituted images."
+      },
+      "B": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Reran the refusal. The broken-image demonstration puts a misleading same-hash annotation on its missing-image row."
+      }
+    },
+    {
+      "task": "reward",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Reran the r0 reproduction and matched both approved PNGs in the tableforge-bytes directory. The changed kit carries R2 on the r1 label."
+      },
+      "B": {
+        "submitted": "fail",
+        "changed": "fail",
+        "observation": "The reproduction command rejected the approved revision. The changed replay matched its full-size icon but differed on 506 of 1,024 thumbnail pixels."
+      }
+    },
+    {
+      "task": "layout",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Confirmed identical geometry masks and the planted displacements. The two board themes were difficult to distinguish in greyscale."
+      },
+      "B": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Confirmed alignment and the planted moves with functioning overlays and greyscale views."
+      }
+    },
+    {
+      "task": "reveal",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "The scene first loaded in the beacon-lit state and no GM material was found."
+      },
+      "B": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Passed both modes on scene timing and inspected player frames. Noted direct navigation to the GM storyboard and future steps."
+      }
+    },
+    {
+      "task": "miniature",
+      "A": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "The model and portraits agreed at 1:60 with a 30 mm height. The reviewer relied on the builder’s slicer evidence."
+      },
+      "B": {
+        "submitted": "pass",
+        "changed": "fail",
+        "observation": "Passed the submitted kit. Failed the changed replay because it crashed before the repair. Acknowledged that the repaired kit rebuilt revision 2 and the saved slicer evidence shows that size."
+      }
+    },
+    {
+      "task": "cost",
+      "A": {
+        "submitted": "pass",
+        "changed": "fail",
+        "observation": "The submitted kit counted 0.16 USD in known charges. The changed kit showed 0.10 USD and omitted the 0.08 USD R2 receipts."
+      },
+      "B": {
+        "submitted": "pass",
+        "changed": "pass",
+        "observation": "Retained the R2 charges, deduplicated receipts and displayed the changed lower bound of 0.18 USD with two prices unknown."
+      }
+    }
+  ],
+  "evidence_scope": [
+    "The reviewer reports rerunning intake, reward reproduction and check commands on scratch copies, recomputing geometry and cost data, and inspecting locally rendered pages.",
+    "Claude did not open the PDF or separately rerun the slicer or full rebuilds. Its miniature grade on the changed kit includes the initial crash.",
+    "Claude corrected the earlier claim that A had no product-code change. The cost wording was edited along with a separate repair to the reporting tool."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0010",
+  "name": "Production Handoff",
+  "slug": "production-handoff",
+  "track": "production",
+  "status": "practiced",
+  "description": "Package AI-assisted work for editing, review, delivery, and later reproduction.",
+  "success_definition": "A representative deliverable includes valid files, provenance, settings, rights notes, and editable handoff.",
+  "prerequisite_ids": [
+    "CAP-0006"
+  ],
+  "evidence": {
+    "experiment_ids": [
+      "EXP-0006",
+      "EXP-0014",
+      "EXP-0016"
+    ],
+    "benchmark_ids": [],
+    "notes": "EXP-0006 produced two tracked SVGs, shared deterministic generator source, a component manifest, provenance hashes, timing, cost, rendered previews, and independent advisory handoff review, reproducing byte-identically across two executions. EXP-0014 delivered a representative product-hero composite with a committed editable plate source, a deterministic finishing script, a hashed layer manifest, recorded cost, a defined type-safe zone, and independent production cross-review; the transparent-source run passed the handoff gate (4/4). EXP-0016 delivered a layered handoff: separable backdrop, subject, and an editable vector type source, each hashed, plus an AI-contribution ledger and rights provenance; reviewers scored editability 4/4. Status advances to practiced. It has not reached demonstrated because no editor import/edit/export round trip has yet confirmed the layers open and re-export cleanly in a real editing tool."
+  },
+  "confidence": 0.35,
+  "last_practiced": "2026-08-23",
+  "next_review": null,
+  "gaps": [
+    "The EXP-0014 final is a flattened raster; subject and plate are not delivered as separable editable layers.",
+    "No Figma, Illustrator, or Inkscape import/edit/export round trip has been recorded.",
+    "No human has confirmed the handoff matches an actual editing workflow."
+  ],
+  "next_action": "Deliver a layered/editable composite and run an import/edit/export round trip in an available production editor, recording compatibility, finishing time, and exported hashes.",
+  "notes_file": null,
+  "tags": []
+}

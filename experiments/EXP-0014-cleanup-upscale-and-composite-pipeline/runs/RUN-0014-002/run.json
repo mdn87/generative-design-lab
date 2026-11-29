@@ -1,0 +1,64 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0014-002",
+  "experiment_id": "EXP-0014",
+  "iteration": 2,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {
+    "provider": "ImageMagick",
+    "model": "ImageMagick 7.1.2 finishing pipeline",
+    "model_revision": "7.1.2-0 Q16-HDRI",
+    "deployment": "local"
+  },
+  "environment": {
+    "hardware": "local workstation",
+    "software": ["ImageMagick 7.1.2-0 Q16-HDRI", "Python 3.14"],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "Deterministic local finishing; no network call for the finishing itself."
+  },
+  "workflow": {
+    "name": "Deterministic cleanup/upscale/composite (build_pipeline.py)",
+    "version": "1.0.0",
+    "hash": "961e17f6383e5c351f51e2d1f9f050356862260ac60c1734b9a41bbb36ac5bde",
+    "files": ["experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/build_pipeline.py"]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/runs/RUN-0014-002/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "d99fd062a0dd90c4bcee5bbc73422aeaf224c9c70de360d2784cacb3c2793670",
+    "notes": "There is no generation prompt; this file records the deterministic finishing recipe."
+  },
+  "parameters": {"source": "mica-transparent-source.png (gpt-image-1 background=transparent)", "key": "none needed (native alpha)", "upscale": "2x Lanczos", "composite_gravity": "East +110+30, subject height 760", "grain_seed": 11, "source_generation_cost_usd": 0.04302},
+  "seed": 11,
+  "changed_variable": {
+    "name": "source_masking_strategy",
+    "from": "opaque-source-keyed",
+    "to": "transparent-source-alpha",
+    "reason": "Generate the subject with a transparent background so the finishing pipeline skips keying entirely"
+  },
+  "input_assets": [
+    {"role": "generated-source-transparent", "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/input/mica-transparent-source.png", "media_type": "image/png", "status": "external", "sha256": "e75cc1a5377555d332a0a747a7537a9bbca86b6031ceb6d89f981ed11930254a", "external_location": "Local experiment workspace; generated bitmap retained outside git by default.", "byte_size": 1526155, "notes": "gpt-image-1 medium render with background=transparent; native RGBA alpha, crisp cut edges."},
+    {"role": "brand-plate-source", "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/reference/brand-plate.svg", "media_type": "image/svg+xml", "status": "available", "sha256": "da8f51f7d35f88d25c1f9b6e52460623ba1fc973d36caf320a2190c61f7d0c3f", "external_location": null, "byte_size": null, "notes": "Editable committed plate; type-safe headline zone in the left 40%."}
+  ],
+  "output_assets": [
+    {"role": "finished-composite", "path": "experiments/EXP-0014-cleanup-upscale-and-composite-pipeline/assets/output/run2-final.png", "media_type": "image/png", "status": "external", "sha256": "5b9602c117b86f02aebce6d217500fdd38aa145b22fd20913774d4481185b8ca", "external_location": "Local experiment workspace; derived bitmap retained outside git by default.", "byte_size": 1803045, "notes": "1600x1000 deliverable; clean subject on the brand plate, headline zone clear, no keying residue."}
+  ],
+  "timing": {
+    "started_at": null,
+    "ended_at": null,
+    "duration_seconds": null
+  },
+  "cost": {
+    "amount": 0.0,
+    "currency": "USD",
+    "basis": "Local ImageMagick finishing adds no direct cost. The upstream generated transparent source cost $0.04302 (gpt-image-1 medium, recorded in parameters).",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "The transparent-background generation handed off a clean native alpha, so the finishing pipeline skipped keying entirely. Upscale and composite produced a clean, production-ready hero with no masking residue and zero manual retouch. This is the low-cleanup-burden path."
+}

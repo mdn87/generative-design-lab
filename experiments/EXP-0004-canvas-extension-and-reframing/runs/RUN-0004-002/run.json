@@ -1,0 +1,88 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0004-002",
+  "experiment_id": "EXP-0004",
+  "iteration": 2,
+  "status": "completed",
+  "source_system": "hosted_service",
+  "source_record": null,
+  "generator": {
+    "provider": "OpenAI",
+    "model": "Codex built-in image generation (exact model unknown)",
+    "model_revision": null,
+    "deployment": "desktop_app"
+  },
+  "environment": {
+    "hardware": "",
+    "software": [
+      "Codex built-in image generation"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "Hosted built-in editor; hardware and exact service revision were not exposed."
+  },
+  "workflow": {
+    "name": "Built-in canvas extension edit",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "d9982b510b70829bf888e021cc0a3d474d83e1b81a247051dd08b24fed2ee6f0",
+    "notes": "Prompts belong to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {
+    "output_count": 1,
+    "target_aspect_ratio": "1:1",
+    "mask": "none",
+    "post_generation_edits": 0
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "preservation instruction",
+    "from": "general square extension",
+    "to": "immutable center band with vertical-only extension",
+    "reason": "Test whether explicit source invariants reduce full-frame regeneration"
+  },
+  "input_assets": [
+    {
+      "role": "extension-target",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+      "media_type": "image/jpeg",
+      "status": "external",
+      "sha256": "9aed01889d04e0a1a3c21f3841fe930e3cf4886e1d21a2bc3f675b74a354b29a",
+      "external_location": "Local experiment workspace; redistribution clearance is not recorded.",
+      "byte_size": 94636,
+      "notes": "Source-authoritative 1024 x 576 advertisement."
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "immutable-band-extension-candidate",
+      "path": "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/output/immutable-band-extension.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "f1e6d682575d9979bbba815ccd9ebb2a7d014dc795070cd8193328b039430b47",
+      "external_location": "Local experiment workspace; generated derivative is not cleared for redistribution.",
+      "byte_size": 1390443,
+      "notes": "Single 1254 x 1254 output with no post-generation edits; the service met the square target but did not preserve the source as an immutable band."
+    }
+  ],
+  "timing": {
+    "started_at": null,
+    "ended_at": null,
+    "duration_seconds": 24.0
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "The output is square and visually coherent, but the editor ignored the immutable-band constraint and regenerated products, screen art, copy, scale, and spatial relationships."
+}

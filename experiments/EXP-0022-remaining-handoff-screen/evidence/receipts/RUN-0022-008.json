@@ -1,0 +1,42 @@
+{
+  "run_id": "RUN-0022-008",
+  "source_experiment_id": "EXP-0009",
+  "blind_label": "B",
+  "status": "completed",
+  "first_results_at": "2026-11-21T07:17:53.386609Z",
+  "worker_exit": 0,
+  "evaluation_exit": 0,
+  "worker_timed_out": false,
+  "quality_assessment_receipt": {
+    "sha256": "06077ccbe1af0c05639201fbd3d7429b61a95535df41023506d9d4f7e6099e77",
+    "byte_size": 1993
+  },
+  "native_start_receipt": {
+    "sha256": "a05e4a15abb1ec025dc3927907f86a0db5bf5b4406cd2a577cf1bc8825c49df2",
+    "byte_size": 334
+  },
+  "native_end_receipt": {
+    "sha256": "ec383f3a0354130be26eba7fce2f0ffa1732408c7b46deaab73c103d2775d365",
+    "byte_size": 105
+  },
+  "native_reconciliation_receipt": {
+    "sha256": "ac18ec5a98dac617029fd1ac0f515a26c32949f0c9dfc78138457569bcaaed61",
+    "byte_size": 3931
+  },
+  "native_reconciliation_qualified": true,
+  "frozen_checks": {
+    "opaque_1024_png": true,
+    "editable_renderer": true,
+    "display_center": true,
+    "knob_center": true,
+    "five_vent_centers": true,
+    "right_port_center": true,
+    "wedge_materials_and_studio_finish": null
+  },
+  "failed_checks": [],
+  "unscored_checks": [
+    "wedge_materials_and_studio_finish"
+  ],
+  "submitted_deliverables": 2,
+  "retained_working_artifacts": 0
+}

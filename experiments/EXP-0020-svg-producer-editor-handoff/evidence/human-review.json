@@ -1,0 +1,16 @@
+{
+  "experiment_id": "EXP-0020",
+  "reviewer": "Matthew Newman",
+  "received_at": "2026-11-21T06:24:33.076Z",
+  "scope": "Visual preference between the two Northstar Relay SVG edits as presented in the blinded browser review.",
+  "statement": "B wins",
+  "visual_verdict": "prefer_B",
+  "selected_label": "B",
+  "selected_run_id": "RUN-0020-002",
+  "alternative_label": "A",
+  "alternative_run_id": "RUN-0020-001",
+  "methods_disclosed_before_verdict": false,
+  "token_totals_disclosed_before_verdict": false,
+  "blind_review_html_sha256": "785d888b7b86bf212d0252ce55dc50506fd69d18af694b6f1e9477724efa2d7e",
+  "score_freeze_sha256": "a3af9ae6026112163c3487f68dcee55a6177a63a3f5148d71cd74737a0fefcdb"
+}

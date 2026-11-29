@@ -1,0 +1,95 @@
+{
+  "kind": "spec",
+  "version": 2,
+  "units": "mm",
+  "timeline": [
+    {
+      "id": "shade_blank",
+      "op": "loft_profiles",
+      "sections": [
+        {
+          "z": 0.0,
+          "radius": 30.0,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 25.0,
+          "radius": 20.5,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 50.0,
+          "radius": 10.8,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 75.0,
+          "radius": 20.5,
+          "vertices": 64,
+          "rotation": 0
+        },
+        {
+          "z": 100.0,
+          "radius": 30.0,
+          "vertices": 64,
+          "rotation": 0
+        }
+      ]
+    },
+    {
+      "id": "shade",
+      "op": "shell",
+      "target": "shade_blank",
+      "thickness": 1.6,
+      "open_faces": [
+        "top",
+        "bottom"
+      ]
+    },
+    {
+      "id": "fins",
+      "op": "conformal_path_pattern",
+      "target": "shade",
+      "host_sections": [
+        {
+          "z": 0.0,
+          "radius": 30.0
+        },
+        {
+          "z": 25.0,
+          "radius": 20.5
+        },
+        {
+          "z": 50.0,
+          "radius": 10.8
+        },
+        {
+          "z": 75.0,
+          "radius": 20.5
+        },
+        {
+          "z": 100.0,
+          "radius": 30.0
+        }
+      ],
+      "template": [
+        {
+          "z": 2.0,
+          "theta_degrees": 0.0
+        },
+        {
+          "z": 98.0,
+          "theta_degrees": 30.0
+        }
+      ],
+      "profile_width": 2.4,
+      "profile_depth": 5.0,
+      "host_overlap": 1.2,
+      "count": 48,
+      "end_taper_fraction": 0.2
+    }
+  ]
+}

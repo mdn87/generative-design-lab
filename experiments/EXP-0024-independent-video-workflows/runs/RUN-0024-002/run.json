@@ -1,0 +1,187 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0024-002",
+  "experiment_id": "EXP-0024",
+  "iteration": 2,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {
+    "provider": "OpenAI Codex",
+    "model": "gpt-6.2-astra",
+    "model_revision": null,
+    "deployment": "desktop_app"
+  },
+  "environment": {
+    "hardware": "Windows workstation with an RTX 4070 available to both teams",
+    "software": [
+      "Codex CLI",
+      "Tuan",
+      "Team-owned local toolchains"
+    ],
+    "operating_system": "Windows",
+    "instance_type": null,
+    "notes": "The stock runtime was available to both. The production account records the actual tools used."
+  },
+  "workflow": {
+    "name": "Independent diagnosis, experimentation, authored handoff and fresh finishing",
+    "version": null,
+    "hash": "e7b2d52d3d176a1798d43d53f4f28a29c06fec8315f3e742bb978b1c62b12950",
+    "files": [
+      "experiments/EXP-0024-independent-video-workflows/protocol.md"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": null,
+    "negative_prompt_path": null,
+    "prompt_sha256": null,
+    "notes": "Prompts belong to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {
+    "anonymous_label": "B",
+    "lead_model": "gpt-6.2-astra",
+    "finisher_model": "gpt-6.2-astra",
+    "reasoning_effort": "max",
+    "lead_elapsed_seconds": 2437.81,
+    "finisher_elapsed_seconds": 1846.056,
+    "transfer_elapsed_seconds": 0.127,
+    "output_decode": {
+      "bytes": 829549,
+      "sha256": "f9a0f463f48ef559d0577b78965b7c26cbe578f143c25fe13d3baf894c729561",
+      "decoded_frames": 240,
+      "distinct_decoded_frames": 240,
+      "fps": 60.0,
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": 4.0,
+      "codec": "h264",
+      "pixel_format": "yuv420p(tv, bt709, progressive)",
+      "frame_digest_list_sha256": "82f567302a05d1a25615056f1450707c85f68cfcee3cef5c2db6f8cdd3ee3f09"
+    }
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "independent_team",
+    "from": null,
+    "to": "B",
+    "reason": "Randomly assigned private route and independently developed workflow."
+  },
+  "input_assets": [
+    {
+      "role": "approved synthetic still",
+      "path": ".vol/exp22-batch/jobs/0013/input/base/mica-hero-720.png",
+      "external_location": ".vol/exp22-batch/jobs/0013/input/base/mica-hero-720.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d",
+      "byte_size": 958249
+    },
+    {
+      "role": "rejected first-submission A",
+      "path": ".vol/exp22-batch/control/cases/0013/quality/A/preview.mp4",
+      "external_location": ".vol/exp22-batch/control/cases/0013/quality/A/preview.mp4",
+      "media_type": "video/mp4",
+      "status": "external",
+      "sha256": "381c69b743cb6f5f5d32a26a1658cd0bda04b9af9c1c091351408218d156f4fa",
+      "byte_size": 775162
+    },
+    {
+      "role": "rejected first-submission B",
+      "path": ".vol/exp22-batch/control/cases/0013/quality/B/preview.mp4",
+      "external_location": ".vol/exp22-batch/control/cases/0013/quality/B/preview.mp4",
+      "media_type": "video/mp4",
+      "status": "external",
+      "sha256": "381c69b743cb6f5f5d32a26a1658cd0bda04b9af9c1c091351408218d156f4fa",
+      "byte_size": 775162
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "native selected output",
+      "path": ".vol/exp24-independent/teams/Td9ec8723/finish/output/final.mp4",
+      "external_location": ".vol/exp24-independent/teams/Td9ec8723/finish/output/final.mp4",
+      "media_type": "video/mp4",
+      "status": "external",
+      "sha256": "f9a0f463f48ef559d0577b78965b7c26cbe578f143c25fe13d3baf894c729561",
+      "byte_size": 829549
+    },
+    {
+      "role": "finisher production account",
+      "path": ".vol/exp24-independent/teams/Td9ec8723/finish/output/process.md",
+      "external_location": ".vol/exp24-independent/teams/Td9ec8723/finish/output/process.md",
+      "media_type": "text/markdown",
+      "status": "external",
+      "sha256": "1b36c281e0ecd7497bb007069be6f1ef60b947857952c3389af6e8f3570fba32",
+      "byte_size": 5175
+    },
+    {
+      "role": "checkpoint transfer receipt",
+      "path": ".vol/exp24-independent/control/transfers/Td9ec8723/receipt.json",
+      "external_location": ".vol/exp24-independent/control/transfers/Td9ec8723/receipt.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "a056c713a8127cb230f1ada1d290ae278faaf81dc29db2f7b07b79d6a5175b4d",
+      "byte_size": 1923
+    },
+    {
+      "role": "team-authored candidate index",
+      "path": ".vol/exp24-independent/teams/Td9ec8723/finish/output/attempts.json",
+      "external_location": ".vol/exp24-independent/teams/Td9ec8723/finish/output/attempts.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "e176d409f665c2af0adaafd03a356d0c33abbbb37bd07294b5d00e4ca5699019",
+      "byte_size": 182
+    },
+    {
+      "role": "earlier candidate",
+      "path": ".vol/exp24-independent/teams/Td9ec8723/lead/work/01-travel-blocking.mp4",
+      "external_location": ".vol/exp24-independent/teams/Td9ec8723/lead/work/01-travel-blocking.mp4",
+      "media_type": "video/mp4",
+      "status": "external",
+      "sha256": "8ff6e958127db9f48475c8d0f1bb06e729f6569640f834588cfacfd06d5531d2",
+      "byte_size": 433569
+    },
+    {
+      "role": "earlier candidate",
+      "path": ".vol/exp24-independent/teams/Td9ec8723/lead/work/03-curiosity-straight.mp4",
+      "external_location": ".vol/exp24-independent/teams/Td9ec8723/lead/work/03-curiosity-straight.mp4",
+      "media_type": "video/mp4",
+      "status": "external",
+      "sha256": "f5dc43b1a212faaa5ffe7f0aa9bcdf7a476bbacd6be107feb27ccb87828ba419",
+      "byte_size": 534781
+    },
+    {
+      "role": "earlier candidate",
+      "path": ".vol/exp24-independent/teams/Td9ec8723/lead/carry/mica-hero.mp4",
+      "external_location": ".vol/exp24-independent/teams/Td9ec8723/lead/carry/mica-hero.mp4",
+      "media_type": "video/mp4",
+      "status": "external",
+      "sha256": "53e6bbdc7548e34b860bea9b9d94bcd57fc7f4b3eb087888509895fb4389d01f",
+      "byte_size": 543901
+    },
+    {
+      "role": "earlier candidate",
+      "path": ".vol/exp24-independent/teams/Td9ec8723/finish/work/candidates/01-long-look.mp4",
+      "external_location": ".vol/exp24-independent/teams/Td9ec8723/finish/work/candidates/01-long-look.mp4",
+      "media_type": "video/mp4",
+      "status": "external",
+      "sha256": "826d1737528590f170d5ed805643c290c836a2d30ae930caae88ffd9f4a349b3",
+      "byte_size": 832661
+    }
+  ],
+  "timing": {
+    "started_at": "2026-11-21T09:30:16.438001+00:00",
+    "ended_at": "2026-11-21T10:41:40.428213+00:00",
+    "duration_seconds": 4283.99
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "Provider usage was measured through blind delivery. Local electricity cost was not metered. Method allocation stays private until Matt votes.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "A complete record means the submitted movie decoded. Its human usability requires a separate judgment."
+}

@@ -1,0 +1,307 @@
+<!doctype html><html><head><meta charset='utf-8'><title>EXP-0017 results</title><style>
+    @page { size: A4; margin: 12mm 12mm 14mm 12mm; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 9.6pt; color: #0b0b0b; background: #fff; margin: 0; }
+    h1 { font-size: 20pt; margin: 0 0 2mm; } h2 { font-size: 13.5pt; margin: 6mm 0 2mm; border-bottom: 1px solid #d9d8d4; padding-bottom: 1mm; page-break-after: avoid; }
+    h3 { font-size: 10.5pt; margin: 4mm 0 1.5mm; page-break-after: avoid; }
+    p, li { line-height: 1.35; } .muted { color: #52514e; } .small { font-size: 8.2pt; }
+    table { border-collapse: collapse; width: 100%; margin: 2mm 0; page-break-inside: avoid; }
+    th, td { border-bottom: 1px solid #e6e5e1; padding: 1.3mm 1.8mm; text-align: left; vertical-align: top; font-size: 8.6pt; }
+    th { background: #f4f3f0; font-weight: 600; } td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .page { page-break-before: always; } .nobreak { page-break-inside: avoid; }
+    .grid { display: grid; gap: 1.6mm; } .grid img { width: 100%; display: block; border: 1px solid #ecebe7; background: #fff; }
+    .cap { font-size: 7.8pt; color: #52514e; text-align: center; margin-top: 0.6mm; }
+    .cell { page-break-inside: avoid; } .swatch { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+    .pending { display: flex; align-items: center; justify-content: center; aspect-ratio: 1; border: 1px dashed #c9c8c3; color: #8a8984; font-size: 8pt; text-align: center; padding: 2mm; }
+    .kpi { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; margin: 3mm 0; } .kpi div { border: 1px solid #e6e5e1; padding: 2mm 2.5mm; } .kpi b { font-size: 14pt; display: block; }
+    .callout { border-left: 3px solid #eb6834; background: #fbf7f4; padding: 2mm 3mm; margin: 2mm 0; }
+    </style></head><body>
+<h1>EXP-0017 · Hosted service vs rented GPU vs local baselines for image-to-3D</h1>
+<p class='muted'>Generative Design Lab · benchmark BM-0002 v0.2.0 · report built 2026-10-10 · runs RUN-0017-001…023 (Hi3D hosted arm = 019…023)</p>
+<p><b>Question.</b> For the same reference image and scale target, how do a hosted 3D service (Hi3D), open-weight models on a rented NVIDIA A100 (Hunyuan3D 2.1), and cheap local reconstruction baselines (SPAR3D, TripoSR on an RTX 4070) compare on geometry fidelity, mesh usability, cost and reproducibility?</p>
+<div class='kpi'>
+<div><span class='muted small'>Subjects</span><b>5</b><span class='small'>3 with ground-truth STLs</span></div>
+<div><span class='muted small'>Runs scored</span><b>23</b><span class='small'>4 arms, matched views + measured fidelity</span></div>
+<div><span class='muted small'>Rented GPU compute</span><b>$0.92</b><span class='small'>8 Hunyuan jobs on one A100 (31 min @ $1.79/h); RunPod billed $1.26 total incl. the aborted first attempt</span></div>
+<div><span class='muted small'>Hosted credits</span><b>65 / model</b><span class='small'>Hi3D v3.0 Quality, web app; 5 models = 325 credits</span></div>
+</div>
+<h3>Headline: measured geometry fidelity (chamfer vs ground-truth STL, lower is better)</h3>
+<table><tr><th>Subject</th><th class='num'><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 (hosted)</th><th class='num'><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</th><th class='num'><span class='swatch' style='background:#1baf7a'></span>SPAR3D (local 4070)</th><th class='num'><span class='swatch' style='background:#eda100'></span>TripoSR (local 4070)</th></tr>
+<tr><td>gryphon</td><td class='num'><b>0.075</b></td><td class='num'>0.149</td><td class='num'>0.175</td><td class='num'>0.219</td></tr>
+<tr><td>explorer</td><td class='num'><b>0.059</b></td><td class='num'>0.080</td><td class='num'>0.375</td><td class='num'>0.559</td></tr>
+<tr><td>paladin</td><td class='num'><b>0.059</b></td><td class='num'>0.126</td><td class='num'>0.514</td><td class='num'>0.538</td></tr>
+</table>
+<img src='report-assets/fidelity-chart.png' style='width:100%;margin:1mm 0 2mm'>
+<div class='callout small'><b>Read the numbers with these caveats.</b> Chamfer is computed in a scale-normalized frame after a 24-orientation ICP search; it rewards faithful proportions and penalizes missing or invented volume, and it says nothing about texture. The gryphon input lost its display base to background removal, so its GT is the figure only; explorer and paladin keep their bases in both input and GT. TripoSR and the Hunyuan shape stage have no UVs, which is expected for those stages. Human rubric scoring (RUBRIC-3D-RECON) and the slicer gate have not been run yet; this report is the measured half of the verdict.</div>
+<h2 class='page'>1. Benchmark setup</h2>
+<h3>Frozen inputs</h3><div class='grid' style='grid-template-columns: repeat(5, 1fr)'>
+<div class='cell'><img src='report-assets/input-gryphon.jpg'><div class='cap'><b>gryphon</b> · Hero Forge render, rembg cutout (base removed)<br>scale target 55.3 mm · sha256 abc33b635acf…</div></div>
+<div class='cell'><img src='report-assets/input-explorer.jpg'><div class='cap'><b>explorer</b> · Rendered from its own Hero Forge STL<br>scale target 40.02 mm · sha256 4ab0f24307fb…</div></div>
+<div class='cell'><img src='report-assets/input-paladin.jpg'><div class='cap'><b>paladin</b> · Rendered from its own Hero Forge STL<br>scale target 40.2 mm · sha256 108208df67e2…</div></div>
+<div class='cell'><img src='report-assets/input-warrior.jpg'><div class='cap'><b>warrior</b> · AI concept art, rembg cutout<br>scale target 55.3 mm · sha256 a31a740c6f82…</div></div>
+<div class='cell'><img src='report-assets/input-ranger.jpg'><div class='cap'><b>ranger</b> · AI concept art, rembg cutout<br>scale target 55.3 mm · sha256 be93c53fecfe…</div></div>
+</div>
+<p class='small muted'>All arms received the identical RGBA cutout per subject (same bytes, same sha256). Hi3D warrior and ranger were generated on 2026-10-09 during the FusionAI character trials from the un-cut RGB art of the same reference; Hi3D does its own background removal, so the silhouette is equivalent but not byte-identical.</p>
+<h3>Arms</h3><table><tr><th>Arm</th><th>Model / revision</th><th>Where it ran</th><th>How it was driven</th><th>Output</th></tr>
+<tr><td><span class='swatch' style='background:#2a78d6'></span>Hi3D</td><td>hi3d v3.0, Quality, “Geometry + Stylized Texture”, Private</td><td>Hosted (hi3d.ai)</td><td>Web app (the API requires a separately purchased resource package)</td><td>Textured GLB, 2.0M triangles</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1</td><td>tencent/Hunyuan3D-2.1 (shape dit-v2-1 + PBR paint), seed 42, 50 steps, octree 384; paint 512 px / 6 views (hq: 768 px / 9 views)</td><td>RunPod secure, NVIDIA A100 80GB PCIe, US-MO-1, $1.79/h, host CUDA 13.0, driver 580.159.04</td><td>Image ghcr.io/mdn87/gdl-hunyuan21:pinned (sha256 6d6b14ff…) with the fixed one-shot runner injected at pod create; 8-job unattended queue</td><td>Textured PBR GLB (40k faces after paint-stage remesh) + raw shape GLB (0.4–0.8M faces)</td></tr>
+<tr><td><span class='swatch' style='background:#1baf7a'></span>SPAR3D</td><td>stabilityai/stable-point-aware-3d, defaults, --low-vram-mode</td><td>Local RTX 4070 12GB (gdl-3d-recon image)</td><td>docker run per input</td><td>Textured GLB, 13–28k faces</td></tr>
+<tr><td><span class='swatch' style='background:#eda100'></span>TripoSR</td><td>stabilityai/TripoSR, defaults</td><td>Local RTX 4070 12GB (gdl-3d-recon image)</td><td>docker run per input</td><td>Untextured GLB, 42–111k faces</td></tr>
+</table>
+<h3>Ground truth and scoring</h3><p class='small'>Ground truth: the Hero Forge STL each subject was rendered from (gryphon figure 571,988 faces; explorer and paladin single-mesh exports with base). <b>mesh_qa</b> reports faces, connected bodies, watertightness and UV presence after welding UV-split vertices by position. <b>mesh_compare</b> samples 40k points on each mesh, RMS-normalizes both, screens all 24 axis-aligned orientations, refines the best six with scaled ICP, and reports bidirectional chamfer, 95th-percentile Hausdorff and F-score at τ = 0.02. Renders: same orthographic camera, lights and framing for every mesh (scripts/render_mesh_views.py); untextured meshes get a neutral matte.</p>
+<h2 class='page'>2. Gryphon (frozen BM-0002 subject)</h2>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr)'>
+<div class='cell'><img src='report-assets/input-gryphon.jpg'><div class='cap'>Input</div></div>
+<div class='cell'><img src='report-assets/gt-gryphon-front.jpg'><div class='cap'>Ground truth (front)</div></div>
+<div class='cell'><img src='report-assets/hi3d-gryphon-front.jpg'><div class='cap'><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 · front</div></div>
+<div class='cell'><img src='report-assets/hunyuan-gryphon-front.jpg'><div class='cap'><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 · front</div></div>
+<div class='cell'><img src='report-assets/spar3d-gryphon-front.jpg'><div class='cap'><span class='swatch' style='background:#1baf7a'></span>SPAR3D · front</div></div>
+<div class='cell'><img src='report-assets/triposr-gryphon-front.jpg'><div class='cap'><span class='swatch' style='background:#eda100'></span>TripoSR · front</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/gt-gryphon-quarter.jpg'><div class='cap'>GT · quarter</div></div>
+<div class='cell'><img src='report-assets/hi3d-gryphon-quarter.jpg'><div class='cap'>Hi3D v3.0 · quarter</div></div>
+<div class='cell'><img src='report-assets/hunyuan-gryphon-quarter.jpg'><div class='cap'>Hunyuan3D 2.1 · quarter</div></div>
+<div class='cell'><img src='report-assets/spar3d-gryphon-quarter.jpg'><div class='cap'>SPAR3D · quarter</div></div>
+<div class='cell'><img src='report-assets/triposr-gryphon-quarter.jpg'><div class='cap'>TripoSR · quarter</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/gt-gryphon-side.jpg'><div class='cap'>GT · side</div></div>
+<div class='cell'><img src='report-assets/hi3d-gryphon-side.jpg'><div class='cap'>Hi3D v3.0 · side</div></div>
+<div class='cell'><img src='report-assets/hunyuan-gryphon-side.jpg'><div class='cap'>Hunyuan3D 2.1 · side</div></div>
+<div class='cell'><img src='report-assets/spar3d-gryphon-side.jpg'><div class='cap'>SPAR3D · side</div></div>
+<div class='cell'><img src='report-assets/triposr-gryphon-side.jpg'><div class='cap'>TripoSR · side</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/gt-gryphon-back.jpg'><div class='cap'>GT · back</div></div>
+<div class='cell'><img src='report-assets/hi3d-gryphon-back.jpg'><div class='cap'>Hi3D v3.0 · back</div></div>
+<div class='cell'><img src='report-assets/hunyuan-gryphon-back.jpg'><div class='cap'>Hunyuan3D 2.1 · back</div></div>
+<div class='cell'><img src='report-assets/spar3d-gryphon-back.jpg'><div class='cap'>SPAR3D · back</div></div>
+<div class='cell'><img src='report-assets/triposr-gryphon-back.jpg'><div class='cap'>TripoSR · back</div></div>
+</div>
+<table style='margin-top:3mm'><tr><th>Arm</th><th class='num'>Faces</th><th class='num'>Bodies</th><th>Watertight</th><th>UV / material</th><th class='num'>Chamfer ↓</th><th class='num'>F-score ↑</th><th class='num'>HD95 ↓</th><th class='num'>Gen. time</th><th class='num'>Direct cost</th></tr>
+<tr><td><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 (hosted)</td><td class='num'>2000000</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>0.0751</td><td class='num'>0.314</td><td class='num'>0.099</td><td class='num'>720 s</td><td class='num'>65 credits</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td class='num'>40000</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>0.1485</td><td class='num'>0.184</td><td class='num'>0.216</td><td class='num'>577 s</td><td class='num'>$0.287</td></tr>
+<tr><td><span class='swatch' style='background:#1baf7a'></span>SPAR3D (local 4070)</td><td class='num'>27812</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>0.1749</td><td class='num'>0.233</td><td class='num'>0.361</td><td class='num'>1098 s</td><td class='num'>$0 (local)</td></tr>
+<tr><td><span class='swatch' style='background:#eda100'></span>TripoSR (local 4070)</td><td class='num'>110059</td><td class='num'>4</td><td>no</td><td>no uv</td><td class='num'>0.2191</td><td class='num'>0.164</td><td class='num'>0.405</td><td class='num'>206 s</td><td class='num'>$0 (local)</td></tr>
+</table>
+<p class='small'><b>Observations.</b> Hi3D is closest to the ground truth by a factor of two (chamfer 0.075 vs 0.149 for Hunyuan) and is the only arm that keeps the wing feather layering and the crest as separate relief. Hunyuan and SPAR3D recover the stance and wing spread with softer detail; TripoSR produces a smoother, blob-like body and loses the crest. The GT render is the figure only (base removed by rembg on the input).</p>
+<h2 class='page'>2. Explorer (GT-rendered)</h2>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr)'>
+<div class='cell'><img src='report-assets/input-explorer.jpg'><div class='cap'>Input</div></div>
+<div class='cell'><img src='report-assets/gt-explorer-front.jpg'><div class='cap'>Ground truth (front)</div></div>
+<div class='cell'><img src='report-assets/hi3d-explorer-front.jpg'><div class='cap'><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 · front</div></div>
+<div class='cell'><img src='report-assets/hunyuan-explorer-front.jpg'><div class='cap'><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 · front</div></div>
+<div class='cell'><img src='report-assets/spar3d-explorer-front.jpg'><div class='cap'><span class='swatch' style='background:#1baf7a'></span>SPAR3D · front</div></div>
+<div class='cell'><img src='report-assets/triposr-explorer-front.jpg'><div class='cap'><span class='swatch' style='background:#eda100'></span>TripoSR · front</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/gt-explorer-quarter.jpg'><div class='cap'>GT · quarter</div></div>
+<div class='cell'><img src='report-assets/hi3d-explorer-quarter.jpg'><div class='cap'>Hi3D v3.0 · quarter</div></div>
+<div class='cell'><img src='report-assets/hunyuan-explorer-quarter.jpg'><div class='cap'>Hunyuan3D 2.1 · quarter</div></div>
+<div class='cell'><img src='report-assets/spar3d-explorer-quarter.jpg'><div class='cap'>SPAR3D · quarter</div></div>
+<div class='cell'><img src='report-assets/triposr-explorer-quarter.jpg'><div class='cap'>TripoSR · quarter</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/gt-explorer-side.jpg'><div class='cap'>GT · side</div></div>
+<div class='cell'><img src='report-assets/hi3d-explorer-side.jpg'><div class='cap'>Hi3D v3.0 · side</div></div>
+<div class='cell'><img src='report-assets/hunyuan-explorer-side.jpg'><div class='cap'>Hunyuan3D 2.1 · side</div></div>
+<div class='cell'><img src='report-assets/spar3d-explorer-side.jpg'><div class='cap'>SPAR3D · side</div></div>
+<div class='cell'><img src='report-assets/triposr-explorer-side.jpg'><div class='cap'>TripoSR · side</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/gt-explorer-back.jpg'><div class='cap'>GT · back</div></div>
+<div class='cell'><img src='report-assets/hi3d-explorer-back.jpg'><div class='cap'>Hi3D v3.0 · back</div></div>
+<div class='cell'><img src='report-assets/hunyuan-explorer-back.jpg'><div class='cap'>Hunyuan3D 2.1 · back</div></div>
+<div class='cell'><img src='report-assets/spar3d-explorer-back.jpg'><div class='cap'>SPAR3D · back</div></div>
+<div class='cell'><img src='report-assets/triposr-explorer-back.jpg'><div class='cap'>TripoSR · back</div></div>
+</div>
+<table style='margin-top:3mm'><tr><th>Arm</th><th class='num'>Faces</th><th class='num'>Bodies</th><th>Watertight</th><th>UV / material</th><th class='num'>Chamfer ↓</th><th class='num'>F-score ↑</th><th class='num'>HD95 ↓</th><th class='num'>Gen. time</th><th class='num'>Direct cost</th></tr>
+<tr><td><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 (hosted)</td><td class='num'>1992180</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>0.0594</td><td class='num'>0.370</td><td class='num'>0.062</td><td class='num'>690 s</td><td class='num'>65 credits</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td class='num'>40000</td><td class='num'>3</td><td>yes</td><td>uv + material</td><td class='num'>0.0799</td><td class='num'>0.275</td><td class='num'>0.092</td><td class='num'>195 s</td><td class='num'>$0.097</td></tr>
+<tr><td><span class='swatch' style='background:#1baf7a'></span>SPAR3D (local 4070)</td><td class='num'>27448</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>0.3754</td><td class='num'>0.115</td><td class='num'>0.744</td><td class='num'>368 s</td><td class='num'>$0 (local)</td></tr>
+<tr><td><span class='swatch' style='background:#eda100'></span>TripoSR (local 4070)</td><td class='num'>100103</td><td class='num'>6</td><td>no</td><td>no uv</td><td class='num'>0.5594</td><td class='num'>0.056</td><td class='num'>0.935</td><td class='num'>68 s</td><td class='num'>$0 (local)</td></tr>
+</table>
+<p class='small'><b>Observations.</b> Hi3D is closest again (chamfer 0.059, HD95 0.062) and is the only arm that keeps the open book as two readable pages and the torch flame as a separate volume. Hunyuan is the best of the open-weight arms (chamfer 0.080) and the only one that fully reads the raised torch; SPAR3D and TripoSR reproduce the base disc but soften the torch and book into the body.</p>
+<h2 class='page'>2. Paladin (GT-rendered)</h2>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr)'>
+<div class='cell'><img src='report-assets/input-paladin.jpg'><div class='cap'>Input</div></div>
+<div class='cell'><img src='report-assets/gt-paladin-front.jpg'><div class='cap'>Ground truth (front)</div></div>
+<div class='cell'><img src='report-assets/hi3d-paladin-front.jpg'><div class='cap'><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 · front</div></div>
+<div class='cell'><img src='report-assets/hunyuan-paladin-front.jpg'><div class='cap'><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 · front</div></div>
+<div class='cell'><img src='report-assets/spar3d-paladin-front.jpg'><div class='cap'><span class='swatch' style='background:#1baf7a'></span>SPAR3D · front</div></div>
+<div class='cell'><img src='report-assets/triposr-paladin-front.jpg'><div class='cap'><span class='swatch' style='background:#eda100'></span>TripoSR · front</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/gt-paladin-quarter.jpg'><div class='cap'>GT · quarter</div></div>
+<div class='cell'><img src='report-assets/hi3d-paladin-quarter.jpg'><div class='cap'>Hi3D v3.0 · quarter</div></div>
+<div class='cell'><img src='report-assets/hunyuan-paladin-quarter.jpg'><div class='cap'>Hunyuan3D 2.1 · quarter</div></div>
+<div class='cell'><img src='report-assets/spar3d-paladin-quarter.jpg'><div class='cap'>SPAR3D · quarter</div></div>
+<div class='cell'><img src='report-assets/triposr-paladin-quarter.jpg'><div class='cap'>TripoSR · quarter</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/gt-paladin-side.jpg'><div class='cap'>GT · side</div></div>
+<div class='cell'><img src='report-assets/hi3d-paladin-side.jpg'><div class='cap'>Hi3D v3.0 · side</div></div>
+<div class='cell'><img src='report-assets/hunyuan-paladin-side.jpg'><div class='cap'>Hunyuan3D 2.1 · side</div></div>
+<div class='cell'><img src='report-assets/spar3d-paladin-side.jpg'><div class='cap'>SPAR3D · side</div></div>
+<div class='cell'><img src='report-assets/triposr-paladin-side.jpg'><div class='cap'>TripoSR · side</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/gt-paladin-back.jpg'><div class='cap'>GT · back</div></div>
+<div class='cell'><img src='report-assets/hi3d-paladin-back.jpg'><div class='cap'>Hi3D v3.0 · back</div></div>
+<div class='cell'><img src='report-assets/hunyuan-paladin-back.jpg'><div class='cap'>Hunyuan3D 2.1 · back</div></div>
+<div class='cell'><img src='report-assets/spar3d-paladin-back.jpg'><div class='cap'>SPAR3D · back</div></div>
+<div class='cell'><img src='report-assets/triposr-paladin-back.jpg'><div class='cap'>TripoSR · back</div></div>
+</div>
+<table style='margin-top:3mm'><tr><th>Arm</th><th class='num'>Faces</th><th class='num'>Bodies</th><th>Watertight</th><th>UV / material</th><th class='num'>Chamfer ↓</th><th class='num'>F-score ↑</th><th class='num'>HD95 ↓</th><th class='num'>Gen. time</th><th class='num'>Direct cost</th></tr>
+<tr><td><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 (hosted)</td><td class='num'>1989480</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>0.0587</td><td class='num'>0.351</td><td class='num'>0.059</td><td class='num'>650 s</td><td class='num'>65 credits</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td class='num'>40000</td><td class='num'>3</td><td>yes</td><td>uv + material</td><td class='num'>0.1260</td><td class='num'>0.247</td><td class='num'>0.211</td><td class='num'>199 s</td><td class='num'>$0.099</td></tr>
+<tr><td><span class='swatch' style='background:#1baf7a'></span>SPAR3D (local 4070)</td><td class='num'>26724</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>0.5142</td><td class='num'>0.048</td><td class='num'>0.822</td><td class='num'>401 s</td><td class='num'>$0 (local)</td></tr>
+<tr><td><span class='swatch' style='background:#eda100'></span>TripoSR (local 4070)</td><td class='num'>110649</td><td class='num'>4</td><td>no</td><td>no uv</td><td class='num'>0.5381</td><td class='num'>0.059</td><td class='num'>0.897</td><td class='num'>64 s</td><td class='num'>$0 (local)</td></tr>
+</table>
+<p class='small'><b>Observations.</b> Hi3D posts the best fidelity of the whole benchmark (chamfer 0.059, HD95 0.059, a hair ahead of its own explorer result) with crisp helmet wings, shield rim and base texture. Hunyuan keeps sword and shield as separate readable volumes at a quarter of Hi3D's error budget headroom; TripoSR fuses the shield into the body. All arms keep the base disc.</p>
+<h2 class='page'>2. Warrior (FusionAI character, no GT)</h2>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr)'>
+<div class='cell'><img src='report-assets/input-warrior.jpg'><div class='cap'>Input</div></div>
+<div class='cell'><div class='pending'>no ground truth<br>(concept art subject)</div><div class='cap'>&nbsp;</div></div>
+<div class='cell'><img src='report-assets/hi3d-warrior-front.jpg'><div class='cap'><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 · front</div></div>
+<div class='cell'><img src='report-assets/hunyuan-warrior-front.jpg'><div class='cap'><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 · front</div></div>
+<div class='cell'><img src='report-assets/spar3d-warrior-front.jpg'><div class='cap'><span class='swatch' style='background:#1baf7a'></span>SPAR3D · front</div></div>
+<div class='cell'><img src='report-assets/triposr-warrior-front.jpg'><div class='cap'><span class='swatch' style='background:#eda100'></span>TripoSR · front</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/hi3d-warrior-quarter.jpg'><div class='cap'>Hi3D v3.0 · quarter</div></div>
+<div class='cell'><img src='report-assets/hunyuan-warrior-quarter.jpg'><div class='cap'>Hunyuan3D 2.1 · quarter</div></div>
+<div class='cell'><img src='report-assets/spar3d-warrior-quarter.jpg'><div class='cap'>SPAR3D · quarter</div></div>
+<div class='cell'><img src='report-assets/triposr-warrior-quarter.jpg'><div class='cap'>TripoSR · quarter</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/hi3d-warrior-side.jpg'><div class='cap'>Hi3D v3.0 · side</div></div>
+<div class='cell'><img src='report-assets/hunyuan-warrior-side.jpg'><div class='cap'>Hunyuan3D 2.1 · side</div></div>
+<div class='cell'><img src='report-assets/spar3d-warrior-side.jpg'><div class='cap'>SPAR3D · side</div></div>
+<div class='cell'><img src='report-assets/triposr-warrior-side.jpg'><div class='cap'>TripoSR · side</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/hi3d-warrior-back.jpg'><div class='cap'>Hi3D v3.0 · back</div></div>
+<div class='cell'><img src='report-assets/hunyuan-warrior-back.jpg'><div class='cap'>Hunyuan3D 2.1 · back</div></div>
+<div class='cell'><img src='report-assets/spar3d-warrior-back.jpg'><div class='cap'>SPAR3D · back</div></div>
+<div class='cell'><img src='report-assets/triposr-warrior-back.jpg'><div class='cap'>TripoSR · back</div></div>
+</div>
+<table style='margin-top:3mm'><tr><th>Arm</th><th class='num'>Faces</th><th class='num'>Bodies</th><th>Watertight</th><th>UV / material</th><th class='num'>Gen. time</th><th class='num'>Direct cost</th></tr>
+<tr><td><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 (hosted)</td><td class='num'>2000000</td><td class='num'>2</td><td>yes</td><td>uv + material</td><td class='num'>—</td><td class='num'>65 credits</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td class='num'>40000</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>187 s</td><td class='num'>$0.093</td></tr>
+<tr><td><span class='swatch' style='background:#1baf7a'></span>SPAR3D (local 4070)</td><td class='num'>13128</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>387 s</td><td class='num'>$0 (local)</td></tr>
+<tr><td><span class='swatch' style='background:#eda100'></span>TripoSR (local 4070)</td><td class='num'>41748</td><td class='num'>1</td><td>no</td><td>no uv</td><td class='num'>67 s</td><td class='num'>$0 (local)</td></tr>
+</table>
+<p class='small'><b>Observations.</b> SPAR3D's output faces away from the input camera (rendered with a 180° yaw correction so it reads front-on). No GT, so only mesh QA and visual comparison apply.</p>
+<h2 class='page'>2. Ranger (FusionAI character, no GT)</h2>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr)'>
+<div class='cell'><img src='report-assets/input-ranger.jpg'><div class='cap'>Input</div></div>
+<div class='cell'><div class='pending'>no ground truth<br>(concept art subject)</div><div class='cap'>&nbsp;</div></div>
+<div class='cell'><img src='report-assets/hi3d-ranger-front.jpg'><div class='cap'><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 · front</div></div>
+<div class='cell'><img src='report-assets/hunyuan-ranger-front.jpg'><div class='cap'><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 · front</div></div>
+<div class='cell'><img src='report-assets/spar3d-ranger-front.jpg'><div class='cap'><span class='swatch' style='background:#1baf7a'></span>SPAR3D · front</div></div>
+<div class='cell'><img src='report-assets/triposr-ranger-front.jpg'><div class='cap'><span class='swatch' style='background:#eda100'></span>TripoSR · front</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/hi3d-ranger-quarter.jpg'><div class='cap'>Hi3D v3.0 · quarter</div></div>
+<div class='cell'><img src='report-assets/hunyuan-ranger-quarter.jpg'><div class='cap'>Hunyuan3D 2.1 · quarter</div></div>
+<div class='cell'><img src='report-assets/spar3d-ranger-quarter.jpg'><div class='cap'>SPAR3D · quarter</div></div>
+<div class='cell'><img src='report-assets/triposr-ranger-quarter.jpg'><div class='cap'>TripoSR · quarter</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/hi3d-ranger-side.jpg'><div class='cap'>Hi3D v3.0 · side</div></div>
+<div class='cell'><img src='report-assets/hunyuan-ranger-side.jpg'><div class='cap'>Hunyuan3D 2.1 · side</div></div>
+<div class='cell'><img src='report-assets/spar3d-ranger-side.jpg'><div class='cap'>SPAR3D · side</div></div>
+<div class='cell'><img src='report-assets/triposr-ranger-side.jpg'><div class='cap'>TripoSR · side</div></div>
+</div>
+<div class='grid' style='grid-template-columns: repeat(6, 1fr); margin-top:1.2mm'>
+<div class='cell'></div>
+<div class='cell'></div>
+<div class='cell'><img src='report-assets/hi3d-ranger-back.jpg'><div class='cap'>Hi3D v3.0 · back</div></div>
+<div class='cell'><img src='report-assets/hunyuan-ranger-back.jpg'><div class='cap'>Hunyuan3D 2.1 · back</div></div>
+<div class='cell'><img src='report-assets/spar3d-ranger-back.jpg'><div class='cap'>SPAR3D · back</div></div>
+<div class='cell'><img src='report-assets/triposr-ranger-back.jpg'><div class='cap'>TripoSR · back</div></div>
+</div>
+<table style='margin-top:3mm'><tr><th>Arm</th><th class='num'>Faces</th><th class='num'>Bodies</th><th>Watertight</th><th>UV / material</th><th class='num'>Gen. time</th><th class='num'>Direct cost</th></tr>
+<tr><td><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 (hosted)</td><td class='num'>2000000</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>—</td><td class='num'>65 credits</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td class='num'>40000</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>172 s</td><td class='num'>$0.086</td></tr>
+<tr><td><span class='swatch' style='background:#1baf7a'></span>SPAR3D (local 4070)</td><td class='num'>22600</td><td class='num'>1</td><td>yes</td><td>uv + material</td><td class='num'>394 s</td><td class='num'>$0 (local)</td></tr>
+<tr><td><span class='swatch' style='background:#eda100'></span>TripoSR (local 4070)</td><td class='num'>90224</td><td class='num'>6</td><td>no</td><td>no uv</td><td class='num'>65 s</td><td class='num'>$0 (local)</td></tr>
+</table>
+<p class='small'><b>Observations.</b> Hunyuan generated a large flat ground plane under the figure, which dominates the normalized bounding box and would need manual removal before use. Both local baselines fuse the cloak into a single shell.</p>
+<h2 class='page'>3. Hunyuan3D variants on the gryphon: reproducibility, seed, paint quality</h2>
+<div class='grid' style='grid-template-columns: repeat(4, 1fr)'>
+<div class='cell'><img src='report-assets/hunyuan-gryphon-quarter.jpg'><div class='cap'>seed 42, paint 512 px / 6 views (default)</div></div>
+<div class='cell'><img src='report-assets/hunyuan-gryphon-seed7-quarter.jpg'><div class='cap'>seed 7, default paint</div></div>
+<div class='cell'><img src='report-assets/hunyuan-gryphon-hq-quarter.jpg'><div class='cap'>seed 42, paint 768 px / 9 views</div></div>
+<div class='cell'><img src='report-assets/hunyuan-gryphon-shape-quarter.jpg'><div class='cap'>seed 42, shape stage only (raw 426k faces)</div></div>
+</div>
+<table><tr><th>Variant</th><th class='num'>Faces</th><th>Watertight</th><th class='num'>Chamfer ↓</th><th class='num'>F-score ↑</th><th class='num'>HD95 ↓</th><th class='num'>Shape</th><th class='num'>Paint</th><th class='num'>Cost</th></tr>
+<tr><td>gryphon</td><td class='num'>40000</td><td>yes</td><td class='num'>0.1485</td><td class='num'>0.184</td><td class='num'>0.216</td><td class='num'>126 s</td><td class='num'>397 s</td><td class='num'>$0.287</td></tr>
+<tr><td>gryphon-seed7</td><td class='num'>40000</td><td>yes</td><td class='num'>0.4877</td><td class='num'>0.078</td><td class='num'>0.828</td><td class='num'>87 s</td><td class='num'>99 s</td><td class='num'>$0.097</td></tr>
+<tr><td>gryphon-hq</td><td class='num'>40000</td><td>yes</td><td class='num'>0.1478</td><td class='num'>0.181</td><td class='num'>0.214</td><td class='num'>99 s</td><td class='num'>122 s</td><td class='num'>$0.114</td></tr>
+<tr><td>gryphon-shape</td><td class='num'>426422</td><td>no</td><td class='num'>0.1474</td><td class='num'>0.182</td><td class='num'>0.212</td><td class='num'>95 s</td><td class='num'>—</td><td class='num'>$0.050</td></tr>
+</table>
+<p class='small'><b>Reproducibility (C04).</b> The seed-42 shape GLB is byte-identical across three separate runs on the pod (default, hq and shape-only jobs all produced sha256 fae4ccb9…), and the first, aborted pod produced the same 426,422-face count. Shape generation is deterministic for a fixed seed on this hardware. <b>Seed sensitivity.</b> Seed 7 produced a visibly different and measurably worse mesh (chamfer 0.49 vs 0.15, 3 bodies instead of 1): one seed is not a benchmark, and a production pipeline should sample several seeds and select. <b>Paint quality.</b> 768 px / 9 views cost 24 s more paint time (122 s vs 99 s) for no measurable geometry change, as expected since paint does not move vertices; the texture difference is a visual-review item.</p>
+<h2 class='page'>4. Cost, timing and operations</h2>
+<table><tr><th>Arm</th><th>Run</th><th>Hardware</th><th class='num'>Duration</th><th class='num'>Direct cost</th><th>Status</th></tr>
+<tr><td><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 (hosted)</td><td>gryphon</td><td>hosted (Hi3D cloud, hardware undisclosed) · hi3d</td><td class='num'>720 s</td><td class='num'>65 credits</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 (hosted)</td><td>explorer</td><td>hosted (Hi3D cloud, hardware undisclosed) · hi3d</td><td class='num'>690 s</td><td class='num'>65 credits</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 (hosted)</td><td>paladin</td><td>hosted (Hi3D cloud, hardware undisclosed) · hi3d</td><td class='num'>650 s</td><td class='num'>65 credits</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 (hosted)</td><td>warrior</td><td>hosted (Hi3D cloud, hardware undisclosed) · hi3d</td><td class='num'>—</td><td class='num'>65 credits</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#2a78d6'></span>Hi3D v3.0 (hosted)</td><td>ranger</td><td>hosted (Hi3D cloud, hardware undisclosed) · hi3d</td><td class='num'>—</td><td class='num'>65 credits</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td>gryphon</td><td>NVIDIA A100 80GB PCIe · runpod</td><td class='num'>577 s</td><td class='num'>$0.287</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td>explorer</td><td>NVIDIA A100 80GB PCIe · runpod</td><td class='num'>195 s</td><td class='num'>$0.097</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td>paladin</td><td>NVIDIA A100 80GB PCIe · runpod</td><td class='num'>199 s</td><td class='num'>$0.099</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td>warrior</td><td>NVIDIA A100 80GB PCIe · runpod</td><td class='num'>187 s</td><td class='num'>$0.093</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td>ranger</td><td>NVIDIA A100 80GB PCIe · runpod</td><td class='num'>172 s</td><td class='num'>$0.086</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td>gryphon-seed7</td><td>NVIDIA A100 80GB PCIe · runpod</td><td class='num'>195 s</td><td class='num'>$0.097</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td>gryphon-hq</td><td>NVIDIA A100 80GB PCIe · runpod</td><td class='num'>230 s</td><td class='num'>$0.114</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eb6834'></span>Hunyuan3D 2.1 (rented A100)</td><td>gryphon-shape</td><td>NVIDIA A100 80GB PCIe · runpod</td><td class='num'>101 s</td><td class='num'>$0.050</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#1baf7a'></span>SPAR3D (local 4070)</td><td>gryphon</td><td>NVIDIA GeForce RTX 4070 · local</td><td class='num'>1098 s</td><td class='num'>$0</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#1baf7a'></span>SPAR3D (local 4070)</td><td>explorer</td><td>NVIDIA GeForce RTX 4070 · local</td><td class='num'>368 s</td><td class='num'>$0</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#1baf7a'></span>SPAR3D (local 4070)</td><td>paladin</td><td>NVIDIA GeForce RTX 4070 · local</td><td class='num'>401 s</td><td class='num'>$0</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#1baf7a'></span>SPAR3D (local 4070)</td><td>warrior</td><td>NVIDIA GeForce RTX 4070 · local</td><td class='num'>387 s</td><td class='num'>$0</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#1baf7a'></span>SPAR3D (local 4070)</td><td>ranger</td><td>NVIDIA GeForce RTX 4070 · local</td><td class='num'>394 s</td><td class='num'>$0</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eda100'></span>TripoSR (local 4070)</td><td>gryphon</td><td>NVIDIA GeForce RTX 4070 · local</td><td class='num'>206 s</td><td class='num'>$0</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eda100'></span>TripoSR (local 4070)</td><td>explorer</td><td>NVIDIA GeForce RTX 4070 · local</td><td class='num'>68 s</td><td class='num'>$0</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eda100'></span>TripoSR (local 4070)</td><td>paladin</td><td>NVIDIA GeForce RTX 4070 · local</td><td class='num'>64 s</td><td class='num'>$0</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eda100'></span>TripoSR (local 4070)</td><td>warrior</td><td>NVIDIA GeForce RTX 4070 · local</td><td class='num'>67 s</td><td class='num'>$0</td><td>completed</td></tr>
+<tr><td><span class='swatch' style='background:#eda100'></span>TripoSR (local 4070)</td><td>ranger</td><td>NVIDIA GeForce RTX 4070 · local</td><td class='num'>65 s</td><td class='num'>$0</td><td>completed</td></tr>
+</table>
+<p class='small'><b>Rented-GPU session.</b> Pod REDACTED-POD-2: created 05:12:39Z, image pull ~1 min (layers cached on the host from the aborted attempt), first job 05:13:37Z, all eight jobs and the upload done 05:43:50Z, terminated by the operator. Bootstrap wall-clock 1,860 s ⇒ $0.92 at $1.79/h; first-run weight downloads (shape ckpt, paint pipeline, DINOv2) cost ~2.5 min of that. Steady state is ~3 min per textured model (≈ $0.09). The aborted first pod (REDACTED-POD-1, 8.5 min, ≈ $0.25) died in the paint stage; RunPod's statement for the two pods totals $1.26, in line with the $1.17 estimate because upstream's torchvision shim was not on the runner's import path; fixed and re-verified before relaunch. <b>Local arms</b> cost electricity only: TripoSR ≈ 1 min and SPAR3D ≈ 6 min per model on the 4070 including weight loads. <b>Hi3D</b> charges 65 credits per v3.0 Quality generation and took roughly 8–10 minutes per model in the web app; its API needs a separate paid resource package (submit-task returned code 30010000, insufficient balance).</p>
+<h2>5. Method notes, fixes made during the run, and caveats</h2><ul class='small'>
+<li><b>Entrypoints.</b> The pinned Hunyuan and TRELLIS images shipped entrypoints that could not have produced a mesh (a Gradio server; an example script with a hard-coded input). Replaced with one-shot runners before any paid run; TRELLIS was not run because its pipeline loads two gated Hugging Face repos (DINOv3, RMBG-2.0) the lab token could not read at run time.</li>
+<li><b>mesh_qa.</b> Textured exports duplicate vertices at UV seams; the first QA pass counted each UV island as a body (SPAR3D gryphon: 433 bodies). Vertices are now welded by position before topology checks. Every arm that emits UVs was affected.</li>
+<li><b>mesh_compare.</b> The first alignment tried only 10 single-axis seed rotations and settled in a wrong basin for several meshes (Hunyuan gryphon read 0.51; it is 0.15). The 24-orientation screen fixed it. Treat any chamfer quoted before this fix as invalid.</li>
+<li><b>Orientation.</b> Generated meshes come back in the input camera's frame, not a canonical one. Renders apply per-arm conventions (TripoSR −Y up with 90° yaw; SPAR3D warrior and ranger yawed 180°) so that “front” means “as seen from the input camera”. Tilted TripoSR figures reflect the model, not the renderer.</li>
+<li><b>Hi3D settings.</b> Web-app “Geometry + Stylized Texture” is not necessarily the API's default PBR path; the five Hi3D models in this report share the web-app setting. Gryphon, explorer and paladin were generated during this report's build; warrior and ranger reuse the 2026-10-09 FusionAI outputs.</li>
+<li><b>Not yet done.</b> Human scoring against RUBRIC-3D-RECON (C01), slicer import gate (C02), cost reconciliation against the RunPod invoice (C03 is currently per-second estimates from the catalog rate), TRELLIS.2 arm, Meshy arm.</li>
+</ul>
+<h2>6. What the measured half says so far</h2><ul>
+<li><b>Hunyuan3D 2.1 on a rented A100 is the strongest geometry per dollar:</b> second on every GT subject, watertight 40k-face PBR meshes that are usable as-is, about $0.09 and 3 minutes per model once the pod is warm, scriptable end to end, and deterministic for a fixed seed. Its failure modes are seed variance and occasional invented geometry (the ranger's ground plane).</li>
+<li><b>SPAR3D is a credible free baseline</b> (watertight, textured, 0.17 on the gryphon) but degrades on the two rendered figures; <b>TripoSR</b> is fast but untextured and loses fine structure.</li>
+<li><b>Hi3D is the fidelity ceiling in this set:</b> best measured geometry on every GT subject (roughly half Hunyuan's chamfer on the gryphon and paladin, a quarter lower on the explorer), 2M-triangle watertight single-body meshes, and the most faithful textures by eye. The price is 65 credits and about 10 minutes per model, a 47–61 MB mesh that needs decimation before any downstream use, and a web-only flow unless an API resource package is bought.</li>
+<li><b>Infrastructure overhead dominated the first session</b> (two latent entrypoint bugs, one import-path bug, one line-ending bug), which is exactly the confound EXP-0017 was designed to separate from model quality. The second session was clean.</li>
+</ul>
+<p class='small muted'>Generated by scripts/build_exp0017_report.py on 2026-10-10. Source records: experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/runs/, benchmarks/BM-0002-hosted-vs-rented-3d/benchmark.json. Raw meshes and renders are kept outside git under .vol/.</p>
+</body></html>

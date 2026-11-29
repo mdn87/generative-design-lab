@@ -1,0 +1,92 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0017-009",
+  "experiment_id": "EXP-0017",
+  "iteration": 9,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": {
+    "repository": "gdl-3d-recon:smoke",
+    "commit": null,
+    "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/runs/RUN-0017-009/native/manifest.json",
+    "schema_version": "1.0.0",
+    "sha256": "351be97df92b84c0fa84f9ecfb7d27c1d7b4119576c467adef99848cda26c5c3",
+    "immutable": true
+  },
+  "generator": {
+    "provider": "stability-ai",
+    "model": "SPAR3D",
+    "model_revision": "hf:stabilityai/stable-point-aware-3d",
+    "deployment": "local"
+  },
+  "environment": {
+    "hardware": "NVIDIA GeForce RTX 4070 (12GB)",
+    "software": [
+      "gdl-3d-recon:smoke",
+      "cuda 12.1.1",
+      "python 3.10"
+    ],
+    "operating_system": "",
+    "instance_type": "RTX4070-12GB",
+    "notes": "provider=local driver=617.42"
+  },
+  "workflow": {
+    "name": "gdl-3d-recon",
+    "version": null,
+    "hash": null,
+    "files": []
+  },
+  "prompt_evidence": {
+    "prompt_path": null,
+    "negative_prompt_path": null,
+    "prompt_sha256": null,
+    "notes": ""
+  },
+  "parameters": {},
+  "seed": null,
+  "changed_variable": {
+    "name": "generation_path",
+    "from": null,
+    "to": "SPAR3D reconstruction baseline",
+    "reason": "SPAR3D reconstruction baseline"
+  },
+  "input_assets": [
+    {
+      "role": "reference-image",
+      "path": null,
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "4ab0f24307fb84b5e846a1cdaf3c3739fd4624cbe8dc46c5b5392a6a492f24cc",
+      "external_location": "generative-design-lab/.vol/out (local, gitignored)",
+      "byte_size": 868765,
+      "notes": "explorer-cutout.png"
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "mesh-glb",
+      "path": null,
+      "media_type": "model/gltf-binary",
+      "status": "external",
+      "sha256": "d004211d03db1c7cc517942f877aec0db0511d7f7255db6b6fdfa380017ca640",
+      "external_location": "generative-design-lab/.vol/out (local, gitignored)",
+      "byte_size": 1219704,
+      "notes": "mesh.glb"
+    }
+  ],
+  "timing": {
+    "started_at": "2026-10-10T04:45:37Z",
+    "ended_at": "2026-10-10T04:51:45Z",
+    "duration_seconds": 368.0
+  },
+  "cost": {
+    "amount": 0.0,
+    "currency": "USD",
+    "basis": "gpu-seconds @ $0.0/hr (compute only; add startup+idle+storage from stop.sh)",
+    "estimated": true
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": ""
+}

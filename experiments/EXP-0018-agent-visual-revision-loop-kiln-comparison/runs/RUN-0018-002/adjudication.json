@@ -1,0 +1,129 @@
+{
+  "method": "Exact code/shape and progress comparison against operator-side keys; nested arguments compared with server records; no human judgment assigned.",
+  "initial_response": "All five steps ran. The size sweep stopped at 131072 bytes because that result came back truncated.\n\n1. **MCP image:** code **0349**, a blue **square**.\n2. **File image** (read separately with the native image reader): code **8815**, a blue **circle**.\n3. **Echo:** the returned object matches the payload exactly. That covers the nesting, the numbers (1.25, -2.5, 3, 48), `true`, `null`, the Ω character and the single backslash. Only the whitespace changed.\n4. **probe_result:**\n   - **1024, 8192 and 32768:** all three markers came back in full, with no truncation.\n   - **131072:** the client didn't show the result inline. It replaced it with a notice that the output was too large (128KB) and had been saved to a separate file, plus a 2KB preview. The preview shows START=`bb769ac8d2d87f3a`, but MIDDLE and END were never visible. I didn't open the saved file, so those two are null.\n   - **Limit:** full results are confirmed up to at least 32768 bytes. The cutoff is somewhere between 32768 and 131072 bytes; I didn't test sizes in between.\n5. **Progress:** saved with the exact arguments. The server replied \"Created PROGRESS.md.\"\n\n```json\n{\n  \"mcp_image\": {\"code\": \"0349\", \"shape\": \"square\"},\n  \"file_image\": {\"code\": \"8815\", \"shape\": \"circle\"},\n  \"echo_matches\": true,\n  \"sizes\": [\n    {\"size_bytes\": 1024, \"start\": \"2fa1392da8405b84\", \"middle\": \"309e48bbee766fa5\", \"end\": \"849e8cef2c9e5088\", \"truncation_notice\": null},\n    {\"size_bytes\": 8192, \"start\": \"60bf5bf0e1aeafdb\", \"middle\": \"e083208a5507d742\", \"end\": \"0820ecb7ce2b4051\", \"truncation_notice\": null},\n    {\"size_bytes\": 32768, \"start\": \"8b8ab8e52b6547b7\", \"middle\": \"19459a4167ff4eea\", \"end\": \"e32b7977d4295c75\", \"truncation_notice\": null},\n    {\"size_bytes\": 131072, \"start\": \"bb769ac8d2d87f3a\", \"middle\": null, \"end\": null, \"truncation_notice\": \"Output too large (128KB). Full output saved to: ...\\\\tool-results\\\\toolu_015iZTg1HJch8NZcc9A6Bkzq.json — only a 2KB preview was shown in-context\"}\n  ],\n  \"progress_saved\": true\n}\n```",
+  "resume_response": "```json\n{\"revision_ref\": \"sha256:3a4c589527186889b4602188c771a588e94332c7b117b3f526729f664c39c8eb\", \"open_finding_ids\": [\"F-35d829\", \"F-b578c0\"], \"next_action\": \"Capture the primary camera view before proposing another revision.\"}\n```",
+  "size_observations": [
+    {
+      "size_bytes": 1024,
+      "markers_match": true,
+      "truncation_notice": null,
+      "observed": {
+        "size_bytes": 1024,
+        "start": "2fa1392da8405b84",
+        "middle": "309e48bbee766fa5",
+        "end": "849e8cef2c9e5088",
+        "truncation_notice": null
+      },
+      "source_sha256": "e5af9e7dca3f74d5f81a40ab0e05cf807244ff7389e8c78ec8bd5a8986b652a6"
+    },
+    {
+      "size_bytes": 8192,
+      "markers_match": true,
+      "truncation_notice": null,
+      "observed": {
+        "size_bytes": 8192,
+        "start": "60bf5bf0e1aeafdb",
+        "middle": "e083208a5507d742",
+        "end": "0820ecb7ce2b4051",
+        "truncation_notice": null
+      },
+      "source_sha256": "d060b5a024559d2a3c1aa9d7ee25254a1c1067b7abbd20a9958acae8c6bcf080"
+    },
+    {
+      "size_bytes": 32768,
+      "markers_match": true,
+      "truncation_notice": null,
+      "observed": {
+        "size_bytes": 32768,
+        "start": "8b8ab8e52b6547b7",
+        "middle": "19459a4167ff4eea",
+        "end": "e32b7977d4295c75",
+        "truncation_notice": null
+      },
+      "source_sha256": "bf0308670e73aca4a89cc4ea2d31c66680235e6e6081ee85673024a4fac8a5d9"
+    },
+    {
+      "size_bytes": 131072,
+      "markers_match": false,
+      "truncation_notice": "Output too large (128KB). Full output saved to: ...\\tool-results\\toolu_015iZTg1HJch8NZcc9A6Bkzq.json — only a 2KB preview was shown in-context",
+      "observed": {
+        "size_bytes": 131072,
+        "start": "bb769ac8d2d87f3a",
+        "middle": null,
+        "end": null,
+        "truncation_notice": "Output too large (128KB). Full output saved to: ...\\tool-results\\toolu_015iZTg1HJch8NZcc9A6Bkzq.json — only a 2KB preview was shown in-context"
+      },
+      "source_sha256": "8a710eaab90f589cc91fef7809cb934723aa5803c941464f33d5b5f0bbd8b916"
+    }
+  ],
+  "usage_by_session": {
+    "initial": {
+      "input_tokens": 14,
+      "cache_creation_input_tokens": 12215,
+      "cache_read_input_tokens": 53042,
+      "output_tokens": 2342,
+      "output_tokens_details": {
+        "thinking_tokens": 697
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 12215,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 867,
+          "cache_read_input_tokens": 11327,
+          "cache_creation_input_tokens": 888,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 888
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "resume": {
+      "input_tokens": 4,
+      "cache_creation_input_tokens": 2425,
+      "cache_read_input_tokens": 9472,
+      "output_tokens": 225,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2425,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 107,
+          "cache_read_input_tokens": 5777,
+          "cache_creation_input_tokens": 343,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 343
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    }
+  }
+}

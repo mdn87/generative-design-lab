@@ -1,0 +1,179 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0003",
+  "title": "Object Removal and Reconstruction",
+  "slug": "object-removal-and-reconstruction",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Can a generative object-removal workflow reconstruct a structurally occluded product-ad scene without damaging the product, typography, other foreground objects, or lighting continuity?",
+  "design_problem": "Remove the large center jewelry-display bust from sl-003.jpg and reconstruct the CNC enclosure and tabletop it occludes.",
+  "intended_deliverable": "Two preserved-layout object-removal candidates with independent advisory cross-review and a documented reconstruction-failure comparison.",
+  "hypothesis": "A preservation-first removal instruction will reconstruct the occluded CNC enclosure and tabletop more faithfully than a general removal instruction while leaving unrelated content unchanged.",
+  "baseline": {
+    "type": "existing_asset",
+    "description": "Use the unedited sl-003.jpg advertisement as the visual baseline. A conventional retouch baseline is intentionally unavailable because the operator requested autonomous execution without human production work.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "The baseline preserves the complete M5 CNC machine, large center jewelry bust, two smaller jewelry busts, chess pieces, tabletop, headline, supporting copy, and feature footer. No time-savings claim can be made."
+    },
+    "artifact_refs": [
+      {
+        "role": "source-baseline",
+        "path": "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "media_type": "image/jpeg",
+        "status": "external",
+        "sha256": "2a10676367a8649fe9831250a9441d7cb8ad0fb31116146a31901d9f3de274b9",
+        "external_location": "Local experiment workspace; redistribution clearance is not recorded.",
+        "byte_size": 242088,
+        "notes": "Supplied 680 x 870 advertisement used without preprocessing."
+      }
+    ],
+    "notes": "This experiment compares two generative removal instructions and visual reconstruction quality only. It does not compare labor or cost against conventional retouching."
+  },
+  "constraints": [
+    "Remove only the large center jewelry-display bust and its necklace from the tabletop.",
+    "Preserve the full M5 CNC machine, its window, enclosure, controls, screen, labels, geometry, and lighting.",
+    "Preserve the two smaller jewelry busts, all chess pieces, tabletop objects, headline, supporting copy, footer icons, crop, and aspect ratio.",
+    "Reconstruct only the CNC enclosure and tabletop pixels occluded by the removed bust.",
+    "Do not add new objects, text, logos, jewelry, chess pieces, machine parts, or decorative graphics.",
+    "Use the same source image, output count, generator service, and rubric for both runs."
+  ],
+  "variables": {
+    "independent": [
+      "Removal instruction: general targeted removal versus preservation-first reconstruction hierarchy."
+    ],
+    "controlled": [
+      "Source image",
+      "Removal target",
+      "Output count",
+      "Generator service",
+      "Canvas and crop",
+      "Evaluation rubric"
+    ],
+    "dependent": [
+      "Removal completeness",
+      "Occluded machine reconstruction",
+      "Tabletop and shadow continuity",
+      "Unrelated-content preservation",
+      "Visible artifact severity",
+      "Advisory cross-review recommendation"
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "The large center jewelry bust and its necklace are completely removed without recognizable fragments or replacement jewelry.",
+      "category": "intent_match",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Independent advisory reviewers score intent match at least 3 out of 4 with no visible target fragments.",
+      "evidence_needed": "Same-size source and output comparison focused on the removal region.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "The CNC enclosure, window edge, front body, and local lighting hidden by the bust are reconstructed plausibly without redesigning visible machine geometry.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Independent advisory reviewers score reconstruction at least 3 out of 4 with no obvious machine discontinuity.",
+      "evidence_needed": "Full-resolution source and output crops around the occlusion boundary.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "The exposed tabletop continues the existing perspective, wood tone, grain, contact shadows, and illumination.",
+      "category": "cleanup",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "No obvious repeated patch, smear, floating shadow, or lighting seam at normal viewing size.",
+      "evidence_needed": "Full-resolution output and source comparison.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "All unrelated content remains materially unchanged, including copy, machine controls and labels, smaller busts, chess pieces, footer, crop, and reading order.",
+      "category": "composition",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "No unrelated major element is added, removed, relocated, or semantically changed.",
+      "evidence_needed": "Same-size full-frame source and output comparison.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "The edited image contains no new high-severity artifacts outside the removal region.",
+      "category": "defects",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Artifact-severity score is at least 3 out of 4 from advisory cross-review.",
+      "evidence_needed": "Full-resolution output inspection.",
+      "weight": null
+    },
+    {
+      "id": "C06",
+      "description": "The workflow preserves prompt, source hash, run metadata, output hash, timing, and independent advisory evaluations.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "automated_metric",
+      "threshold": "All required records validate and source/output references are hashed.",
+      "evidence_needed": "Run, prompt, asset, evaluation, and validation records.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0006"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "edit-target",
+      "path": "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+      "media_type": "image/jpeg",
+      "status": "external",
+      "sha256": "2a10676367a8649fe9831250a9441d7cb8ad0fb31116146a31901d9f3de274b9",
+      "external_location": "Local experiment workspace; redistribution clearance is not recorded.",
+      "byte_size": 242088,
+      "notes": "Source-authoritative 680 x 870 M5 CNC advertisement."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "General targeted object removal",
+      "changed_variable": "Initial removal instruction",
+      "purpose": "Establish how a concise removal request reconstructs the difficult occlusion."
+    },
+    {
+      "sequence": 2,
+      "method": "Preservation-first object removal",
+      "changed_variable": "Add explicit invariants and reconstruction hierarchy",
+      "purpose": "Test whether stronger preservation instructions reduce unrelated redraw and improve machine/table reconstruction."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "Both prompt variants removed the named bust, so semantic target selection was reliable on this input.",
+    "Neither a concise instruction nor a preservation hierarchy established a hard local edit boundary; both outputs regenerated the full frame.",
+    "Prompt-level preservation language did not hold canvas dimensions, machine geometry, remaining object placement, chess-piece arrangement, or small tabletop details fixed.",
+    "The preservation-first prompt did not materially outperform the general prompt under three independent advisory reviews.",
+    "Exact object removal for production should use a hard mask or generate a clean plate for conventional compositing rather than relying on whole-image prompt invariants."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0003-object-removal-and-reconstruction/conclusion.md",
+  "next_action": "Advisory cross-review is complete. Leave the human verdict unrecorded, retain the full-frame regeneration failure, and continue with queued canvas extension while exact removals move to a future masked or clean-plate composite test.",
+  "tags": [
+    "still-image",
+    "object-removal",
+    "reconstruction",
+    "autonomous-cross-review"
+  ]
+}

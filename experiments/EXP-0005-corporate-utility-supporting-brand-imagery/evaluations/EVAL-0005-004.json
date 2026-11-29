@@ -1,0 +1,136 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0005-004",
+  "experiment_id": "EXP-0005",
+  "run_id": "RUN-0005-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Brand System Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Two workflow panels, an amber-to-teal directional path, and three connected team members make coordinated incident response and state resolution immediately understandable without embedded words.",
+        "The generator rendered the requested abstract circular team nodes as three illustrated people, directly violating the brief's no-people rule and changing the intended abstraction level."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/prompt.txt",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The requested two panels and one clear amber-to-teal resolution path occupy the center, while three circular nodes form a readable coordination loop around them.",
+        "The character portraits, segmented outer connections, numerous status rows, multiple badges, and large directional arrow create a denser composition than the requested simple-node, low-ornament support-card structure.",
+        "Outer margins remain usable, but the top and lower portrait nodes expand the composition toward the safe area and make it materially busier than RUN-0005-001."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The amber-to-teal arrow provides a strong primary read from attention to resolution, followed by the paired workflow cards and connected participants.",
+        "Semantic state colors are clear and no literal text competes with the central communication path, although the portraits add attention centers that the abstract brief intentionally excluded."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The panels, badges, arrow, connectors, and portraits are generally legible with no embedded words, logo, watermark, or severe malformed feature.",
+        "Three illustrated people are prohibited content, and strong gradients, bevel-like highlights, multiple edge glows, and dimensional shadows violate the flat/no-3D/no-decorative-gradient direction.",
+        "The file uses a transparent background rather than the required warm off-white field, and the heavier raster effects create inconsistent light-edge halos when composited on dark backgrounds."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The asset retains the family's deep navy outlines, teal success, amber attention, pale-blue supporting color, medium radii, rounded status cards, and friendly SaaS tone.",
+        "It does not retain RUN-0005-001's flat abstraction, warm off-white canvas, restrained shadows, limited detail density, or impersonal service-system vocabulary; character art and glossy gradient treatment make the pair look like adjacent illustration styles rather than one controlled asset system.",
+        "The direction remains recognizable, but the rendering mode and prohibited-content drift are too large for shared-brand release without revision."
+      ],
+      "evidence_refs": [
+        "style-directions/SD-0002-corporate-utility/style-direction.json",
+        "style-directions/SD-0002-corporate-utility/DESIGN.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The 1254 x 1254 RGBA PNG has a transparent background, which simplifies placement over supported surfaces, and its main silhouettes are separable enough to guide reconstruction.",
+        "It remains a flattened raster with no vector paths, layers, editable colors, replaceable portraits, or isolated arrow and panel components.",
+        "Removing the prohibited people, flattening the gradient/3D treatment, restoring the shared off-white field, and matching RUN-0005-001's detail density would require substantial redraw rather than routine cleanup."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.99,
+    "summary": "The coordinated-response subject is legible and the semantic palette broadly matches RUN-0005-001, but the asset is not usable in the same production brand set as delivered. It introduces three prohibited people, replaces the warm off-white field with transparency, and shifts toward glossy gradients, dimensional shading, edge glows, and higher detail density. Rebuild it at RUN-0005-001's flatter system abstraction with simple nonhuman nodes before release. This advisory recommendation cannot create a human verdict, promote SD-0002, or advance a capability.",
+    "blocking_failures": [
+      "Three illustrated people directly violate the no-people constraint and replace the requested abstract circular team nodes.",
+      "The transparent field, stronger gradient and 3D treatment, and greater detail density prevent the pair from reading as one controlled brand system.",
+      "The flattened raster has no native components or layers, so the required corrections demand substantial reconstruction."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict, promote the style direction or a technique, or advance a capability.",
+    "SD-0002 has no completed reference capture, so this review assesses compliance with the structured contract and DESIGN.md rather than reference-image fidelity.",
+    "No native vector source, component library, color-token readout, small-size export test, light/dark compositing test, responsive crop test, or downstream product placement was available.",
+    "No measured conventional baseline, correction time, direct cost, or stakeholder brand approval was available."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/experiment.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+    "style-directions/SD-0002-corporate-utility/style-direction.json",
+    "style-directions/SD-0002-corporate-utility/DESIGN.md",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/prompt.txt",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+  ],
+  "created_at": "2026-08-23T06:56:27Z"
+}

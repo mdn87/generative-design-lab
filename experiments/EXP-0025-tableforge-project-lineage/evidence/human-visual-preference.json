@@ -1,0 +1,46 @@
+{
+  "experiment_id": "EXP-0025",
+  "fitness": {
+    "A": null,
+    "B": null
+  },
+  "next_evidence": "Independent advisory assessments of the same frozen A/B kits.",
+  "observed_at": "2026-11-23T08:33:56.857Z",
+  "preference": "B",
+  "received_while_blind": true,
+  "review_freeze": "b2d72f15c4498d36",
+  "reviewer": "Matthew Newman",
+  "scope": "Overall preference based on visual appearance. Matt declined to rate the seven technical tasks.",
+  "source": "Matt’s message in the original blind review chat",
+  "task_results": {
+    "cost": {
+      "A": null,
+      "B": null
+    },
+    "integrity": {
+      "A": null,
+      "B": null
+    },
+    "layout": {
+      "A": null,
+      "B": null
+    },
+    "miniature": {
+      "A": null,
+      "B": null
+    },
+    "reveal": {
+      "A": null,
+      "B": null
+    },
+    "reward": {
+      "A": null,
+      "B": null
+    },
+    "trace": {
+      "A": null,
+      "B": null
+    }
+  },
+  "verbatim": "my overall choice is kit B seems like it looks better but i dont think i can go through the tasks and effectively judge them"
+}

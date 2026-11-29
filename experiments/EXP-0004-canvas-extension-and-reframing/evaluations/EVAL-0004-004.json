@@ -1,0 +1,132 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0004-004",
+  "experiment_id": "EXP-0004",
+  "run_id": "RUN-0004-002",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Production Retouch Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The output is a 1254 x 1254 square advertisement with the same general portable-monitor subject, dark studio setting, two-product arrangement, brand name, headline wording, and body-copy wording.",
+        "It fails the defining immutable-band instruction: no exact 1024 x 576 source frame remains, and the result is a new rendering of the ad rather than a vertical-only canvas extension."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0004-canvas-extension-and-reframing/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/output/immutable-band-extension.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The source composition is not present as an immutable center band. Products and copy were rescaled, shifted, and redrawn into a different square composition.",
+        "The left display has different racing imagery, bezel treatment, perspective, stand geometry, and reflection; the right display has changed abstract imagery, framing, support geometry, and reflection.",
+        "The text block begins farther left and renders at different scale, weight, spacing, and vertical position. Exact crop, line placement, and source-pixel relationships are therefore lost despite broadly similar reading order."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/run.json",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/output/immutable-band-extension.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The two monitors remain the strongest visual read, followed by the large white product claim and supporting line.",
+        "The dark upper and lower regions remain subordinate and introduce no new competing product, prop, icon, or high-contrast decoration."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/output/immutable-band-extension.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The generated square has a smooth blue-black background, plausible surface lighting, readable main copy, and no obvious band boundary or repeated outpaint patch at normal viewing size.",
+        "The visual continuity is achieved by whole-frame regeneration. Product edges, controls, support shapes, screen pixels, highlights, reflections, and type rendering all differ from the protected source, which creates substantial cleanup and brand-accuracy risk.",
+        "The result is visually credible as a fresh mockup but below the defect tolerance for an extension whose existing products and typography must remain exact."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/output/immutable-band-extension.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The blue-black studio atmosphere, controlled glow, glossy display treatment, saturated screen imagery, white sans-serif copy, and understated reflections form a coherent continuation of the source art direction.",
+        "The styling is suitable for a consumer-display advertisement, but source-consistent appearance is not equivalent to preservation of approved product and brand assets."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/output/immutable-band-extension.png"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The candidate is one flattened PNG without a mask, layers, editable copy, native product assets, or an identifiable pixel-exact source band.",
+        "A production artist would need to reconstruct the square using the original advertisement, reinsert approved product and text assets, and manually reconcile the generated lighting and surface rather than making a bounded cleanup pass.",
+        "It can support art-direction discussion, but it cannot enter an exact-brand square adaptation workflow as delivered."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/run.json",
+        "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/output/immutable-band-extension.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.99,
+    "summary": "The immutable-band instruction did not make the source immutable. The candidate is a coherent square product-ad concept with clear hierarchy, but the generator redrew and repositioned the products, screen imagery, reflections, and typography across the full frame. It is therefore not usable as a source-faithful extension without extensive manual reconstruction. This advisory finding cannot create the experiment's human verdict or advance a capability.",
+    "blocking_failures": [
+      "No pixel-exact 1024 x 576 source band survives in the square output.",
+      "Protected product geometry, display content, reflections, typography, scale, and placement were regenerated despite explicit invariants.",
+      "The flattened output provides no mask, layers, editable type, or aligned source region for a bounded production repair."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict, promote a technique, or advance a capability.",
+    "No pixel-registered overlay or automated difference map was available; preservation findings are based on full-resolution source/output comparison and recorded dimensions.",
+    "The original layered advertisement and separate product/type assets were unavailable, so downstream reconstruction effort is assessed qualitatively rather than timed.",
+    "No conventional retouch baseline, cleanup-time measurement, print proof, responsive placement test, or stakeholder brand approval was available."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0004-canvas-extension-and-reframing/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-001.jpg",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/run.json",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/prompt.txt",
+    "experiments/EXP-0004-canvas-extension-and-reframing/runs/RUN-0004-002/output/immutable-band-extension.png"
+  ],
+  "created_at": "2026-08-23T06:48:44Z"
+}

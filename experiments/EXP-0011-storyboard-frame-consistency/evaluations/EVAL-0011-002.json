@@ -1,0 +1,172 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0011-002",
+  "experiment_id": "EXP-0011",
+  "run_id": "RUN-0011-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Narrative and Camera Continuity Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The silent top-to-bottom gate-state sequence is broadly legible: frame 1 establishes Mica before a closed gate, frame 2 clearly shows a cyan scan striking the still-closed latch, and frame 3 shows Mica beyond an open gate with the scan removed.",
+        "The approach and exit actions are weakened by contradictory body orientation. Mica's circular lens/front face is visibly on the left in all three frames, so the rover appears to face left even as its position advances from the left side of frame 1 to the center in frame 2 and the right side in frame 3.",
+        "Frame 2 makes the contradiction especially visible because the scan projects rightward toward the latch from the rover's rear/right area while its defined front lens faces left. The viewer can infer the intended causal beat, but not a physically convincing continuous left-to-right action.",
+        "The greenhouse, water, planters, steel gate, cool blue-hour palette, mustard rover, cyan energy, and red accent make the subject and story world coherent without captions."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/design-brief.md",
+        "experiments/EXP-0011-storyboard-frame-consistency/assets/reference/continuity-contract.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/prompt.txt",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The camera remains on the same side of the aisle: all three frames preserve the same visible lens/front-left body face, compatible greenhouse depth, and non-reversed gate geography. There is no obvious aisle-axis crossing or fisheye distortion.",
+        "The wide-to-medium-to-medium-wide progression works. Frame 1 gives the rover, aisle, greenhouse, and closed gate spatial context; frame 2 closes in on the rover-latch interaction; frame 3 widens enough to reveal the open portal and Mica's resolved position beyond it.",
+        "Screen direction does not meet the contract. Mica merely changes screen position from left toward right while consistently facing left, so the panels do not show the same left-to-right travel orientation required by the continuity contract.",
+        "The sheet also misses the equal-panel structure. Observed crop heights are 476, 329, and 400 pixels at a common 1226-pixel width, making the establishing frame disproportionately tall and the scan frame unusually compressed. The sequence remains usable, but the declared equal stacked-panel composition is not preserved."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/assets/reference/continuity-contract.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/panel-manifest.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Frame 1 balances the small mustard rover at lower-left against the large closed gate at center-right, directing attention from subject to obstacle while preserving the greenhouse context.",
+        "Frame 2 makes the cyan scan beam and illuminated latch the dominant action connection, with the larger rover remaining immediately recognizable and the closed gate supplying a clear endpoint.",
+        "Frame 3 uses the open gate as a strong frame-within-frame and places Mica in the right half, making the resolved gate state and new position easy to read. Water reflections and foliage remain subordinate throughout.",
+        "The unequal panel heights alter the sheet's visual weight, but individual-frame action hierarchy remains clear enough for concept review."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The native sheet contains exactly three readable horizontal panels and one rover per panel, with clean dark gutters, no captions, panel numbers, speech balloons, people, animals, second vehicle, or blocking crop damage.",
+        "The emergency strip above the gate contains repeated bright segmented marks that resemble tiny illegible text in frames 1 and 3. They are not readable words, but they violate the explicit exclusion of symbols that resemble writing and create an avoidable pseudo-signage artifact.",
+        "Panel heights are materially unequal rather than the requested equal thirds: 476 pixels for frame 1, 329 for frame 2, and 400 for frame 3. This is a native panel-structure failure preserved honestly by the crops, not a crop-script defect.",
+        "The backward-facing rover and rear-origin scan are continuity defects rather than malformed rendering, but they create nontrivial story repair work. The rover, gate, greenhouse structure, water, and repeated mechanical features otherwise remain visually coherent."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/panel-manifest.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "All three panels share a coherent cool blue-gray greenhouse, wet reflective aisle, overgrown planters, rusted painted gate, matte mustard rover, black treads, cyan optical energy, and restrained red gate accent.",
+        "Render density, grounded cinematic perspective, material response, blue-hour ambient light, and detailed concept-art finish remain unusually consistent for one generated contact sheet.",
+        "The red pseudo-lettering and frame-2 omission of the red strip from the close crop weaken exact environmental-contract fidelity, but the underlying location, palette, and lighting remain recognizably continuous.",
+        "The work is visually polished, but the single-sheet result does not demonstrate easy art direction because the specified equal layout and left-to-right body orientation were not controlled."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/design-brief.md",
+        "experiments/EXP-0011-storyboard-frame-consistency/assets/reference/continuity-contract.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "editability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The immutable 1254 x 1254 sheet and three ordered panel crops are immediately usable for concept review and shot-planning discussion, with observed gutters excluded from the individual frames.",
+        "The manifest records native dimensions, opacity, crop boxes, unequal-panel status, file hashes, and zero semantic retouch. All current native and crop hashes match the manifest, and two extraction executions produced zero changed derived files.",
+        "The individual frames are flattened opaque rasters with unequal heights and no subject, environment, scan, gate, or text-artifact layers. Correcting body orientation, scan origin, pseudo-lettering, or equal-panel layout requires regeneration or substantial raster reconstruction.",
+        "Shared-canvas generation preserved useful visual continuity but allocated only 329 to 476 source pixels of vertical resolution per shot, limiting reframing and downstream animation compared with independently rendered production frames."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/run.json",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png",
+        "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/panel-manifest.json"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.99,
+    "summary": "RUN-0011-001 delivers a visually coherent and partly legible silent sequence: closed-gate setup, closed-latch scan, and open-gate resolution appear in the correct top-to-bottom order; the camera remains on one side of the greenhouse aisle; and the wide-to-medium-to-medium-wide progression provides useful spatial rhythm. However, Mica does not truly travel left to right. Its defined circular-lens front face points left in every panel while only its position changes toward the right, and frame 2 compounds the contradiction by projecting the scan toward the right-hand latch from the rover's rear. The native sheet also uses unequal panel heights, and the red emergency strip contains repeated pseudo-lettering. These failures fall below the declared narrative, composition, and artifact gates despite strong subject, environment, palette, hierarchy, and deterministic crop evidence. This advisory recommendation cannot set the human verdict, promote a technique, or advance a capability.",
+    "blocking_failures": [
+      "Mica's visible front/lens face points left in all three frames, so positional change does not satisfy the required continuous left-to-right travel orientation; the scan also projects from the apparent rear toward the right-hand latch.",
+      "The native panel heights are unequal at 476, 329, and 400 pixels rather than three equal horizontal panels.",
+      "The red emergency strip in frames 1 and 3 contains repeated segmented marks that resemble illegible text, contrary to the no-writing-like-symbol constraint."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict, promote a technique, or advance a capability.",
+    "Travel direction and camera-axis continuity are inferred from visible subject faces, aisle landmarks, and frame geography; no top-down blocking diagram, camera transform, or 3D scene is available.",
+    "The antenna-side and tread visibility vary with shot scale and occlusion, so this review does not treat every hidden far-side feature as absent; exact subject-feature consistency requires the companion identity review.",
+    "The emergency-strip marks are visibly text-like but not legible enough to transcribe, so they are classified as pseudo-lettering rather than confirmed words.",
+    "Frame 2's close composition may place the red emergency strip outside the crop; its absence from that crop does not prove the underlying gate landmark changed.",
+    "The hosted image generator exposes no model revision or seed, and one generation cannot establish repeatability of shared-canvas continuity.",
+    "The crops preserve native panel bounds and do not normalize unequal heights; no alternative crop or retouch was created for this advisory review.",
+    "No animatic timing, transition, edit, motion test, director review, accessibility review, or downstream animation handoff was performed.",
+    "Direct generation cost and conventional storyboard labor, revision, and elapsed-time baselines are unavailable, so no speed or cost advantage can be inferred."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0011-storyboard-frame-consistency/experiment.json",
+    "experiments/EXP-0011-storyboard-frame-consistency/design-brief.md",
+    "experiments/EXP-0011-storyboard-frame-consistency/assets/reference/continuity-contract.json",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/prompt.txt",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/run.json",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png",
+    "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/panel-manifest.json",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T08:40:24Z"
+}

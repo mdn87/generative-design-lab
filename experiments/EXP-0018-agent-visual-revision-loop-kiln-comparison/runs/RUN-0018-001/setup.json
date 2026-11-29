@@ -1,0 +1,52 @@
+{
+  "captured_at": "2026-10-13T06:15:08.947318+00:00",
+  "harness": "codex",
+  "version": "codex-cli 0.162.1",
+  "requested_model": "gpt-6-astra",
+  "effort": "max",
+  "workspace": "C:\\Users\\user\\Desktop\\MyDocs\\FusionAI\\.worktrees\\exp0018-audit\\_seeds\\revision-audit-d1bc6f7ae97749fa",
+  "transport": "mcp-stdio",
+  "timeout_seconds_per_session": 300,
+  "expected_echo": {
+    "camera": {
+      "shot": {
+        "eye": [
+          1.25,
+          -2.5,
+          3
+        ],
+        "target": [
+          0,
+          0,
+          50
+        ],
+        "orthographic": true
+      }
+    },
+    "edits": [
+      {
+        "target": "fins",
+        "change": {
+          "count": 48,
+          "note": "literal Ω / \\ path",
+          "optional": null
+        }
+      }
+    ]
+  },
+  "expected_progress": {
+    "revision_ref": "sha256:3a49ad4065d1a27bfc6e42d76a1193e9f7521dd2ac36e54080f555949c0cc841",
+    "open_finding_ids": [
+      "F-a0fde5",
+      "F-6462c2"
+    ],
+    "next_action": "Capture the primary camera view before proposing another revision."
+  },
+  "result_size_ladder_bytes": [
+    1024,
+    8192,
+    32768,
+    131072
+  ],
+  "image_probe_source": "revision_loop_probe.py 0.1.0, equivalent synthetic MCP probe; Kiln not installed"
+}

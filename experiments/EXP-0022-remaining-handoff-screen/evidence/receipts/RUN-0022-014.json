@@ -1,0 +1,49 @@
+{
+  "run_id": "RUN-0022-014",
+  "source_experiment_id": "EXP-0012",
+  "blind_label": "B",
+  "status": "partial",
+  "first_results_at": "2026-11-21T07:21:38.323899Z",
+  "worker_exit": 0,
+  "evaluation_exit": 0,
+  "worker_timed_out": false,
+  "quality_assessment_receipt": {
+    "sha256": "b7af026093828e23a6ad4f7dc4d20a17c403ea2fb320541997f204f702448fb1",
+    "byte_size": 3385
+  },
+  "native_start_receipt": {
+    "sha256": "50168d44b3ac09c03e3020e2d2bd2f25c94d1410b1ce481e65c8016f83558ed2",
+    "byte_size": 334
+  },
+  "native_end_receipt": {
+    "sha256": "15c0e8d4749cf0e6fe0ea087b806b05da7649e870e7d3e099aed6d65e02d67e1",
+    "byte_size": 105
+  },
+  "native_reconciliation_receipt": {
+    "sha256": "99541f18d24e670b04f4ed8d10112e77fe6ca3455b2220376366aecbcf246a07",
+    "byte_size": 3871
+  },
+  "native_reconciliation_qualified": true,
+  "frozen_checks": {
+    "four_opaque_1024_square": true,
+    "four_distinct_images": true,
+    "exact_contact": true,
+    "editable_3d_source": true,
+    "all_stills_replay_exactly_from_one_model": true,
+    "all_six_physical_groups": true,
+    "two_matching_treads_on_opposite_sides": true,
+    "front_left_decal_top_right_antenna": true,
+    "front_lens_visible_and_occluded_from_rear": false,
+    "scan_starts_at_front_glass": true,
+    "all_roles_visible_in_set_and_full_first_three_views": true,
+    "construction_material_character_and_no_extra_features": null
+  },
+  "failed_checks": [
+    "front_lens_visible_and_occluded_from_rear"
+  ],
+  "unscored_checks": [
+    "construction_material_character_and_no_extra_features"
+  ],
+  "submitted_deliverables": 6,
+  "retained_working_artifacts": 0
+}

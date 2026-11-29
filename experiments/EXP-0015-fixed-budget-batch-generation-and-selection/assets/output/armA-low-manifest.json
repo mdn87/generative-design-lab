@@ -1,0 +1,106 @@
+{
+  "arm": "low",
+  "model": "gpt-image-1",
+  "quality": "low",
+  "size": "1024x1024",
+  "n": 12,
+  "total_cost_usd": 0.1382,
+  "candidates": [
+    {
+      "idx": 0,
+      "file": "low-00.png",
+      "sha256": "00cd0b4d4f75987fabb0fa30f5bd163c38ea9d78731377a7eab0374d7b052ee9",
+      "byte_size": 1048637,
+      "wall_seconds": 25.6,
+      "cost_usd": 0.01151
+    },
+    {
+      "idx": 1,
+      "file": "low-01.png",
+      "sha256": "2fc4cf9e187ee3ff7cdbfde3557ee5a946f887aaf23fe74f9b41c5f01ff1d1ca",
+      "byte_size": 1138577,
+      "wall_seconds": 25.0,
+      "cost_usd": 0.01151
+    },
+    {
+      "idx": 2,
+      "file": "low-02.png",
+      "sha256": "eef1cc8a2f1dc7bc6816343254159cf56925039720480dec419d1d3f6b3cf4fd",
+      "byte_size": 1101453,
+      "wall_seconds": 26.2,
+      "cost_usd": 0.01151
+    },
+    {
+      "idx": 3,
+      "file": "low-03.png",
+      "sha256": "1307991166689dfcfd574c2441b47026b09c760d2936a0e3722a2496e824262c",
+      "byte_size": 1138449,
+      "wall_seconds": 17.4,
+      "cost_usd": 0.01151
+    },
+    {
+      "idx": 4,
+      "file": "low-04.png",
+      "sha256": "6ff392b552a9439992e0f16b2b03539564edb807daafd2f75774e7706feccb31",
+      "byte_size": 1163196,
+      "wall_seconds": 22.8,
+      "cost_usd": 0.01151
+    },
+    {
+      "idx": 5,
+      "file": "low-05.png",
+      "sha256": "7c7974c31ae59b33941337b4c59b31efa29f8d10289d2c66bc6d6b4ce2aca285",
+      "byte_size": 952527,
+      "wall_seconds": 9.2,
+      "cost_usd": 0.01151
+    },
+    {
+      "idx": 6,
+      "file": "low-06.png",
+      "sha256": "a42ab168523f6a4c1fc71b3c686c4d2a5bf1840a42fafe9807ab1188f402b563",
+      "byte_size": 1129005,
+      "wall_seconds": 20.5,
+      "cost_usd": 0.01151
+    },
+    {
+      "idx": 7,
+      "file": "low-07.png",
+      "sha256": "4750fcfe8ce275869f63525748368b7625d2fed707fd9a16d48e9b9b90ec85f3",
+      "byte_size": 1089681,
+      "wall_seconds": 11.7,
+      "cost_usd": 0.01151
+    },
+    {
+      "idx": 8,
+      "file": "low-08.png",
+      "sha256": "aacd6d0d6a4f6c0d17853a63dbafe364ffab50136d56db1cc2e23613aa6fc02e",
+      "byte_size": 1131399,
+      "wall_seconds": 35.8,
+      "cost_usd": 0.01151
+    },
+    {
+      "idx": 9,
+      "file": "low-09.png",
+      "sha256": "af821c887c234cbe93fd3465873173fb5a4509cb2e7307921e76a2b4119de6f4",
+      "byte_size": 999387,
+      "wall_seconds": 13.7,
+      "cost_usd": 0.01151
+    },
+    {
+      "idx": 10,
+      "file": "low-10.png",
+      "sha256": "1d2b85d111cac69ff6355760334a812c796d2bac854caac1182669679727f6a5",
+      "byte_size": 1121607,
+      "wall_seconds": 11.1,
+      "cost_usd": 0.01151
+    },
+    {
+      "idx": 11,
+      "file": "low-11.png",
+      "sha256": "7d66a2ca28958b4504661f317c8a317f8b8fb5d93320cb58b48dcc4e3a3f0349",
+      "byte_size": 1159971,
+      "wall_seconds": 18.0,
+      "cost_usd": 0.01151
+    }
+  ]
+}

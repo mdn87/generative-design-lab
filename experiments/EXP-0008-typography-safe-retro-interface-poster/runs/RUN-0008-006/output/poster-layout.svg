@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1536" viewBox="0 0 1024 1536" role="img" aria-labelledby="title desc">
+<title id="title">Signal Noise event poster</title>
+<desc id="desc">Retro interface machine illustration with conventionally composed event typography.</desc>
+<g id="generated-imagery-layer">
+  <image id="generated-background" x="0" y="0" width="1024" height="1536" xlink:href="text-free-background.png" preserveAspectRatio="xMidYMid slice"/>
+</g>
+<g id="headline-surface">
+  <rect x="56" y="48" width="912" height="416" fill="#F4E4C1" stroke="#102D3C" stroke-width="8"/>
+  <rect x="78" y="72" width="18" height="324" fill="#C94B12"/>
+  <rect x="78" y="410" width="868" height="18" fill="#C94B12"/>
+</g>
+<g id="headline-type" fill="#102D3C">
+  <text id="event-name" x="112" y="258" font-family="Arial Narrow, Arial" font-size="126" font-weight="700" letter-spacing="2">SIGNAL / NOISE</text>
+  <text id="event-descriptor" x="124" y="354" font-family="Arial Narrow, Arial" font-size="43" font-weight="700" letter-spacing="5">DESIGN SYSTEMS AFTER DARK</text>
+</g>
+<g id="details-surface">
+  <rect x="56" y="1230" width="912" height="242" fill="#F4E4C1" stroke="#102D3C" stroke-width="8"/>
+  <circle cx="104" cy="1282" r="14" fill="#C94B12"/>
+  <circle cx="104" cy="1376" r="14" fill="#2F6665"/>
+  <rect x="850" y="1268" width="92" height="12" fill="#C94B12"/>
+  <rect x="850" y="1362" width="92" height="12" fill="#2F6665"/>
+</g>
+<g id="details-type" fill="#102D3C">
+  <text id="event-time" x="142" y="1312" font-family="Arial Black, Arial" font-size="58" font-weight="900" letter-spacing="3">OCT 17 · 7 PM</text>
+  <text id="event-venue" x="142" y="1410" font-family="Arial Narrow, Arial" font-size="52" font-weight="700" letter-spacing="4">ORBIT HALL · DETROIT</text>
+</g>
+</svg>

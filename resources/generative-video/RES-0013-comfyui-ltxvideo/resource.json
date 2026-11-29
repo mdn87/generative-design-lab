@@ -1,0 +1,69 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0013",
+  "name": "ComfyUI-LTXVideo",
+  "category": "generative-video",
+  "resource_type": "open-source-integration",
+  "status": "planned-test",
+  "summary": "Official custom nodes and workflow examples extending ComfyUI support for LTX video models.",
+  "roles": [
+    "workflow-pack",
+    "comfyui-integration",
+    "reproducibility-source"
+  ],
+  "modalities": [
+    "video",
+    "audio"
+  ],
+  "access": {
+    "delivery": [
+      "custom-nodes",
+      "workflow-json",
+      "source-code"
+    ],
+    "commercial_model": "open-source",
+    "local_execution": true,
+    "api_available": false
+  },
+  "licensing": {
+    "classification": "community-license",
+    "code_license": "Repository license must be reviewed with LTX model terms",
+    "model_license": "LTX version-specific",
+    "asset_license": "Example inputs may differ",
+    "requires_review": true,
+    "notes": "Pin commit, workflow file, and model version together."
+  },
+  "links": [
+    {
+      "label": "Official repository",
+      "url": "https://github.com/Lightricks/ComfyUI-LTXVideo",
+      "kind": "repository"
+    },
+    {
+      "label": "ComfyUI LTX-2.5 workflows",
+      "url": "https://docs.comfy.org/tutorials/video/ltx/ltx-2-5",
+      "kind": "docs"
+    }
+  ],
+  "candidate_use_cases": [
+    "Baseline official workflow before testing community variants.",
+    "Capture node graph and environment evidence."
+  ],
+  "known_risks": [
+    "Community reports indicate default and official workflows can diverge materially.",
+    "Moving nodes and model versions can silently change behavior."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "audio",
+    "generative-video",
+    "open-source-integration",
+    "video"
+  ]
+}

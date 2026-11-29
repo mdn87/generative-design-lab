@@ -1,0 +1,192 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0006",
+  "title": "Editable Corporate Utility Component Reconstruction",
+  "slug": "editable-corporate-utility-component-reconstruction",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Can a shared code-native SVG component system reconstruct the EXP-0005 two-asset family while enforcing exclusions and producing an editable, reproducible handoff?",
+  "design_problem": "Replace the flattened EXP-0005 raster pair with reusable deterministic SVG components that preserve the successful Corporate Utility family cues and eliminate people, gradients, and uncontrolled rendering drift.",
+  "intended_deliverable": "Two editable square SVG assets, shared generator source, rendered previews, hashes, timing, and independent advisory review.",
+  "hypothesis": "A shared token and component system will preserve palette, form language, hierarchy, and exclusions across both subjects while producing a more editable handoff than reference-conditioned raster generation.",
+  "baseline": {
+    "type": "previous_best",
+    "description": "Use the strongest EXP-0005 raster pair as the visual baseline: RUN-0005-001 service health plus reference-conditioned RUN-0005-003 coordinated response.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "The raster pair passed advisory style control as one family, but RUN-0005-003 retained prohibited person-like glyphs and tonal gradients. Both artifacts were flattened PNGs without reusable components."
+    },
+    "artifact_refs": [
+      {
+        "role": "service-health-visual-baseline",
+        "path": "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "media_type": "image/png",
+        "status": "external",
+        "sha256": "0f111b26bbd69557ef1f28dc02475bc855548a7d6bd20a9d0386604bcddb6cd6",
+        "external_location": "Local experiment workspace; generated synthetic asset is retained outside git by default.",
+        "byte_size": 903289,
+        "notes": "Opaque 1254 x 1254 raster anchor."
+      },
+      {
+        "role": "coordinated-response-visual-baseline",
+        "path": "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-003/output/reference-conditioned-response.png",
+        "media_type": "image/png",
+        "status": "external",
+        "sha256": "1297d31a9c4b333c25e1a4014914f2871c4c9dd3b656163d094547c87219c12e",
+        "external_location": "Local experiment workspace; generated synthetic asset is retained outside git by default.",
+        "byte_size": 975810,
+        "notes": "Opaque 1254 x 1254 reference-conditioned raster."
+      }
+    ],
+    "notes": "The comparison evaluates control, editability, reproducibility, and handoff. It does not compare manual illustration time because no conventional measured baseline exists."
+  },
+  "constraints": [
+    "Generate both assets from one shared Python source file and one shared semantic token set.",
+    "Use editable SVG primitives and named groups; do not embed raster images, fonts, scripts, filters, gradients, masks, or external resources.",
+    "Use an opaque warm off-white background, deep navy structure, teal success, amber attention, pale-blue supporting surfaces, medium radii, comfortable spacing, and simple offset shadows in both assets.",
+    "Represent team nodes with nonhuman abstract circles and dots; do not use heads, torsos, faces, bodies, portraits, text, numbers, logos, devices, or watermarks.",
+    "Keep both canvases square at 1254 x 1254 with generous safe margins and comparable visual density.",
+    "Preserve the service-health and coordinated-response communication subjects while avoiding literal pixel tracing of the raster baselines.",
+    "Record generator, manifest, output, preview, timing, and hash evidence."
+  ],
+  "variables": {
+    "independent": [
+      "Production representation: flattened reference-conditioned raster versus deterministic shared-token SVG component system."
+    ],
+    "controlled": [
+      "Two communication subjects",
+      "SD-0002 style contract snapshot",
+      "Semantic palette roles",
+      "Square canvas dimensions",
+      "Hierarchy and safe-margin goals",
+      "No-people and no-gradient exclusions",
+      "Evaluation rubric"
+    ],
+    "dependent": [
+      "Cross-asset family consistency",
+      "Subject legibility",
+      "Exclusion compliance",
+      "Structural editability",
+      "Reproducibility",
+      "Generation and render timing",
+      "Advisory production recommendation"
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "The two outputs communicate service health and coordinated response without visible text.",
+      "category": "intent_match",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Independent advisory reviewers identify each intended subject and score intent match at least 3 out of 4.",
+      "evidence_needed": "Both rendered previews, SVG sources, and design brief.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "Both outputs use one materially consistent palette, stroke, radius, shadow, spacing, abstraction, and density system.",
+      "category": "brand",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Reviewers judge the pair as one family and the manifest shows one shared token set.",
+      "evidence_needed": "Side-by-side previews, SVG source, and component manifest.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "Both outputs comply with the no-people, no-text, no-gradient, no-raster, and no-external-resource exclusions.",
+      "category": "defects",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "No prohibited visible subject and automated SVG inspection finds no image, text, linearGradient, radialGradient, filter, script, or external href element.",
+      "evidence_needed": "Rendered previews, SVG element inspection, and generator source.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "Both assets are structurally editable and share named reusable components and semantic tokens.",
+      "category": "editability",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Each SVG contains named groups and primitive paths/shapes, and both are generated from one source and manifest without embedded rasters.",
+      "evidence_needed": "SVG files, generator source, manifest, and advisory handoff review.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "The workflow is deterministic and reproducible from repository-tracked source.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "automated_metric",
+      "threshold": "Two consecutive generator executions produce identical output hashes and all records validate.",
+      "evidence_needed": "Repeated execution hashes, run record, generator hash, output hashes, and repository validation.",
+      "weight": null
+    },
+    {
+      "id": "C06",
+      "description": "Generation and preview rendering complete locally without paid services or manual artifact editing.",
+      "category": "cost_latency",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Direct cost is zero, generator execution is measured, and manual post-generation interventions are zero.",
+      "evidence_needed": "Run timing, cost, environment, and intervention records.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0004",
+    "CAP-0010"
+  ],
+  "style_direction_ids": [
+    "SD-0002"
+  ],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "immutable-style-contract-snapshot",
+      "path": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/assets/reference/SD-0002-v0.2.1.snapshot.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "7a5a211cfd32fcd928c0ef89c8bf017a12a8b358c5704fb8e369eb1a12ffb4c5",
+      "external_location": null,
+      "byte_size": 2010,
+      "notes": "Immutable snapshot captured before linking EXP-0006 to the live style-direction record."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Shared-token deterministic SVG component reconstruction",
+      "changed_variable": "Production representation and handoff",
+      "purpose": "Test whether one code-native component system resolves EXP-0005 family, exclusion, and editability failures."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "A single semantic token set and reusable component vocabulary held palette, radius, shadow, stroke, spacing, abstraction, and density consistently across two distinct communication subjects.",
+    "Code-native reconstruction eliminated the prohibited people, gradients, embedded rasters, and external resources that remained in the strongest EXP-0005 raster pair.",
+    "Named SVG groups and primitive shapes materially improved handoff over flattened PNG outputs; family-wide changes remain generator-driven because emitted SVGs contain resolved color values rather than shared CSS variables.",
+    "Two consecutive complete executions reproduced identical generator outputs and rendered previews in 0.5065228 seconds at zero direct cost.",
+    "Advisory reviewers found nonblocking polish limits: generic mechanical character, slightly top-heavy service-health spacing, a stepped response arrow, and team nodes that can read as network/share symbols.",
+    "No capability or style direction advances without a human judgment; the cross-review consensus is advisory evidence only."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0006-editable-corporate-utility-component-reconstruction/conclusion.md",
+  "next_action": "Test the tracked SVGs in at least one production vector editor, refine the spacing, arrow, and abstract-node semantics through shared generator changes, and measure the resulting finishing effort without changing human-owned status fields.",
+  "tags": [
+    "brand-system",
+    "svg",
+    "component-system",
+    "production-handoff",
+    "deterministic",
+    "autonomous-cross-review"
+  ]
+}

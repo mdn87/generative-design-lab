@@ -1,0 +1,167 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0019",
+  "title": "Token use for the Hi3D gryphon slicer task with a written handoff or a TORC capsule",
+  "slug": "torc-handoff-token-usage",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-11-20",
+  "updated_at": "2026-11-21",
+  "question": "Does a fresh Codex worker spend fewer total input and output tokens completing the same gryphon slicer task when it receives a verified TORC capsule in place of the project's ordinary written handoff?",
+  "design_problem": "Turn the Hi3D gryphon from RUN-0017-019 into a smaller figure at its frozen scale and establish whether a desktop slicer produces usable toolpaths.",
+  "intended_deliverable": "Two independently reproducible mesh and slicer evidence packets, one blinded quality assessment per packet, and a paired Tuan usage comparison with its coverage.",
+  "hypothesis": "A receiver-specific summary may reduce repeated investigation enough to offset the cost of preparing and reading it. The short ordinary handoff could also be cheaper.",
+  "baseline": {
+    "type": "previous_best",
+    "description": "Fresh Codex worker receives the existing plain-text project handoff and the common work order.",
+    "measured": true,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": 5.6726,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "The ordinary worker passed all four blinded checks, reopened the original note once and corrected its first G-code checker. Elapsed time covers the worker only."
+    },
+    "artifact_refs": [
+      {
+        "role": "ordinary-project-handoff",
+        "path": null,
+        "media_type": "text/markdown",
+        "status": "external",
+        "sha256": "b4d1a2c3163e5487057a2eb0e3bf65a676bb1b403b22efa169455f3fd2985dbc",
+        "external_location": "Private Codex handoff archive for this workspace, selected by SHA-256.",
+        "byte_size": 1859,
+        "notes": "Ordinary session handoff saved at 2026-11-21T02:53:27Z. This exact revision also supplies the treatment's source facts."
+      }
+    ],
+    "notes": "The prior handoff fixes the source context for both arms. Its historical preparation predates the measured pair. Charge any study-specific preparation to the arm that requires it."
+  },
+  "constraints": [
+    "Use local copies of the private source mesh. End the job at offline slicer export.",
+    "One ordinary worker and one TORC worker per matched pair, on the same host. Pair 02 repeats the frozen pair at Matt's request with the launch order reversed. The study owner handles shared records and scoring.",
+    "Matt owns the human verdict. EXP-0017 retains its independent, conditional verdict."
+  ],
+  "variables": {
+    "independent": [
+      "Each fresh worker receives either the ordinary handoff or a verified TORC capsule derived from that same note."
+    ],
+    "controlled": [
+      "Worker brief, input bytes, base revision, model and reasoning effort, role, tool permissions and initial history.",
+      "Blender and OrcaSlicer builds, profile chain, scale and face targets, time allowance, worker count, and scoring."
+    ],
+    "dependent": [
+      "End-to-end input plus output tokens per arm, with preparation and retries accounted for.",
+      "Input, cached input, output, reasoning output, evidence rereads, elapsed time, mesh quality, slicer disposition and accounting coverage."
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "measured",
+      "description": "The two independent workers receive the frozen assignment and the intended context.",
+      "threshold": "Each worker's recorded initial input matches its assigned handoff and common brief. Both runtimes and grants match the manifest. The capsule verifies against the original carry hash, and neither worker receives the other arm's private material.",
+      "evidence_needed": "Controller manifest, source passages and omissions mapped against the brief, receiver-side payload hashes, TORC verification and observed evidence rereads."
+    },
+    {
+      "id": "C02",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "hybrid",
+      "description": "Both workers deliver a reproducible decimation of the original gryphon at the requested size.",
+      "threshold": "The source hash matches, each STL has 95,000 to 105,000 triangles and a 55.3 ± 0.1 mm longest axis, and the blinded verifier reproduces the declared transformation.",
+      "evidence_needed": "Source and output hashes, recipe and QA measurements for the independent replay."
+    },
+    {
+      "id": "C03",
+      "category": "handoff",
+      "required_gate": true,
+      "method": "hybrid",
+      "description": "The two files yield comparable slicer outcomes under the frozen profile.",
+      "threshold": "For a usable-slice claim, both exports contain positive model extrusion across at least two layers. Record warnings, observed repairs and any intervention for every attempt.",
+      "evidence_needed": "Raw reports, profile hashes, toolpath inspection and independent replay."
+    },
+    {
+      "id": "C04",
+      "category": "cost_latency",
+      "required_gate": true,
+      "method": "measured",
+      "description": "The usage result can be attributed to either arm or to measured common work.",
+      "threshold": "Reconcile every in-scope model call once to native counters. A valid pair with at least 10% fewer total tokens including allocated overhead, both artifacts passing and equivalent intervention warrants replication of the savings result.",
+      "evidence_needed": "Worker calibration receipts, Tuan usage by session and call, native counter reconciliation, setup allocation, interventions by arm, failure list and signed endpoint calculation."
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0011"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "source-mesh",
+      "path": null,
+      "media_type": "model/gltf-binary",
+      "status": "external",
+      "sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+      "external_location": ".vol/out/hi3d/gryphon/mesh.glb",
+      "byte_size": 60661236,
+      "notes": "Private local output from RUN-0017-019."
+    },
+    {
+      "role": "scale-target",
+      "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/assets/input/scale-target.txt",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "a3751e185ebc1c0a67304152ba7e7092db2f4755827bdefcfe276b211386e314",
+      "notes": "BM-0002 supplies the figure-only scale."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Ordinary written handoff",
+      "changed_variable": "Unmodified archived handoff",
+      "purpose": "Measure the existing session-start practice on the full two-step task."
+    },
+    {
+      "sequence": 2,
+      "method": "TORC capsule",
+      "changed_variable": "Verified receiver-specific projection from the same handoff",
+      "purpose": "Measure token use and work quality for the same full task."
+    },
+    {
+      "sequence": 3,
+      "method": "Ordinary written handoff",
+      "changed_variable": "Unmodified archived handoff",
+      "purpose": "Repeat the frozen gryphon assignment with a fresh worker and reverse the pair's native launch order."
+    },
+    {
+      "sequence": 4,
+      "method": "TORC capsule",
+      "changed_variable": "Verified receiver-specific projection from the same handoff",
+      "purpose": "Repeat the frozen gryphon assignment with a fresh worker and reverse the pair's native launch order."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [
+    "Both calibration cubes produced positive model extrusion on 100 layers with identical effective settings. A real write/read check identified a read-only native worker profile before either measured attempt.",
+    "Both verified handoffs produced reproducible 100,000-triangle meshes and slices with 201 extruding layers. Both workers also reread the ordinary source note.",
+    "This pair used 488,202 fewer end-to-end tokens with TORC, a 14.01% reduction. The ordinary worker retried a G-code checker, and one pair cannot isolate the effect of the handoff.",
+    "Matt judged pair 01 a visual tie after the first comparison. That verdict applies to the two gryphons.",
+    "Both reverse-order workers passed all four blinded checks and both corrected their own G-code inspector once. Neither needed a mesh or slicer retry. On future runs the independent inspector should accept leading-decimal values and carry the active feature across layers.",
+    "The reverse-order replication did not reach the prespecified 10% end-to-end reduction. One launcher correction increased the start gap to 73.11 seconds. Use the verified native start-event reader for later comparisons. See the paired accounting record for the signed result.",
+    "Matt also judged pair 02 a visual tie. Across the two runs of this gryphon per method, the ordinary handoff used 6,896,143 end-to-end tokens and TORC used 6,344,034. The saving was 552,109 tokens (8.01%), with 14.01% in pair 01 and 1.87% in the reverse-order pair."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0019-torc-handoff-token-usage/conclusion.md",
+  "next_action": "Both pair-level visual reviews are recorded. Stop further gryphon replications under the 10% rule. The experiment-wide workflow verdict remains Matt's decision.",
+  "tags": [
+    "paired-pilot",
+    "token-accounting",
+    "handoff",
+    "mesh-decimation",
+    "slicer"
+  ]
+}

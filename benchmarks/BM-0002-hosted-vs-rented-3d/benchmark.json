@@ -1,0 +1,111 @@
+{
+  "record_type": "benchmark",
+  "schema_version": "1.0.0",
+  "id": "BM-0002",
+  "title": "Hosted Service Versus Rented-GPU Image-to-3D",
+  "slug": "hosted-vs-rented-3d",
+  "version": "0.2.1",
+  "status": "retired",
+  "design_problem": "From one reference image and scale target, decide when a 3D asset should come from a hosted service versus open-weight models on a rented NVIDIA GPU, separating model quality from infrastructure overhead.",
+  "capability_ids": [
+    "CAP-0012"
+  ],
+  "fixed_inputs": [
+    {
+      "role": "reference-image",
+      "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/assets/input/benchmark-subject.png",
+      "media_type": "image/png",
+      "status": "redacted",
+      "sha256": "abc33b635acfaba5d630d3e7bb3afcd463c210c07e93e60b4c80e6821fc67a91",
+      "external_location": null,
+      "byte_size": 421933,
+      "notes": "Frozen 2026-10-09. Hero Forge gryphon render (gryphon.png, sha256 2d987aba8f6dc9e6a923bf7718e169da07d28cc1f66c816eaef668abfabf3c3e) with the background removed by Hunyuan3D's bundled rembg (u2net) so every arm receives the same RGBA silhouette. 876x1191 RGBA. The display base was removed with the background; figure only. Left out of the public repository on 2026-11-28. The file derives from Hero Forge models and no right to redistribute it is recorded. The hash is kept."
+    },
+    {
+      "role": "scale-target",
+      "path": "experiments/EXP-0017-hosted-vs-rented-gpu-3d-benchmark/assets/input/scale-target.txt",
+      "media_type": "text/plain",
+      "status": "available",
+      "sha256": "a3751e185ebc1c0a67304152ba7e7092db2f4755827bdefcfe276b211386e314",
+      "external_location": null,
+      "byte_size": 277,
+      "notes": "55.3 mm longest axis, taken from the ground-truth STL bounding box."
+    }
+  ],
+  "baseline": {
+    "type": "previous_best",
+    "reference_experiment_id": "EXP-0017",
+    "notes": "The SPAR3D 24GB reconstruction arm is the inexpensive reference the other arms must beat on usable geometry."
+  },
+  "protocol": {
+    "steps": [
+      "Freeze one reference image and a scale target; hash the input.",
+      "Run SPAR3D on a 24GB rented GPU as the inexpensive reconstruction baseline.",
+      "Run one hosted quality arm (Hi3D or Meshy) on the same input.",
+      "Run Hunyuan3D 2.1 on a 48GB rented GPU.",
+      "Run TRELLIS.2 on the same 48GB GPU class in a separate container.",
+      "Import each immutable manifest with scripts/import_runner_manifest.py.",
+      "Run scripts/mesh_qa.py on every output for the objective geometry gates.",
+      "Score each arm with RUBRIC-3D-RECON and record cost, latency, and reproducibility.",
+      "Record a final human verdict and benchmark activation decision."
+    ],
+    "fixed_conditions": [
+      "Reference image and scale target",
+      "Evaluation rubric (RUBRIC-3D-RECON)",
+      "GPU class within each server profile (24GB reconstruction, 48GB high-quality)",
+      "Downstream Blender and slicer validation steps"
+    ],
+    "allowed_variations": [
+      "Generation path: hosted service versus open-weight model",
+      "Model and weight revision",
+      "Container image and GPU rental provider",
+      "One declared refinement variable per iteration"
+    ],
+    "required_evidence": [
+      "Input image and scale-target hash",
+      "Per-arm manifest with model revision, container digest, GPU identity, timing, and cost",
+      "Mesh QA report per output (manifold, components, bbox/scale, UV)",
+      "Rendered comparison views at matched camera angles",
+      "Slicer import result and cleanup actions",
+      "Human evaluation and final verdict",
+      "Measured geometry fidelity (scripts/mesh_compare.py) against the ground-truth STL: experiments/_hero-forge-examples/Hero_Forge_Gryphon_Plain/1_Unnamed.stl (gitignored, local), sha256 e1c045b8f1d9302c657cbe163cad5cf0447fe7a451fc1ac3b80cc9b95754a94b, 28599484 bytes (figure only; 571,988 faces). Hero Forge export of the same gryphon; grader for scripts/mesh_compare.py (measured geometry fidelity). 571,988 faces, not watertight as exported. Base STL 2_Unnamed.stl sha256 cd8e59f042718e1ff20e98e0d4d51f9b3f3c84a41496a8b6f90c321dadfc4279 is kept but not used since the frozen input has no base."
+    ]
+  },
+  "rubric_ids": [
+    "RUBRIC-3D-RECON",
+    "RUBRIC-PRODUCTION"
+  ],
+  "comparison_policy": "Do not compare runs as benchmark results until the reference input and scale target are frozen and hashed and the container images are built. Required manifold and fabrication gates take precedence over surface aesthetics. LTX and video are out of scope; they get a separate benchmark.",
+  "rerun_triggers": [
+    "A new hosted 3D service or open-weight model claims better geometry or PBR.",
+    "A pinned container image or weight revision changes materially.",
+    "The rented-GPU provider, region, or pricing changes enough to affect the cost verdict.",
+    "The technique reaches its scheduled retention review."
+  ],
+  "change_log": [
+    {
+      "date": "2026-08-24",
+      "version": "0.1.0",
+      "change": "Seeded draft protocol, placeholder input, and RUBRIC-3D-RECON linkage for EXP-0017.",
+      "comparability_impact": "none"
+    },
+    {
+      "date": "2026-10-09",
+      "version": "0.2.0",
+      "change": "Froze the reference image (Hero Forge gryphon cutout), scale target (55.3 mm), and ground-truth STL hash; benchmark activated.",
+      "comparability_impact": "none"
+    },
+    {
+      "date": "2026-11-28",
+      "version": "0.2.1",
+      "change": "Retired for publication: the frozen reference image derives from a Hero Forge model and was left out of the public repository, so the benchmark no longer has a committed fixed input. The hash is kept.",
+      "comparability_impact": "none"
+    }
+  ],
+  "tags": [
+    "3d",
+    "hosted-vs-rented",
+    "reconstruction",
+    "infrastructure"
+  ]
+}

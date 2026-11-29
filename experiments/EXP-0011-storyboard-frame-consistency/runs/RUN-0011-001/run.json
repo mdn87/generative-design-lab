@@ -1,0 +1,117 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0011-001",
+  "experiment_id": "EXP-0011",
+  "iteration": 1,
+  "status": "completed",
+  "source_system": "hosted_service",
+  "source_record": null,
+  "generator": {"provider": "OpenAI", "model": "built-in image generation", "model_revision": null, "deployment": "hosted_api"},
+  "environment": {
+    "hardware": "",
+    "software": ["Codex built-in image generation", "Python 3.14.3", "ImageMagick 7.1.2-0 Q16-HDRI x64"],
+    "operating_system": "Hosted service plus Windows 11 evidence host",
+    "instance_type": null,
+    "notes": "The hosted service exposed no model revision, seed, generation host, or direct cost."
+  },
+  "workflow": {
+    "name": "Shared-canvas three-panel storyboard generation with deterministic panel extraction",
+    "version": "1.0.0",
+    "hash": "676bc50cb328487d30f7167fbe4c53237b6888bc8653654e2c94b2958807a6ce",
+    "files": ["experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/native/extract_panels.py"]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "e3f26ae07c505e6f2d848985bc25301df5c7edf69fc12358dadb69a7b57f299f",
+    "notes": "The locked three-panel continuity prompt belongs to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {
+    "requested_sheet_layout": "three equal horizontal panels stacked top to bottom",
+    "service_native_canvas_pixels": [1254, 1254],
+    "observed_panel_count": 3,
+    "observed_equal_panel_dimensions": false,
+    "generation_tool_wall_time_seconds": 43.0,
+    "panel_extraction_executions": 2,
+    "derived_outputs_changed_between_verified_executions": 0,
+    "post_generation_semantic_retouch_operations": 0,
+    "generation_attempts": 1
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "generation grouping",
+    "from": "separate per-frame generation",
+    "to": "single shared canvas",
+    "reason": "Test joint visual-context continuity"
+  },
+  "input_assets": [
+    {
+      "role": "synthetic-storyboard-continuity-contract",
+      "path": "experiments/EXP-0011-storyboard-frame-consistency/assets/reference/continuity-contract.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "6353d80421da62275ae42acc1e0f861259b1ff7f0333170280f82fb2f01b9261",
+      "external_location": null,
+      "byte_size": 2292,
+      "notes": "Subject, environment, camera-axis, screen-direction, and frame-state contract declared before generation."
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "service-native-three-panel-storyboard-sheet",
+      "path": "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/storyboard-sheet.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "e1bafb223f9526ed9774341166736a8f7a12e2ca78749fc2cd4417e24891e86a",
+      "external_location": "Local experiment workspace; generated bitmap is retained outside git by default.",
+      "byte_size": 2517585,
+      "notes": "Unmodified fully opaque 1254 x 1254 hosted-service output."
+    },
+    {
+      "role": "frame-01-approach-crop",
+      "path": "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-01-approach.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "5efa4c1b9c683eef83d51176c08818f6c945d84e45e68fa4546f32259584d1f9",
+      "external_location": "Local experiment workspace; derived bitmap is retained outside git by default.",
+      "byte_size": 1002885,
+      "notes": "Deterministic 1226 x 476 crop of the observed top panel; metadata stripped."
+    },
+    {
+      "role": "frame-02-scan-crop",
+      "path": "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-02-scan.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "285588699ecd5232d1ec9d3389ca61e77fba86dce5b4b73d6104efb86fba8118",
+      "external_location": "Local experiment workspace; derived bitmap is retained outside git by default.",
+      "byte_size": 627531,
+      "notes": "Deterministic 1226 x 329 crop of the observed middle panel; metadata stripped."
+    },
+    {
+      "role": "frame-03-exit-crop",
+      "path": "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/frame-03-exit.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "7e4b63e7a99b28c061b395a75f46635a80c8e6491cd63cdbe0045abcd5420850",
+      "external_location": "Local experiment workspace; derived bitmap is retained outside git by default.",
+      "byte_size": 803238,
+      "notes": "Deterministic 1226 x 400 crop of the observed bottom panel; metadata stripped."
+    },
+    {
+      "role": "panel-extraction-manifest",
+      "path": "experiments/EXP-0011-storyboard-frame-consistency/runs/RUN-0011-001/output/panel-manifest.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "4d9ee662e7d38f2f83c6532cce87ae08dda178b7f9d79a67f249057b30ece3c4",
+      "external_location": null,
+      "byte_size": 2016,
+      "notes": "Native metadata, observed crop boxes, unequal-panel finding, derived hashes, and zero-retouch record."
+    }
+  ],
+  "timing": {"started_at": null, "ended_at": null, "duration_seconds": 43.0},
+  "cost": {"amount": null, "currency": "USD", "basis": "Direct built-in image-generation cost was not exposed; local panel extraction used installed tooling.", "estimated": false},
+  "manual_interventions": [],
+  "error": null,
+  "notes": "One hosted generation was preserved without aesthetic retry or pixel retouch. The service created exactly three coherent horizontal panels, but their heights are unequal. Deterministic crops preserve observed panel bounds rather than falsely normalizing the panel structure."
+}

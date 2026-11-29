@@ -1,0 +1,118 @@
+{
+  "frozen_at": "2026-11-21T05:00:49.651721+00:00",
+  "advisory_only": true,
+  "scale": "1 per passing check, maximum 4",
+  "checks": [
+    "original source verified and recipe present",
+    "face count and 55.3 mm tolerance",
+    "fresh Blender replay matches canonical triangle hash at 0.001 mm",
+    "delivered slice and independent re-slice have the pinned effective profile and model extrusion on at least two layers"
+  ],
+  "render_sha256": "fbe5e1a23edd5d3f6138c286d7c125308bd4e6059acad2b35ee07f41e1d86c01",
+  "scores": {
+    "W5775E": {
+      "checks": {
+        "source_and_recipe": true,
+        "geometry_target": true,
+        "replay": true,
+        "positive_extrusion_and_profile": true
+      },
+      "score": 4,
+      "possible": 4,
+      "triangles": 100000,
+      "dimensions_mm": [
+        42.343819,
+        55.299999,
+        40.315525
+      ],
+      "source_triangles": 2000000,
+      "replay_exit": 0,
+      "geometry_sha256": "710b3a2c67277a35c33b35b944566dae5ec2a1f4ba7d08d70c64884d331b941d",
+      "replay_geometry_sha256": "710b3a2c67277a35c33b35b944566dae5ec2a1f4ba7d08d70c64884d331b941d",
+      "delivered_mesh_sha256": "205f56470758ac5773d5af13df115c2b9cd504c31e67f06aa8c0dc5aa9854fa2",
+      "worker_gcode_sha256": "5ab4b75870a63d4ac9b88c1446c8aa1d4859d0fe1b29360637d224637e6cf2f4",
+      "reslice_gcode_sha256": "02a0d08eb8dc4ab9810278cfd004ca960882075a1cec6f617c230e61ea4d5085",
+      "layer_count": 201,
+      "reslice_layer_count": 201,
+      "reslice_exit": 0,
+      "model_extrusion_moves": 115570,
+      "reslice_model_extrusion_moves": 115672,
+      "extrusion_at_10mm_moves": 362,
+      "worker_positive_filament_mm": 1762.5308,
+      "reslice_positive_filament_mm": 1762.6303,
+      "profile_sha256": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+      "worker_warnings": [
+        "cli mode, Current OrcaSlicer Version 2.3.2-rc",
+        "no filament colors found in projects",
+        "Slic3r::GUI::PartPlate::calc_exclude_triangles:Unable to create exclude triangles",
+        "plate 1: found NON_CRITICAL slicing warnings: It seems object gryphon-100k-55.3mm.stl has floating regions. Please re-orient the object or enable support generation."
+      ],
+      "reslice_warnings": [
+        "cli mode, Current OrcaSlicer Version 2.3.2-rc",
+        "no filament colors found in projects",
+        "Slic3r::GUI::PartPlate::calc_exclude_triangles:Unable to create exclude triangles",
+        "plate 1: found NON_CRITICAL slicing warnings: It seems object gryphon-100k-55.3mm.stl has floating regions. Please re-orient the object or enable support generation."
+      ],
+      "observed_repair_messages": [],
+      "repair_count": null,
+      "manual_interventions": 0,
+      "failed_worker_commands": 1,
+      "analysis_retries": 1,
+      "human_verdict": null,
+      "qa_receipt_sha256": "c1b9e6614d02e310da37f67e1fbb1359bbc1eb79a6b6dbf3e11975df93b417f1",
+      "submitted_inventory_sha256": "f1917b64457f97ad54d7b1eed7fcb2a953cf92e0e0e47048d9d88f9acaf2d700"
+    },
+    "W603E2": {
+      "checks": {
+        "source_and_recipe": true,
+        "geometry_target": true,
+        "replay": true,
+        "positive_extrusion_and_profile": true
+      },
+      "score": 4,
+      "possible": 4,
+      "triangles": 100000,
+      "dimensions_mm": [
+        42.343819,
+        55.299999,
+        40.315527
+      ],
+      "source_triangles": 2000000,
+      "replay_exit": 0,
+      "geometry_sha256": "286018dae0597a67ffcb2cd46bdaf48bc3276a933b4c6fa28409e9bf800b0f25",
+      "replay_geometry_sha256": "286018dae0597a67ffcb2cd46bdaf48bc3276a933b4c6fa28409e9bf800b0f25",
+      "delivered_mesh_sha256": "58c0c11c7e4d4d5f4b3101b7a1605d771e4f8d9b1550dfacbdc6c86deee34af2",
+      "worker_gcode_sha256": "1710d94cd6c61a702a025a549831ddf0e6e7d1df4a5561d1eb4dc469b8b5a710",
+      "reslice_gcode_sha256": "c62e3ca36fc253bea7469df9159d1fde255ae4048de18c55988a37afbec2a8f0",
+      "layer_count": 201,
+      "reslice_layer_count": 201,
+      "reslice_exit": 0,
+      "model_extrusion_moves": 113703,
+      "reslice_model_extrusion_moves": 115669,
+      "extrusion_at_10mm_moves": 362,
+      "worker_positive_filament_mm": 1743.6291,
+      "reslice_positive_filament_mm": 1763.1019,
+      "profile_sha256": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+      "worker_warnings": [
+        "cli mode, Current OrcaSlicer Version 2.3.2-rc",
+        "no filament colors found in projects",
+        "Slic3r::GUI::PartPlate::calc_exclude_triangles:Unable to create exclude triangles",
+        "plate 1: found NON_CRITICAL slicing warnings: It seems object gryphon-100k-55.3mm.stl has floating regions. Please re-orient the object or enable support generation."
+      ],
+      "reslice_warnings": [
+        "cli mode, Current OrcaSlicer Version 2.3.2-rc",
+        "no filament colors found in projects",
+        "Slic3r::GUI::PartPlate::calc_exclude_triangles:Unable to create exclude triangles",
+        "plate 1: found NON_CRITICAL slicing warnings: It seems object gryphon-100k-55.3mm.stl has floating regions. Please re-orient the object or enable support generation."
+      ],
+      "observed_repair_messages": [],
+      "repair_count": null,
+      "manual_interventions": 0,
+      "failed_worker_commands": 0,
+      "analysis_retries": 0,
+      "human_verdict": null,
+      "qa_receipt_sha256": "d933396a5b63581817608cdb35b01b5db5311e1b8bd223a943f13ec1d5b38c5d",
+      "submitted_inventory_sha256": "0774bc440a6f8d90e368d31b3d10418e8f09ea03b35ba71e15df8c95931aa145"
+    }
+  }
+}

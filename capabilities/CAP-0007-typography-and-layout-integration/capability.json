@@ -1,0 +1,33 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0007",
+  "name": "Typography and Layout Integration",
+  "slug": "typography-and-layout-integration",
+  "track": "production",
+  "status": "unseen",
+  "description": "Use generative imagery without surrendering typographic quality, hierarchy, or editability.",
+  "success_definition": "A final layout uses controlled human-set typography and generated imagery without text artifacts or reconstruction.",
+  "prerequisite_ids": [
+    "CAP-0002",
+    "CAP-0006"
+  ],
+  "evidence": {
+    "experiment_ids": [
+      "EXP-0008"
+    ],
+    "benchmark_ids": [],
+    "notes": "EXP-0008 provides advisory evidence that generated imagery and exact editable SVG typography can coexist without visible text artifacts after semantic protected-zone correction. Status and confidence remain unchanged because a human has not confirmed the result and downstream application import remains untested."
+  },
+  "confidence": 0.0,
+  "last_practiced": null,
+  "next_review": null,
+  "gaps": [
+    "A human has not confirmed the typography, hierarchy, or production usefulness.",
+    "The two-file SVG-plus-PNG handoff has not been imported into a browser, design application, PDF, or print workflow.",
+    "The generated placement correction and typography workflow have been tested on only one poster brief."
+  ],
+  "next_action": "Import the EXP-0008 handoff with a redistribution-safe font strategy, make one representative text edit, and repeat the method on a second poster brief.",
+  "notes_file": null,
+  "tags": []
+}

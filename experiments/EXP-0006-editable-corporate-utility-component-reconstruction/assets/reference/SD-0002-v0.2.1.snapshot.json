@@ -1,0 +1,79 @@
+{
+  "record_type": "style_direction",
+  "schema_version": "1.0.0",
+  "id": "SD-0002",
+  "name": "Corporate Utility",
+  "slug": "corporate-utility",
+  "status": "candidate",
+  "summary": "Clear, conventional SaaS direction emphasizing semantic colors, legibility, predictable controls, and low visual risk.",
+  "source_resource_ids": [
+    "RES-0003"
+  ],
+  "applicable_outputs": [
+    "web-ui",
+    "dashboard",
+    "raster-study"
+  ],
+  "visual_traits": [
+    "clear",
+    "accessible",
+    "conventional",
+    "friendly",
+    "stable"
+  ],
+  "avoid": [
+    "novel interactions for their own sake",
+    "low-contrast controls",
+    "decorative motion",
+    "dense ornament"
+  ],
+  "layout_contract": {
+    "fixed": [
+      "information hierarchy",
+      "content order",
+      "interaction targets",
+      "responsive constraints"
+    ],
+    "changeable": [
+      "semantic palette",
+      "surface contrast",
+      "component emphasis",
+      "illustration treatment"
+    ]
+  },
+  "token_guidance": {
+    "color": "semantic light and dark surfaces with accessible state colors",
+    "type": "neutral sans-serif",
+    "radius": "medium",
+    "shadow": "light",
+    "spacing": "comfortable",
+    "border": "subtle"
+  },
+  "motion_guidance": {
+    "intensity": "low",
+    "rules": [
+      "functional feedback only",
+      "avoid motion-dependent comprehension"
+    ]
+  },
+  "reference_capture": {
+    "status": "not_started",
+    "required_files": [
+      "references/full-view.png",
+      "references/components.png",
+      "references/typography.png",
+      "references/provenance.json"
+    ],
+    "notes": "Capture only what is needed to communicate the direction. Record source URL, date, license, and the specific property taken from each reference."
+  },
+  "linked_experiment_ids": [
+    "EXP-0005"
+  ],
+  "last_verified": "2026-08-22",
+  "tags": [
+    "style-direction",
+    "web-ui",
+    "dashboard",
+    "raster-study"
+  ]
+}

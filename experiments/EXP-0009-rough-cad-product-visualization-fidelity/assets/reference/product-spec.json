@@ -1,0 +1,70 @@
+{
+  "record_type": "synthetic_product_spec",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0009",
+  "product_name": "Aster Sense Mini",
+  "rights_boundary": "Synthetic geometry and product identity created for this experiment.",
+  "units": "millimeters",
+  "body": {
+    "type": "rounded wedge enclosure",
+    "width": 160,
+    "depth": 100,
+    "front_height": 28,
+    "rear_height": 52,
+    "plan_corner_radius": 18,
+    "shell_material": "matte warm-white polymer",
+    "parting_line": "one horizontal line around the lower third"
+  },
+  "features": [
+    {
+      "id": "display",
+      "type": "recessed rounded rectangle",
+      "width": 82,
+      "depth": 42,
+      "plan_center": [64, 47],
+      "corner_radius": 7,
+      "material": "smoked dark glass",
+      "content": "blank with no text or symbols"
+    },
+    {
+      "id": "knob",
+      "type": "circular rotary control",
+      "diameter": 24,
+      "height_above_surface": 8,
+      "plan_center": [132, 36],
+      "material": "anodized burnt-orange aluminum",
+      "markings": "none"
+    },
+    {
+      "id": "front_vents",
+      "type": "vertical slots",
+      "count": 5,
+      "slot_width": 3,
+      "slot_height": 13,
+      "spacing_center_to_center": 10,
+      "centered_on_front_face": true
+    },
+    {
+      "id": "usb_c",
+      "type": "single USB-C port",
+      "location": "right side near rear",
+      "width": 9,
+      "height": 3
+    }
+  ],
+  "camera": {
+    "view": "three-quarter front-right",
+    "equivalent_focal_length_mm": 50,
+    "azimuth_degrees": 35,
+    "elevation_degrees": 22,
+    "roll_degrees": 0,
+    "crop": "complete product with clear margin"
+  },
+  "render_direction": {
+    "background": "seamless warm light-gray studio sweep",
+    "key_light": "large softbox upper-left",
+    "fill": "soft frontal fill",
+    "shadow": "soft grounded shadow down-right",
+    "surface_finish": "clean production visualization, no distress"
+  }
+}

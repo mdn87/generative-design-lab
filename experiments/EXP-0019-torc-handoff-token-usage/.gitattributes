@@ -1,0 +1,3 @@
+# Published evidence digests bind the exact UTF-8 file bytes.
+*.json text eol=lf
+*.md text eol=lf

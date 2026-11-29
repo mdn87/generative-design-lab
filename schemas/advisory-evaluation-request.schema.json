@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "advisory-evaluation-request.schema.json",
+  "title": "Advisory Evaluation Request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "schema_version",
+    "request_id",
+    "experiment_id",
+    "run_id",
+    "rubric_id",
+    "brief_ref",
+    "criteria",
+    "artifact_refs",
+    "baseline_refs",
+    "constraints",
+    "prohibited_inferences"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "advisory_evaluation_request"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "request_id": {
+      "type": "string",
+      "pattern": "^AEREQ-[0-9]{4}-[0-9]{3}$"
+    },
+    "experiment_id": {
+      "type": "string",
+      "pattern": "^EXP-[0-9]{4}$"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^RUN-[0-9]{4}-[0-9]{3}$"
+    },
+    "rubric_id": {
+      "type": "string",
+      "pattern": "^RUBRIC-[A-Z0-9-]+$"
+    },
+    "brief_ref": {
+      "type": "string"
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "artifact_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "baseline_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "prohibited_inferences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

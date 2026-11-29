@@ -1,0 +1,64 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0013-001",
+  "experiment_id": "EXP-0013",
+  "iteration": 1,
+  "status": "planned",
+  "source_system": "hosted_service",
+  "source_record": null,
+  "generator": {
+    "provider": "OpenAI",
+    "model": "sora-2",
+    "model_revision": null,
+    "deployment": "hosted_api"
+  },
+  "environment": {
+    "hardware": "",
+    "software": ["openai-python 2.30.0"],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "Planned hosted sora-2 720p generation, deferred by an authorization gap."
+  },
+  "workflow": {
+    "name": "Image-to-video subtle idle motion (sora-2, 1280x720, first-frame reference)",
+    "version": "1.0.0",
+    "hash": null,
+    "files": []
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0013-subtle-image-to-video-motion/runs/RUN-0013-001/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "bb425082984f4429d377f1e47eda17ab0f047b1b285c9a70cbb93be931faa917",
+    "notes": "Prompt is prepared; it belongs to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {"requested_model": "sora-2", "requested_size": "1280x720", "requested_seconds": 4, "input_reference": "assets/reference/mica-hero-720.png", "rate_per_second_usd": 0.10},
+  "seed": null,
+  "changed_variable": {
+    "name": "motion_scope",
+    "from": null,
+    "to": "subtle-idle",
+    "reason": "Establish the restrained-motion primary clip from the approved still"
+  },
+  "input_assets": [{"role": "sora-first-frame-reference", "path": "experiments/EXP-0013-subtle-image-to-video-motion/assets/reference/mica-hero-720.png", "media_type": "image/png", "status": "external", "sha256": "d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d", "external_location": "Local experiment workspace; deterministic derived bitmap retained outside git by default.", "byte_size": 958249, "notes": "1280x720 first-frame reference sized to the sora-2 720p target."}],
+  "output_assets": [],
+  "timing": {
+    "started_at": null,
+    "ended_at": null,
+    "duration_seconds": null
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "sora-2 720p is billed at $0.10/second; a 4-second clip would cost about $0.40. No charge incurred because generation was denied before rendering.",
+    "estimated": true
+  },
+  "manual_interventions": [],
+  "error": {
+    "category": "capability_gap",
+    "message": "sora-2 generation denied: HTTP 401 - missing scopes: api.videos.write. The current OpenAI key can generate images but is not authorized for the Videos API. Image generation on the same key succeeds.",
+    "evidence_refs": [],
+    "recoverable": true
+  },
+  "notes": "One create attempt was made and returned 401 (missing api.videos.write). The run is deferred, not failed on design grounds: the first-frame reference and prompt are prepared, so the clip can be generated as-is once the key is authorized for video, or reproduced locally on the RTX 4070."
+}

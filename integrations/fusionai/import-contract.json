@@ -1,0 +1,28 @@
+{
+  "record_type": "evidence_packet",
+  "schema_version": "1.0.0",
+  "id": "EVID-0001-001",
+  "experiment_id": "EXP-0001",
+  "run_id": "RUN-0001-001",
+  "source_system": "fusionai",
+  "source_repository": "mdn87/FusionAI",
+  "source_commit": "<full-git-commit>",
+  "source_path": "runs/<slug>-<timestamp>/",
+  "source_schema_version": "<fusionai-native-version>",
+  "captured_at": "2026-08-22T00:00:00Z",
+  "packet_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "immutable": true,
+  "artifacts": [
+    {
+      "role": "fusionai-intent",
+      "path": null,
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": null,
+      "external_location": "mdn87/FusionAI:runs/<slug>-<timestamp>/intent.json",
+      "byte_size": null,
+      "notes": "Example placeholder. Import the complete native bundle where available."
+    }
+  ],
+  "summary": "Example normalized packet for an immutable FusionAI compiler run."
+}

@@ -1,0 +1,134 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0003-005",
+  "experiment_id": "EXP-0003",
+  "run_id": "RUN-0003-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Codex comparative visual review",
+    "provider": "OpenAI",
+    "model": "Codex session model (exact revision unknown)",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The large center jewelry bust, its necklace, and its recognizable contact footprint are removed completely, while the advertisement still communicates the M5 CNC product proposition.",
+        "The exposed machine face and tabletop read as continuous surfaces with no replacement jewelry or substitute prop in the removal region.",
+        "The general instruction achieves the core removal intent, but it does not produce a materially different result from the preservation-first instruction."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The headline, supporting copy, product, foreground props, and three-part footer remain in the original broad vertical order.",
+        "The service regenerates the full frame at 1119 x 1405 instead of the authoritative 680 x 870 source, slightly changing aspect ratio and reframing the advertisement.",
+        "Machine proportions and placement, the two surviving busts, individual chess pieces, small tabletop objects, and local spacing all change visibly, so the predeclared unrelated-content preservation gate is not met."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/run.json",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The headline remains the first read, the CNC machine remains the dominant product subject, and the supporting copy and feature footer retain their subordinate roles.",
+        "Removing the central bust reduces competition near the machine without creating a new focal object."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The newly exposed enclosure and tabletop are visually continuous at normal viewing size, with no obvious removal seam, repeated patch, floating shadow, or necklace fragment.",
+        "Full-frame regeneration changes fine machine details, screen UI, small labels, chess-piece shapes and count, and tabletop objects outside the removal region; restoring source fidelity would require nontrivial localized compositing or a new method.",
+        "These unrelated redraw defects prevent the required artifact-severity threshold of 3 even though the removal patch itself is plausible."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The source advertisement's photoreal product treatment, warm tabletop light, dark environmental background, blue accents, and clean white typography remain coherent.",
+        "No foreign art direction or decorative motif appears, although global stylistic consistency is achieved by regenerating rather than preserving the source pixels."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.93
+    },
+    {
+      "criterion_id": "editability",
+      "score": 1,
+      "verdict": "fail",
+      "observations": [
+        "The deliverable is a flattened PNG with no mask, layers, preserved source-resolution canvas, or editable typography.",
+        "Because unrelated content was regenerated, production integration would require reconstructing or compositing the acceptable removal patch back into the authoritative source rather than using this output directly."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/run.json",
+        "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png"
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.97,
+    "summary": "RUN-0003-001 removes the target cleanly and reconstructs a plausible local machine/tabletop patch, but full-frame regeneration violates the source-authoritative composition and unrelated-content gates. Comparative inspection finds no material quality advantage over RUN-0003-002: both candidates share essentially the same reconstruction and global redraw failure. A masked or source-composited workflow is required. This advisory finding cannot set the human verdict.",
+    "blocking_failures": [
+      "Full-frame regeneration materially changes the source canvas, machine geometry, remaining props, and small details outside the removal region.",
+      "The artifact-severity score is below the predeclared threshold because unrelated fine content was redrawn.",
+      "The flattened output provides no mask or layered path for isolating the plausible removal patch."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique, or advance a capability.",
+    "The source and output have different dimensions and aspect ratios, so inspection used original-detail visual comparison rather than a pixel-aligned overlay.",
+    "Occluded machine pixels have no ground-truth reference; reconstruction plausibility is judged from visible adjacent geometry and lighting.",
+    "Exact hosted model revision, seed, direct cost, and native editable output were unavailable."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0003-object-removal-and-reconstruction/design-brief.md",
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/sl-003.jpg",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/run.json",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/prompt.txt",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-001/output/general-removal.png",
+    "experiments/EXP-0003-object-removal-and-reconstruction/runs/RUN-0003-002/output/preservation-first-removal.png"
+  ],
+  "created_at": "2026-08-23T06:38:13Z"
+}

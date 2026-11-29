@@ -1,0 +1,76 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0016",
+  "name": "Tripo AI",
+  "category": "generative-3d",
+  "resource_type": "hosted-service",
+  "status": "planned-test",
+  "summary": "Hosted text, image, and multiview-to-3D platform with texturing, rigging, segmentation, topology tools, exports, and API access.",
+  "roles": [
+    "3d-generation-backend",
+    "image-to-3d",
+    "text-to-3d",
+    "segmentation",
+    "retopology",
+    "api-backend"
+  ],
+  "modalities": [
+    "3d",
+    "image"
+  ],
+  "access": {
+    "delivery": [
+      "web",
+      "api"
+    ],
+    "commercial_model": "credit-based",
+    "local_execution": false,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "commercial-proprietary",
+    "code_license": null,
+    "model_license": "Hosted service terms",
+    "asset_license": "Output rights depend on current plan and terms",
+    "requires_review": true,
+    "notes": "Hosted Tripo AI is separate from open-source TripoSR and Tripo research releases."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://www.tripo3d.ai/",
+      "kind": "official"
+    },
+    {
+      "label": "Tutorial center",
+      "url": "https://www.tripo3d.ai/tutorials",
+      "kind": "docs"
+    },
+    {
+      "label": "Platform documentation",
+      "url": "https://platform.tripo3d.ai/docs/",
+      "kind": "docs"
+    }
+  ],
+  "candidate_use_cases": [
+    "Compare generation speed and editability against Meshy.",
+    "Test segmentation and low-poly workflows."
+  ],
+  "known_risks": [
+    "API versions and platform features can change.",
+    "Community comparisons disagree sharply, so direct matched-input tests are required."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "generative-3d",
+    "hosted-service",
+    "image"
+  ]
+}

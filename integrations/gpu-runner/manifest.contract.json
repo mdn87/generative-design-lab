@@ -1,0 +1,87 @@
+{
+  "manifest_type": "gpu_runner_manifest",
+  "manifest_version": "1.0.0",
+  "runner": "gdl-3d-recon | gdl-hunyuan21 | gdl-trellis2 | gdl-ltx25 | comfyui",
+  "source_system": "local_script | comfyui | hosted_service | other (must be a run.schema source_system)",
+  "experiment_id": "EXP-#### the run belongs to",
+  "run_purpose": "Short human label, e.g. 'SPAR3D reconstruction baseline'.",
+  "status": "optional; completed | partial | failed | aborted | running | planned. Derived if omitted.",
+  "generator": {
+    "provider": "e.g. stability-ai, tencent, microsoft, lightricks",
+    "model": "e.g. SPAR3D, Hunyuan3D-2.1, TRELLIS-image-large, LTX-Video",
+    "model_revision": "weight revision, e.g. hf:org/repo@<commit-or-tag>",
+    "deployment": "rental_gpu | local | hosted_api | manual | other (run.schema deployment enum)"
+  },
+  "container": {
+    "image": "registry image reference, e.g. ghcr.io/mdn87/gdl-3d-recon",
+    "digest": "sha256:... image digest for reproducibility",
+    "cuda": "toolkit version baked into the image, e.g. 12.1.1",
+    "python": "python version, e.g. 3.10"
+  },
+  "gpu": {
+    "name": "e.g. NVIDIA RTX A5000 / A100 80GB / H100",
+    "vram_gb": 24,
+    "provider": "runpod | vast-ai | local",
+    "instance_type": "server profile or provider instance id, e.g. 24GB / 48GB / A100-80GB",
+    "region": "optional provider region",
+    "driver": "optional GPU driver version"
+  },
+  "os": "operating system string, e.g. Ubuntu 22.04",
+  "software": ["optional extra software identifiers appended to environment.software"],
+  "workflow": {
+    "name": "workflow or script name",
+    "version": "optional",
+    "hash": "optional; e.g. sha256 of a ComfyUI graph",
+    "files": ["optional workflow files preserved as evidence"]
+  },
+  "prompt": {
+    "text_path": "optional path to prompt evidence",
+    "negative_path": "optional",
+    "sha256": "optional 64-hex prompt hash",
+    "notes": "optional"
+  },
+  "parameters": {
+    "note": "free-form; passed through verbatim into run.parameters"
+  },
+  "seed": "integer | string | null",
+  "inputs": [
+    {
+      "role": "e.g. reference-image",
+      "media_type": "e.g. image/png",
+      "sha256": "64-hex content hash",
+      "byte_size": 0,
+      "external_location": "where the binary lives (gitignored)",
+      "path": "optional in-repo path, usually null",
+      "status": "external | available | pending | missing | redacted",
+      "notes": "optional"
+    }
+  ],
+  "outputs": [
+    {
+      "role": "e.g. mesh-glb, point-cloud, video",
+      "media_type": "e.g. model/gltf-binary, video/mp4",
+      "sha256": "64-hex content hash",
+      "byte_size": 0,
+      "external_location": "where the binary lives (gitignored)",
+      "path": "optional in-repo path, usually null",
+      "status": "external | available | pending | missing | redacted",
+      "notes": "optional"
+    }
+  ],
+  "timing": {
+    "started_at": "ISO-8601 date-time",
+    "ended_at": "ISO-8601 date-time",
+    "duration_seconds": 0
+  },
+  "cost": {
+    "amount": 0,
+    "currency": "USD",
+    "basis": "e.g. gpu-seconds @ provider rate incl. startup+idle+storage",
+    "estimated": false
+  },
+  "manual_interventions": [
+    {"action": "optional", "active_minutes": 0, "reason": "optional"}
+  ],
+  "error": null,
+  "notes": "free-form notes preserved on the run record."
+}

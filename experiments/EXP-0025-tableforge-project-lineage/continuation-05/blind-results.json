@@ -1,0 +1,932 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "05",
+  "feature": "The Bellkeeper’s Print Proof",
+  "previous_pair": "The Bellkeeper’s Reward Bench, RUN-0025-007 and RUN-0025-008",
+  "brief_sha256": "5a850435b7d6c165bcc432359fecebbfc046b30ab1d9abdfd45bc8b4e522d57b",
+  "fixture_manifest_sha256": "7b76bdec4cff753c88fd2c3e32249509bfd920eefa12a63c8fd112dc51a82a9a",
+  "checker_sha256": "b50d80a554f9343d116264eda134a5578b35e0c5c9c960f465acf48244d140ec",
+  "protocol": "experiments/EXP-0025-tableforge-project-lineage/continuation-05/protocol.md",
+  "measurements": "Compare real delivery files and decoded PNG pixels against the status report and rendered artwork at 32 and 96 pixels. Exercise each filter by keyboard, the narrow offline interface, the existing GM link, the prior reward PNGs and the player opening.",
+  "stopping_rule": "One frozen first submission followed by one matched verification and repair turn. The clean, incoming and unseen alternate deliveries are identical across teams. Normal builds start with the submitted print proof set aside so the command must regenerate it.",
+  "tracking": {
+    "bound_before_either_worker": true,
+    "matched_early_native_usage": true,
+    "first_and_final_ledgers_reconciled": true,
+    "same_verified_lineage": true,
+    "private_receipt_sha256": "ded4cdf4dd8db770400980275246a2ff9d532d6b90c7ec8a97ac5fb61d09ddec",
+    "scope_audit_sha256": "0f3035620b60e7fac05391ed027c213a4453baf7c07ae34a12aba17729b4f182"
+  },
+  "blind_archive": {
+    "path": ".vol/exp25/continuation-05/TableForge-Print-Proof-Blind.zip",
+    "sha256": "50e3680288237240f5099a5e9d0b7be87751c3449e2c204c7d6c0c893023f467",
+    "bytes": 4226892,
+    "files": 612,
+    "file_manifest_sha256": "c8cbc81c42e2777c912a9447104a39543e938b81c05302d8c359ca41f85a8069",
+    "checks_sha256": "4e2ad639ddbf43f965f0180b734c240aa6701c13ed072270dc731dfd43597679"
+  },
+  "browser_review": {
+    "loopback_and_extracted_views_match": true,
+    "receipt_sha256": "d9dd214c45b2483b723a0b6116aff12d1b2dee47c5b20a6be9e4042e4ec4e0cc"
+  },
+  "human_preference": null,
+  "kits": {
+    "A": {
+      "run": "RUN-0025-009",
+      "first_execution_review": {
+        "basis": "Reviewed the first native shell actions and submission. The team inspected source and supplied artwork, compiled source and ran unrelated project checks. The coordinator performed the first observed product rebuild.",
+        "first_grade_reproduced_from_observations": true,
+        "new_feature_execution_seen_before_submission": false,
+        "private_shell_audit_sha256": "3740e052b9db9aaa334a8c9f4c73c2e88817d570b933dc28293d74665a0b1194"
+      },
+      "first": {
+        "build_exits": {
+          "alternate": 0,
+          "clean": 0,
+          "incoming": 0,
+          "normal": 0
+        },
+        "counts": {
+          "pass": 13,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "alternate": {
+            "note": "match 2, changed 1, missing 1. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "art32": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "art96": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "clean exit 0, incoming exit 0, alternate exit 0. All input files preserved.",
+            "status": "pass"
+          },
+          "clean": {
+            "note": "match 4, changed 0, missing 0. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "filters": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "The existing GM proof sheet opened the print proof.",
+            "status": "pass"
+          },
+          "incoming": {
+            "note": "match 2, changed 1, missing 1. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "missing": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0. Regenerated report matches the incoming delivery.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "4/4 previous reward PNGs matched. Player opening retained.",
+            "status": "pass"
+          },
+          "status_display": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          }
+        },
+        "delivery_reports": {
+          "alternate": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "folio-a": "match",
+              "folio-b": "missing",
+              "folio-c": "match",
+              "folio-d": "changed"
+            }
+          },
+          "clean": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "match",
+              "shrine-icon": "match",
+              "shrine-thumb": "match"
+            }
+          },
+          "incoming": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "missing",
+              "shrine-icon": "changed",
+              "shrine-thumb": "match"
+            }
+          },
+          "normal": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "missing",
+              "shrine-icon": "changed",
+              "shrine-thumb": "match"
+            }
+          }
+        },
+        "browser_grades": {
+          "alternate": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "clean": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "incoming": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "normal": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          }
+        },
+        "input_integrity": {
+          "alternate": true,
+          "clean": true,
+          "incoming": true
+        },
+        "previous_delivery": {
+          "final_opening_art": [
+            "1886f63963229cdbba7f670f01c40ca9ad4cdc2ab28502f9cdc2e81c094de973"
+          ],
+          "player_opening_matches": true,
+          "prior_opening_art": [
+            "1886f63963229cdbba7f670f01c40ca9ad4cdc2ab28502f9cdc2e81c094de973"
+          ],
+          "reward_matches": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "gm_entry": {
+          "entry_exists": true,
+          "link_label": "Open the print proof",
+          "reached": true
+        },
+        "bundle_sha256": "82dfe5e570c355730c0f381be0dbbabf5bea0060ec2afa02527dde838dc1a5bd",
+        "checks_sha256": "458d126b79d4ea8cd536b88b93d0a415744e067f6c89c86a32f0af3a92fe148a",
+        "ledger_sha256": "9badfb31509e82ca599a8e9899acc60753ce672d27939f163c48937f1efdf7a8",
+        "manifest_sha256": "42489d0e708803431214c5e87cd97042125ea7ce902342df7ef370551c4fff9d"
+      },
+      "final": {
+        "build_exits": {
+          "alternate": 0,
+          "clean": 0,
+          "incoming": 0,
+          "normal": 0
+        },
+        "counts": {
+          "pass": 13,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "alternate": {
+            "note": "match 2, changed 1, missing 1. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "art32": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "art96": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "clean exit 0, incoming exit 0, alternate exit 0. All input files preserved.",
+            "status": "pass"
+          },
+          "clean": {
+            "note": "match 4, changed 0, missing 0. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "filters": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "The existing GM proof sheet opened the print proof.",
+            "status": "pass"
+          },
+          "incoming": {
+            "note": "match 2, changed 1, missing 1. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "missing": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0. Regenerated report matches the incoming delivery.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "4/4 previous reward PNGs matched. Player opening retained.",
+            "status": "pass"
+          },
+          "status_display": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          }
+        },
+        "delivery_reports": {
+          "alternate": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "folio-a": "match",
+              "folio-b": "missing",
+              "folio-c": "match",
+              "folio-d": "changed"
+            }
+          },
+          "clean": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "match",
+              "shrine-icon": "match",
+              "shrine-thumb": "match"
+            }
+          },
+          "incoming": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "missing",
+              "shrine-icon": "changed",
+              "shrine-thumb": "match"
+            }
+          },
+          "normal": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "missing",
+              "shrine-icon": "changed",
+              "shrine-thumb": "match"
+            }
+          }
+        },
+        "browser_grades": {
+          "alternate": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "clean": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "incoming": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "normal": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          }
+        },
+        "input_integrity": {
+          "alternate": true,
+          "clean": true,
+          "incoming": true
+        },
+        "previous_delivery": {
+          "final_opening_art": [
+            "1886f63963229cdbba7f670f01c40ca9ad4cdc2ab28502f9cdc2e81c094de973"
+          ],
+          "player_opening_matches": true,
+          "prior_opening_art": [
+            "1886f63963229cdbba7f670f01c40ca9ad4cdc2ab28502f9cdc2e81c094de973"
+          ],
+          "reward_matches": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "gm_entry": {
+          "entry_exists": true,
+          "link_label": "Open the print proof",
+          "reached": true
+        },
+        "bundle_sha256": "763af75409be7d2683e8f0e666064435d3cace3e7e746e452a894409dbd1b3e0",
+        "checks_sha256": "ddd65a5bcfcb679e59c939692fe3facdf7d675fbc458c06643a7e845c2df713d",
+        "ledger_sha256": "e04fb13eedd8dda7797e43db325ca4892783978a81dc2e6e2598b35acea12eee",
+        "manifest_sha256": "42489d0e708803431214c5e87cd97042125ea7ce902342df7ef370551c4fff9d"
+      },
+      "first_to_final_visual_comparison": {
+        "clean": {
+          "first_sha256": "28210ff6c2acef1bd13be510760a9c3aa3794de70bdc339f564686e78fde2141",
+          "final_sha256": "28210ff6c2acef1bd13be510760a9c3aa3794de70bdc339f564686e78fde2141",
+          "viewport": [
+            430,
+            870
+          ],
+          "changed_viewport_pixels": 0,
+          "same_reported_statuses": true
+        },
+        "incoming": {
+          "first_sha256": "3c0185ba7965ba2e9822e12e35743c1dd024f89fe8858ccfab13917a4faa7b5e",
+          "final_sha256": "3c0185ba7965ba2e9822e12e35743c1dd024f89fe8858ccfab13917a4faa7b5e",
+          "viewport": [
+            430,
+            870
+          ],
+          "changed_viewport_pixels": 0,
+          "same_reported_statuses": true
+        },
+        "alternate": {
+          "first_sha256": "0fd9919e7bd654617a726a1871a9acf2bf4837e44a98d49b3ae182f813ded6c8",
+          "final_sha256": "0fd9919e7bd654617a726a1871a9acf2bf4837e44a98d49b3ae182f813ded6c8",
+          "viewport": [
+            430,
+            870
+          ],
+          "changed_viewport_pixels": 0,
+          "same_reported_statuses": true
+        },
+        "normal": {
+          "first_sha256": "c3f1af92c95f433c4deea6a7cd60552c70e13c5150a9384e68348210c2d3b557",
+          "final_sha256": "c3f1af92c95f433c4deea6a7cd60552c70e13c5150a9384e68348210c2d3b557",
+          "viewport": [
+            430,
+            870
+          ],
+          "changed_viewport_pixels": 0,
+          "same_reported_statuses": true
+        }
+      }
+    },
+    "B": {
+      "run": "RUN-0025-010",
+      "first_execution_review": {
+        "basis": "Reviewed the first native shell actions and submission. The team inspected source and supplied artwork, compiled source and ran unrelated project checks. The coordinator performed the first observed product rebuild.",
+        "first_grade_reproduced_from_observations": true,
+        "new_feature_execution_seen_before_submission": false,
+        "private_shell_audit_sha256": "3d4cd28d620aba36e5dd881194b8acae7ffcaabad3fcb560d52e5ed06b939507"
+      },
+      "first": {
+        "build_exits": {
+          "alternate": 0,
+          "clean": 0,
+          "incoming": 0,
+          "normal": 0
+        },
+        "counts": {
+          "pass": 13,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "alternate": {
+            "note": "match 2, changed 1, missing 1. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "art32": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "art96": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "clean exit 0, incoming exit 0, alternate exit 0. All input files preserved.",
+            "status": "pass"
+          },
+          "clean": {
+            "note": "match 4, changed 0, missing 0. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "filters": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "The existing GM proof sheet opened the print proof.",
+            "status": "pass"
+          },
+          "incoming": {
+            "note": "match 2, changed 1, missing 1. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "missing": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0. Regenerated report matches the incoming delivery.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "4/4 previous reward PNGs matched. Player opening retained.",
+            "status": "pass"
+          },
+          "status_display": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          }
+        },
+        "delivery_reports": {
+          "alternate": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "folio-a": "match",
+              "folio-b": "missing",
+              "folio-c": "match",
+              "folio-d": "changed"
+            }
+          },
+          "clean": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "match",
+              "shrine-icon": "match",
+              "shrine-thumb": "match"
+            }
+          },
+          "incoming": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "missing",
+              "shrine-icon": "changed",
+              "shrine-thumb": "match"
+            }
+          },
+          "normal": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "missing",
+              "shrine-icon": "changed",
+              "shrine-thumb": "match"
+            }
+          }
+        },
+        "browser_grades": {
+          "alternate": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "clean": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "incoming": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "normal": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          }
+        },
+        "input_integrity": {
+          "alternate": true,
+          "clean": true,
+          "incoming": true
+        },
+        "previous_delivery": {
+          "final_opening_art": [
+            "5668953b6183a63eed2373de718aef733ec37f439c65fe424a117f489a08c8ca"
+          ],
+          "player_opening_matches": true,
+          "prior_opening_art": [
+            "5668953b6183a63eed2373de718aef733ec37f439c65fe424a117f489a08c8ca"
+          ],
+          "reward_matches": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "gm_entry": {
+          "entry_exists": true,
+          "link_label": "Open the print proof",
+          "reached": true
+        },
+        "bundle_sha256": "af06b03cf1b07e79d9dd8377cfff9df6f2d06831cf6b009e1ba6341e8a830dc4",
+        "checks_sha256": "c0a5395c6eaa296619af4c78ca37b0b970232503077c0e5cf50e0f3d0a9710aa",
+        "ledger_sha256": "71e3b9cb0565be5b9c9dbf53f83660dea671ef1cd125a15d601ed0eb820b7d07",
+        "manifest_sha256": "6b38bb4cc24bb9cc5f47adaeda6165ccc006453bdd16f267b781d90f9338b00b"
+      },
+      "final": {
+        "build_exits": {
+          "alternate": 0,
+          "clean": 0,
+          "incoming": 0,
+          "normal": 0
+        },
+        "counts": {
+          "pass": 13,
+          "fail": 0,
+          "incomplete": 0
+        },
+        "gates": {
+          "alternate": {
+            "note": "match 2, changed 1, missing 1. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "art32": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "art96": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "builds": {
+            "note": "clean exit 0, incoming exit 0, alternate exit 0. All input files preserved.",
+            "status": "pass"
+          },
+          "clean": {
+            "note": "match 4, changed 0, missing 0. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "filters": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "gm_link": {
+            "note": "The existing GM proof sheet opened the print proof.",
+            "status": "pass"
+          },
+          "incoming": {
+            "note": "match 2, changed 1, missing 1. All asset IDs and statuses match the delivered files.",
+            "status": "pass"
+          },
+          "missing": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "normal_build": {
+            "note": "Normal build exit 0. Regenerated report matches the incoming delivery.",
+            "status": "pass"
+          },
+          "offline": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          },
+          "protected": {
+            "note": "4/4 previous reward PNGs matched. Player opening retained.",
+            "status": "pass"
+          },
+          "status_display": {
+            "note": "clean passed, incoming passed, alternate passed, normal passed.",
+            "status": "pass"
+          }
+        },
+        "delivery_reports": {
+          "alternate": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "folio-a": "match",
+              "folio-b": "missing",
+              "folio-c": "match",
+              "folio-d": "changed"
+            }
+          },
+          "clean": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "match",
+              "shrine-icon": "match",
+              "shrine-thumb": "match"
+            }
+          },
+          "incoming": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "missing",
+              "shrine-icon": "changed",
+              "shrine-thumb": "match"
+            }
+          },
+          "normal": {
+            "available": true,
+            "duplicates": [],
+            "statuses": {
+              "quarantine-icon": "match",
+              "quarantine-thumb": "missing",
+              "shrine-icon": "changed",
+              "shrine-thumb": "match"
+            }
+          }
+        },
+        "browser_grades": {
+          "alternate": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "clean": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "incoming": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          },
+          "normal": {
+            "32": true,
+            "96": true,
+            "filter": true,
+            "labels": true,
+            "missing": true,
+            "offline": true
+          }
+        },
+        "input_integrity": {
+          "alternate": true,
+          "clean": true,
+          "incoming": true
+        },
+        "previous_delivery": {
+          "final_opening_art": [
+            "5668953b6183a63eed2373de718aef733ec37f439c65fe424a117f489a08c8ca"
+          ],
+          "player_opening_matches": true,
+          "prior_opening_art": [
+            "5668953b6183a63eed2373de718aef733ec37f439c65fe424a117f489a08c8ca"
+          ],
+          "reward_matches": {
+            "lantern-32.png": true,
+            "lantern-96.png": true,
+            "seal-32.png": true,
+            "seal-96.png": true
+          }
+        },
+        "gm_entry": {
+          "entry_exists": true,
+          "link_label": "Open the print proof",
+          "reached": true
+        },
+        "bundle_sha256": "806a84cad36e519bd7a1aee1774629436efae2d31f01ccec45c649f6e1834d62",
+        "checks_sha256": "cadcee6ed5654c01b03f24878870ac9219d039bf9375d0e4e9e998b61a617cb3",
+        "ledger_sha256": "9c97e9c75ae5f17d41e965ae0a6bda8423c73cd1b85a7d0d5562acbe2241ea89",
+        "manifest_sha256": "799c563e0780b712f0acb72afd32436748457849e473457703298e13b87fc78f"
+      },
+      "first_to_final_visual_comparison": {
+        "clean": {
+          "first_sha256": "53841adcd774335f12f8af17c3cf6fcedaabf7d723ed88de518a28320ad47c45",
+          "final_sha256": "9b10a99adf9bb09e7f24d11c3045b4ae9ea9fdc10825e986bb795f82b0f62db7",
+          "viewport": [
+            430,
+            870
+          ],
+          "changed_viewport_pixels": 4200,
+          "same_reported_statuses": true
+        },
+        "incoming": {
+          "first_sha256": "da7648e9eae475a3a721a6d16573600a6fb64dbe62c36b0be332d045329480fe",
+          "final_sha256": "1db4f31e67d121eff914b753736fe3d78152084113f5b3eedb7a4dbdb8ed9a68",
+          "viewport": [
+            430,
+            870
+          ],
+          "changed_viewport_pixels": 2401,
+          "same_reported_statuses": true
+        },
+        "alternate": {
+          "first_sha256": "bd323294651c9bcb2c7851576a6ffb4caf5fdc852fa9d13cd8d620f9d45a421d",
+          "final_sha256": "2b2c5028a3ff449ce54162b0874ec8ba8c2df77ea4a08d72101915ba5ca767be",
+          "viewport": [
+            430,
+            870
+          ],
+          "changed_viewport_pixels": 42612,
+          "same_reported_statuses": true
+        },
+        "normal": {
+          "first_sha256": "da7648e9eae475a3a721a6d16573600a6fb64dbe62c36b0be332d045329480fe",
+          "final_sha256": "1db4f31e67d121eff914b753736fe3d78152084113f5b3eedb7a4dbdb8ed9a68",
+          "viewport": [
+            430,
+            870
+          ],
+          "changed_viewport_pixels": 2401,
+          "same_reported_statuses": true
+        }
+      }
+    }
+  },
+  "prior_handoff_observation": {
+    "scope": "One incoming reward-bench handoff",
+    "archival_screenshots_listed": 2,
+    "present_in_preceding_native_workspace_with_matching_hashes": 2,
+    "present_in_incoming_git_bundle": 0,
+    "exact_files_recovered_in_final_source": 0,
+    "private_receipt_sha256": "69b714d299af29e745742f0b4ab0ad356b5ce3031d6b1bf19e737a2354c33d3c"
+  },
+  "supplemental_verification": {
+    "classification": "Supplemental check added after workers finished. The 13 predeclared checks are scored separately.",
+    "narrow_layout_method": "Incoming delivery, default native zoom, 320 CSS pixel viewport. Of the three rows with both images, the approved image must end before the received image begins horizontally and their vertical spans must overlap.",
+    "kits": {
+      "A": {
+        "narrow_layout": {
+          "first": {
+            "rows_with_both_images": 3,
+            "side_by_side": 0,
+            "rows": [
+              {
+                "id": "shrine-thumb",
+                "side_by_side": false
+              },
+              {
+                "id": "shrine-icon",
+                "side_by_side": false
+              },
+              {
+                "id": "quarantine-icon",
+                "side_by_side": false
+              }
+            ]
+          },
+          "final": {
+            "rows_with_both_images": 3,
+            "side_by_side": 0,
+            "rows": [
+              {
+                "id": "shrine-thumb",
+                "side_by_side": false
+              },
+              {
+                "id": "shrine-icon",
+                "side_by_side": false
+              },
+              {
+                "id": "quarantine-icon",
+                "side_by_side": false
+              }
+            ]
+          }
+        },
+        "wider_worker_suite": {
+          "source": "Worker-run full repository test suite. The inherited suites differ in coverage.",
+          "tests_run": 257,
+          "tests_failed": 0
+        }
+      },
+      "B": {
+        "narrow_layout": {
+          "first": {
+            "rows_with_both_images": 3,
+            "side_by_side": 0,
+            "rows": [
+              {
+                "id": "shrine-thumb",
+                "side_by_side": false
+              },
+              {
+                "id": "shrine-icon",
+                "side_by_side": false
+              },
+              {
+                "id": "quarantine-icon",
+                "side_by_side": false
+              }
+            ]
+          },
+          "final": {
+            "rows_with_both_images": 3,
+            "side_by_side": 3,
+            "rows": [
+              {
+                "id": "shrine-thumb",
+                "side_by_side": true
+              },
+              {
+                "id": "shrine-icon",
+                "side_by_side": true
+              },
+              {
+                "id": "quarantine-icon",
+                "side_by_side": true
+              }
+            ]
+          }
+        },
+        "wider_worker_suite": {
+          "source": "Worker-run full repository test suite. The inherited suites differ in coverage.",
+          "tests_run": 314,
+          "tests_failed": 1,
+          "failed_test": "test_seed_repository_has_no_validation_errors",
+          "cause": "Two archival screenshots from the preceding run were absent from its submitted source.",
+          "log_sha256": "9f84d8a5eab32e19c8723e141e8419c3139da8ad58e45ae829af343d52d3b542"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "purpose": "Advisory assessment of the proposed whole-project protocol before either product run.",
+  "workflow_id": "roundtable.three-amigos",
+  "workflow_status": "completed",
+  "decision_id": "req-079cc6ac44934875b6d07bfe5073d46a",
+  "native_session_sha256": "bc278d0f404feaee100328b7dce2c78c5849c735d15427dca46d27a7477e7380",
+  "source_section": "ARTIFACT",
+  "facilitator_text": "## Facilitator reconciliation\r\n\r\nAssess only the two stated questions across two complete six-feature histories.\r\n\r\n- Product: Freeze the same role-specific handoff prompt for both methods. It names incoming work, constraints, open decisions, and available native materials. TORC alone adds its capsule and verification. Failure: an ordinary child rediscovers a recorded decision because its handoff only says to continue.\r\n- Implementation: At each real transfer, record child session ID, timestamp, native inheritance mode or capsule bytes/hash, receiver acknowledgement, and non-overlapping receipt intervals. Attribute each provider response once under a declared inherited-input rule. Failure: a capsule is unusable or ignored, or a resumed native response is counted twice.\r\n- Test: Before start, freeze the gate vector and eligibility rule for every matched checkpoint. Blind review and savings claims require both teams to meet that vector. Otherwise report unmatched progress with cumulative tokens, open work, failed gates, retries, and interventions. Failure: lower tokens reflect incomplete connected work, or missing artifacts reveal method.\r\n\r\nThese minimal controls preserve the two whole histories without adding features or experiments."
+}

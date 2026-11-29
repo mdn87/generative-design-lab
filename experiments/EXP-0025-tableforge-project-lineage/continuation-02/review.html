@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tideglass Archive · Blind comparison</title>
+  <style>
+    :root {
+      font: 15px/1.45 Inter, "Segoe UI", sans-serif;
+      color: #202827;
+      background: #f5f5f0;
+      color-scheme: light;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header {
+      padding: 18px 22px 14px;
+      border-bottom: 1px solid #cbd1c9;
+      background: #fbfcf8;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(24px, 3.6vw, 39px);
+      line-height: 1.05;
+      letter-spacing: -.035em;
+    }
+    p { margin: 0; color: #4b5754; }
+    .toolbar, .controls, .switch, .panel-header { display: flex; align-items: center; }
+    .toolbar { justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+    .controls { flex-wrap: wrap; gap: 16px; }
+    .switch {
+      overflow: hidden;
+      border: 1px solid #aab5ab;
+      border-radius: 7px;
+      background: white;
+    }
+    button {
+      padding: 7px 12px;
+      border: 0;
+      background: transparent;
+      color: #33443b;
+      font: inherit;
+      cursor: pointer;
+    }
+    button[aria-pressed="true"] { background: #263e34; color: white; }
+    button:focus-visible, a:focus-visible { outline: 3px solid #b56d08; outline-offset: -3px; }
+    #tip { color: #4b5754; font-size: 13px; }
+
+    main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 10px; }
+    .panel { min-width: 0; overflow: hidden; border: 1px solid #c8cec7; border-radius: 6px; background: white; }
+    .panel-header {
+      justify-content: space-between;
+      padding: 8px 13px;
+      border-bottom: 1px solid #d9ddd8;
+      background: #fdfefb;
+    }
+    .panel-header h2 { margin: 0; font-size: 17px; }
+    .panel-header a { color: #305c4b; font-size: 13px; text-underline-offset: 3px; }
+    iframe {
+      display: block;
+      width: 100%;
+      height: max(530px, calc(100dvh - 183px));
+      border: 0;
+      background: white;
+    }
+    .board {
+      display: grid;
+      min-height: 240px;
+      align-items: start;
+      justify-items: center;
+      padding: 10px;
+      background: #202826;
+    }
+    .board img { display: block; width: 100%; height: auto; max-width: 1200px; }
+    .missing { padding: 30px; }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 650px) {
+      header { padding: 14px 10px; }
+      main { gap: 4px; padding: 4px; }
+      .panel-header { padding: 6px; }
+      .controls { gap: 5px; }
+      button { padding: 6px 8px; font-size: 13px; }
+      iframe { height: calc(100dvh - 180px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tideglass Archive</h1>
+    <p>Compare the same room in both kits. Which one reads more clearly?</p>
+    <div class="toolbar">
+      <div class="controls">
+        <div class="switch" role="group" aria-label="Submission">
+          <button type="button" data-stage="first">First build</button>
+          <button type="button" data-stage="final">Final delivery</button>
+        </div>
+        <div class="switch" role="group" aria-label="Presentation">
+          <button type="button" data-mode="art">Room art</button>
+          <button type="button" data-mode="live">Live apps</button>
+        </div>
+      </div>
+      <span id="tip" aria-live="polite"></span>
+    </div>
+  </header>
+  <main aria-label="Anonymous kit comparison"></main>
+  <template id="kit-panel">
+    <section class="panel">
+      <div class="panel-header"><h2></h2><a target="_blank" rel="noopener"></a></div>
+      <div class="board" hidden><img alt=""></div>
+      <iframe title="Live app" hidden></iframe>
+      <p class="missing" hidden></p>
+    </section>
+  </template>
+  <script>
+    const params = new URLSearchParams(location.search);
+    let stage = params.get('stage') === 'first' ? 'first' : 'final';
+    let mode = params.get('view') === 'art' ? 'art' : 'live';
+
+    const main = document.querySelector('main');
+    for (const label of ['A', 'B']) {
+      const panel = document.querySelector('#kit-panel').content.firstElementChild.cloneNode(true);
+      panel.dataset.label = label;
+      panel.querySelector('h2').textContent = 'Kit ' + label;
+      panel.querySelector('a').textContent = 'Open kit ' + label + ' ↗';
+      panel.querySelector('iframe').title = 'Kit ' + label + ' live application';
+      main.append(panel);
+    }
+
+    function showPanel(panel, record) {
+      const label = panel.dataset.label;
+      const path = stage + '/' + label + '/index.html';
+      const link = panel.querySelector('a');
+      const frame = panel.querySelector('iframe');
+      const board = panel.querySelector('.board');
+      const message = panel.querySelector('.missing');
+      link.hidden = !record.app;
+      link.href = path;
+      frame.hidden = mode !== 'live' || !record.app;
+      board.hidden = mode !== 'art' || !record.art;
+      if (!frame.hidden && frame.getAttribute('src') !== path) frame.src = path;
+      if (!board.hidden) {
+        const image = board.querySelector('img');
+        image.src = 'boards/' + stage + '-' + label + '.png';
+        image.alt = 'Kit ' + label + ' room in the ' + (stage === 'first' ? 'first build' : 'final delivery');
+      }
+      message.hidden = !(frame.hidden && board.hidden);
+      if (!message.hidden) {
+        message.textContent = record.app
+          ? 'Open the live app to see this board. A separate board capture is unavailable.'
+          : 'This build did not produce a reviewable offline app.';
+      }
+    }
+
+    const embeddedManifest = null /* frozen manifest */;
+    const manifest = embeddedManifest
+      ? Promise.resolve(embeddedManifest)
+      : fetch('manifest.json', { cache: 'no-store' }).then(response => response.json());
+
+    manifest.then(data => {
+      function display() {
+        for (const button of document.querySelectorAll('button[data-stage]')) {
+          button.setAttribute('aria-pressed', String(button.dataset.stage === stage));
+        }
+        for (const button of document.querySelectorAll('button[data-mode]')) {
+          button.setAttribute('aria-pressed', String(button.dataset.mode === mode));
+        }
+        document.querySelector('#tip').textContent = mode === 'art'
+          ? 'Boards captured from the live apps.'
+          : 'Try the overlay and the deliberate shift in each kit.';
+        for (const panel of main.children) showPanel(panel, data[stage][panel.dataset.label]);
+        if (location.protocol.startsWith('http')) {
+          history.replaceState(null, '', '?stage=' + stage + '&view=' + mode);
+        }
+      }
+      for (const button of document.querySelectorAll('button')) {
+        button.addEventListener('click', () => {
+          if (button.dataset.stage) stage = button.dataset.stage;
+          if (button.dataset.mode) mode = button.dataset.mode;
+          display();
+        });
+      }
+      display();
+    });
+  </script>
+</body>
+</html>

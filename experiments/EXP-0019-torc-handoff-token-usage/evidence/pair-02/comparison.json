@@ -1,0 +1,317 @@
+{
+  "experiment_id": "EXP-0019",
+  "pair": 2,
+  "previous_visual_review": {
+    "path": "experiments/EXP-0019-torc-handoff-token-usage/evidence/pair-01/human-review.json",
+    "sha256": "be0a5911f8f4f7185ba5bb436402b650305e8da142349930e6813f175ecda5f8"
+  },
+  "base_revision": "8fffb1cf018668e8efe995bc7870739e0511ee8c",
+  "frozen_scores": {
+    "path": "experiments/EXP-0019-torc-handoff-token-usage/evidence/pair-02/blind-scores.json",
+    "sha256": "885cd6bc5652ece07122d44f03aadcec5a799c01c0048f29152118b882a0e177"
+  },
+  "quality_frozen_before_reveal": true,
+  "human_visual_verdict": null,
+  "launch": {
+    "qualification": "Same native Codex implementation route as pair 01, isolated workspaces and offline slicing.",
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "medium",
+    "worker_deadline_seconds": 1800,
+    "worker_count": 2,
+    "role": "implementer",
+    "native_task_started_order_reversed": true,
+    "first_worker_by_method": "TORC capsule",
+    "previous_first_worker_by_method": "Ordinary handoff",
+    "pair01_native_start_gap_seconds": 0.007,
+    "start_gap_seconds": 73.11,
+    "overlap_seconds_start_to_first_process_exit": 161.609,
+    "controller_interventions": 1,
+    "reason": "The launcher split the first JSONL stream on a literal backslash-n. The coordinator verified the first worker was active and released the second reserved slot once. Both workers reached native turn completion. The different gap limits timing and cache comparisons.",
+    "launcher_as_run_sha256": "1e88950c873049266c0f4c8a45a219db21ed3c88100e8dcf5c45bcf0347df7c3",
+    "corrected_detector_sha256": "2626f242a3a01830494e62b0d72db8b2c33d9863693173e715530f1c47d9e7af",
+    "order_receipt_sha256": "84a6f5f4adefb1b78c2fd0375713df82c5fa6142fe5b5b8ac6c7f024327d2f47",
+    "release_receipt_sha256": "29ac25cfb64aac133fc2de6998828f7bc5d071a579ba80eabbff428e7d697bec",
+    "sealed_manifest_sha256": "f6cdd0ee6fae1d49ba2a45865be0b08d0b16aa36ec48f2783d57b066b3dc3a62",
+    "prior_sealed_manifest_sha256": "dc133fe035b7d8836bda355fbe7c1348c4fc20c53df401f308fad35422b37fa2",
+    "worker_model_and_tool_bytes_compared_with_pair01": true,
+    "toolchain": {
+      "blender_exe": "6c243e1b6a07031750688e441627d27ce7327a05326292add8a79142fcf7e1f3",
+      "orca_exe": "868d1df892d29a48927364eee905413fb4ff482998b23a5c140ff975421c4c14",
+      "orca_dll": "702733aaeaf9479b61d585f972bc605f702e3f7fdc00d24f832104428d93eccc",
+      "codex_exe": "cefea4ffee1fff04983a99c0dda99944d8b380e891e740a28b32f4b815a6e0b7",
+      "blender_version": "Blender 4.4.3",
+      "orca_version": "2.3.2-rc (calibration G-code header)",
+      "codex_version": "codex-cli 0.171.0",
+      "launcher_sha256": "1e88950c873049266c0f4c8a45a219db21ed3c88100e8dcf5c45bcf0347df7c3",
+      "route_policy_sha256": "77052ac2d5765a591a7c2b8828757df669441cc449f87fccbcf0fe29a74a0430",
+      "behavior_policy_sha256": "51132576c3cc7731e8a2ffa2b2c127dabaedb88b535e43aea93438fb5c025383"
+    }
+  },
+  "context": {
+    "common_work_order_sha256": "c78fd9130e40a1d1db844922cfb53dc5f6d26a86fd4b49ee34bad36f4a92cc96",
+    "common_instructions_sha256": "524b5c44e9bd600f089a0615888d58eda0af0ae45e7f9be14feb7631d398f593",
+    "delivered_packets_identical_to_pair01": true,
+    "torc": {
+      "start": "2026-11-21T05:34:02.624866+00:00",
+      "end": "2026-11-21T05:34:02.871808+00:00",
+      "returncode": 0,
+      "source_map_sha256": "2e71697c52fcadf0d2abd1ab01165ce0dc43af125ff476622ce506f1c5240a08",
+      "carry_receipt_sha256": "ce6ac8d6f13b1eb5d7e0dc0578d9bf3a65f882437128e8ac5df0ee988545fd87",
+      "original_projection_hash": "82acd8d7a9bd9cef9245e94d050006662ded6d4ffe5bc08080bbf6e41104993a",
+      "consumer_sha256": "902b6b47c357c8001eca0661c8bc7dcac4367bd47a53b7c99b2a9ddf11f78cad",
+      "payload_sha256": "6388198af1f326d597221a83c98fa35c058e609fe1c6e9b3ebcc174c41bff1b2",
+      "source_selection_reused": true
+    },
+    "historical_selection_cost": "The exact archived note and existing capsule were reused. Pair 02 charges the fresh model response that reverified the capsule. Pair 01 source selection is counted once in pair 01."
+  },
+  "calibration": {
+    "effective_profile_definition": "All 577 key/value settings in the exported OrcaSlicer CONFIG_BLOCK, sorted by key and hashed as compact UTF-8 JSON. Both independent configuration directories produced the same settings hash.",
+    "actual_cubes": {
+      "W6F8BA": {
+        "cube_sha256": "ce9c4a7ba5dd4dff47c33e42bf9efe3c3ef25975ee8d6099bcf30e7dff188864",
+        "file_sha256": "c9408f43c15d23d0829e339966b54a82c3f90a24f440b254b3e55c8701567c5f",
+        "effective_sha256": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+        "extruding_layers": 100,
+        "moves": 6597,
+        "settings_count": 577,
+        "exit": 0,
+        "profile_names": [
+          "Elegoo Neptune 4 (0.4 nozzle)",
+          "0.20mm Standard @Elegoo Neptune4 (0.4 nozzle)",
+          "\"Generic PLA @Elegoo\""
+        ]
+      },
+      "WF776C": {
+        "cube_sha256": "ce9c4a7ba5dd4dff47c33e42bf9efe3c3ef25975ee8d6099bcf30e7dff188864",
+        "file_sha256": "c9408f43c15d23d0829e339966b54a82c3f90a24f440b254b3e55c8701567c5f",
+        "effective_sha256": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+        "extruding_layers": 100,
+        "moves": 6597,
+        "settings_count": 577,
+        "exit": 0,
+        "profile_names": [
+          "Elegoo Neptune 4 (0.4 nozzle)",
+          "0.20mm Standard @Elegoo Neptune4 (0.4 nozzle)",
+          "\"Generic PLA @Elegoo\""
+        ]
+      }
+    },
+    "worker_probes": [
+      {
+        "blind_id": "W6F8BA",
+        "matched": true,
+        "provider_responses": 4,
+        "native_grant": "workspace-write",
+        "native_prefix_sha256": "4fcb980d15c62a7364c97065edaa881a8bb2529f249e27e2309035fa66f827f2",
+        "tuan_reconciliation_sha256": "ff1cc3808f8dd4f28dd1ae8b4821f7623357ea5be268396daaaa987357e4c4b6",
+        "input_tokens": 94535,
+        "output_tokens": 635
+      },
+      {
+        "blind_id": "WF776C",
+        "matched": true,
+        "provider_responses": 3,
+        "native_grant": "workspace-write",
+        "native_prefix_sha256": "88ab79bd8096b5a8fc63d1a961c68799efd0e850df74161b9209701a9de6e21c",
+        "tuan_reconciliation_sha256": "c4a17dc37edb7724932e13efe05aeb73075d335f411756e5a91de6d90716b5dd",
+        "input_tokens": 70722,
+        "output_tokens": 670
+      }
+    ]
+  },
+  "accounting": {
+    "token_endpoint_utc": "2026-11-21T05:44:48.726Z",
+    "endpoint": "This coordinator turn through delivery of the second blinded quality scores, including the browser preview. The first pair and its later preview turn are outside the replication meter.",
+    "definitions": "Input includes cached input. Output includes reasoning. Half of shared preparation, calibration, launch recovery and blinded evaluation is charged to each arm. Fractional category shares are retained.",
+    "unique_provider_responses_expected": 73,
+    "complete_reconciliation": true,
+    "coordinator_expected": 32,
+    "coordinator_matched": 32,
+    "controller_treatment_specific_calls": 1,
+    "coordinator_reconciliation_sha256": "0859ce0f28c010b10a5a1c373e568d72438124fe9fdca8d8ce3209afd505ca0c",
+    "native_controller_cutoff_prefix_sha256": "054981a89f6c3d6e719851284d8a547799549704303d7c4e93cb796eecfbb6c6",
+    "native_controller_cutoff_byte": 4276925,
+    "parser_version": "0.26.0",
+    "coordinator_cli": "0.171.0-alpha.13",
+    "shared_controller": {
+      "total_tokens": 5098734,
+      "input_tokens": 5069356,
+      "cached_input_tokens": 4974976,
+      "uncached_input_tokens": 94380,
+      "output_tokens": 29378,
+      "reasoning_output_tokens": 8017
+    },
+    "shared_calibration_workers": {
+      "total_tokens": 166562,
+      "input_tokens": 165257,
+      "cached_input_tokens": 140544,
+      "uncached_input_tokens": 24713,
+      "output_tokens": 1305,
+      "reasoning_output_tokens": 521
+    },
+    "shared_total": {
+      "total_tokens": 5265296,
+      "input_tokens": 5234613,
+      "cached_input_tokens": 5115520,
+      "uncached_input_tokens": 119093,
+      "output_tokens": 30683,
+      "reasoning_output_tokens": 8538
+    },
+    "billing_amount": null,
+    "warning": "Tuan identified the current Codex CLI format as unlisted. Per-response usage and native counters were checked separately from that qualification warning."
+  },
+  "arms": {
+    "ordinary": {
+      "method": "Ordinary handoff",
+      "blind_id": "WF776C",
+      "run_id": "RUN-0019-003",
+      "evaluation_id": "EVAL-0019-003",
+      "native_receipt": {
+        "path": "experiments/EXP-0019-torc-handoff-token-usage/runs/RUN-0019-003/native-receipt.json",
+        "sha256": "4d2c71eebf1a1c6fd1c2e72facb52f98aa3a7cf495fa3df1c80e11015ab3bed0"
+      },
+      "received_context_bytes": 1859,
+      "received_packet_sha256": "bb9cf0181a84b204575fb8f92dc1af53d910e1ff2c19cd4ce5a60f3a18f31686",
+      "worker_responses": 19,
+      "worker_only": {
+        "total_tokens": 778070,
+        "input_tokens": 765216,
+        "cached_input_tokens": 732416,
+        "uncached_input_tokens": 32800,
+        "output_tokens": 12854,
+        "reasoning_output_tokens": 3835
+      },
+      "arm_specific_preparation": {
+        "total_tokens": 0,
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "allocated_shared": {
+        "total_tokens": 2632648,
+        "input_tokens": 2617306.5,
+        "cached_input_tokens": 2557760,
+        "uncached_input_tokens": 59546.5,
+        "output_tokens": 15341.5,
+        "reasoning_output_tokens": 4269
+      },
+      "without_shared": {
+        "total_tokens": 778070,
+        "input_tokens": 765216,
+        "cached_input_tokens": 732416,
+        "uncached_input_tokens": 32800,
+        "output_tokens": 12854,
+        "reasoning_output_tokens": 3835
+      },
+      "end_to_end": {
+        "total_tokens": 3410718,
+        "input_tokens": 3382522.5,
+        "cached_input_tokens": 3290176,
+        "uncached_input_tokens": 92346.5,
+        "output_tokens": 28195.5,
+        "reasoning_output_tokens": 8104
+      },
+      "end_to_end_input_cache_fraction": 0.972698925136492,
+      "worker_seconds": 303.202,
+      "observed_source_note_rereads": 1,
+      "observed_repository_source_commands": 0,
+      "observed_foreign_arm_reads": 0,
+      "source_access_limit": "Native tool-command and initial-input evidence; complete OS file-access tracing was not enabled.",
+      "manual_mesh_or_slice_interventions": 0,
+      "failed_shell_commands": 0,
+      "gcode_analysis_retries": 1,
+      "retry_notes": "One analysis retry corrected a parser that missed leading-decimal extrusion values in unchanged G-code. The original zero-layer result was retained. The corrected and independent counts both found 201 extruding layers. Its Blender and slicer each completed on the first attempt."
+    },
+    "capsule": {
+      "method": "Verified TORC capsule",
+      "blind_id": "W6F8BA",
+      "run_id": "RUN-0019-004",
+      "evaluation_id": "EVAL-0019-004",
+      "native_receipt": {
+        "path": "experiments/EXP-0019-torc-handoff-token-usage/runs/RUN-0019-004/native-receipt.json",
+        "sha256": "397c937faf0c86152b9ef9d049a6dacfeb1ad31d3d3915fb5ca4cd41c33e4a50"
+      },
+      "received_context_bytes": 757,
+      "received_packet_sha256": "f4db46c36b1e4b1b45e9248735f7752c39684f9e10a9028fe89d0fe2257afe2d",
+      "worker_responses": 15,
+      "worker_only": {
+        "total_tokens": 494545,
+        "input_tokens": 484865,
+        "cached_input_tokens": 458624,
+        "uncached_input_tokens": 26241,
+        "output_tokens": 9680,
+        "reasoning_output_tokens": 2586
+      },
+      "arm_specific_preparation": {
+        "total_tokens": 219618,
+        "input_tokens": 219009,
+        "cached_input_tokens": 218112,
+        "uncached_input_tokens": 897,
+        "output_tokens": 609,
+        "reasoning_output_tokens": 184
+      },
+      "allocated_shared": {
+        "total_tokens": 2632648,
+        "input_tokens": 2617306.5,
+        "cached_input_tokens": 2557760,
+        "uncached_input_tokens": 59546.5,
+        "output_tokens": 15341.5,
+        "reasoning_output_tokens": 4269
+      },
+      "without_shared": {
+        "total_tokens": 714163,
+        "input_tokens": 703874,
+        "cached_input_tokens": 676736,
+        "uncached_input_tokens": 27138,
+        "output_tokens": 10289,
+        "reasoning_output_tokens": 2770
+      },
+      "end_to_end": {
+        "total_tokens": 3346811,
+        "input_tokens": 3321180.5,
+        "cached_input_tokens": 3234496,
+        "uncached_input_tokens": 86684.5,
+        "output_tokens": 25630.5,
+        "reasoning_output_tokens": 7039
+      },
+      "end_to_end_input_cache_fraction": 0.9738994914609429,
+      "worker_seconds": 235.378,
+      "observed_source_note_rereads": 1,
+      "observed_repository_source_commands": 0,
+      "observed_foreign_arm_reads": 0,
+      "source_access_limit": "Native tool-command and initial-input evidence; complete OS file-access tracing was not enabled.",
+      "manual_mesh_or_slice_interventions": 0,
+      "failed_shell_commands": 0,
+      "gcode_analysis_retries": 1,
+      "retry_notes": "One analysis retry corrected a parser that missed leading-decimal extrusion values in unchanged G-code. The worker reported 200 extruding layers. Independent inspection counted 201. Its Blender and slicer each completed on the first attempt."
+    }
+  },
+  "local_blind_preview": {
+    "role": "blinded-browser-review",
+    "path": null,
+    "media_type": "text/html",
+    "status": "external",
+    "sha256": "e3e6b194e43a0bc74ac3e5aee7710083a7cb1e8c82636ed88503aa8c559da95c",
+    "external_location": ".vol/exp19-pair02/review/index.html",
+    "byte_size": 160897
+  },
+  "local_visual": {
+    "role": "matched-STLs-and-toolpaths",
+    "path": null,
+    "media_type": "image/png",
+    "status": "external",
+    "sha256": "718e21a1fc49557cbca1f9f52512a68001d9caba74193e06977989cee458d538",
+    "external_location": ".vol/exp19-pair02/control/blind/side-by-side.png",
+    "byte_size": 60006
+  },
+  "outcome": {
+    "signed_ordinary_minus_torc_tokens": 63907.0,
+    "signed_percent_of_ordinary": 1.8737110485240938,
+    "replication_gate_percent": 10,
+    "passed_this_pair_threshold": false,
+    "scope": "Two executions of the same input across two orders. Pair 02 had a 73.11-second start gap. A broader or causal savings estimate remains unsupported.",
+    "next_action": "The second pair did not meet the frozen savings gate. Stop replication of this workload and obtain the second visual judgment."
+  }
+}

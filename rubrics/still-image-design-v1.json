@@ -1,0 +1,106 @@
+{
+  "record_type": "rubric",
+  "schema_version": "1.0.0",
+  "id": "RUBRIC-STILL-IMAGE",
+  "title": "Still Image Design Review",
+  "version": "1.0.0",
+  "scope": "still_image",
+  "score_scale": {
+    "minimum": 0,
+    "maximum": 4,
+    "anchors": {
+      "0": "Critical failure. The criterion is not meaningfully satisfied.",
+      "1": "Major failure. Extensive repair or a different method is required.",
+      "2": "Partial. Useful material exists, but the criterion is below target.",
+      "3": "Meets the defined production threshold.",
+      "4": "Exceeds the threshold in a way that materially improves the workflow."
+    }
+  },
+  "criteria": [
+    {
+      "id": "intent-match",
+      "name": "Intent match",
+      "category": "intent_match",
+      "description": "The output expresses the stated subject, mood, and communication goal.",
+      "default_gate": true,
+      "evidence_guidance": "Compare the brief, target references, and full output.",
+      "score_guidance": {
+        "0": "Contradicts or misses the brief.",
+        "2": "Some requested ideas appear, but major intent is lost.",
+        "3": "Communicates the intended design direction.",
+        "4": "Communicates the direction more clearly or richly than the baseline."
+      }
+    },
+    {
+      "id": "composition-fidelity",
+      "name": "Composition fidelity",
+      "category": "composition",
+      "description": "Required placement, hierarchy, crop, and spatial relationships are preserved.",
+      "default_gate": true,
+      "evidence_guidance": "Use overlays or side-by-side comparison at the same dimensions.",
+      "score_guidance": {
+        "0": "Required structure is unusable.",
+        "2": "Broad structure remains but important relationships drift.",
+        "3": "All required spatial relationships meet tolerance.",
+        "4": "Preserves structure while improving visual resolution or options."
+      }
+    },
+    {
+      "id": "visual-hierarchy",
+      "name": "Visual hierarchy",
+      "category": "composition",
+      "description": "Attention is directed in the intended order.",
+      "default_gate": true,
+      "evidence_guidance": "Inspect at full size and thumbnail size.",
+      "score_guidance": {
+        "0": "Primary message or subject is obscured.",
+        "2": "Hierarchy is inconsistent or needs substantial repair.",
+        "3": "Hierarchy is clear and production-appropriate.",
+        "4": "Hierarchy is clearer than the baseline without harming fidelity."
+      }
+    },
+    {
+      "id": "artifact-severity",
+      "name": "Artifact severity",
+      "category": "defects",
+      "description": "Visible defects do not undermine use or cleanup cost.",
+      "default_gate": true,
+      "evidence_guidance": "Inspect full resolution, edges, repeated structures, hands, text-like marks, and reflections.",
+      "score_guidance": {
+        "0": "Critical visible defects dominate.",
+        "2": "Several defects require nontrivial repair.",
+        "3": "Only minor defects within planned cleanup tolerance.",
+        "4": "No meaningful defects or cleanup burden."
+      }
+    },
+    {
+      "id": "style-control",
+      "name": "Style control",
+      "category": "style",
+      "description": "The chosen art direction is coherent and follows supplied references without unwanted copying.",
+      "default_gate": false,
+      "evidence_guidance": "Compare palette, material, mark-making, and lighting characteristics.",
+      "score_guidance": {
+        "0": "Style is incoherent or inappropriate.",
+        "2": "Style is recognizable but unstable or generic.",
+        "3": "Style is coherent and appropriate.",
+        "4": "Style is coherent, distinctive, and easily art-directed."
+      }
+    },
+    {
+      "id": "editability",
+      "name": "Editability",
+      "category": "editability",
+      "description": "The output can enter the intended production workflow.",
+      "default_gate": true,
+      "evidence_guidance": "Check masks, layers, resolution, edges, color handling, and reconstructability.",
+      "score_guidance": {
+        "0": "Cannot be used or separated.",
+        "2": "Can be used only after major reconstruction.",
+        "3": "Can be integrated with acceptable cleanup.",
+        "4": "Arrives in a form that materially simplifies production."
+      }
+    }
+  ],
+  "notes": "Use experiment-specific gates for typography, brand, cost, and policy when needed."
+}

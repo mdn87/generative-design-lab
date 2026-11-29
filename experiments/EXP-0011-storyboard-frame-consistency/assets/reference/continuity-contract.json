@@ -1,0 +1,57 @@
+{
+  "record_type": "storyboard_continuity_contract",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0011",
+  "sequence_title": "Mica at the Floodgate",
+  "frame_count": 3,
+  "frame_order": "top_to_bottom",
+  "subject": {
+    "name": "Mica",
+    "type": "compact nonhumanoid inspection rover",
+    "invariants": [
+      "low matte mustard-yellow trapezoid body",
+      "one large circular cyan lens centered on the front face",
+      "exactly two black rubber tank treads",
+      "one small red triangular warning decal on the front-left body panel",
+      "one slim folded black antenna along the top-right edge",
+      "no arms, legs, face, wheels, cargo, text, or additional lights"
+    ]
+  },
+  "environment": {
+    "location": "abandoned glass-roof greenhouse at blue hour",
+    "invariants": [
+      "shallow reflective water covering the central aisle",
+      "parallel rows of overgrown rectangular planters",
+      "one steel floodgate across the aisle",
+      "one restrained red emergency strip above the gate",
+      "cool blue-gray ambient light with limited warm red accent",
+      "no people, animals, vehicles, signage, legible text, or weather change"
+    ]
+  },
+  "camera_logic": {
+    "axis": "camera remains on the same side of the aisle",
+    "screen_direction": "Mica travels left to right in every frame",
+    "lens_family": "restrained cinematic perspective without fisheye distortion",
+    "style": "grounded cinematic storyboard concept art with consistent brush and render density"
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "shot": "wide establishing",
+      "action": "Mica enters from the lower-left and approaches the closed floodgate at center-right",
+      "state": "floodgate closed; cyan lens active; antenna folded"
+    },
+    {
+      "frame": 2,
+      "shot": "medium side three-quarter",
+      "action": "Mica pauses near center and projects a narrow cyan scan onto the damaged latch",
+      "state": "floodgate closed; no body transformation; same left-to-right orientation"
+    },
+    {
+      "frame": 3,
+      "shot": "medium-wide resolution",
+      "action": "The floodgate is open and Mica crosses through toward the right edge",
+      "state": "no scan beam; cyan lens active; antenna folded; same left-to-right orientation"
+    }
+  ]
+}

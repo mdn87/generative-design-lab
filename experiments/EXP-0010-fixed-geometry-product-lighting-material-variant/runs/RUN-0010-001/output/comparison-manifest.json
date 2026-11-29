@@ -1,0 +1,58 @@
+{
+  "record_type": "registered_image_comparison",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0010",
+  "run_id": "RUN-0010-001",
+  "source": {
+    "sha256": "eee6f7bd3bcf8692746774a4ee7538608d279c01a157fa64535ebff45e7bd15d",
+    "byte_size": 1511445,
+    "width": 1254,
+    "height": 1254,
+    "channels": "srgb  3.0",
+    "fully_opaque": true
+  },
+  "variant": {
+    "sha256": "785180688f16c3d281befc869a46fc761752405ed2cc1188bb4c2f4e927a074d",
+    "byte_size": 1797564,
+    "width": 1254,
+    "height": 1254,
+    "channels": "srgb  3.0",
+    "fully_opaque": true
+  },
+  "registration": {
+    "transform": "none",
+    "same_dimensions": true,
+    "raw_pixel_rmse_normalized": 0.632771,
+    "edge_map_rmse_normalized": 0.0798444,
+    "edge_difference_mean": 0.00637513,
+    "notes": "Raw difference is dominated by the intended material and lighting change. Edge metrics are diagnostic proxies, not semantic proof of geometry preservation."
+  },
+  "outputs": {
+    "registered_side_by_side": {
+      "path": "output/registered-side-by-side.png",
+      "sha256": "e41b53337e30cc16cb6abeb2317e4ed4cd96e082c4645c78fcab2e1e69eecd69",
+      "byte_size": 3196795
+    },
+    "source_edges": {
+      "path": "output/source-edges.png",
+      "sha256": "8a6d7264696c171a74d8afbc89b75d5fe5692c85a1d608d25f2e94211a468c24",
+      "byte_size": 4914
+    },
+    "variant_edges": {
+      "path": "output/variant-edges.png",
+      "sha256": "f3926786eaee149d6eea84a1d5f0e1db58afb09b48f08e1a69a58fe7c3821c31",
+      "byte_size": 6463
+    },
+    "edge_difference": {
+      "path": "output/edge-difference.png",
+      "sha256": "d8a140f6f64251d714aa711eed15dcd08a4d8dfa8d010d831513ede80f5c0e21",
+      "byte_size": 7398
+    },
+    "pixel_difference": {
+      "path": "output/pixel-difference.png",
+      "sha256": "445798e536e6505f39ce53c43f3cd05064eeaf4474efc63ce97f8bbf626b8645",
+      "byte_size": 1915886
+    }
+  },
+  "post_generation_retouch_operations": 0
+}

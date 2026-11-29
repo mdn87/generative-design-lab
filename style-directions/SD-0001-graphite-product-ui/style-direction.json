@@ -1,0 +1,82 @@
+{
+  "record_type": "style_direction",
+  "schema_version": "1.0.0",
+  "id": "SD-0001",
+  "name": "Graphite Product UI",
+  "slug": "graphite-product-ui",
+  "status": "candidate",
+  "summary": "Restrained monochrome product interface with compact hierarchy, low decorative noise, and one controlled accent.",
+  "source_resource_ids": [
+    "RES-0001",
+    "RES-0002"
+  ],
+  "applicable_outputs": [
+    "web-ui",
+    "product-visual",
+    "raster-study"
+  ],
+  "visual_traits": [
+    "precise",
+    "restrained",
+    "technical",
+    "dependable",
+    "compact"
+  ],
+  "avoid": [
+    "decorative gradient overload",
+    "large empty marketing type without purpose",
+    "excessive rounding",
+    "ambient animation"
+  ],
+  "layout_contract": {
+    "fixed": [
+      "information hierarchy",
+      "content zones",
+      "subject crop",
+      "type-safe regions"
+    ],
+    "changeable": [
+      "surface palette",
+      "border contrast",
+      "radius scale",
+      "density",
+      "material treatment"
+    ]
+  },
+  "token_guidance": {
+    "color": "neutral surfaces with one restrained accent",
+    "type": "compact sans-serif with explicit numeric hierarchy",
+    "radius": "small",
+    "shadow": "minimal",
+    "spacing": "moderate density",
+    "border": "visible and low contrast"
+  },
+  "motion_guidance": {
+    "intensity": "low",
+    "rules": [
+      "short functional transitions only",
+      "respect reduced-motion preferences",
+      "no looping ambient effects"
+    ]
+  },
+  "reference_capture": {
+    "status": "not_started",
+    "required_files": [
+      "references/full-view.png",
+      "references/components.png",
+      "references/typography.png",
+      "references/provenance.json"
+    ],
+    "notes": "Capture only what is needed to communicate the direction. Record source URL, date, license, and the specific property taken from each reference."
+  },
+  "linked_experiment_ids": [
+    "EXP-0001"
+  ],
+  "last_verified": "2026-08-22",
+  "tags": [
+    "style-direction",
+    "web-ui",
+    "product-visual",
+    "raster-study"
+  ]
+}

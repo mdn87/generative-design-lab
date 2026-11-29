@@ -1,0 +1,79 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0027",
+  "name": "Vast.ai",
+  "category": "compute-infrastructure",
+  "resource_type": "gpu-marketplace",
+  "status": "watchlist",
+  "summary": "Marketplace for containerized GPU instances from datacenter and community providers with SSH, Jupyter, templates, CLI, and API access.",
+  "roles": [
+    "rented-gpu",
+    "local-model-host",
+    "cost-comparison"
+  ],
+  "modalities": [
+    "image",
+    "video",
+    "audio",
+    "3d"
+  ],
+  "access": {
+    "delivery": [
+      "gpu-instance",
+      "container",
+      "cli",
+      "api"
+    ],
+    "commercial_model": "marketplace-usage-based",
+    "local_execution": false,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "commercial-service",
+    "code_license": null,
+    "model_license": "User-supplied model terms",
+    "asset_license": "User-supplied data terms",
+    "requires_review": true,
+    "notes": "Record host type, reliability, security tier, GPU identity, storage, network, and image provenance."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://vast.ai/",
+      "kind": "official"
+    },
+    {
+      "label": "Getting started",
+      "url": "https://docs.vast.ai/guides/get-started",
+      "kind": "docs"
+    },
+    {
+      "label": "Instance overview",
+      "url": "https://docs.vast.ai/guides/instances/overview",
+      "kind": "docs"
+    }
+  ],
+  "candidate_use_cases": [
+    "Low-cost rented-GPU comparison.",
+    "Test reproducible container and storage setup."
+  ],
+  "known_risks": [
+    "Marketplace variability can confound speed and reliability comparisons.",
+    "Community providers require stronger security and data-handling judgment."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "audio",
+    "compute-infrastructure",
+    "gpu-marketplace",
+    "image",
+    "video"
+  ]
+}

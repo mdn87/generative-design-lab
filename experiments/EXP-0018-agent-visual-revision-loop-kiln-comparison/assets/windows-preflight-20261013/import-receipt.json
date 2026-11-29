@@ -1,0 +1,73 @@
+{
+  "purpose": "Immutable preparation evidence; no Fusion replay or capability probe was run.",
+  "source_repository": "FusionAI",
+  "source_commit": "4c78a849ee4d7ba6e409213ced1c8bc4075e1f10",
+  "preparation_host_commit": "625c752563af42a3490008c8588d908537b5029f",
+  "artifacts": [
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/pinned-source/docs/lessons/closed-eval-loop-runbook.md",
+      "sha256": "d64b01ea938b544b912cd99dda57066e35829fcc4d3c87d1d535b0503e4b5a57",
+      "byte_size": 11479
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/pinned-source/fusionai/console/fixtures/halo-stacking.profiled-fin-112.json",
+      "sha256": "f322b4c6fb59137ecf541eb898847ce1e818e0e8c6b8d65d3f47bc8d3025358a",
+      "byte_size": 1220
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/pinned-source/incubators/shade-reference/candidates/halo-stacking/halo-stacking.profiled-fin-24.json",
+      "sha256": "a8ff630a0ca24497bc764c23fabb86281cce9a00cfc2a8711133b13417ab078b",
+      "byte_size": 1219
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/pinned-source/incubators/shade-reference/candidates/halo-stacking/halo-stacking.profiled-fin-48.json",
+      "sha256": "762a5b32943510e2511f1a5308433d523e446ad323c6cef62b3a878d2437ae1c",
+      "byte_size": 1219
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/pinned-source/incubators/shade-reference/candidates/halo-stacking/halo-stacking.profiled-fin-96.json",
+      "sha256": "a5b41a842062b2d06128b570a7a0c94cbfa65166e3317d96c1a1bf8ffd74076b",
+      "byte_size": 1219
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/pinned-source/incubators/shade-reference/candidates/halo-stacking/halo-stacking.smooth-control.json",
+      "sha256": "00e1823b247996233ba6f722fca8f297e48c123cd71e4051118e793e6793aa7d",
+      "byte_size": 658
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/pinned-source/incubators/shade-reference/reference-evals/halo-stacking-profiled-fin.json",
+      "sha256": "36c34893dd835a49a7f7bf886302873cf06e797ed5a3bb955de663b5e821f07f",
+      "byte_size": 3402
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/pinned-source/incubators/shade-reference/references/halo-open-dossier.md",
+      "sha256": "32e501643121da50f75e6c2c2de2b8d4c8edc95a76da20f50859b918e6a98654",
+      "byte_size": 5208
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/pinned-source/registry/families/halo-fin-ladder.v1.json",
+      "sha256": "b392ab057a8814fb46bceca6a4b2de90bc5422b97462c08dfc76f36e1ddfc3ab",
+      "byte_size": 3360
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/pinned-source/registry/rubrics/halo-fin-ladder.v1.json",
+      "sha256": "2def07f96b3546009c595d2485fe377063b82956a7ff89a32f8155fd9fe417d8",
+      "byte_size": 583
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/preflight.json",
+      "sha256": "e94b182c4cfcf53c7b3b88edb1b13db6f7787548c5ff289bedf853e089ceacc4",
+      "byte_size": 6787
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/proposed-set-1.json",
+      "sha256": "a4f29bc7d959ba42c5ac4a09b3fbb04b8a2fc7c4fc1dd5434f9d45ee23ec2fec",
+      "byte_size": 1704
+    },
+    {
+      "path": "experiments/EXP-0018-agent-visual-revision-loop-kiln-comparison/assets/windows-preflight-20261013/proposed-set-2.json",
+      "sha256": "151e66f5ee417a13823933ccf58a9c26832951c22c945c6c5aa5f1b6377622d0",
+      "byte_size": 1703
+    }
+  ]
+}

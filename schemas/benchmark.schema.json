@@ -1,0 +1,255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "benchmark.schema.json",
+  "title": "Generative Design Benchmark",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "schema_version",
+    "id",
+    "title",
+    "slug",
+    "version",
+    "status",
+    "design_problem",
+    "capability_ids",
+    "fixed_inputs",
+    "baseline",
+    "protocol",
+    "rubric_ids",
+    "comparison_policy",
+    "rerun_triggers",
+    "change_log",
+    "tags"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "benchmark"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^BM-[0-9]{4}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "active",
+        "retired"
+      ]
+    },
+    "design_problem": {
+      "type": "string"
+    },
+    "capability_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^CAP-[0-9]{4}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "fixed_inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "role",
+          "path",
+          "media_type",
+          "status"
+        ],
+        "properties": {
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "media_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "available",
+              "missing",
+              "external",
+              "redacted"
+            ]
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-fA-F0-9]{64}$"
+          },
+          "external_location": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "byte_size": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "baseline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "reference_experiment_id",
+        "notes"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "manual_workflow",
+            "previous_best",
+            "approved_asset"
+          ]
+        },
+        "reference_experiment_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^EXP-[0-9]{4}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "protocol": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "steps",
+        "fixed_conditions",
+        "allowed_variations",
+        "required_evidence"
+      ],
+      "properties": {
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "fixed_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "allowed_variations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "required_evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "rubric_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^RUBRIC-[A-Z0-9-]+$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "comparison_policy": {
+      "type": "string"
+    },
+    "rerun_triggers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "change_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "date",
+          "version",
+          "change",
+          "comparability_impact"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "version": {
+            "type": "string"
+          },
+          "change": {
+            "type": "string"
+          },
+          "comparability_impact": {
+            "enum": [
+              "none",
+              "minor",
+              "breaks_comparison"
+            ]
+          }
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    }
+  }
+}

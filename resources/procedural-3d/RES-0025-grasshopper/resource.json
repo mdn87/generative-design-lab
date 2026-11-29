@@ -1,0 +1,66 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0025",
+  "name": "Grasshopper",
+  "category": "procedural-3d",
+  "resource_type": "commercial-tool",
+  "status": "watchlist",
+  "summary": "Visual programming environment inside Rhino for rule-based parametric geometry and design exploration.",
+  "roles": [
+    "procedural-generation",
+    "parametric-design",
+    "fabrication-methodology",
+    "human-refinement"
+  ],
+  "modalities": [
+    "3d"
+  ],
+  "access": {
+    "delivery": [
+      "desktop"
+    ],
+    "commercial_model": "commercial-license",
+    "local_execution": true,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "commercial-proprietary",
+    "code_license": "Included with licensed Rhino; plug-ins vary",
+    "model_license": null,
+    "asset_license": "User and plug-in specific",
+    "requires_review": true,
+    "notes": "Track Rhino version and every plug-in used."
+  },
+  "links": [
+    {
+      "label": "Official learning resources",
+      "url": "https://www.rhino3d.com/learn/?query=kind%3A%20grasshopper",
+      "kind": "docs"
+    },
+    {
+      "label": "Community tutorials",
+      "url": "https://www.grasshopper3d.com/page/tutorials-1",
+      "kind": "docs"
+    }
+  ],
+  "candidate_use_cases": [
+    "Methodology source for parameter graphs and controlled design variation.",
+    "Potential generator layer before Fusion or fabrication validation."
+  ],
+  "known_risks": [
+    "Commercial Rhino dependency.",
+    "Plug-in ecosystems can create reproducibility and licensing issues."
+  ],
+  "experiment_fit": [],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "commercial-tool",
+    "procedural-3d"
+  ]
+}

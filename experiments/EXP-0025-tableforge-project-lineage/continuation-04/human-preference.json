@@ -1,0 +1,13 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "04",
+  "reviewer": "Matthew Newman",
+  "source": "Matt’s blind comparison in the TableForge project chat",
+  "observed_at": "2026-11-24T07:02:24.944Z",
+  "received_while_blind": true,
+  "scope": "Overall preference for the reward bench pair.",
+  "overall_preference": "A",
+  "verbatim": "A is better.",
+  "blind_results_sha256": "2db3dc4ecc7c40430f263ce16ea86bf329444442df0066f27413c1078db4d953",
+  "review_archive_sha256": "1ece01ba87617fc7d1cecb65a71e5663bd6b79f50b4e6f421e42234c8f0b5d09"
+}

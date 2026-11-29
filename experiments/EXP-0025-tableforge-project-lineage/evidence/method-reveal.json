@@ -1,0 +1,51 @@
+{
+  "experiment_id": "EXP-0025",
+  "review_freeze": "b2d72f15c4498d36",
+  "release": "Matt requested the reveal after his blind visual preference and the two blind technical reviews were recorded.",
+  "kits": {
+    "A": {
+      "run_id": "RUN-0025-002",
+      "method": "torc",
+      "team_tokens": 73021567,
+      "shared_coordination_tokens": 26873371,
+      "total_tokens": 99894938,
+      "team_responses": 784
+    },
+    "B": {
+      "run_id": "RUN-0025-001",
+      "method": "ordinary",
+      "team_tokens": 104630688,
+      "shared_coordination_tokens": 26873371,
+      "total_tokens": 131504059,
+      "team_responses": 1073
+    }
+  },
+  "ordinary_minus_torc_tokens": 31609121,
+  "percent_of_ordinary": 24.04,
+  "shared_coordination_total_tokens": 53746742,
+  "coverage_end_utc": "2026-11-23T06:46:16.571Z",
+  "checked_team_responses": 1857,
+  "checked_shared_responses": 391,
+  "scope": "Production from launch through replay and verification of the blind review package. Team totals include parent and child tokens and cache reads. Each kit receives half the shared coordinator tokens. Preflight is separate. Later external review work falls outside the measured interval.",
+  "judgments": {
+    "human_visual_choice": "B",
+    "technical_recommendations": {
+      "AGY": "A",
+      "Claude": "A"
+    },
+    "reviewers_visual_choice": "B",
+    "both_reviewers_rated_both_kits": "fit with revisions",
+    "human_technical_fitness": {
+      "A": null,
+      "B": null
+    },
+    "equivalent_quality_established": false
+  },
+  "next_pair": "Score the first attempt and the final delivery for the same input and criterion in each lane. Keep evidence and the token boundary for each stage.",
+  "source_receipts": {
+    "frozen_token_ledger_sha256": "98c25a63074122c4fd4ff6a131ba564675e644328969fa8ae9d94a310d5726da",
+    "original_method_key_sha256": "33d26de1f68daf57191d0824ef9e61a1c2c005456f9cbe881bc8e4847f84dc23",
+    "allocation_sha256": "f4c2ee87bb16f4101c6c4ec23042dab150f1b68cf0b20fce83909197443240ee",
+    "review_ready_sha256": "1feabf553258ba53e2bc16033bc70bb400ee612ac22877550f5670e154a55d1a"
+  }
+}

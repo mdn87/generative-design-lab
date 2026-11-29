@@ -1,0 +1,7 @@
+# Reward bench comparison protocol
+
+Continue from each team’s own frozen final player reveal delivery and preserve its native history. Use the same model, effort, product brief, two input files, tools and stage instructions. Register separate native sessions in Tuan before launch and verify actual response IDs while the workers run. The TORC worker receives a verified capsule from the same 19-revision lineage. Randomize the new labels independently of method and launch order.
+
+Freeze the first submitted source, usage, clean build logs, surviving outputs and observed behavior. Return only each team’s own first findings. Allow one matched verification and repair turn, then freeze and check the final submissions the same way. Rebuild both inputs and replay the approved input in empty output directories, passing all three inputs through the same neutral filename and retaining their exact bytes. Record exact dimensions, transparency, decoded pixel changes, protection of the lantern and earlier rewards, normal-build parity, the GM entry links, player-opening retention and the name toggle in an offline browser. Preserve partial builds and report any check that could not run.
+
+Matt judges the appearance and readability of the two reward designs, including whether the revised tail reads at thumbnail size. The method key, worker usage and cumulative totals stay sealed until his blind judgment.

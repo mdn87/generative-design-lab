@@ -1,0 +1,18 @@
+{
+  "record_type": "run_failure_analysis",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0008",
+  "run_id": "RUN-0008-005",
+  "status": "failed",
+  "failure_category": "control",
+  "symptom": "The regenerated machine still extends into the declared details zone y=1240..1456.",
+  "measured_evidence": {
+    "details_zone_dark_pixel_fraction_below_75_percent_luminance": 0.206474,
+    "details_zone_first_40_rows_dark_pixel_fraction": 0.967043,
+    "first_fully_paper_40_row_band_starts_at_y": 1320
+  },
+  "visual_evidence": "Machine panels and sliders remain visible across the top of the details zone even though the lower canvas contains more paper than RUN-0008-002.",
+  "cause": "The image model treated the requested y=1180 subject limit as approximate and ended the machine near y=1320.",
+  "decision": "Preserve this generation unchanged. RUN-0008-006 applies one image-generation reframe that uniformly reduces and lifts the subject and repaints the protected region as paper.",
+  "superseded_by": "RUN-0008-006"
+}

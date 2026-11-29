@@ -1,0 +1,120 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "05",
+  "feature": "The Bellkeeper’s Print Proof",
+  "released_at": "2026-11-24T08:53:49.986Z",
+  "release": "Matt chose Kit A for readability while the methods and token totals were still sealed.",
+  "human_preference": {
+    "kit": "A",
+    "scope": "Preference for the print proof sheet that was easier to read.",
+    "receipt": "experiments/EXP-0025-tableforge-project-lineage/continuation-05/human-preference.json"
+  },
+  "kits": {
+    "A": {
+      "method": "torc",
+      "run_id": "RUN-0025-009",
+      "predecessor_run": "RUN-0025-008",
+      "first_submission_team_tokens": 4610303,
+      "additional_verification_and_repair_team_tokens": 2107657,
+      "final_team_tokens": 6717960,
+      "shared_coordination_tokens": 14323560,
+      "pair_05_total_tokens": 21041520,
+      "pair_01_total_tokens": 99894938,
+      "pair_02_total_tokens": 26316323,
+      "pair_03_total_tokens": 20886387,
+      "pair_04_total_tokens": 17514770,
+      "all_five_pairs_total_tokens": 185653938,
+      "first_worker_responses": 44,
+      "final_worker_responses": 75
+    },
+    "B": {
+      "method": "ordinary",
+      "run_id": "RUN-0025-010",
+      "predecessor_run": "RUN-0025-007",
+      "first_submission_team_tokens": 4785165,
+      "additional_verification_and_repair_team_tokens": 7969272,
+      "final_team_tokens": 12754437,
+      "shared_coordination_tokens": 14323560,
+      "pair_05_total_tokens": 27077997,
+      "pair_01_total_tokens": 131504059,
+      "pair_02_total_tokens": 25168500,
+      "pair_03_total_tokens": 29287988,
+      "pair_04_total_tokens": 20648025,
+      "all_five_pairs_total_tokens": 233686569,
+      "first_worker_responses": 47,
+      "final_worker_responses": 131
+    }
+  },
+  "comparison": {
+    "pair_01": {
+      "torc_tokens": 99894938,
+      "ordinary_tokens": 131504059,
+      "tokens_across_both_lanes": 231398997,
+      "torc_minus_ordinary_tokens": -31609121,
+      "percent_change_relative_to_ordinary": -24.04
+    },
+    "pair_02": {
+      "torc_tokens": 26316323,
+      "ordinary_tokens": 25168500,
+      "tokens_across_both_lanes": 51484823,
+      "torc_minus_ordinary_tokens": 1147823,
+      "percent_change_relative_to_ordinary": 4.56
+    },
+    "pair_03": {
+      "torc_tokens": 20886387,
+      "ordinary_tokens": 29287988,
+      "tokens_across_both_lanes": 50174375,
+      "torc_minus_ordinary_tokens": -8401601,
+      "percent_change_relative_to_ordinary": -28.69
+    },
+    "pair_04": {
+      "torc_tokens": 17514770,
+      "ordinary_tokens": 20648025,
+      "tokens_across_both_lanes": 38162795,
+      "torc_minus_ordinary_tokens": -3133255,
+      "percent_change_relative_to_ordinary": -15.17
+    },
+    "pair_05": {
+      "torc_tokens": 21041520,
+      "ordinary_tokens": 27077997,
+      "tokens_across_both_lanes": 48119517,
+      "torc_minus_ordinary_tokens": -6036477,
+      "percent_change_relative_to_ordinary": -22.29
+    },
+    "cumulative": {
+      "torc_tokens": 185653938,
+      "ordinary_tokens": 233686569,
+      "tokens_across_both_lanes": 419340507,
+      "torc_minus_ordinary_tokens": -48032631,
+      "percent_change_relative_to_ordinary": -20.55
+    }
+  },
+  "lineage": {
+    "kit": "A",
+    "id": "relay-review-kit",
+    "inherited_revisions": 21,
+    "final_revisions": 23,
+    "predecessor_revision": "revision-0c170424ad6140459cbc2f3919816121",
+    "final_revision": "revision-558e20dc52d24de28b861f99c2f9b1d9"
+  },
+  "accounting": {
+    "scope": "Worker totals include input, cache reads, cache creation and output. Production totals add each lane’s share of coordination through verified blind delivery. The later review and reveal fall outside the measurement.",
+    "pair_05_shared_tokens": 28647120,
+    "shared_allocation": "Split equally between the two kits.",
+    "pair_05_measured_through": "2026-11-24T08:35:01.859Z",
+    "worker_and_coordinator_response_ids_disjoint_across_pairs": true,
+    "worker_usage_matches_native_at_first_and_final": true,
+    "cost_usd": null
+  },
+  "evidence": {
+    "pair_01_reveal": "experiments/EXP-0025-tableforge-project-lineage/evidence/method-reveal.json",
+    "pair_02_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-02/method-reveal.json",
+    "pair_03_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-03/method-reveal.json",
+    "pair_04_reveal": "experiments/EXP-0025-tableforge-project-lineage/continuation-04/method-reveal.json",
+    "pair_05_sealed_ledger_sha256": "ded4cdf4dd8db770400980275246a2ff9d532d6b90c7ec8a97ac5fb61d09ddec",
+    "pair_05_shared_ledger_sha256": "96feffe05c5ae3303cac33d43f8ae722bedf172eae8d5412bdf983f15ae01bba",
+    "blind_builds": "experiments/EXP-0025-tableforge-project-lineage/continuation-05/blind-results.json",
+    "blind_builds_sha256": "ab5ad1ecc3c0278e69f0c4853301625d6306ff45aad08472472f28842dfe4f39",
+    "human_preference_sha256": "125efb49a4ef933359cdf97bdcba9cd592b763357efd663493826b3d05b68a00"
+  }
+}

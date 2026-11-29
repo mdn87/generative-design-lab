@@ -1,0 +1,5 @@
+gpt-image-1, size 1536x1024, quality medium, n=1. Prompt:
+
+A single grounded cinematic industrial-design concept render of exactly one small tracked rover, centered, on a seamless pale blue-gray industrial cyclorama. The rover: a low matte mustard-yellow trapezoid body; one large circular cyan glass lens centered on the front face; exactly two black rubber tank treads; one small red triangular warning decal on the front-left body panel; one slim folded black antenna along the top-right edge. Nonhumanoid. The body surface is completely blank and unbranded. CRITICAL: absolutely no letters, no words, no text, no wordmark, no writing, no numbers, no logo, no watermark anywhere in the image. No arms, legs, face, wheels, cargo, ports, seams, second subject, or props. Large cool upper-left softbox key, neutral fill, soft grounded contact shadow. Eye-level product camera, generous even margin, full body visible, level horizon. No fisheye.
+
+Note: a first attempt (sha 966c3159...) rendered an unwanted "MICA" wordmark on the body despite the no-text constraint; this text-free v2 was kept as the designed still.

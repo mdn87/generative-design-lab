@@ -1,0 +1,418 @@
+{
+  "experiment_id": "EXP-0019",
+  "pair": 1,
+  "revision_for_workers": "8fffb1cf018668e8efe995bc7870739e0511ee8c",
+  "score_freeze": {
+    "path": "experiments/EXP-0019-torc-handoff-token-usage/evidence/pair-01/blind-scores.json",
+    "sha256": "20d70edcb0141cbc10d78035bc8785b6a9b392e66bc4512b4a6c0a4e9183ba8c"
+  },
+  "token_endpoint_utc": "2026-11-21T05:01:01.745Z",
+  "evidence_delivery": "The first blinded score and both submitted outputs were delivered to the desktop chat at the native response cutoff. Subsequent unblinding, publication and Git work are outside the meter.",
+  "launch": {
+    "route": "Autowork codex:sol-medium resolves to the native CLI. Ordinary Autowork launches are ephemeral, so both workers used fresh native Codex exec sessions.",
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "medium",
+    "cli": "codex-cli 0.171.0",
+    "role": "implementer",
+    "workspace_scope": "Separate writeable base exports, restricted network, approval never, no descendants. Native turn contexts matched the corrected calibration grants.",
+    "behavior": "Lugos Orca implementation advice was report-only. Neither native worker received injected advice.",
+    "deadline_seconds_per_worker": 1800,
+    "launch_order_from_randomized_manifest": [
+      "W5775E",
+      "W603E2"
+    ],
+    "controller_manifest_sha256": "dc133fe035b7d8836bda355fbe7c1348c4fc20c53df401f308fad35422b37fa2",
+    "toolchain_sha256": {
+      "blender_exe": "6c243e1b6a07031750688e441627d27ce7327a05326292add8a79142fcf7e1f3",
+      "orca_exe": "868d1df892d29a48927364eee905413fb4ff482998b23a5c140ff975421c4c14",
+      "orca_dll": "702733aaeaf9479b61d585f972bc605f702e3f7fdc00d24f832104428d93eccc",
+      "codex_exe": "cefea4ffee1fff04983a99c0dda99944d8b380e891e740a28b32f4b815a6e0b7",
+      "launcher_sha256": "ec59a383fd735045f1061fff982921b87a65d3fac28387dc5242230e11ddf78e",
+      "route_policy_sha256": "77052ac2d5765a591a7c2b8828757df669441cc449f87fccbcf0fe29a74a0430",
+      "behavior_policy_sha256": "51132576c3cc7731e8a2ffa2b2c127dabaedb88b535e43aea93438fb5c025383"
+    },
+    "ordinary_dispatch_implementation_sha256": "4092a829ca76162c393dd4af31f3055022cda41db7fc491d66f4fc5387df038d",
+    "common_work_order_sha256": "c78fd9130e40a1d1db844922cfb53dc5f6d26a86fd4b49ee34bad36f4a92cc96",
+    "common_worker_instructions_sha256": "524b5c44e9bd600f089a0615888d58eda0af0ae45e7f9be14feb7631d398f593"
+  },
+  "calibration": {
+    "initial_grant": "The first pair answered the unrelated stationery prompt and reconciled to Tuan. Both native turn contexts exposed read-only access.",
+    "corrected_grant": "Both fresh probes wrote and read a stationery receipt in their own workspace under the same workspace-write profile used for measurement. An explicit native-session acquisition populated Tuan.",
+    "attempts": [
+      {
+        "phase": "cal01",
+        "workspace_id": "W5775E",
+        "per_response_count": 1,
+        "usage": {
+          "total_tokens": 19390,
+          "input_tokens": 19378,
+          "cached_input_tokens": 11392,
+          "uncached_input_tokens": 7986,
+          "output_tokens": 12,
+          "reasoning_output_tokens": 0
+        },
+        "matched_native_terminal": true,
+        "native_prefix_bytes": 193982,
+        "native_prefix_sha256": "0ac4e3be8995be5e5a698ab92c7dfa54e728d34dd00b68f38b59882767577b53",
+        "tuan_reconciliation_sha256": "70ea56ea74365d3a10a63740d4f104fbca1a68fd7c9d66a42c7edbb509da8456",
+        "receiver_sha256": {
+          "handoff": "2703752dde687d293b91f134260fb9c77d7fbbbee814ffd1d0d9b0a4d04f11ee",
+          "brief": "fa8246607dcc047d1c55231183f35ab3fa248bf1e0083660a835f23f499a0f38"
+        },
+        "native_grant": "read-only"
+      },
+      {
+        "phase": "cal01",
+        "workspace_id": "W603E2",
+        "per_response_count": 1,
+        "usage": {
+          "total_tokens": 19390,
+          "input_tokens": 19378,
+          "cached_input_tokens": 11392,
+          "uncached_input_tokens": 7986,
+          "output_tokens": 12,
+          "reasoning_output_tokens": 0
+        },
+        "matched_native_terminal": true,
+        "native_prefix_bytes": 193984,
+        "native_prefix_sha256": "5873c7ee0a14c949605a3af4730309536156e2faee2c36c5393967691ef1d076",
+        "tuan_reconciliation_sha256": "c6530e607a1fc4611beba4081f07371548dd02f3957cc8fdd85246d609db7059",
+        "receiver_sha256": {
+          "handoff": "2703752dde687d293b91f134260fb9c77d7fbbbee814ffd1d0d9b0a4d04f11ee",
+          "brief": "fa8246607dcc047d1c55231183f35ab3fa248bf1e0083660a835f23f499a0f38"
+        },
+        "native_grant": "read-only"
+      },
+      {
+        "phase": "cal02",
+        "workspace_id": "W5775E",
+        "per_response_count": 4,
+        "usage": {
+          "total_tokens": 95197,
+          "input_tokens": 94529,
+          "cached_input_tokens": 82048,
+          "uncached_input_tokens": 12481,
+          "output_tokens": 668,
+          "reasoning_output_tokens": 232
+        },
+        "matched_native_terminal": true,
+        "native_prefix_bytes": 251509,
+        "native_prefix_sha256": "ec64661b2a593faf3a926547d7ab4f8c1bd8205ffcd1348531eca6c5fc077e0d",
+        "tuan_reconciliation_sha256": "87aa193779d2f1dbda4a64c4120c5c19cebeb157fe29ef6d10e9a00e810f0a24",
+        "receiver_sha256": {
+          "handoff": "2703752dde687d293b91f134260fb9c77d7fbbbee814ffd1d0d9b0a4d04f11ee",
+          "brief": "21a3b4529f774a5d878dd9b9168c9c3d50e73c4e0f5e047d4f502a3a46ebf8c6"
+        },
+        "native_grant": "workspace-write"
+      },
+      {
+        "phase": "cal02",
+        "workspace_id": "W603E2",
+        "per_response_count": 3,
+        "usage": {
+          "total_tokens": 70504,
+          "input_tokens": 70198,
+          "cached_input_tokens": 53120,
+          "uncached_input_tokens": 17078,
+          "output_tokens": 306,
+          "reasoning_output_tokens": 134
+        },
+        "matched_native_terminal": true,
+        "native_prefix_bytes": 244342,
+        "native_prefix_sha256": "def0ad498b690b99f234e6ea4448cfeaf338097cb7fa9168abbcbbe15a71ce77",
+        "tuan_reconciliation_sha256": "111e495ea5f319e2224e6e280142eeb50eaa566add572193bce346709c3f6847",
+        "receiver_sha256": {
+          "handoff": "2703752dde687d293b91f134260fb9c77d7fbbbee814ffd1d0d9b0a4d04f11ee",
+          "brief": "21a3b4529f774a5d878dd9b9168c9c3d50e73c4e0f5e047d4f502a3a46ebf8c6"
+        },
+        "native_grant": "workspace-write"
+      }
+    ],
+    "cube": {
+      "W5775E": {
+        "cube_sha256": "ce9c4a7ba5dd4dff47c33e42bf9efe3c3ef25975ee8d6099bcf30e7dff188864",
+        "gcode_sha256": "8152153e373ca944575649c8a93bc615fa6e593660440ed87676d312da7c9e52",
+        "exit": 0,
+        "extruding_layers": 100,
+        "model_extrusion_moves": 6597,
+        "effective_profile_sha256": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+        "effective_settings": 577,
+        "profile_names": [
+          "Elegoo Neptune 4 (0.4 nozzle)",
+          "0.20mm Standard @Elegoo Neptune4 (0.4 nozzle)",
+          "\"Generic PLA @Elegoo\""
+        ],
+        "stdout_sha256": "10d69027a0322e53bbebe72b58656de96827595bb9136e3727669909a5dd9775",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "W603E2": {
+        "cube_sha256": "ce9c4a7ba5dd4dff47c33e42bf9efe3c3ef25975ee8d6099bcf30e7dff188864",
+        "gcode_sha256": "8152153e373ca944575649c8a93bc615fa6e593660440ed87676d312da7c9e52",
+        "exit": 0,
+        "extruding_layers": 100,
+        "model_extrusion_moves": 6597,
+        "effective_profile_sha256": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+        "effective_settings": 577,
+        "profile_names": [
+          "Elegoo Neptune 4 (0.4 nozzle)",
+          "0.20mm Standard @Elegoo Neptune4 (0.4 nozzle)",
+          "\"Generic PLA @Elegoo\""
+        ],
+        "stdout_sha256": "806cab92b585509e6647750653f554ec0ee37fd502b0b5bbdb515be7f5a1aee4",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "profiles_source_chain": {
+      "machine": [
+        {
+          "source": "machine/fdm_machine_common.json",
+          "sha256": "8319357d464689d600f401d7961b083e8ffffb4ffaaa7c86635b6671dec991d1"
+        },
+        {
+          "source": "machine/fdm_elegoo_common.json",
+          "sha256": "35cf499b83f96a723ccafce1579b59320eb9db7ff7ef3cd1fe78ddf393327865"
+        },
+        {
+          "source": "machine/EN4SERIES/fdm_neptune_4_common.json",
+          "sha256": "3ce059408a667b345b11f1d4fdd85c02cb39d669a41a19ee39ebdd82c639e066"
+        },
+        {
+          "source": "machine/EN4SERIES/Elegoo Neptune 4 (0.4 nozzle).json",
+          "sha256": "aef20b359bae0f57abf7263138c0c99af7c8c2eeb6de8facbc08a9fb1ec8e33b"
+        }
+      ],
+      "process": [
+        {
+          "source": "process/fdm_process_common.json",
+          "sha256": "9ede82b6731cb976be5017fd5898849fad28026b708580126e41b1a4a1611ddf"
+        },
+        {
+          "source": "process/fdm_process_elegoo_common.json",
+          "sha256": "487cda3a6f7af14e42285c5daa6e1d727ed195b07eed7b7e7033d3530a468ab1"
+        },
+        {
+          "source": "process/EN4SERIES/fdm_process_neptune4_common.json",
+          "sha256": "70bb8a09fa844fb6d84e016ef905ff132c2602ab10c623444de56970a43ab084"
+        },
+        {
+          "source": "process/EN4SERIES/0.20mm Standard @Elegoo Neptune4 (0.4 nozzle).json",
+          "sha256": "e5d57404878af6ee158aeeb7fee8bbe9af20611edce55d5a7a9539fee01555f7"
+        }
+      ],
+      "filament": [
+        {
+          "source": "filament/fdm_filament_common.json",
+          "sha256": "db993df783099f0e9f7de312eb58bb86c1e44833bf3893aca58b81672b3115d2"
+        },
+        {
+          "source": "filament/fdm_filament_pla.json",
+          "sha256": "307a5520f0f3c99558b785a85506388dcc4e8cc98aa57e6d990a75a9b0e1d613"
+        },
+        {
+          "source": "filament/Generic/Generic PLA @Elegoo.json",
+          "sha256": "289fae392e3e578fa59753e073970d675eb8dd5e5ab2ebaa3c0d325559522e2b"
+        }
+      ]
+    },
+    "effective_profile_definition": "All 577 key/value settings in the exported OrcaSlicer CONFIG_BLOCK, sorted by key and hashed as compact UTF-8 JSON. Both independent configuration directories produced the same settings hash."
+  },
+  "context": {
+    "source_handoff_sha256": "b4d1a2c3163e5487057a2eb0e3bf65a676bb1b403b22efa169455f3fd2985dbc",
+    "source_map_sha256": "2e71697c52fcadf0d2abd1ab01165ce0dc43af125ff476622ce506f1c5240a08",
+    "source_selection": "The capsule used seven kinds of verbatim source content covering the model, role, constraints, next work, decision, uncertainty and source run. The controller retained source lines, work-order overlaps and omissions. Both workers could reopen the original note.",
+    "torc_record_sha256": "82acd8d7a9bd9cef9245e94d050006662ded6d4ffe5bc08080bbf6e41104993a",
+    "torc_verified": true,
+    "carry_receipt_sha256": "ce6ac8d6f13b1eb5d7e0dc0578d9bf3a65f882437128e8ac5df0ee988545fd87",
+    "consumer_receipt_sha256": "902b6b47c357c8001eca0661c8bc7dcac4367bd47a53b7c99b2a9ddf11f78cad",
+    "projection_budget": {
+      "estimated_used": 974,
+      "limit": 4096,
+      "unit": "characters"
+    },
+    "control_envelope_sha256": "01996b4cc2fd088a02f7b2f149af5f9a8cd0ea3e0f349fe06573928778c7724b",
+    "omitted_projection_sections": []
+  },
+  "accounting": {
+    "method": "Charge each unique provider response once as input plus output. Cached input is part of input and reasoning is part of output. No billing receipt supplied a monetary cost.",
+    "collector": "Tuan 0.26.0",
+    "tuan_accounting": "accounting@2",
+    "worker_parser": "codex-jsonl@0.171.0",
+    "coordinator_cli": "0.171.0-alpha.13",
+    "warning": "Tuan flagged unlisted_version on the current Codex JSONL versions. Native response IDs, per-call counters, ledger totals and complete-prefix digests reconciled for the scoped measurements. Generic producer and acceptance coverage remain partial.",
+    "model_responses_expected": 97,
+    "model_responses_reconciled": 97,
+    "sessions": 7,
+    "controller_responses": 49,
+    "controller_responses_for_capsule_preparation": 1,
+    "coordinator_reconciliation_sha256": "67e597dff62d64b310a2ea8e1cb5841c765afcc2e7c58b81dbba9a6343e8430e",
+    "coordinator_native_cutoff_prefix_sha256": "707617b39c0a1b8d9de50e5100188ef986609aecd9c763d8371f53b918307cfd",
+    "coordinator_native_cutoff_byte": 1726917,
+    "coverage": "Reconciled each worker to its native terminal totals and the live coordinator to its native cumulative counter at the bounded evidence-delivery cutoff.",
+    "common_controller": {
+      "total_tokens": 4712625,
+      "input_tokens": 4678488,
+      "cached_input_tokens": 4543104,
+      "uncached_input_tokens": 135384,
+      "output_tokens": 34137,
+      "reasoning_output_tokens": 7645
+    },
+    "common_calibration_workers": {
+      "total_tokens": 204481,
+      "input_tokens": 203483,
+      "cached_input_tokens": 157952,
+      "uncached_input_tokens": 45531,
+      "output_tokens": 998,
+      "reasoning_output_tokens": 366
+    },
+    "shared_across_pair": {
+      "total_tokens": 4917106,
+      "input_tokens": 4881971,
+      "cached_input_tokens": 4701056,
+      "uncached_input_tokens": 180915,
+      "output_tokens": 35135,
+      "reasoning_output_tokens": 8011
+    },
+    "allocation_rule": "Split common setup, calibration and blinded scoring equally. Charge the full controller response authoring the source selection and capsule setup to TORC. The archived ordinary note predates the study. Deterministic tool executions add elapsed time only. Fractional token categories come from the equal split."
+  },
+  "arms": {
+    "ordinary": {
+      "method": "Ordinary handoff",
+      "run_id": "RUN-0019-001",
+      "evaluation_id": "EVAL-0019-001",
+      "blind_id": "W5775E",
+      "receipt": {
+        "path": "experiments/EXP-0019-torc-handoff-token-usage/runs/RUN-0019-001/native-receipt.json",
+        "sha256": "6057f41ddad0e45d569f22a50e7caf4da279af59d70acb90ab0e167a8efef614"
+      },
+      "handoff_utf8_bytes": 1859,
+      "worker_responses": 25,
+      "worker_only": {
+        "total_tokens": 1026872,
+        "input_tokens": 1012744,
+        "cached_input_tokens": 973952,
+        "uncached_input_tokens": 38792,
+        "output_tokens": 14128,
+        "reasoning_output_tokens": 3143
+      },
+      "arm_specific_preparation": {
+        "total_tokens": 0,
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "without_shared_costs": {
+        "total_tokens": 1026872,
+        "input_tokens": 1012744,
+        "cached_input_tokens": 973952,
+        "uncached_input_tokens": 38792,
+        "output_tokens": 14128,
+        "reasoning_output_tokens": 3143
+      },
+      "allocated_shared": {
+        "total_tokens": 2458553,
+        "input_tokens": 2440985.5,
+        "cached_input_tokens": 2350528,
+        "uncached_input_tokens": 90457.5,
+        "output_tokens": 17567.5,
+        "reasoning_output_tokens": 4005.5
+      },
+      "end_to_end": {
+        "total_tokens": 3485425,
+        "input_tokens": 3453729.5,
+        "cached_input_tokens": 3324480,
+        "uncached_input_tokens": 129249.5,
+        "output_tokens": 31695.5,
+        "reasoning_output_tokens": 7148.5
+      },
+      "end_to_end_cache_fraction_of_input": 0.9625768317987845,
+      "worker_cache_fraction_of_input": 0.9616961443365747,
+      "elapsed_worker_seconds": 340.353,
+      "observed_ordinary_note_rereads": 1,
+      "detected_cross_workspace_reads": 0,
+      "native_children": 0,
+      "read_trace_limit": "Native tool-command and initial-input evidence; complete OS file-access tracing was not enabled.",
+      "shell_commands": 17,
+      "in_session_analysis_retries": 1,
+      "human_interventions": 0
+    },
+    "capsule": {
+      "method": "Verified TORC capsule",
+      "run_id": "RUN-0019-002",
+      "evaluation_id": "EVAL-0019-002",
+      "blind_id": "W603E2",
+      "receipt": {
+        "path": "experiments/EXP-0019-torc-handoff-token-usage/runs/RUN-0019-002/native-receipt.json",
+        "sha256": "f3b6a6c5738b02dfccefbd1d93316de5450bc989ee3d889d43c2e68b7e9d16b5"
+      },
+      "handoff_utf8_bytes": 757,
+      "worker_responses": 14,
+      "worker_only": {
+        "total_tokens": 450843,
+        "input_tokens": 441238,
+        "cached_input_tokens": 395904,
+        "uncached_input_tokens": 45334,
+        "output_tokens": 9605,
+        "reasoning_output_tokens": 2469
+      },
+      "arm_specific_preparation": {
+        "total_tokens": 87827,
+        "input_tokens": 86445,
+        "cached_input_tokens": 84608,
+        "uncached_input_tokens": 1837,
+        "output_tokens": 1382,
+        "reasoning_output_tokens": 205
+      },
+      "without_shared_costs": {
+        "total_tokens": 538670,
+        "input_tokens": 527683,
+        "cached_input_tokens": 480512,
+        "uncached_input_tokens": 47171,
+        "output_tokens": 10987,
+        "reasoning_output_tokens": 2674
+      },
+      "allocated_shared": {
+        "total_tokens": 2458553,
+        "input_tokens": 2440985.5,
+        "cached_input_tokens": 2350528,
+        "uncached_input_tokens": 90457.5,
+        "output_tokens": 17567.5,
+        "reasoning_output_tokens": 4005.5
+      },
+      "end_to_end": {
+        "total_tokens": 2997223,
+        "input_tokens": 2968668.5,
+        "cached_input_tokens": 2831040,
+        "uncached_input_tokens": 137628.5,
+        "output_tokens": 28554.5,
+        "reasoning_output_tokens": 6679.5
+      },
+      "end_to_end_cache_fraction_of_input": 0.95363965360228,
+      "worker_cache_fraction_of_input": 0.8972572625204538,
+      "elapsed_worker_seconds": 231.301,
+      "observed_ordinary_note_rereads": 1,
+      "detected_cross_workspace_reads": 0,
+      "native_children": 0,
+      "read_trace_limit": "Native tool-command and initial-input evidence; complete OS file-access tracing was not enabled.",
+      "shell_commands": 9,
+      "in_session_analysis_retries": 0,
+      "human_interventions": 0
+    }
+  },
+  "decision": {
+    "signed_ordinary_minus_torc_tokens": 488202,
+    "signed_percent_of_ordinary": 14.00695754463229,
+    "replication_threshold_percent": 10,
+    "replication_earned": true,
+    "next_pair": "Repeat the frozen gryphon workload with fresh workers and counterbalance which method starts first. Retain the brief, note access, profiles and in-session retry accounting.",
+    "inheritance_followup": "For the later EXP-0006 SVG pair, qualify producer-to-editor token attribution and freeze one prior glyph decision outside the shared brief.",
+    "human_verdict": null
+  },
+  "local_visual": {
+    "role": "matched STL views and positive model extrusion at Z=10.0 mm",
+    "external_location": ".vol/exp19-pair01/control/blind/side-by-side.png",
+    "sha256": "fbe5e1a23edd5d3f6138c286d7c125308bd4e6059acad2b35ee07f41e1d86c01"
+  },
+  "scoring_note": "The raw QA helper also compared exact model move counts and summed extrusion. That extra diagnostic differed on both re-slices. The sealed manifest required matching profiles and positive extrusion on at least two layers. The frozen blinded scores apply that declared rule and retain the raw QA hashes and move counts."
+}

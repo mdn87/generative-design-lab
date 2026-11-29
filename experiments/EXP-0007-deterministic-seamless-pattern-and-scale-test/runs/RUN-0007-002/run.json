@@ -1,0 +1,192 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0007-002",
+  "experiment_id": "EXP-0007",
+  "iteration": 2,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {
+    "provider": "Python standard library",
+    "model": "deterministic wrapped-motif SVG generator",
+    "model_revision": "1.0.1",
+    "deployment": "local"
+  },
+  "environment": {
+    "hardware": "",
+    "software": [
+      "Python 3.14.3",
+      "ImageMagick 7.1.2-0 Q16-HDRI x64",
+      "RSVG 2.40.20 SVG delegate"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "The workflow uses renderer-compatible xlink:href references because the installed librsvg 2.40.20 delegate ignored SVG2 href references in RUN-0007-001."
+  },
+  "workflow": {
+    "name": "Wrapped-motif seamless pattern generation",
+    "version": "1.0.1",
+    "hash": "41a256a51286d93d2eb0b2fc9a5ad00ce9954f99b790f7a3d6fb34cd8bff7e4f",
+    "files": [
+      "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/generate_pattern.py",
+      "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/verify_pattern.py",
+      "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/native/run_pipeline.ps1"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/prompt.txt",
+    "negative_prompt_path": null,
+    "prompt_sha256": "d5dbc000cf67945facb4fdd5bafab8be90cd985de24271cd180c25724b3774ec",
+    "notes": "This implementation instruction belongs to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {
+    "source_tile_pixels": 256,
+    "field_pixels": 768,
+    "repeat_scales_pixels": [
+      96,
+      192,
+      256
+    ],
+    "internal_reference_syntax": "xlink:href",
+    "wrap_case_count": 3,
+    "render_sanity_requires_full_opacity": true,
+    "render_sanity_minimum_unique_rgba_colors": 4,
+    "determinism_check_executions": 2
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "SVG reference syntax",
+    "from": "SVG2 href",
+    "to": "renderer-compatible xlink:href plus render-sanity gate",
+    "reason": "Correct librsvg 2.40.20 blank rendering and reject empty output"
+  },
+  "input_assets": [
+    {
+      "role": "superseded-run-failure-analysis",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-001/output/failure-analysis.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "e78becedd37558cf48d769614c295c28e600245876c9c47239dd20f3a3fec186",
+      "external_location": null,
+      "byte_size": 2708,
+      "notes": "Evidence that motivated the single renderer-compatibility correction and render-sanity gate."
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "editable-source-tile-svg",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile.svg",
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "9995840c0d91d9d716cb4c66c9ca38ea88bc1f8400efd2e4b40d8cf47eb5f251",
+      "external_location": null,
+      "byte_size": 3938,
+      "notes": "Editable normalized 256 x 256 tile with explicit opposite-edge and four-corner counterparts."
+    },
+    {
+      "role": "editable-small-repeat-svg",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small.svg",
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "9830764f35615171b66b9b502641bb08282af957f98f476eccf8ab28f9391ca6",
+      "external_location": null,
+      "byte_size": 4204,
+      "notes": "Editable 768 x 768 field with a 96 pixel repeat."
+    },
+    {
+      "role": "editable-medium-repeat-svg",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium.svg",
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "1364d9468b728a1bb35b7c63e2f177d87281884144b875a1b2c81a89be3a07b9",
+      "external_location": null,
+      "byte_size": 4212,
+      "notes": "Editable 768 x 768 field with a 192 pixel repeat."
+    },
+    {
+      "role": "editable-large-repeat-svg",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large.svg",
+      "media_type": "image/svg+xml",
+      "status": "available",
+      "sha256": "87d6482f38ea1d790c1c936f1fc5381f23ecd9a6c5a414bbba6bf9fc923b6e6d",
+      "external_location": null,
+      "byte_size": 4207,
+      "notes": "Editable 768 x 768 field with a 256 pixel repeat."
+    },
+    {
+      "role": "component-manifest",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/component-manifest.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "d44c58a93781b6a8ede857a3c4a4aa78cfe313977f0193480fd15dff9a15fc79",
+      "external_location": null,
+      "byte_size": 3841,
+      "notes": "Tokens, reusable components, wrap mappings, SVG inventories, constraints, and output hashes."
+    },
+    {
+      "role": "pattern-metrics",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/metrics.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "f1912752ef9fb5dbe6e2c3d3f28efe1195e702dda4f55bf006679c522255cfe7",
+      "external_location": null,
+      "byte_size": 4510,
+      "notes": "Render sanity, exact periodicity, seam-gradient prominence, wrap completeness, and preview hashes."
+    },
+    {
+      "role": "source-tile-preview",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/source-tile-preview.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "a1c08d85fd02e1466672041fdd6793a87474391821391ae886d68b8b2425f6c0",
+      "external_location": "Local experiment workspace; deterministic preview is retained outside git by default.",
+      "byte_size": 19775,
+      "notes": "Opaque 256 x 256 review rendering."
+    },
+    {
+      "role": "small-repeat-preview",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-small-preview.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "d21a68a2fa53f6fff9a57761f64fcb90ddb9dd4f70a0d6aa4993d2b279ad34f1",
+      "external_location": "Local experiment workspace; deterministic preview is retained outside git by default.",
+      "byte_size": 72791,
+      "notes": "Opaque 768 x 768 small-scale repeat rendering."
+    },
+    {
+      "role": "medium-repeat-preview",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-medium-preview.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "ec1c6c60f24341c102c9dc3ec4e1220afc67f32f732d94720619af0dfee51dc4",
+      "external_location": "Local experiment workspace; deterministic preview is retained outside git by default.",
+      "byte_size": 76147,
+      "notes": "Opaque 768 x 768 medium-scale repeat rendering."
+    },
+    {
+      "role": "large-repeat-preview",
+      "path": "experiments/EXP-0007-deterministic-seamless-pattern-and-scale-test/runs/RUN-0007-002/output/repeat-large-preview.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "cd32bea5b3e01031fa61c64c60a078adb97bc696243b500ced95f21c757a7755",
+      "external_location": "Local experiment workspace; deterministic preview is retained outside git by default.",
+      "byte_size": 73424,
+      "notes": "Opaque 768 x 768 large-scale repeat rendering."
+    }
+  ],
+  "timing": {
+    "started_at": "2026-08-23T07:26:28.7936287Z",
+    "ended_at": "2026-08-23T07:26:34.3643532Z",
+    "duration_seconds": 5.5707245
+  },
+  "cost": {
+    "amount": 0,
+    "currency": "USD",
+    "basis": "Local Python standard-library generation and installed ImageMagick rendering; no metered service used.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "The complete corrected pipeline was executed twice. All four SVGs, the manifest, metrics, and four PNG previews reproduced byte-identically. All fields were fully opaque, contained 811 to 1121 RGBA colors, had zero pixel mismatch at one-repeat offsets, and kept seam gradients below 0.208 of the corresponding internal 95th-percentile gradients. No post-generation artifact edits were performed."
+}

@@ -1,0 +1,46 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0001-001",
+  "experiment_id": "EXP-0001",
+  "run_id": "RUN-0001-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "example-provider-neutral-evaluator",
+    "provider": "<provider>",
+    "model": "<model>",
+    "version": "<version>"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Example only: the primary focal area appears shifted relative to the source."
+      ],
+      "evidence_refs": [
+        "example://annotated-comparison.png"
+      ],
+      "confidence": 0.6
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.6,
+    "summary": "Example response only. A human must inspect the source-resolution evidence.",
+    "blocking_failures": [
+      "Composition fidelity requires human confirmation."
+    ]
+  },
+  "limitations": [
+    "Example data is synthetic and not an actual evaluation."
+  ],
+  "source_evidence": [
+    "example://annotated-comparison.png"
+  ],
+  "created_at": "2026-08-22T00:00:00Z"
+}

@@ -1,0 +1,112 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0023-003",
+  "experiment_id": "EXP-0023",
+  "iteration": 3,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {
+    "provider": "local",
+    "model": "stabilityai/stable-video-diffusion-img2vid-xt",
+    "model_revision": "9e43909513c6714f1bc78bcb44d96e733cd242aa",
+    "deployment": "local"
+  },
+  "environment": {
+    "hardware": "NVIDIA GeForce RTX 4070",
+    "software": [
+      "Diffusers",
+      "PyTorch",
+      "OpenCV",
+      "FFmpeg"
+    ],
+    "operating_system": "Windows",
+    "instance_type": null,
+    "notes": "Local guided finishing workflow."
+  },
+  "workflow": {
+    "name": "Guided antenna diffusion and static-plate composite",
+    "version": null,
+    "hash": "25638686273c723e4ab9e4dd81b4c82f9c0a8c2c63f0a1b84b7b06e6fea8cbf4",
+    "files": [
+      "experiments/EXP-0023-video-finishing-process/shot.py",
+      "experiments/EXP-0023-video-finishing-process/generate_patch.py",
+      "experiments/EXP-0023-video-finishing-process/measure.py"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": null,
+    "negative_prompt_path": null,
+    "prompt_sha256": null,
+    "notes": "Prompts belong to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {
+    "label": "B",
+    "matched_model_frames": 25,
+    "inference_seconds": 47.86,
+    "native_process_exit": 0,
+    "screened_in_independent_trial": false
+  },
+  "seed": 231301,
+  "changed_variable": {
+    "name": "guided-stage",
+    "from": null,
+    "to": "B",
+    "reason": "Qualification or editorial pilot run."
+  },
+  "input_assets": [
+    {
+      "role": "approved-rover-still",
+      "path": ".vol/exp22-batch/jobs/0013/input/base/mica-hero-720.png",
+      "external_location": ".vol/exp22-batch/jobs/0013/input/base/mica-hero-720.png",
+      "media_type": "image/png",
+      "status": "external",
+      "sha256": "d79fce0c7d919ad030791f85550c4f5f639cb89d011ebce455e7922f8824043d",
+      "byte_size": 958249
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "unjudged-guided-video",
+      "path": ".vol/exp23-video/takes/V5d051d1/finish-01/shot.mp4",
+      "external_location": ".vol/exp23-video/takes/V5d051d1/finish-01/shot.mp4",
+      "media_type": "video/mp4",
+      "status": "external",
+      "sha256": "834eb6e74e8c76159fdd0c5ab1a8178badb0d31cc29670620205c212bb320e7c",
+      "byte_size": 267825
+    },
+    {
+      "role": "technical-assessment",
+      "path": ".vol/exp23-video/takes/V5d051d1/finish-01/diagnostic.json",
+      "external_location": ".vol/exp23-video/takes/V5d051d1/finish-01/diagnostic.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "e05a1015961257e2ea23f5fe09ba0da82ce335bab53d2ebb6d0310d34cf05e1d",
+      "byte_size": 2335
+    },
+    {
+      "role": "inference-receipt",
+      "path": ".vol/exp23-video/takes/V5d051d1/finish-01/inference.json",
+      "external_location": ".vol/exp23-video/takes/V5d051d1/finish-01/inference.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "68eb583bd1710731c662842aa56595374dfc467b719517cebe25f98c0be42c65",
+      "byte_size": 611
+    }
+  ],
+  "timing": {
+    "started_at": "2026-11-21T09:24:39.017710+00:00",
+    "ended_at": "2026-11-21T09:25:38.157927+00:00",
+    "duration_seconds": 59.14
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "Local compute. Electricity and provider cost were unmeasured.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Matt redirected the experiment before a blind verdict. No quality verdict is assigned. Native process and clip status are preserved separately."
+}

@@ -1,0 +1,131 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0005-003",
+  "experiment_id": "EXP-0005",
+  "run_id": "RUN-0005-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Brand System Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The illustration communicates service health without text through three stacked status modules, a central pulse symbol, two teal check states, and one amber attention state.",
+        "The subject remains understandable at thumbnail scale and is appropriate for a SaaS status or support card."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/prompt.txt",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "All requested structural elements are present in a centered vertical stack: three rounded modules, one central pulse, two success states, and one attention state.",
+        "The square uses generous outer margins, consistent module widths, and predictable connectors without crowding the safe area.",
+        "The status rows include conventional abstract interface bars and server-like blocks but no legible copy or added logo."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The central navy pulse is the first read, followed by the amber exception and the two teal healthy states.",
+        "Repeated modules make comparison easy, while whitespace and low-contrast pale-blue details keep supporting information subordinate."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Edges, rounded corners, connector joints, check marks, alert mark, and repeated module details are visually clean at full resolution, with no text fragments, watermark, people, or malformed geometry.",
+        "Subtle tonal gradients appear in the teal and amber fills and pale-blue surfaces despite the no-decorative-gradient constraint; they are restrained and do not create a high-severity defect, but a strict flat-brand implementation should normalize them."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The warm off-white background, deep navy structure, teal success, amber attention, pale-blue support color, medium radii, comfortable spacing, and light down-right shadow closely follow SD-0002.",
+        "The asset has a clear, conventional, friendly SaaS character and provides a viable visual anchor for a Corporate Utility supporting-illustration family.",
+        "Compared side by side, RUN-0005-002 reuses the palette and rounded cards but departs through people, a transparent field, heavier dimension, stronger gradients, and greater detail density; RUN-0005-001 itself is the closer expression of the declared shared system."
+      ],
+      "evidence_refs": [
+        "style-directions/SD-0002-corporate-utility/style-direction.json",
+        "style-directions/SD-0002-corporate-utility/DESIGN.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The 1254 x 1254 flattened PNG is immediately usable at moderate raster sizes and has sufficient safe margin for standard square placements.",
+        "It does not include vector paths, layers, isolated symbols, editable semantic colors, or a transparent background, so responsive resizing, palette normalization, animation, and component reuse would require manual reconstruction.",
+        "For a durable SaaS brand system, this output should be treated as an approved visual target to rebuild in native vector components rather than as the master asset."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.97,
+    "summary": "The service-health asset communicates the assigned concept cleanly and is the stronger production and brand-system anchor of the pair. It follows the Corporate Utility palette, semantic color roles, form language, hierarchy, safe margins, and prohibited-content rules closely enough for moderate-size raster use. Retained gradients and the flattened handoff limit it as a reusable master, and RUN-0005-002 must be brought back to this asset's abstraction level before the two can be called a coherent set. This advisory recommendation cannot create a human verdict, promote SD-0002, or advance a capability.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict, promote the style direction or a technique, or advance a capability.",
+    "SD-0002 has no completed reference capture, so this review assesses compliance with the structured contract and DESIGN.md rather than reference-image fidelity.",
+    "No native vector source, component library, color-token readout, small-size export test, dark-mode variant, responsive crop test, or downstream product placement was available.",
+    "No measured conventional baseline, cleanup time, direct cost, or stakeholder brand approval was available."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/experiment.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+    "style-directions/SD-0002-corporate-utility/style-direction.json",
+    "style-directions/SD-0002-corporate-utility/DESIGN.md",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/prompt.txt",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+  ],
+  "created_at": "2026-08-23T06:56:27Z"
+}

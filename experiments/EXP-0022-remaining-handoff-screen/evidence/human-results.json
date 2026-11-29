@@ -1,0 +1,269 @@
+{
+  "reviewer": "Matthew Newman",
+  "received_at": "2026-11-21T09:05:49.304970+00:00",
+  "frozen_review": "7812f1764f442673179f93d66a2381722bd5e5c9924a2220a39991c97b3d24af",
+  "ballot_sha256": "cbb2779caea9ff2cb47981142a5b32de0b5657101f23e57a57ca9535ffc8ed8d",
+  "review_source": "local blind review",
+  "token_scope": "Through the combined first blind delivery. Shared preparation and coordination split evenly.",
+  "unique_provider_responses": 712,
+  "result_counts": {
+    "TORC": 2,
+    "tie": 4,
+    "Ordinary handoff": 2,
+    "neither": 1
+  },
+  "end_to_end_tokens": {
+    "TORC": 31562147.5,
+    "Ordinary handoff": 31515473.5
+  },
+  "workers_and_method_preparation": {
+    "TORC": 4690119,
+    "Ordinary handoff": 4643445
+  },
+  "shared_tokens_both_arms": 53744057,
+  "cases": [
+    {
+      "workload_id": "0008",
+      "workload": "Editable poster",
+      "blind_choice": "A",
+      "result": "TORC",
+      "selected_for_replication_on_ballot": true,
+      "note": "could check balance creativity on different reference image",
+      "arms": {
+        "A": {
+          "method": "TORC",
+          "total_tokens": 3474730.5,
+          "failed_checks": [],
+          "worker_tokens": 473769,
+          "preparation_tokens": 15180,
+          "common_tokens": 2985781.5
+        },
+        "B": {
+          "method": "Ordinary handoff",
+          "total_tokens": 3712675.5,
+          "failed_checks": [],
+          "worker_tokens": 726894,
+          "preparation_tokens": 0,
+          "common_tokens": 2985781.5
+        }
+      }
+    },
+    {
+      "workload_id": "0003",
+      "workload": "Jewelry display removal",
+      "blind_choice": "tie",
+      "result": "tie",
+      "selected_for_replication_on_ballot": false,
+      "note": "",
+      "arms": {
+        "A": {
+          "method": "Ordinary handoff",
+          "total_tokens": 4106109.5,
+          "failed_checks": [],
+          "worker_tokens": 1120328,
+          "preparation_tokens": 0,
+          "common_tokens": 2985781.5
+        },
+        "B": {
+          "method": "TORC",
+          "total_tokens": 3571901.5,
+          "failed_checks": [],
+          "worker_tokens": 570941,
+          "preparation_tokens": 15179,
+          "common_tokens": 2985781.5
+        }
+      }
+    },
+    {
+      "workload_id": "0004",
+      "workload": "Square advertisement",
+      "blind_choice": "tie",
+      "result": "tie",
+      "selected_for_replication_on_ballot": false,
+      "note": "",
+      "arms": {
+        "A": {
+          "method": "Ordinary handoff",
+          "total_tokens": 3306581.0,
+          "failed_checks": [],
+          "worker_tokens": 320800,
+          "preparation_tokens": 0,
+          "common_tokens": 2985781.0
+        },
+        "B": {
+          "method": "TORC",
+          "total_tokens": 3459433.0,
+          "failed_checks": [],
+          "worker_tokens": 458473,
+          "preparation_tokens": 15179,
+          "common_tokens": 2985781.0
+        }
+      }
+    },
+    {
+      "workload_id": "0009",
+      "workload": "CAD product render",
+      "blind_choice": "A",
+      "result": "TORC",
+      "selected_for_replication_on_ballot": false,
+      "note": "",
+      "arms": {
+        "A": {
+          "method": "TORC",
+          "total_tokens": 3890813.0,
+          "failed_checks": [],
+          "worker_tokens": 889853,
+          "preparation_tokens": 15179,
+          "common_tokens": 2985781.0
+        },
+        "B": {
+          "method": "Ordinary handoff",
+          "total_tokens": 3504556.0,
+          "failed_checks": [],
+          "worker_tokens": 518775,
+          "preparation_tokens": 0,
+          "common_tokens": 2985781.0
+        }
+      }
+    },
+    {
+      "workload_id": "0010",
+      "workload": "Product relighting",
+      "blind_choice": "B",
+      "result": "Ordinary handoff",
+      "selected_for_replication_on_ballot": false,
+      "note": "",
+      "arms": {
+        "A": {
+          "method": "TORC",
+          "total_tokens": 3376961.0,
+          "failed_checks": [
+            "registered silhouette samples",
+            "isolated registered shell mask"
+          ],
+          "worker_tokens": 376001,
+          "preparation_tokens": 15179,
+          "common_tokens": 2985781.0
+        },
+        "B": {
+          "method": "Ordinary handoff",
+          "total_tokens": 3478611.0,
+          "failed_checks": [
+            "isolated registered shell mask"
+          ],
+          "worker_tokens": 492830,
+          "preparation_tokens": 0,
+          "common_tokens": 2985781.0
+        }
+      }
+    },
+    {
+      "workload_id": "0011",
+      "workload": "Greenhouse storyboard",
+      "blind_choice": "tie",
+      "result": "tie",
+      "selected_for_replication_on_ballot": false,
+      "note": "",
+      "arms": {
+        "A": {
+          "method": "Ordinary handoff",
+          "total_tokens": 3350380.0,
+          "failed_checks": [],
+          "worker_tokens": 364599,
+          "preparation_tokens": 0,
+          "common_tokens": 2985781.0
+        },
+        "B": {
+          "method": "TORC",
+          "total_tokens": 3503995.0,
+          "failed_checks": [],
+          "worker_tokens": 503035,
+          "preparation_tokens": 15179,
+          "common_tokens": 2985781.0
+        }
+      }
+    },
+    {
+      "workload_id": "0012",
+      "workload": "Rover four-view sheet",
+      "blind_choice": "B",
+      "result": "Ordinary handoff",
+      "selected_for_replication_on_ballot": false,
+      "note": "",
+      "arms": {
+        "A": {
+          "method": "TORC",
+          "total_tokens": 3555324.5,
+          "failed_checks": [],
+          "worker_tokens": 554365,
+          "preparation_tokens": 15179,
+          "common_tokens": 2985780.5
+        },
+        "B": {
+          "method": "Ordinary handoff",
+          "total_tokens": 3479484.5,
+          "failed_checks": [
+            "front lens visible and occluded from rear"
+          ],
+          "worker_tokens": 493704,
+          "preparation_tokens": 0,
+          "common_tokens": 2985780.5
+        }
+      }
+    },
+    {
+      "workload_id": "0013",
+      "workload": "Rover motion",
+      "blind_choice": "neither",
+      "result": "neither",
+      "selected_for_replication_on_ballot": false,
+      "note": "",
+      "arms": {
+        "A": {
+          "method": "Ordinary handoff",
+          "total_tokens": 3228315.5,
+          "failed_checks": [],
+          "worker_tokens": 242535,
+          "preparation_tokens": 0,
+          "common_tokens": 2985780.5
+        },
+        "B": {
+          "method": "TORC",
+          "total_tokens": 3387787.5,
+          "failed_checks": [],
+          "worker_tokens": 386828,
+          "preparation_tokens": 15179,
+          "common_tokens": 2985780.5
+        }
+      }
+    },
+    {
+      "workload_id": "0018",
+      "workload": "Halo shade revision (exploratory)",
+      "blind_choice": "tie",
+      "result": "tie",
+      "selected_for_replication_on_ballot": false,
+      "note": "",
+      "arms": {
+        "A": {
+          "method": "TORC",
+          "total_tokens": 3341201.5,
+          "failed_checks": [],
+          "worker_tokens": 340243,
+          "preparation_tokens": 15178,
+          "common_tokens": 2985780.5
+        },
+        "B": {
+          "method": "Ordinary handoff",
+          "total_tokens": 3348760.5,
+          "failed_checks": [],
+          "worker_tokens": 362980,
+          "preparation_tokens": 0,
+          "common_tokens": 2985780.5
+        }
+      }
+    }
+  ],
+  "subsequent_human_observation": "Matt subsequently described the video as the only unusable test. Both clips looked like blur instead of movement. He proposed testing the entire process of producing a usable video.",
+  "observation_source": "Matt in the experiment chat, after the recorded blind ballot."
+}

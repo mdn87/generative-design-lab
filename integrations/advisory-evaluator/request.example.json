@@ -1,0 +1,28 @@
+{
+  "record_type": "advisory_evaluation_request",
+  "schema_version": "1.0.0",
+  "request_id": "AEREQ-0001-001",
+  "experiment_id": "EXP-0001",
+  "run_id": "RUN-0001-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "brief_ref": "experiments/EXP-0001-layout-preserving-restyle/design-brief.md",
+  "criteria": [
+    "intent-match",
+    "composition-fidelity",
+    "artifact-severity"
+  ],
+  "artifact_refs": [
+    "experiments/EXP-0001-layout-preserving-restyle/assets/output/candidate.png"
+  ],
+  "baseline_refs": [
+    "experiments/EXP-0001-layout-preserving-restyle/assets/input/source-layout.png"
+  ],
+  "constraints": [
+    "Do not judge typography that is intentionally excluded from the generated image."
+  ],
+  "prohibited_inferences": [
+    "Do not infer active labor time from the image.",
+    "Do not infer editability from a flattened preview.",
+    "Do not issue the final experiment verdict."
+  ]
+}

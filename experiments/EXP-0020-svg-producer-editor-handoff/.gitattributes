@@ -1,0 +1,5 @@
+# Native SVG submissions and review receipts are hashed as UTF-8 bytes.
+*.json text eol=lf
+*.svg text eol=lf
+*.md text eol=lf
+*.html text eol=lf

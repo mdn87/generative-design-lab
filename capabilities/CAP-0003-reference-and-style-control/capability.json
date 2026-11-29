@@ -1,0 +1,40 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0003",
+  "name": "Reference and Style Control",
+  "slug": "reference-and-style-control",
+  "track": "still_image",
+  "status": "unseen",
+  "description": "Use references to guide visual direction without losing subject or composition control.",
+  "success_definition": "Produce multiple coherent art directions with documented reference influence and no blocking drift.",
+  "prerequisite_ids": [
+    "CAP-0001"
+  ],
+  "evidence": {
+    "experiment_ids": [
+      "EXP-0001",
+      "EXP-0005",
+      "EXP-0007",
+      "EXP-0011",
+      "EXP-0012"
+    ],
+    "benchmark_ids": [
+      "BM-0001"
+    ],
+    "notes": "EXP-0001 concluded positively after comparing prompt-only and reference-controlled approaches. Reference influence improved coherence but leaked recognizable motifs. EXP-0005 showed sibling-asset conditioning could restore family coherence while leaving exclusions incomplete. EXP-0007 held one semantic geometric style across three exact repeat scales with editable SVG source and unanimous advisory review. EXP-0011 showed that shared-canvas context can strongly preserve a synthetic subject, palette, environment, and rendering style across three storyboard frames while still failing direction, exact panel layout, and negative text constraints. Capability status remains unchanged because only a human may advance it."
+  },
+  "confidence": 0.0,
+  "last_practiced": null,
+  "next_review": null,
+  "gaps": [
+    "No v0.2 style-direction pack has a completed reference capture.",
+    "The first post-v0.2 contract-only pair did not meet its family-consistency gate; sibling-asset conditioning reduced drift but retained prohibited person-like glyphs and gradients.",
+    "EXP-0007 demonstrated code-native style and scale control but did not add provenance-backed reference influence evidence.",
+    "EXP-0011 preserved subject identity on one shared canvas but did not test a model-sheet reference against separate-frame generation.",
+    "EXP-0012 kept a recognizable family across independent reference-conditioned stills but failed exact subject geometry and rear-view compliance."
+  ],
+  "next_action": "Use a provenance-backed synthetic model sheet to test the EXP-0011 subject across four separate equal-size stills while measuring identity, orientation, layout, motif leakage, and negative-constraint failures.",
+  "notes_file": null,
+  "tags": []
+}

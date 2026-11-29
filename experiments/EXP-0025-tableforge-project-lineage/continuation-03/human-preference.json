@@ -1,0 +1,13 @@
+{
+  "experiment_id": "EXP-0025",
+  "pair": "03",
+  "reviewer": "Matthew Newman",
+  "source": "Matt’s blind comparison in the TableForge project chat",
+  "observed_at": "2026-11-24T05:19:29.771Z",
+  "received_while_blind": true,
+  "scope": "Overall preference for the player reveal pair.",
+  "overall_preference": "B",
+  "verbatim": "B seems way better to me... record the results and report back on tokens",
+  "blind_results_sha256": "0185cc23699e72bcf3970c7425ff7715bbe5f4f4e629cbced6c7ddd9cd634424",
+  "review_archive_sha256": "85882359d376ab054159109809de331d6961c5fb33700e7d0114319294072379"
+}

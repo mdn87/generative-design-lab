@@ -1,0 +1,34 @@
+{
+  "arm": "med",
+  "model": "gpt-image-1",
+  "quality": "medium",
+  "size": "1024x1024",
+  "n": 3,
+  "total_cost_usd": 0.1286,
+  "candidates": [
+    {
+      "idx": 0,
+      "file": "med-00.png",
+      "sha256": "2319275bd8492f337e07161b30ba7e82c830af56dc30804a1e6a030162f18712",
+      "byte_size": 1172978,
+      "wall_seconds": 15.1,
+      "cost_usd": 0.04288
+    },
+    {
+      "idx": 1,
+      "file": "med-01.png",
+      "sha256": "4cc0df3ae2ed1264ddf83ac0433d58a7cf1e26e1be61b732d36be1f5a8fb14df",
+      "byte_size": 1223772,
+      "wall_seconds": 14.0,
+      "cost_usd": 0.04288
+    },
+    {
+      "idx": 2,
+      "file": "med-02.png",
+      "sha256": "ad9cf07394e4e36b8c443b8ddb1a6a0e0efb987f6a1d3643f696d9b2b2912e87",
+      "byte_size": 1172797,
+      "wall_seconds": 10.9,
+      "cost_usd": 0.04288
+    }
+  ]
+}

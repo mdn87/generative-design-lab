@@ -1,0 +1,118 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0030",
+  "name": "Kiln",
+  "category": "procedural-3d",
+  "resource_type": "open-source-tool",
+  "status": "planned-test",
+  "summary": "Local, account-free engine (npm package @instruktlabs/kiln, MIT) in which a coding agent writes JavaScript geometry, receives multi-view renders plus image-independent structural QA, edits immutable source revisions by exact anchor, and exports GLB. Tracked here as a reference design for agent self-inspection and revision loops and as an image-delivery probe source for harness audits, not as a modeling engine to adopt.",
+  "roles": [
+    "agent-revision-loop-reference",
+    "harness-capability-reference",
+    "image-delivery-probe",
+    "procedural-generation",
+    "mcp-source"
+  ],
+  "modalities": [
+    "3d",
+    "image"
+  ],
+  "access": {
+    "delivery": [
+      "npm",
+      "cli",
+      "mcp",
+      "source-code",
+      "web"
+    ],
+    "commercial_model": "open-source",
+    "local_execution": true,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "permissive-open-source",
+    "code_license": "MIT",
+    "model_license": null,
+    "asset_license": "Assets an agent authors belong to the author. Downloaded demo asset packs and scenes carry their own licenses (THIRD_PARTY_NOTICES.md, packs/README.md). Hosted Kiln is a separate invite-only service with its own terms and is not needed for local use.",
+    "requires_review": false,
+    "notes": "Kiln supplies no model; the connected coding agent does. No model API key is needed for local tools. The optional built-in Strands agent and its kiln-native-workflow skill are documented as not to be copied into external harnesses; borrow the published external skills (skills/kiln-refine-asset, kiln-qa-asset) instead."
+  },
+  "links": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/instruktlabs/kiln",
+      "kind": "repository"
+    },
+    {
+      "label": "npm package @instruktlabs/kiln",
+      "url": "https://www.npmjs.com/package/@instruktlabs/kiln",
+      "kind": "official"
+    },
+    {
+      "label": "Installation and supported harnesses",
+      "url": "https://github.com/instruktlabs/kiln/blob/main/docs/install.md",
+      "kind": "docs"
+    },
+    {
+      "label": "MCP tool reference (programRef, render, edit, inspect)",
+      "url": "https://github.com/instruktlabs/kiln/blob/main/docs/tools.md",
+      "kind": "docs"
+    },
+    {
+      "label": "Headless harnesses: image delivery, compaction, MCP config per CLI",
+      "url": "https://github.com/instruktlabs/kiln/blob/main/docs/harnesses.md",
+      "kind": "docs"
+    },
+    {
+      "label": "Refine-asset skill shipped to external agents",
+      "url": "https://github.com/instruktlabs/kiln/blob/main/skills/kiln-refine-asset/SKILL.md",
+      "kind": "docs"
+    },
+    {
+      "label": "Authoring evaluation protocol and receipt schema",
+      "url": "https://github.com/instruktlabs/kiln/blob/main/docs/evaluation/protocol.md",
+      "kind": "docs"
+    },
+    {
+      "label": "MIT license",
+      "url": "https://github.com/instruktlabs/kiln/blob/main/LICENSE",
+      "kind": "license"
+    }
+  ],
+  "candidate_use_cases": [
+    "Method reference for EXP-0018: compare a Kiln-informed intent-build-capture-evaluate-revise-verify loop against the current FusionAI closed-eval agent procedure on the Halo Stacking Shade candidates.",
+    "Image-delivery probe source for the agent-session capability audit: kiln_render returns images through MCP, so one call shows whether a given harness delivers MCP images to the model as images or flattens them to text.",
+    "Pattern source for immutable revision references (programRef with parentRef), edit preservation reports, exact-camera recapture, and the KILN_PROGRESS.md durable progress record.",
+    "Pattern source for freezing run identity before dispatch (package hash, harness version, resolved model id, skill hashes) in Kiln's evaluation receipt."
+  ],
+  "known_risks": [
+    "Kiln produces JavaScript mesh geometry and GLB, not parametric B-rep CAD. It is not a FusionAI replacement and must not be scored as one.",
+    "Fast release cadence (1.2.2 published 2026-10-10; 17 local MCP tools versus a 21-tool hosted contract). Pin the package version and record it in every run.",
+    "Harness-specific image loss is documented by Kiln itself (Cline CLI and Next/SDK serialize MCP images as text). A model's vision support does not guarantee its harness delivers images; that is exactly what the audit must test rather than assume.",
+    "Kiln's dogfooding and harness-check results are vendor self-reports until reproduced here; its own docs mark post-compaction continuation as unverified.",
+    "Kiln's documentation is large and prescriptive; copying its skills wholesale into FusionAI or the lab would import Kiln-specific tool names and assumptions. Borrow the protocol shape, not the tool surface.",
+    "Hosted Kiln is invite-only with a shared monthly allowance; do not plan experiments around it."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0018",
+      "role": "Method reference and image-delivery probe source for the agent-session capability audit. Not a generation arm.",
+      "status": "planned"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-10-12",
+    "notes": "Checked directly against a clone of the GitHub repository at commit 9e6dfe0 (2026-10-10, 'Record verified npm 1.2.2 publication'): README.md, LICENSE, package.json (version 1.2.2, MIT, node ^20.15 || >=22.2), docs/harnesses.md, docs/tools.md, docs/runtime.md, docs/programs.md, docs/evaluation/protocol.md and receipt.schema.json, skills/kiln-refine-asset/SKILL.md and references/revision-and-views.md, src/agent/native-workflow.ts. Not installed or executed. Recheck version and tool count before the first probe run."
+  },
+  "tags": [
+    "3d",
+    "procedural-3d",
+    "agent-workflow",
+    "mcp",
+    "visual-feedback",
+    "revision-loop",
+    "harness-audit"
+  ]
+}

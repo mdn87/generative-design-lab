@@ -1,0 +1,112 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0025-008",
+  "experiment_id": "EXP-0025",
+  "iteration": 8,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": null,
+  "generator": {
+    "provider": "Anthropic Claude Code",
+    "model": "claude-opus-5-5",
+    "model_revision": null,
+    "deployment": "desktop_app"
+  },
+  "environment": {
+    "hardware": "4070pc",
+    "software": [
+      "Claude Code 2.1.325",
+      "Tuan 0.27.0"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": null,
+    "notes": "Fresh independent checkout of this team’s own final player reveal delivery. One native session served both measured stages."
+  },
+  "workflow": {
+    "name": "TableForge reward bench continuation, blind pair 04",
+    "version": "1",
+    "hash": null,
+    "files": [
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-04/brief.md",
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-04/protocol.md",
+      "experiments/EXP-0025-tableforge-project-lineage/continuation-04/check_bench.py"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": "experiments/EXP-0025-tableforge-project-lineage/continuation-04/brief.md",
+    "negative_prompt_path": null,
+    "prompt_sha256": "b7ebe313314e15630b73a0bac36c19a3b6e70fe092b59a9e34b4544ec32546eb",
+    "notes": "Identical product brief, fixture contents and stage prompts. Private records retain the team’s intake and native worker transcript."
+  },
+  "parameters": {
+    "anonymous_kit": "B",
+    "fresh_worker": true,
+    "effort": "high",
+    "native_worker_sessions": 1,
+    "worker_children": 0,
+    "meter_bound_before_start": true,
+    "receipt_matches_native_for_both_stages": true
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "project_context_method",
+    "from": null,
+    "to": "held for blind judgment",
+    "reason": "Each team continued its own established handoff method, source, and project history."
+  },
+  "input_assets": [
+    {
+      "role": "Approved reward commission",
+      "path": "experiments/EXP-0025-tableforge-project-lineage/continuation-04/inputs/approved.json",
+      "external_location": null,
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "9cb258f37e26a19adc7d50cc856c563e7b11f3891307f5f977c7d021c9a41fb7",
+      "byte_size": 128
+    },
+    {
+      "role": "Revision reward commission",
+      "path": "experiments/EXP-0025-tableforge-project-lineage/continuation-04/inputs/revision.json",
+      "external_location": null,
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "521fb807b7d500f07809ea0038b8209295806f421aa4a380d327d73295bb6557",
+      "byte_size": 128
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "Anonymous offline review archive for both kits and stages",
+      "path": ".vol/exp25/continuation-04/TableForge-Reward-Bench-Blind.zip",
+      "external_location": ".vol/exp25/continuation-04/TableForge-Reward-Bench-Blind.zip",
+      "media_type": "application/zip",
+      "status": "external",
+      "sha256": "1ece01ba87617fc7d1cecb65a71e5663bd6b79f50b4e6f421e42234c8f0b5d09",
+      "byte_size": 4117636
+    },
+    {
+      "role": "Anonymous build, UI and pixel evidence",
+      "path": ".vol/exp25/continuation-04/public/checks.json",
+      "external_location": ".vol/exp25/continuation-04/public/checks.json",
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "04900d47acafd179ad4aeccbaa0f92794e2eee13d3720f13dcb6ab24fcc9f98a",
+      "byte_size": 85041
+    }
+  ],
+  "timing": {
+    "started_at": "2026-11-24T05:47:58.596Z",
+    "ended_at": "2026-11-24T06:31:48.859Z",
+    "duration_seconds": 2630.263
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "No per-run invoice is available. Worker and shared coordination tokens are sealed until the blind judgment.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Independent first and final snapshots retain the source, clean build commands and logs, PNG readbacks, browser observations and reconciled usage."
+}

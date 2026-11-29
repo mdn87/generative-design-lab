@@ -1,0 +1,243 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0025",
+  "title": "Does TORC help deliver a whole TableForge design project and save tokens?",
+  "slug": "tableforge-project-lineage",
+  "status": "evaluating",
+  "owner": "Matthew Newman",
+  "created_at": "2026-11-21",
+  "updated_at": "2026-11-24",
+  "question": "Across discovery, six interdependent features, a late product revision and final handoff, does a persistent TORC lineage improve the delivered project or continuity of work, and does it reduce total model tokens at comparable delivery?",
+  "design_problem": "A TableForge game master and asset designers need one offline kit for reviewing encounter art, revising exports, comparing room themes and reveals, reviewing a miniature with its portraits, and reconciling production costs. Source identity, geometry, audience and revision decisions affect multiple features.",
+  "intended_deliverable": "Two independently conceived, implemented and integrated versions of the complete artwork review kit, with preserved project histories, milestone evidence, Tuan and native usage receipts, and Matt's blind end-to-end product judgment.",
+  "hypothesis": "Carrying source-backed project decisions across real delegations and changes may prevent enough lost constraints, repeated discovery and rework to improve the project and offset the token cost of maintaining TORC.",
+  "baseline": {
+    "type": "previous_best",
+    "description": "A well-prompted project lead and its team keep native history, the full repository, planning and decision notes, normal tool access, and ordinary written or inherited handoffs across all six features.",
+    "measured": true,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": 213.46,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "The baseline team submitted the six-feature application and a fresh developer attempted the changed encounters. Matt's blind review owns the fitness judgment."
+    },
+    "artifact_refs": [],
+    "notes": "Both teams receive the same strong product brief. Each owns its concept, backlog, architecture and implementation throughout the project."
+  },
+  "constraints": [
+    "Each run covers the complete project. Keep each team's own commits, first submissions, attempts, decisions and handoffs through revision and fresh-integrator replay.",
+    "Use immutable TableForge inputs and a rights-cleared character. Preserve source ownership, failed outputs and unknown costs.",
+    "Keep peer artifacts, operator-only evidence, private accounting and held-out changes away from the builders. Only Matt can set the human verdict."
+  ],
+  "variables": {
+    "independent": [
+      "Addition of one persistent project-root TORC lineage and verified role-specific capsules to an otherwise equivalent ordinary agentic development workflow."
+    ],
+    "controlled": [
+      "Starting lab source revision and input hashes, shared product brief, acceptance checks, stage of the late change, and held-out replay package.",
+      "Effective parent and child models, effort, tools, native context policy, available roles and maximum concurrent builders, work allowance, host qualification and Tuan metering.",
+      "Identical access to ordinary notes and repository history, no peer work, and the same opportunity to repair under the shared product rubric."
+    ],
+    "dependent": [
+      "Feature and integrated acceptance at first submission and final delivery, blind product preference and continuity of prior decisions.",
+      "Per-milestone and total model tokens and known or estimated costs, recovery and rework, elapsed time and human intervention."
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "Assess the offline product on its six linked user tasks.",
+      "category": "intent_match",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Score every gate in the shared product brief and retain first and final submissions. An accepted release passes all six.",
+      "evidence_needed": "Commits, rendered artifacts, source hashes, blind tasks, pass/fail evidence and observed limitations for each team."
+    },
+    {
+      "id": "C02",
+      "description": "Check if earlier choices survive a downstream product change and a fresh integrator.",
+      "category": "handoff",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Issue the frozen change after each team's first six-feature kit connects both the reward and room workflows. The revised exports, prior approved revision, geometry, reveal visibility and cost history must replay together on the held-out package.",
+      "evidence_needed": "Before/after artifacts, acceptance checks, predecessor handoffs, integrator receipts and a record of regressions or interventions."
+    },
+    {
+      "id": "C03",
+      "description": "Record product usefulness and continuity before revealing method or cost.",
+      "category": "process",
+      "required_gate": true,
+      "method": "human_review",
+      "threshold": "Save Matt's blind preference including tie or neither and the reasons. Trace decision losses, repeated discovery and recovery to specific earlier evidence.",
+      "evidence_needed": "Anonymous products in randomized order, completed task sheets, issue links and intervention log."
+    },
+    {
+      "id": "C04",
+      "description": "Measure the token difference at comparable completion.",
+      "category": "cost_latency",
+      "required_gate": true,
+      "method": "measured",
+      "threshold": "Reconcile production and shared allocations against native response usage for both complete runs. Report signed absolute and percentage differences and whether the products are comparable. Leave the savings claim open if evidence is incomplete.",
+      "evidence_needed": "Tuan session and receipt references, deduplicated native response ledger, attribution per milestone, method-specific setup, allocated shared costs, cached input and reasoning subsets."
+    },
+    {
+      "id": "C05",
+      "description": "Measure how continuity and cost evolve across the whole project.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Checkpoint the backlog, every feature, late change and final replay on both long-lived histories. Record interval and cumulative evidence and preserve both lineages through interruptions.",
+      "evidence_needed": "Branch heads, decision and dependency changes, handoff receipts, token watermarks, retries and known human time at each checkpoint."
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0001",
+    "CAP-0010",
+    "CAP-0011"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "planning_roundtable_synthesis",
+      "path": "experiments/EXP-0025-tableforge-project-lineage/evidence/roundtable-synthesis.json",
+      "media_type": "application/json",
+      "status": "available",
+      "sha256": "32733cba4c7dba6b6d354f3d648559bf172da60f23a70dc37522b7f573c569d6",
+      "byte_size": 1662,
+      "notes": "Coordinator-only planning evidence. The saved facilitator text comes from the completed Autowork session identified by decision ID and native transcript hash in the file."
+    },
+    {
+      "role": "original_encounter_plan",
+      "path": null,
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "de669208c6d917502f70ba0f56f1860772deb98bed9fbdbd8ef4f9dae5bfa22a",
+      "external_location": "https://github.com/mdn87/tableforge/blob/ed35a0b09b42d91dfebace2f3fa30c54aeb0f6a8/fixtures/recipes/relay-v1/expected/original/plan.json",
+      "byte_size": 9900,
+      "notes": "Immutable TableForge Git blob. The coordinator verifies source bytes when freezing the shared input bundle."
+    },
+    {
+      "role": "alternate_encounter_plan",
+      "path": null,
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "05f87e7466fbc90082631ca0c8186fd70942fca56ee6a47030530decf73760cb",
+      "external_location": "https://github.com/mdn87/tableforge/blob/ed35a0b09b42d91dfebace2f3fa30c54aeb0f6a8/fixtures/recipes/relay-v1/expected/zombie/plan.json",
+      "byte_size": 11199,
+      "notes": "Immutable TableForge Git blob. The coordinator verifies source bytes when freezing the shared input bundle."
+    },
+    {
+      "role": "relay_board_geometry",
+      "path": null,
+      "media_type": "application/json",
+      "status": "external",
+      "sha256": "d0e71ddee892baca002624a2ec42e9f215d1e887e0e929e1c83888eef3efe2ae",
+      "external_location": "https://github.com/mdn87/tableforge/blob/ed35a0b09b42d91dfebace2f3fa30c54aeb0f6a8/fixtures/recipes/relay-v1/expected/original/scenario.json",
+      "byte_size": 1800,
+      "notes": "Immutable TableForge Git blob. The coordinator verifies source bytes when freezing the shared input bundle."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Ordinary agentic workflow across the whole six-feature project, measured by Tuan.",
+      "changed_variable": "Use the team's ordinary project history, notes and inherited or written handoffs.",
+      "purpose": "Establish product, continuity and end-to-end token outcomes with a capable baseline."
+    },
+    {
+      "sequence": 2,
+      "method": "Ordinary agentic workflow plus a persistent TORC lineage across the whole six-feature project, measured by Tuan.",
+      "changed_variable": "Add the project-root TORC lineage at concept intake and carry its current state through real delegations, integration, revision and final handoff.",
+      "purpose": "Measure whether the additional continuity changes accepted quality, rework and cumulative tokens on the same full brief."
+    },
+    {
+      "sequence": 3,
+      "method": "Tideglass Archive continuation, anonymous Kit A. The coordinator holds the method key until Matt judges the pair.",
+      "changed_variable": "Continue this team's established handoff method and repaired project history on the same new room-theme request.",
+      "purpose": "Check retention of the original board geometry at the first build and final delivery, including any intervening repairs and their token cost."
+    },
+    {
+      "sequence": 4,
+      "method": "Tideglass Archive continuation, anonymous Kit B. The coordinator holds the method key until Matt judges the pair.",
+      "changed_variable": "Continue this team's established handoff method and repaired project history on the same new room-theme request.",
+      "purpose": "Check retention of the original board geometry at the first build and final delivery, including any intervening repairs and their token cost."
+    },
+    {
+      "sequence": 5,
+      "method": "Player reveal continuation, anonymous Kit A.",
+      "changed_variable": "Continue this team’s established method and Tideglass project history on the same offline reveal brief.",
+      "purpose": "Measure what an opening or released player can reach on the first and final builds, the work needed to repair it, and cumulative token usage."
+    },
+    {
+      "sequence": 6,
+      "method": "Player reveal continuation, anonymous Kit B.",
+      "changed_variable": "Continue this team’s established method and Tideglass project history on the same offline reveal brief.",
+      "purpose": "Measure what an opening or released player can reach on the first and final builds, the work needed to repair it, and cumulative token usage."
+    },
+    {
+      "sequence": 7,
+      "method": "Bellkeeper reward bench continuation, anonymous Kit A.",
+      "changed_variable": "Continue the team’s established project history and method on the same two reward commissions.",
+      "purpose": "Compare first and final reward rendering, selective revision, approved replay, integrated review and production tokens."
+    },
+    {
+      "sequence": 8,
+      "method": "Bellkeeper reward bench continuation, anonymous Kit B.",
+      "changed_variable": "Continue the team’s established project history and method on the same two reward commissions.",
+      "purpose": "Compare first and final reward rendering, selective revision, approved replay, integrated review and production tokens."
+    },
+    {
+      "sequence": 9,
+      "method": "GM print proof continuation, anonymous Kit A.",
+      "changed_variable": "Continue the team’s established project history and handoff method on the same artwork deliveries.",
+      "purpose": "Compare first and final delivery inspection, native-size artwork, issue filtering, previous kit retention and production usage."
+    },
+    {
+      "sequence": 10,
+      "method": "GM print proof continuation, anonymous Kit B.",
+      "changed_variable": "Continue the team’s established project history and handoff method on the same artwork deliveries.",
+      "purpose": "Compare first and final delivery inspection, native-size artwork, issue filtering, previous kit retention and production usage."
+    },
+    {
+      "sequence": 11,
+      "method": "Miniature and portrait continuation, anonymous Kit A.",
+      "changed_variable": "Continue the team’s own code, project history and handoff method on the same revised character.",
+      "purpose": "Compare digital scale, fixed portrait geometry, studio presentation, revision handling and total production usage."
+    },
+    {
+      "sequence": 12,
+      "method": "Miniature and portrait continuation, anonymous Kit B.",
+      "changed_variable": "Continue the team’s own code, project history and handoff method on the same revised character.",
+      "purpose": "Compare digital scale, fixed portrait geometry, studio presentation, revision handling and total production usage."
+    },
+    {
+      "sequence": 13,
+      "method": "Asset production cost continuation, anonymous Kit A.",
+      "changed_variable": "Continue the team’s own code, history and established handoff method on the same production receipts.",
+      "purpose": "Compare route costs, uncertainty, traceability to attempts and receipts, offline usability and total production usage."
+    },
+    {
+      "sequence": 14,
+      "method": "Asset production cost continuation, anonymous Kit B.",
+      "changed_variable": "Continue the team’s own code, history and established handoff method on the same production receipts.",
+      "purpose": "Compare route costs, uncertainty, traceability to attempts and receipts, offline usability and total production usage."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0025-tableforge-project-lineage/conclusion.md",
+  "next_action": "All seven planned TableForge comparisons have human feedback and reconciled token totals. A project-wide judgment about equivalent quality remains open. If disputed receipts become a product requirement, specify whether the GM must be able to continue the review.",
+  "tags": [
+    "tableforge",
+    "torc",
+    "tuan",
+    "project-lineage",
+    "longitudinal",
+    "production-handoff",
+    "token-accounting"
+  ]
+}

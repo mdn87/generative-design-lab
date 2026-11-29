@@ -1,0 +1,170 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0010-001",
+  "experiment_id": "EXP-0010",
+  "run_id": "RUN-0010-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Strict Geometry and Feature Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The output clearly reads as a material-and-lighting variant of the same Aster Sense Mini rather than a new product: the approved rounded wedge, three-quarter front-right presentation, blank display, orange knob, five front slots, and right-side USB-C remain immediately recognizable.",
+        "The permitted appearance changes are obvious. The shell is charcoal rather than warm white, the seamless field is deep blue-gray, and the illumination is restrained and cool with a narrow warm highlight along the upper-right enclosure edge.",
+        "No text, logo, display UI, symbol, prop, person, cable, packaging, room detail, or added function appears.",
+        "The shell's visible organic mottling is coarser and more patterned than a convincing fine bead-blasted anodized finish, but it does not change the product's semantic identity."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/design-brief.md",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/prompt.txt",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "Registered full-resolution comparison shows the product at the same apparent scale and canvas position with the same complete crop, three-quarter front-right camera, rear-high wedge, top/front/right visibility, perspective, roll, and grounded pose.",
+        "The outer silhouette remains semantically aligned from the rounded front-left corner through the sloped top and high rear to the rounded front-right base; no corner, plane, or face changes enough to alter the approved product geometry.",
+        "The complete feature inventory is preserved: one blank display, one orange knob, exactly five front vents, and one right-side USB-C port. Their apparent order, relative placement, scale, and orientation remain matched to the source, with no added or missing opening or control.",
+        "The source and variant edge maps are not identical. The difference evidence shows thin residuals around the display recess, knob rim, vent outlines, USB-C, lower-front edge, and portions of the outer contour, consistent with small generative reconstruction and contrast-dependent edge shifts rather than pixel-exact preservation.",
+        "Those residuals are visually minor at whole-image scale and do not constitute meaningful semantic geometry, camera, crop, or pose drift, but they prevent a score above the production threshold under the prompt's stricter same-edge-coordinate language."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/experiment.json",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/design-brief.md",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/registered-side-by-side.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/source-edges.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/variant-edges.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/edge-difference.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/comparison-manifest.json"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The complete enclosure remains the primary read, with the saturated orange knob acting as the strongest feature accent and the large blank display as the secondary functional surface.",
+        "Five dark vent slots remain separable on the front face and the small USB-C remains legible on the right face without competing with the primary display-and-knob relationship.",
+        "Low-key illumination preserves adequate plane separation across the charcoal shell, especially at the top/front break and right face, while the empty deep blue-gray sweep avoids a new competing object.",
+        "Compared with the high-key source, the orange knob attracts more attention and the vents recede, but the changed emphasis is an expected consequence of the requested lighting and does not obscure product understanding."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/registered-side-by-side.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The variant has clean outer edges, coherent recesses, five individually formed vents, a plausible USB-C opening, a circular knob, a blank display, and a grounded shadow with no doubled feature, malformed opening, clipping, text-like mark, or reconstruction tear.",
+        "A thin warm rim along the upper-right enclosure edge follows the requested controlled warm rim and is lighting, not an extra seam or glow-emitting product feature.",
+        "The shell and portions of the background carry visible organic, fingerprint-like mottling rather than a uniformly fine bead-blast. This is a material-rendering defect and may require regeneration for close product-marketing use, although it does not corrupt geometry or add function.",
+        "Edge-difference residuals confirm that protected edges were regenerated rather than held pixel-identically, but at native visual inspection they remain small and do not create a conspicuous standalone artifact."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/prompt.txt",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/edge-difference.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/pixel-difference.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The requested art-direction shift is controlled and unmistakable: the warm high-key source becomes a charcoal-shell, deep-blue-gray, cool low-key studio study with subtle neutral fill and a warm upper-right rim.",
+        "Protected material identities remain legible. The display is still blank smoked glass and the knob remains burnt-orange anodized metal rather than being recolored to match the shell.",
+        "The shell's dark tonal range still separates top, front, and right planes, and the background remains a seamless studio sweep rather than becoming an environment.",
+        "The conspicuous organic surface pattern weakens the specific claim of a fine bead-blasted aluminum finish, keeping the result at threshold rather than demonstrating exceptional material control."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/design-brief.md",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/prompt.txt",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The source and variant are matching 1254 x 1254 fully opaque rasters, and the handoff supplies a no-transform side-by-side, source and variant edge maps, edge and pixel differences, prompt evidence, timings, and a zero-retouch record suitable for review.",
+        "The primary source and variant SHA-256 values in the run and manifest match the inspected files, preserving the two authoritative image identities.",
+        "The repaired comparison builder strips ImageMagick metadata from every derived PNG. The inspected registered-side-by-side.png hash e41b5333... and byte size 3196795 match comparison-manifest.json, and that manifest's current file hash is the reported canonical 496c0cd2....",
+        "The refreshed run record now matches the repaired script hash 4928bc74..., side-by-side hash e41b5333... and byte size 3196795, and manifest hash 496c0cd2... and byte size 1952, restoring end-to-end authentication of the current evidence chain.",
+        "run.json records two complete comparison executions after the metadata fix with zero changed derived outputs, while preserving the preliminary metadata-hash failure and interrupted rerun in notes rather than hiding them.",
+        "The variant is a flattened opaque bitmap with no mask, alpha separation, layers, material pass, camera data, or editable geometry; correcting texture or edge drift would require selection work, regeneration, or reconstruction."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/experiment.json",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/run.json",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/prompt.txt",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/native/build_comparison.py",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/comparison-manifest.json",
+        "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/registered-side-by-side.png"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.99,
+    "summary": "RUN-0010-001 visually succeeds at the core semantic preservation test. The variant keeps the source-authoritative rear-high wedge, camera, crop, scale, pose, one blank display, one orange knob, exactly five front vents, and one right-side USB-C with no added function; registered differences are thin edge residuals rather than meaningful product redesign. The charcoal, cool low-key, deep-blue-gray direction is clear, although the shell texture is more organically mottled than fine bead-blasted aluminum. Metadata stripping now makes the comparison outputs deterministic, the run record matches the repaired script and canonical derived hashes, and two verified executions produced zero changed outputs while the preliminary failure remains documented. All required gates therefore meet threshold for advisory advancement. This recommendation cannot set human_verdict or advance CAP-0005.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote a technique or record, or advance CAP-0005.",
+    "Edge extraction depends on luminance and contrast. The source's warm high-key edges and variant's cool low-key edges cross the detector thresholds differently, so the reported edge-map RMSE and difference image corroborate reconstruction but cannot measure geometry drift independently of lighting.",
+    "No segmentation mask, control-point registration, CAD projection, or feature-coordinate table was supplied. Semantic alignment and the significance of thin edge residuals were judged visually at the shared native resolution.",
+    "The prompt demands preservation of exact edge coordinates, while the experiment's C01 threshold permits no meaningful drift. The variant meets the semantic threshold but not literal pixel identity around every protected edge.",
+    "The hosted editor exposed no model revision or seed, so preservation repeatability across reruns and the probability of more severe geometry drift are unknown.",
+    "Only one source and one material/lighting edit were tested; robustness across other product geometries, materials, light directions, crops, and aspect ratios is untested.",
+    "The two verified byte-identical comparison executions establish determinism only for local derived evidence generation; they do not make the hosted generative edit reproducible because its model revision and seed remain unavailable.",
+    "Direct hosted-edit cost and a conventional 3D relighting/material-replacement labor baseline were not captured, so no cost or productivity conclusion is supported.",
+    "The output is a concept-review raster and does not prove physically accurate anodized-aluminum response, manufacturing feasibility, or production color under calibrated display or print conditions."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/experiment.json",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/design-brief.md",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/assets/reference/EXP-0009-guided-source.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/prompt.txt",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/run.json",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/native/build_comparison.py",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/comparison-manifest.json",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/charcoal-low-key-variant.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/registered-side-by-side.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/source-edges.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/variant-edges.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/edge-difference.png",
+    "experiments/EXP-0010-fixed-geometry-product-lighting-material-variant/runs/RUN-0010-001/output/pixel-difference.png",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T08:26:43Z"
+}

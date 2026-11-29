@@ -1,0 +1,24 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0000",
+  "name": "Replace with capability name",
+  "slug": "replace-with-slug",
+  "track": "framing",
+  "status": "unseen",
+  "description": "",
+  "success_definition": "",
+  "prerequisite_ids": [],
+  "evidence": {
+    "experiment_ids": [],
+    "benchmark_ids": [],
+    "notes": ""
+  },
+  "confidence": 0,
+  "last_practiced": null,
+  "next_review": null,
+  "gaps": [],
+  "next_action": "",
+  "notes_file": null,
+  "tags": []
+}

@@ -1,0 +1,31 @@
+{
+  "record_type": "capability",
+  "schema_version": "1.0.0",
+  "id": "CAP-0001",
+  "name": "Problem Framing and Baselines",
+  "slug": "problem-framing-and-baselines",
+  "track": "framing",
+  "status": "practiced",
+  "description": "Turn a design task into a bounded experiment with a known conventional baseline.",
+  "success_definition": "A brief, baseline, hypothesis, variables, and measurable success gates are defined before generation.",
+  "prerequisite_ids": [],
+  "evidence": {
+    "experiment_ids": [
+      "EXP-0001",
+      "EXP-0014",
+      "EXP-0015",
+      "EXP-0016"
+    ],
+    "benchmark_ids": [],
+    "notes": "EXP-0001 concluded with a predeclared brief, hypothesis, variables, and gates, but its conventional baseline was invalidated after generation began. EXP-0014, EXP-0015, and EXP-0016 each predeclared a brief, a conventional baseline, a hypothesis, isolated variables, and measurable success gates before any generation, and each isolated one changed variable. Framing is now repeatedly practiced; the residual gap is that these baselines were described/estimated rather than stopwatch-measured."
+  },
+  "confidence": 0.4,
+  "last_practiced": "2026-08-23",
+  "next_review": "2026-11-23",
+  "gaps": [
+    "No concluded experiment yet contains an uncontaminated, stopwatch-measured conventional baseline; baselines have been estimated."
+  ],
+  "next_action": "Capture a stopwatch-measured conventional baseline before generation in the next production-usefulness experiment to reach demonstrated.",
+  "notes_file": null,
+  "tags": []
+}

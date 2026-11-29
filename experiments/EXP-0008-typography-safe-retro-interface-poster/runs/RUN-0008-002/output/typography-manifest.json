@@ -1,0 +1,76 @@
+{
+  "record_type": "typography_manifest",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0008",
+  "run_id": "RUN-0008-002",
+  "canvas": {
+    "width": 1024,
+    "height": 1536
+  },
+  "generated_background": {
+    "path": "output/text-free-background.png",
+    "sha256": "bcde0380dabb1798f88d3b5556b0126afdeba71ef63f3d9e16039918f0888b90",
+    "byte_size": 2157892,
+    "bitmap_edits": 0
+  },
+  "text_inventory": [
+    "SIGNAL / NOISE",
+    "DESIGN SYSTEMS AFTER DARK",
+    "OCT 17 · 7 PM",
+    "ORBIT HALL · DETROIT"
+  ],
+  "text_node_count": 4,
+  "unexpected_text_nodes": [],
+  "fonts": [
+    "Arial Black",
+    "Arial Narrow"
+  ],
+  "font_environment": "Installed Windows system fonts resolved by RSVG/ImageMagick",
+  "colors": {
+    "paper": "#F4E4C1",
+    "navy": "#102D3C",
+    "orange": "#C94B12",
+    "teal": "#2F6665"
+  },
+  "contrast": {
+    "foreground": "#102D3C",
+    "background": "#F4E4C1",
+    "ratio": 11.4273,
+    "minimum_required": 4.5,
+    "passes": true
+  },
+  "protected_zone_metrics": {
+    "headline": {
+      "x": 80,
+      "y": 80,
+      "width": 864,
+      "height": 400,
+      "blurred_canny_edge_density": 0.0665885,
+      "threshold": 0.12,
+      "automated_threshold_pass": true,
+      "visual_subject_intrusion": "advisory_review_required"
+    },
+    "details": {
+      "x": 80,
+      "y": 1240,
+      "width": 864,
+      "height": 216,
+      "blurred_canny_edge_density": 0.0138675,
+      "threshold": 0.12,
+      "automated_threshold_pass": true,
+      "visual_subject_intrusion": "advisory_review_required"
+    }
+  },
+  "layout": {
+    "path": "output/poster-layout.svg",
+    "sha256": "218dd36fa2bf227afaac2bd6b6176aa4832970c3fe7dc1061c28677940d69ea8",
+    "byte_size": 2130,
+    "editable_text": true,
+    "generated_image_external_link": "text-free-background.png"
+  },
+  "preview": {
+    "path": "output/final-poster-preview.png",
+    "sha256": "31b292afda04063f427f1cf31d194f934e4a3bfc705d2111e661426ab3e0177a",
+    "byte_size": 1540769
+  }
+}

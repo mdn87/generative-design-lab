@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "observation.schema.json",
+  "title": "Process Observation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_type",
+    "schema_version",
+    "id",
+    "experiment_id",
+    "run_id",
+    "observer",
+    "observed_at",
+    "observation_type",
+    "state_before",
+    "state_after",
+    "facts",
+    "evidence_refs",
+    "confidence",
+    "design_judgment",
+    "notes"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "observation"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^OBS-[0-9]{4}-[0-9]{3}$"
+    },
+    "experiment_id": {
+      "type": "string",
+      "pattern": "^EXP-[0-9]{4}$"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^RUN-[0-9]{4}-[0-9]{3}$"
+    },
+    "observer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "system",
+        "version"
+      ],
+      "properties": {
+        "system": {
+          "type": "string"
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "observation_type": {
+      "enum": [
+        "screen_state",
+        "frame_change",
+        "completion",
+        "error",
+        "action_outcome",
+        "viewport_capture",
+        "other"
+      ]
+    },
+    "state_before": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "state_after": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "design_judgment": {
+      "const": false
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

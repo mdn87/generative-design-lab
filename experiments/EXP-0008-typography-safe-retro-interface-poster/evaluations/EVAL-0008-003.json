@@ -1,0 +1,175 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0008-003",
+  "experiment_id": "EXP-0008",
+  "run_id": "RUN-0008-004",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Production Handoff Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The final poster communicates the synthetic evening design-systems event immediately: SIGNAL / NOISE is the first read, DESIGN SYSTEMS AFTER DARK supplies the subject, the retro control machine establishes the visual concept, and the date and venue are directly findable.",
+        "The warm paper ground, deep navy, orange, mustard, teal, pale blue, physical dials, signal arcs, punched shapes, grain, and hard graphic shadows satisfy the warm tactile mechanical brief without introducing people or client material.",
+        "Visual inspection finds the four required strings exactly once and no generated letter, word, number, logo, label, caption, or watermark in the background."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/design-brief.md",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/prompt.txt",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/text-free-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The 1024 x 1536 portrait output preserves the declared top headline zone, central subject zone, and bottom details zone, with the machine centered between two strongly bounded typographic surfaces.",
+        "Renderer-derived bounds place every text node inside its assigned zone: event-name x=116..930 with a 13-pixel right-zone margin; descriptor x=126..796; time x=144..617; and venue x=143..700. All vertical bounds also remain inside their zones.",
+        "The raw generated machine extends into the lower planned zone, so the background alone is not a pristine empty details area; the 96-percent paper surface makes that imagery visually subordinate in the final composition and preserves legibility without altering the bitmap.",
+        "Measured blurred-Canny edge densities are 0.0665885 for the headline zone and 0.0138675 for the details zone, both below the predeclared 0.12 threshold."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/design-brief.md",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/text-free-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The large condensed event name is the dominant typographic read, the descriptor follows clearly, the central machine supplies visual interest, and the separated time and venue lines form an accessible closing read.",
+        "Navy text on the paper surface has a measured 11.4273:1 contrast ratio, substantially above the declared 4.5:1 minimum, and the hierarchy remains legible at full-poster and thumbnail views.",
+        "Orange and teal markers connect the conventional type panels to the machine palette without competing with the event name or functional details."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "Full-resolution inspection finds no clipped headline, missing background, misspelling, duplicate copy, stray generated glyph, transparency hole, malformed control, visible raster link failure, or cleanup defect.",
+        "The exact SVG inventory contains four text nodes in the required order and no textLength or lengthAdjust attribute. This directly resolves RUN-0008-002, whose RSVG render ignored textLength and clipped SIGNAL / NOISE beyond the right edge.",
+        "The preview is fully opaque at all 1572864 pixels, and the unobscured x=0..1023, y=500..1199 crop has zero RGBA mismatch and zero maximum channel delta against the immutable background. These gates directly resolve RUN-0008-003's transparent missing-image failure.",
+        "The RUN-0008-004 snapshot and RUN-0008-002 source are both 2157892 bytes with SHA-256 bcde0380dabb1798f88d3b5556b0126afdeba71ef63f3d9e16039918f0888b90; no bitmap edit was made."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/failure-analysis.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/failure-analysis.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/native/compose_poster.py",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/text-free-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The machine imagery strongly expresses SD-0003's warm, tactile, playful, printed, and mechanical traits through muted retro color, heavy outlines, physical controls, and controlled hierarchy.",
+        "The conventional paper panels, strong navy borders, condensed display face, legible supporting sans, orange and teal markers, and rule lines use the same visual vocabulary as the generated imagery.",
+        "The separated panels are more explicit and somewhat less organically integrated than RUN-0008-001's model-rendered type, but they remain appropriate to the retro-interface direction and gain reliable art direction, contrast, and copy control without unwanted third-party copying."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/assets/reference/SD-0003-v0.2.1.snapshot.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/text-free-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "editability",
+      "score": 4,
+      "verdict": "pass",
+      "observations": [
+        "The handoff separates one immutable generated bitmap from four editable SVG text nodes and named imagery, surface, headline-type, and details-type groups; copy, coordinates, font attributes, colors, rules, borders, and markers can be revised without reconstructing the image.",
+        "The SVG uses exactly one same-directory xlink:href value, text-free-background.png. The compositor rejects parent traversal, absolute paths, multiple image nodes, unsupported text-fitting attributes, wrong text inventory, changed snapshot hashes, transparent renders, background crop mismatches, and text ink outside declared zones.",
+        "The same-directory two-file bundle materially simplifies production copy changes compared with RUN-0008-001's 3402854-byte flattened bitmap, where typography and imagery cannot be separated or corrected independently.",
+        "Two independent review reruns reproduced compose_poster.py, the background snapshot, poster-layout.svg, final preview, and manifest byte-identically with the recorded hashes; the run record also preserves three prior successful composition durations and zero local direct cost or manual bitmap intervention."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/run.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/run.json",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/native/compose_poster.py",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/text-free-background.png",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+        "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json"
+      ],
+      "confidence": 0.99
+    }
+  ],
+  "overall": {
+    "recommendation": "advance",
+    "confidence": 0.99,
+    "summary": "RUN-0008-004 is a credible production handoff for the declared screen-poster scope and materially improves typography correctness and editability over the strong but flattened RUN-0008-001 baseline. The final poster is complete, legible, visually coherent, fully opaque, exact-copy safe, zone-bounded, and deterministic. Its SVG plus byte-identical same-directory background bundle resolves both preserved renderer failures with explicit text-bound, link, opacity, crop-integrity, and hash gates while retaining zero bitmap edits. This advisory recommendation cannot set the human verdict, promote a technique or style direction, or advance a capability.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set the experiment's human verdict, promote a technique or style direction, or advance a capability.",
+    "The SVG depends on installed Arial Narrow and Arial Black system fonts and does not embed font files. A host that substitutes another face may change line breaks and measured bounds; font availability and licensing must be confirmed for the target application.",
+    "The portable handoff is a two-file bundle, not a standalone SVG. poster-layout.svg and text-free-background.png must remain in the same directory, and downstream applications must support local xlink:href raster references.",
+    "Only ImageMagick 7.1.2-0 with RSVG 2.40.20 was verified. No import-and-edit test was performed in Illustrator, Figma, Inkscape, a browser matrix, a campaign publishing system, or a PDF export workflow.",
+    "The generated background is an immutable 1024 x 1536 raster rather than editable vector imagery; the material editability gain applies to typography and composition surfaces, not the machine illustration.",
+    "The raw generated machine extends into the lower planned typography zone and is neutralized by a 96-percent paper surface. The final composition passes visually, but the result should not be described as a completely empty protected zone in the source bitmap.",
+    "The generated synthetic asset's production redistribution clearance and applicable hosted-service terms are not recorded in the repository, and the Arial font license is not bundled with the handoff.",
+    "The intended screen placement was reviewed, but print resolution, bleed, trim, CMYK conversion, paper proofing, accessibility beyond declared contrast, and future responsive crops were not tested.",
+    "The generated-background service cost remains unavailable, and no measured conventional poster-design labor baseline exists, so this run supports handoff-quality and local-composition evidence but no total-cost or labor-savings claim."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/experiment.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/design-brief.md",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/assets/reference/SD-0003-v0.2.1.snapshot.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-001/output/whole-poster-baseline.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/failure-analysis.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/poster-layout.svg",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-002/output/final-poster-preview.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/failure-analysis.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/poster-layout.svg",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-003/output/final-poster-preview.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/run.json",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/prompt.txt",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/native/compose_poster.py",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/text-free-background.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/poster-layout.svg",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/final-poster-preview.png",
+    "experiments/EXP-0008-typography-safe-retro-interface-poster/runs/RUN-0008-004/output/typography-manifest.json",
+    "rubrics/still-image-design-v1.json"
+  ],
+  "created_at": "2026-08-23T07:48:11Z"
+}

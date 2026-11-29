@@ -1,0 +1,134 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0005-001",
+  "experiment_id": "EXP-0005",
+  "run_id": "RUN-0005-001",
+  "rubric_id": "RUBRIC-STILL-IMAGE",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "advisory_ai",
+    "name": "Style Contract Reviewer",
+    "provider": "OpenAI",
+    "model": "Codex subagent",
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "intent-match",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The illustration clearly communicates service health through three stacked service modules, a central pulse signal, two teal check states, and one amber attention state without relying on embedded text.",
+        "The stable, conventional system-status metaphor is appropriate for a synthetic incident-response SaaS support card."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/prompt.txt",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "composition-fidelity",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The requested three-module stack, central pulse, two success states, and one attention state are all present in the intended vertical relationship.",
+        "The square composition is centered with comfortable outer margins, consistent module widths, and sufficient separation between status cards and the pulse graphic."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "visual-hierarchy",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The large navy pulse is the central read, followed by the amber attention module and the repeated teal success modules.",
+        "The concept remains legible at thumbnail scale, and the placeholder detail bars and server cells remain subordinate rather than becoming dense ornament."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "artifact-severity",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "Edges, symbols, outlines, rounded cards, connector points, and shadows are clean at full resolution, with no malformed text-like marks, people, logos, watermarks, or unrelated objects.",
+        "Teal and amber status rings, bars, the pulse field, and parts of the warm background use visible tonal gradients and highlight shading despite the explicit no-decorative-gradient constraint.",
+        "The unwanted shading is systematic across multiple elements rather than an isolated blemish, so a contract-compliant version requires broad recoloring or regeneration."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "criterion_id": "style-control",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The asset follows most contract traits: warm off-white ground, deep navy structure, teal success, amber attention, pale-blue support surfaces, medium radii, comfortable spacing, light shadows, and a clear conventional SaaS character.",
+        "Its repeated gradients make the rendering less flat than specified, and its paired coordinated-response asset shifts further toward glossy 3D illustration with a transparent background and people.",
+        "The two assets share palette and rounded-card cues, but their rendering mode, background treatment, and abstraction level are not materially consistent enough to demonstrate strict cross-asset contract control."
+      ],
+      "evidence_refs": [
+        "style-directions/SD-0002-corporate-utility/style-direction.json",
+        "style-directions/SD-0002-corporate-utility/DESIGN.md",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "criterion_id": "editability",
+      "score": 2,
+      "verdict": "partial",
+      "observations": [
+        "The 1254 x 1254 PNG is large enough for the intended raster support-card use and has generous margins and clean edges.",
+        "The deliverable is flattened with no vector paths, layers, semantic color tokens, or separated shadows, so removing the pervasive gradients while preserving crisp geometry requires nontrivial tracing, masking, or regeneration."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json",
+        "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png"
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0.98,
+    "summary": "The service-health asset clearly communicates its assigned subject, preserves a strong single-concept hierarchy, uses the requested semantic palette, and avoids text and people. It is below the fixed visual contract because gradients and highlight shading recur across the colored symbols, bars, central pulse field, and background, while the paired asset diverges further in rendering mode and exclusions. A flatter regeneration or vector rebuild is needed before this run can support strict contract-only consistency. This advisory finding does not promote the style direction or create a human verdict.",
+    "blocking_failures": [
+      "Decorative tonal gradients and highlight shading appear across multiple elements despite the explicit flat/no-gradient constraint.",
+      "The paired output does not preserve the same background treatment, abstraction level, or flat rendering mode, so the set-level consistency gate is not met.",
+      "The flattened PNG has no vector or layered structure for efficiently enforcing semantic fills and removing the unwanted shading."
+    ]
+  },
+  "limitations": [
+    "This is an advisory AI evaluation and cannot set human_verdict, promote SD-0002, or advance a capability.",
+    "SD-0002 has no completed reference capture, so this review measures contract-only influence and cannot claim reference-image fidelity.",
+    "No numeric color-contrast, palette-distance, or edge-density measurements were captured; palette roles and visual consistency are judged from full-resolution inspection.",
+    "No editable vector source, layer file, or conventional illustration baseline was supplied."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/experiment.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/design-brief.md",
+    "style-directions/SD-0002-corporate-utility/style-direction.json",
+    "style-directions/SD-0002-corporate-utility/DESIGN.md",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/run.json",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/prompt.txt",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-001/output/service-health.png",
+    "experiments/EXP-0005-corporate-utility-supporting-brand-imagery/runs/RUN-0005-002/output/coordinated-response.png"
+  ],
+  "created_at": "2026-08-23T06:56:27Z"
+}

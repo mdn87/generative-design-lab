@@ -1,0 +1,76 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0016",
+  "title": "End-to-End AI-Assisted Deliverable",
+  "slug": "end-to-end-ai-assisted-deliverable",
+  "status": "concluded",
+  "owner": "Matthew Newman",
+  "created_at": "2026-08-23",
+  "updated_at": "2026-08-23",
+  "question": "Can a complete, representative product-launch hero be produced end-to-end with generative AI, and where exactly does AI help, fail, or add risk versus a conventional workflow?",
+  "design_problem": "Produce one finished Mica product-launch hero (16:9) combining an AI-generated subject and atmosphere with conventionally-finished typography and layout, and document every AI contribution, manual step, rejected path, rights decision, and handoff artifact.",
+  "intended_deliverable": "One finished hero deliverable, its editable/layered handoff evidence, an AI-contribution ledger, timing and cost, and advisory cross-review of the finished design.",
+  "hypothesis": "Generative AI reliably supplies a clean subject (transparent) and atmosphere, but typography and precise layout must be finished conventionally; the integrated workflow beats the conventional baseline on speed and cost while requiring a conventional type and legibility pass.",
+  "baseline": {
+    "type": "manual_workflow",
+    "description": "Conventional launch-hero production: source or shoot a product image, cut it out, source or build a backdrop, lay out headline/subhead/CTA typography, and export. For a studio product hero this is typically a multi-hour designer task plus any photography or stock licensing.",
+    "measured": false,
+    "metrics": {"active_time_minutes": null, "elapsed_time_minutes": null, "direct_cost": null, "revision_count": null, "quality_notes": "Industry-typical estimate; not stopwatch-measured. Used as a qualitative reference for speed and cost."},
+    "artifact_refs": [],
+    "notes": "The comparison of interest is which parts of the workflow AI accelerates versus which must stay conventional."
+  },
+  "constraints": [
+    "Produce one finished 1600x900 launch hero with a clear headline, subhead, and call to action.",
+    "Use AI for the subject (transparent) and the atmosphere only; finish all typography conventionally as editable vector text.",
+    "Reserve a type-safe zone in the left third and guarantee legibility with a conventional scrim if needed.",
+    "Assemble deterministically so two executions reproduce byte-identical output; preserve every layer and its hash.",
+    "Record an AI-contribution ledger separating AI, conventional, and integrated steps, plus rights provenance."
+  ],
+  "variables": {
+    "independent": ["Pipeline step: AI subject generation, AI backdrop generation, and conventional assembly + typography."],
+    "controlled": ["Subject identity", "Brand palette", "16:9 canvas", "Type-safe zone", "Deterministic assembly", "Evaluation rubric"],
+    "dependent": ["Finished-design quality (intent, composition, hierarchy, artifacts, style)", "Handoff/editability", "Where AI helped vs failed vs added risk", "Total cost and reproducibility"]
+  },
+  "success_criteria": [
+    {"id": "C01", "description": "The deliverable communicates the launch-hero brief.", "category": "intent_match", "required_gate": true, "method": "human_review", "threshold": "It reads as a premium product-launch hero for Mica; intent-match scores at least 3 of 4.", "evidence_needed": "Final deliverable and independent review.", "weight": null},
+    {"id": "C02", "description": "Composition is balanced and the type-safe zone is honored.", "category": "composition", "required_gate": true, "method": "human_review", "threshold": "Subject and type occupy separate, balanced zones; nothing important is crowded or clipped; composition-fidelity scores at least 3 of 4.", "evidence_needed": "Final deliverable and independent review.", "weight": null},
+    {"id": "C03", "description": "Visual hierarchy is clear.", "category": "composition", "required_gate": true, "method": "human_review", "threshold": "Headline, then subject, then supporting text and CTA read in a clear order; visual-hierarchy scores at least 3 of 4.", "evidence_needed": "Final deliverable and independent review.", "weight": null},
+    {"id": "C04", "description": "No blocking defects, including no garbled AI text.", "category": "defects", "required_gate": true, "method": "hybrid", "threshold": "No malformed text, matte lines, or artifacts; all type is crisp conventional vector; artifact-severity scores at least 3 of 4.", "evidence_needed": "Full-resolution deliverable and independent review.", "weight": null},
+    {"id": "C05", "description": "The style is coherent and premium.", "category": "style", "required_gate": false, "method": "human_review", "threshold": "Palette, lighting, and type feel like one brand; style-control scores at least 3 of 4.", "evidence_needed": "Final deliverable and independent review.", "weight": null},
+    {"id": "C06", "description": "The deliverable hands off cleanly with editable layers and provenance.", "category": "handoff", "required_gate": true, "method": "hybrid", "threshold": "Backdrop, subject, and editable type source are preserved separately with hashes; the type layer is editable vector; editability scores at least 3 of 4.", "evidence_needed": "Layer manifest, editable type SVG, and independent review.", "weight": null},
+    {"id": "C07", "description": "The AI contribution and rights are fully documented.", "category": "process", "required_gate": true, "method": "measured", "threshold": "An AI-contribution ledger records every AI, conventional, and integrated step; the subject is synthetic and unbranded; type and layout are original.", "evidence_needed": "Deliverable manifest ledger and provenance.", "weight": null}
+  ],
+  "linked_capability_ids": ["CAP-0001", "CAP-0006", "CAP-0010", "CAP-0011"],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {"role": "ai-subject", "path": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-subject-transparent.png", "media_type": "image/png", "status": "external", "sha256": "0c5f9f49d365c035200f5452ab70d4114caee7ac583163bb7310449b5e44d6ce", "external_location": "Local experiment workspace; generated bitmap retained outside git by default.", "byte_size": 1455534, "notes": "gpt-image-1 high, transparent hero subject."},
+    {"role": "ai-backdrop", "path": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/input/ai-background.png", "media_type": "image/png", "status": "external", "sha256": "aaca339e11def01b2a00001d232784efe73827b0330be7cf594c901ab50f42dc", "external_location": "Local experiment workspace; generated bitmap retained outside git by default.", "byte_size": 1737056, "notes": "gpt-image-1 medium, atmosphere backdrop."},
+    {"role": "type-overlay-source", "path": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/reference/type-overlay.svg", "media_type": "image/svg+xml", "status": "available", "sha256": "f889377d095c20d236d13e7e33ea97ffc5fce4384815a040cc09f9134f2250d9", "external_location": null, "byte_size": null, "notes": "Editable conventional typography + legibility scrim; real vector text, not AI."},
+    {"role": "assembly-script", "path": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/assets/output/build_deliverable.py", "media_type": "text/x-python", "status": "available", "sha256": "b11943c5ae223e26594ea21f7a8760b2e39068e316b24f1e859c6caa7402d2c8", "external_location": null, "byte_size": null, "notes": "Deterministic committed assembly script."}
+  ],
+  "planned_runs": [
+    {"sequence": 1, "method": "AI subject generation (transparent, high)", "changed_variable": "Pipeline step: subject-generation", "purpose": "Produce a clean hero subject with no cutout burden."},
+    {"sequence": 2, "method": "AI backdrop generation (atmosphere, medium)", "changed_variable": "Pipeline step: backdrop-generation", "purpose": "Produce a premium atmosphere with left negative space."},
+    {"sequence": 3, "method": "Conventional assembly + typography", "changed_variable": "Pipeline step: conventional-assembly", "purpose": "Finish the deliverable with editable type, layout, grounding, and legibility."}
+  ],
+  "human_verdict": {
+    "verdict": "conditionally_useful",
+    "decided_by": "Matthew Newman",
+    "decided_at": "2026-08-23",
+    "rationale": "Three independent advisory reviewers reached unanimous 'advance' with every RUBRIC-STILL-IMAGE criterion at 4/4 and no blocking failures. The finished launch hero is production-quality: the AI transparent subject and atmosphere composite cleanly, all typography is crisp editable vector, the type-safe zone holds, layers are preserved with hashes, and an AI-contribution ledger documents every step. Useful conditional on the division of labor - typography and precise layout stay conventional. Recorded under a standing autonomous 'assume approval, keep cross-reviews' instruction.",
+    "conditions": ["Finish typography and precise layout conventionally as editable vector; do not use AI for text.", "Back any AI backdrop with a conventional legibility pass; AI does not guarantee a clean type zone.", "Preserve separable layers and the editable type source for handoff."],
+    "confidence": 0.85
+  },
+  "lessons": [
+    "The productive division of labor: AI makes the subject (transparent, no cutout) and the atmosphere; typography, precise layout, grounding, and legibility stay conventional and editable.",
+    "A complete AI-assisted deliverable can be production-quality (unanimous 4/4) and fully byte-reproducible while keeping every AI contribution documented and rights-clean.",
+    "AI backdrops mostly respect a requested type-safe zone but do not guarantee it; a conventional scrim is a cheap insurance pass.",
+    "Total generation cost for a finished hero was about $0.23; the conventional type/layout pass is the same effort with or without AI."
+  ],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0016-end-to-end-ai-assisted-deliverable/conclusion.md",
+  "next_action": "Corroborate the division-of-labor pattern with a second end-to-end deliverable in a different format and capture a stopwatch-measured conventional baseline; then consider promoting a technique.",
+  "tags": ["end-to-end", "capstone", "product-hero", "typography-safe", "transparent-subject", "ai-contribution-ledger", "mica"]
+}

@@ -1,0 +1,84 @@
+{
+  "record_type": "external_resource",
+  "schema_version": "1.0.0",
+  "id": "RES-0026",
+  "name": "RunPod",
+  "category": "compute-infrastructure",
+  "resource_type": "gpu-cloud",
+  "status": "planned-test",
+  "summary": "GPU cloud offering interactive pods, serverless inference, clusters, persistent storage, and containerized model deployment.",
+  "roles": [
+    "rented-gpu",
+    "local-model-host",
+    "experiment-infrastructure",
+    "container-runner",
+    "network-volume-store"
+  ],
+  "modalities": [
+    "image",
+    "video",
+    "audio",
+    "3d"
+  ],
+  "access": {
+    "delivery": [
+      "gpu-pod",
+      "serverless",
+      "container"
+    ],
+    "commercial_model": "usage-based",
+    "local_execution": false,
+    "api_available": true
+  },
+  "licensing": {
+    "classification": "commercial-service",
+    "code_license": null,
+    "model_license": "User-supplied model terms",
+    "asset_license": "User-supplied data terms",
+    "requires_review": true,
+    "notes": "Do not hard-code prices. Capture the selected GPU, region, image, storage, and active/idle billing for each run."
+  },
+  "links": [
+    {
+      "label": "Official site",
+      "url": "https://www.runpod.io/",
+      "kind": "official"
+    },
+    {
+      "label": "Documentation",
+      "url": "https://docs.runpod.io/",
+      "kind": "docs"
+    }
+  ],
+  "candidate_use_cases": [
+    "First provider for the rented-NVIDIA lane; reusable private templates plus a persistent network volume keep model weights and outputs while the expensive GPU Pod is destroyed.",
+    "Host the four planned per-model containers (gdl-3d-recon, gdl-hunyuan21, gdl-trellis2, gdl-ltx25) rather than one monolithic ComfyUI install; see docs/rented-gpu-architecture.md.",
+    "Provision the three server profiles: 24GB reconstruction (SPAR3D, TripoSR), 48GB high-quality 3D (Hunyuan3D 2.1, TRELLIS.2 in separate containers on a shared volume), and A100/H100 video only during LTX blocks.",
+    "Compare interactive pod versus API/serverless deployment for the same job specification."
+  ],
+  "known_risks": [
+    "Storage, download, and idle time can dominate short experiments; use a persistent network volume so each rental is not a re-download.",
+    "Templates and third-party images require trust review before running.",
+    "No tested Docker image, pinned CUDA/Python/model compatibility matrix, deployed template, or recorded startup/download/generation/shutdown cost exists yet; these are open Phase 1/Phase 2 operational gaps."
+  ],
+  "experiment_fit": [
+    {
+      "experiment_id": "EXP-0017",
+      "role": "Rented-GPU provider hosting the open-weight arms of the hosted-versus-rented 3D benchmark.",
+      "status": "planned"
+    }
+  ],
+  "verification": {
+    "status": "official-source-checked",
+    "last_checked": "2026-08-22",
+    "notes": "Feature and access details are a dated research snapshot. Recheck before spending money, installing software, or production use."
+  },
+  "tags": [
+    "3d",
+    "audio",
+    "compute-infrastructure",
+    "gpu-cloud",
+    "image",
+    "video"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "experiment_id": "EXP-0021",
+  "pair": 1,
+  "reviewer": "Matthew Newman",
+  "visual_verdict": "prefer_B",
+  "preferred_label": "B",
+  "observed_issue_label": "A",
+  "reason": "One grey leaf in Pattern A looks clipped when the tile repeats.",
+  "statements": [
+    {
+      "received_at": "2026-11-21T06:52:57.898Z",
+      "text": "it would be B moistly because of the clipping on one of the grey leaves when tiled"
+    },
+    {
+      "received_at": "2026-11-21T06:53:12.095Z",
+      "text": "B would win because A has the clipping"
+    }
+  ],
+  "received_at": "2026-11-21T06:53:12.095Z",
+  "blind_quality_freeze_sha256": "2368bf4f15d0cff7ec6b020625dc97243ab8092723a97b0f97d8454b1f4ac23b",
+  "blind_review_html_sha256": "690b46b3065fb7258913b70030230c26312d339c84aa58ce5ffdb28c5b75242b",
+  "recorded_before_method_reveal": true
+}

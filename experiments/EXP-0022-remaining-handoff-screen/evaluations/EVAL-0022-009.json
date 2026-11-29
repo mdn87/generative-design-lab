@@ -1,0 +1,50 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0022-009",
+  "experiment_id": "EXP-0022",
+  "run_id": "RUN-0022-009",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Frozen case evaluator",
+    "provider": null,
+    "model": null,
+    "version": null
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "handoff",
+      "score": null,
+      "verdict": "fail",
+      "observations": [
+        "Checks that passed include registered_opaque_render, registered_glass_knob_vent_and_port_samples, charcoal_shell_direction, deep_cool_studio_sweep, orange_knob_and_dark_glass.",
+        "The evaluator recorded these failures — registered_silhouette_samples, isolated_registered_shell_mask.",
+        "The evaluator left these checks unscored — fine_finish_rim_grounding_and_full_contours."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-009.json"
+      ],
+      "confidence": 1
+    }
+  ],
+  "overall": {
+    "recommendation": "revise",
+    "confidence": 0,
+    "summary": "The automated check results describe the first submitted artifacts. Only the reviewer can judge visual preference.",
+    "blocking_failures": [
+      "registered_silhouette_samples",
+      "isolated_registered_shell_mask"
+    ]
+  },
+  "limitations": [
+    "One attempt per method. The frozen evaluator cannot establish repeatability or human preference.",
+    "A null case check is unscored. Confidence in the criterion refers only to the reported gate states."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0022-remaining-handoff-screen/evidence/receipts/RUN-0022-009.json"
+  ],
+  "created_at": "2026-11-21T07:15:55.696186Z"
+}

@@ -1,0 +1,30 @@
+{
+  "record_type": "product_render_manifest",
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-0009",
+  "run_id": "RUN-0009-001",
+  "source": {
+    "path": "output/text-only-product-render.png",
+    "sha256": "2471c46960e97dc4368df182571dd8b7b986e080407158e39fd2329a0b3acdd8",
+    "byte_size": 1609101,
+    "width": 1254,
+    "height": 1254,
+    "channels": "srgb  3.0",
+    "fully_opaque": true
+  },
+  "review_export": {
+    "path": "output/text-only-product-render-1024.png",
+    "sha256": "bd662f319f5066b0dccea0bfbb1dc62ba29952d5ecc8e0147d92914fd18d28a7",
+    "byte_size": 1032611,
+    "width": 1024,
+    "height": 1024,
+    "channels": "srgb  3.0",
+    "fully_opaque": true
+  },
+  "transform": {
+    "operation": "deterministic delivery resize",
+    "filter": "Lanczos",
+    "source_pixels_modified": false,
+    "post_generation_retouch_operations": 0
+  }
+}

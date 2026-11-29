@@ -1,0 +1,5 @@
+Use the attached Mica model sheet as the only visual subject reference. Generate one square, fully opaque, grounded cinematic industrial-design concept render of exactly one Mica rover on a seamless pale blue-gray industrial cyclorama.
+
+Preserve the design: low matte mustard-yellow trapezoid body; one large circular cyan lens centered on the front face; exactly two black rubber tank treads; one red triangular warning decal on the front-left panel; one slim folded black antenna along the top-right edge. Preserve the model-sheet proportions, palette, materials, and nonhumanoid identity. Do not add arms, legs, a face, wheels, cargo, ports, seams, text, logo, extra lights, second subject, props, or environmental story. Large cool upper-left softbox, neutral fill, soft grounded shadow. No fisheye. No typography or watermark.
+
+View 3 — elevated rear-right three-quarter, full body, generous even margin. The front lens may be partly occluded by view, but do not invent any rear feature, port, light, seam, or cargo. Preserve the same body, two treads, red triangle placement when visible, and folded top-right antenna.
