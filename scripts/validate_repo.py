@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import subprocess
 import sys
 from dataclasses import dataclass
 from pathlib import Path
@@ -258,6 +259,152 @@ def validate_evaluation_policy(data: dict[str, Any], path: str = "<evaluation>")
 
 def experiment_number(record_id: str) -> str:
     return record_id.split("-")[1]
+
+
+# Publication check. The repository is public, so new records must not carry
+# account, machine or credential detail. docs/publication-redactions.md explains
+# each rule. A finding names the rule and a line number and never repeats the
+# matched text, because this output is printed in public CI logs.
+
+PUBLICATION_DOC = "docs/publication-redactions.md"
+PUBLICATION_DENYLIST = Path(".vol") / "publication-denylist.txt"
+PUBLICATION_SKIP_DIRS = {
+    ".git",
+    ".vol",
+    ".venv",
+    ".claude",
+    ".Codex",
+    ".autowork",
+    ".lugos-audit",
+    ".lugos-wip",
+    ".pytest_cache",
+    "__pycache__",
+    "_seeds",
+    "node_modules",
+}
+PLACEHOLDER_USER_NAMES = {"user", "public", "default", "runner", "runneradmin", "ubuntu", "vscode", "node", "app"}
+
+_BACKSLASH = re.escape(chr(92))
+_SEP = rf"(?:(?:{_BACKSLASH})+|/)"
+_QUOTE = rf'(?:{_BACKSLASH})?"'
+_UUID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+
+_USER_PATH = re.compile(
+    rf"[A-Za-z]:{_SEP}Users{_SEP}([A-Za-z0-9._-]+)"
+    r"|(?<![A-Za-z0-9:.])/(?:Users|home)/([A-Za-z0-9._-]+)"
+    r"|[A-Za-z]--Users-([A-Za-z0-9]+)-"
+)
+_SESSION_ID = re.compile(
+    rf"{_QUOTE}(?:session_id|parent_id|thread_id|native_session_id){_QUOTE}\s*:\s*{_QUOTE}{_UUID}"
+)
+_PRIVATE_ADDRESS = re.compile(
+    r"(?<![0-9.])(?:10\.[0-9]{1,3}|192\.168|172\.(?:1[6-9]|2[0-9]|3[01]))\.[0-9]{1,3}\.[0-9]{1,3}(?![0-9.])"
+)
+# Anchored on "@": an unbounded local part in front would rescan long unbroken
+# strings (hashes, encoded payloads) from every position.
+_PERSONAL_MAIL = re.compile(
+    r"(?<=[A-Za-z0-9._%+-])@(?:gmail|googlemail|outlook|hotmail|live|yahoo|icloud|proton|protonmail)"
+    r"\.[A-Za-z]{2,3}(?:\.[A-Za-z]{2})?\b",
+    re.IGNORECASE,
+)
+_USAGE_STATE = re.compile(rf"{_QUOTE}type{_QUOTE}\s*:\s*{_QUOTE}rate_limit_event")
+_SECRET = re.compile(
+    r"(?<![A-Za-z0-9_-])(?:sk-[A-Za-z0-9_-]{32,}|ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}"
+    r"|hf_[A-Za-z0-9]{30,}|rpa_[A-Za-z0-9]{30,}|AKIA[0-9A-Z]{16})"
+    r"|-----BEGIN [A-Z ]*PRIVATE KEY-----"
+)
+
+
+def _real_user_name(match: re.Match[str], line: str) -> bool:
+    name = next(group for group in match.groups() if group)
+    return name.lower() not in PLACEHOLDER_USER_NAMES
+
+
+def _not_redacted(match: re.Match[str], line: str) -> bool:
+    return "redacted" not in line
+
+
+PUBLICATION_RULES = (
+    ("user name in a path", _USER_PATH, _real_user_name, "Replace the name with 'user'."),
+    ("session identifier", _SESSION_ID, None, "Replace it with 'sha256:' followed by its SHA-256."),
+    ("private network address", _PRIVATE_ADDRESS, None, "Replace the host with a placeholder."),
+    ("personal mail address", _PERSONAL_MAIL, None, "Remove it or use a no-reply address."),
+    ("account usage state", _USAGE_STATE, _not_redacted, "Replace the line with a redacted event."),
+    ("secret-shaped value", _SECRET, None, "Remove it and rotate the credential."),
+)
+
+
+def publication_files(root: Path) -> list[Path]:
+    """Files that are or could be committed: tracked plus untracked-but-not-ignored."""
+    if (root / ".git").exists():
+        try:
+            listed = subprocess.run(
+                ["git", "-C", str(root), "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+                capture_output=True,
+                check=True,
+            ).stdout.decode("utf-8", errors="replace")
+            return [root / name for name in listed.split("\0") if name and (root / name).is_file()]
+        except (OSError, subprocess.CalledProcessError):
+            pass
+    return [
+        path
+        for path in sorted(root.rglob("*"))
+        if path.is_file() and not PUBLICATION_SKIP_DIRS.intersection(path.relative_to(root).parts[:-1])
+    ]
+
+
+def validate_publication_hygiene(root: Path = ROOT) -> list[Finding]:
+    root = root.resolve()
+    findings: list[Finding] = []
+    denylist: list[str] = []
+    denylist_path = root / PUBLICATION_DENYLIST
+    if denylist_path.is_file():
+        for raw in denylist_path.read_text(encoding="utf-8", errors="replace").splitlines():
+            entry = raw.strip().lower()
+            if entry and not entry.startswith("#"):
+                denylist.append(entry)
+
+    for path in publication_files(root):
+        try:
+            data = path.read_bytes()
+        except OSError:
+            continue
+        if b"\x00" in data[:8000]:
+            continue
+        text = data.decode("utf-8", errors="replace")
+
+        def report(rule: str, positions: list[int], advice: str) -> None:
+            first_line = text.count("\n", 0, positions[0]) + 1
+            findings.append(
+                Finding(
+                    "error",
+                    relative(path, root),
+                    f"Publication check: {rule} ({len(positions)} match(es), first on line {first_line}). "
+                    f"{advice} See {PUBLICATION_DOC}.",
+                )
+            )
+
+        for rule, pattern, accept, advice in PUBLICATION_RULES:
+            positions: list[int] = []
+            for match in pattern.finditer(text):
+                if accept is not None:
+                    line_start = text.rfind("\n", 0, match.start()) + 1
+                    line_end = text.find("\n", match.end())
+                    line = text[line_start : len(text) if line_end == -1 else line_end]
+                    if not accept(match, line):
+                        continue
+                positions.append(match.start())
+            if positions:
+                report(rule, positions, advice)
+
+        if denylist:
+            lowered = text.lower()
+            for number, entry in enumerate(denylist, start=1):
+                positions = [found.start() for found in re.finditer(re.escape(entry), lowered)]
+                if positions:
+                    report(f"local deny-list entry {number}", positions, "Replace it with a placeholder.")
+
+    return findings
 
 
 def validate_repository(root: Path = ROOT) -> list[Finding]:
@@ -592,6 +739,7 @@ def validate_repository(root: Path = ROOT) -> list[Finding]:
         except (OSError, json.JSONDecodeError):
             pass
 
+    findings.extend(validate_publication_hygiene(root))
     return findings
 
 
