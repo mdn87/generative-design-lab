@@ -358,6 +358,39 @@
           "message": "Ready for Matt's scheduled session. harness.md lists the commands and the three launch choices he can overturn."
         }
       ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:blender-bridge-workflow",
+      "projectId": "generative-design-lab",
+      "title": "Build the reusable Blender mesh workflow",
+      "summary": "A reusable Blender workflow prepares new meshes, verifies fresh replay and digital slices, and generates a private offline comparison.",
+      "stage": "done",
+      "sequence": 110,
+      "prereqs": [],
+      "linkedRunIds": [
+        "dias:codex-hook:97148cf8ab191da794a5d36d2e2a24253bdc728f50f3cb5511855ce28dd701d9"
+      ],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-12-04T04:19:44Z",
+        "updatedAt": "2026-12-04T04:50:34Z"
+      },
+      "evidence": [
+        {
+          "message": "The approved Blender pilot is being made reusable for new meshes and fresh jobs.",
+          "kind": "created",
+          "entryId": "ev:blender-workflow-start",
+          "at": "2026-12-04T04:19:44Z"
+        },
+        {
+          "entryId": "ev:blender-workflow-verified",
+          "at": "2026-12-04T04:50:34Z",
+          "kind": "stage-change",
+          "message": "The gryphon and generated column passed both routes. The live image probe, checkpoint recovery and offline browser checks passed. See integrations/blender-bridge/validation.json."
+        }
+      ]
     }
   ]
 }
