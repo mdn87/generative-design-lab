@@ -1,0 +1,499 @@
+{
+  "record_type": "gryphon_slice_and_repair_validation",
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T07:12:45.441400+00:00",
+  "private_store": ".vol/gryphon-slice-diagnosis",
+  "case": "Digital follow-up to EXP-0028 using the reduced, unedited gryphon. The earlier human decision remains in EXP-0028.",
+  "source": {
+    "sha256": "0e72245784d147c91cd420c39ccfd662f121104496f96c400bedc3871be1bbd6",
+    "triangles": 99999,
+    "dimensions_mm": [
+      42.341164,
+      55.299999,
+      40.315527
+    ],
+    "blender": "4.4.3",
+    "bridge": "0.2.1",
+    "orca": "2.3.2-rc",
+    "public_configuration": "integrations/blender-bridge/exp0028.json"
+  },
+  "diagnosis": {
+    "input_boundary_edges": 20059,
+    "input_above_two_faces_edges": 0,
+    "inconsistent_two_face_edges": 0,
+    "section_planes": 202,
+    "open_section_layers": 196,
+    "inferred_joins": 2215,
+    "gap_percentiles_mm": {
+      "0": 7.862912370603054e-08,
+      "50": 0.0013631331782976495,
+      "95": 0.01148850886071683,
+      "99": 0.025375440466564585,
+      "100": 0.10090877657295708
+    },
+    "native_import": {
+      "max_corresponding_corner_distance_mm": 0.016645847318381035,
+      "triangles_with_corner_change_above_1e_5_mm": 11188,
+      "boundary_edges": 5738,
+      "edges_over_two_faces": 8
+    },
+    "native_warning_has_position": false,
+    "first_two_derived_islands": [
+      {
+        "print_z_mm": 0.4,
+        "plane_z_mm": 0.3,
+        "plate_xy_mm": [
+          104.751941,
+          99.94342
+        ],
+        "area_mm2": 12.236318,
+        "distance_from_previous_extrudable_mm": 7.074347,
+        "source_fraction": 0.999961
+      },
+      {
+        "print_z_mm": 0.4,
+        "plane_z_mm": 0.3,
+        "plate_xy_mm": [
+          122.172865,
+          117.077428
+        ],
+        "area_mm2": 1.890268,
+        "distance_from_previous_extrudable_mm": 0.94246,
+        "source_fraction": 0.999734
+      }
+    ],
+    "supported_model_layers": 201,
+    "unsupported_model_layers": 201,
+    "changed_effective_settings": [
+      "enable_support"
+    ],
+    "warning_condition": "The native warning is object-wide. Supports disable that check. Source sections, native geometry and G-code separately establish two real islands in air.",
+    "support_deposition": {
+      "candidates": 48,
+      "directly_covered": 46,
+      "total_area_mm2": 42.66700675376643,
+      "directly_covered_area_mm2": 28.620356315228133
+    },
+    "derived_candidate_scope": "Independent reconstructions vary with polygon method and repeat. The first two were stable in both methods. The paired GEOS snapshot and support projection count apply to run-05 only.",
+    "native_same_setting_repeat": {
+      "run-05/off vs run-06/off": {
+        "max_mm2": 1.0966419642313048,
+        "sum_mm2": 10.322425318694181,
+        "layers_above_0.01_mm2": 53
+      },
+      "run-05/on vs run-06/on": {
+        "max_mm2": 0.5570050138218442,
+        "sum_mm2": 8.77045801087469,
+        "layers_above_0.01_mm2": 67
+      }
+    },
+    "measured_deposition": {
+      "print_z_mm": 21.4,
+      "patch_area_mm2": 0.8490149490741892,
+      "core_mm2": 0.19221393927150282,
+      "representative_plate_xy": [
+        122.60579566402643,
+        91.57687832964487
+      ],
+      "measured": [
+        {
+          "arm": "run-05",
+          "gcode_sha256": "7a85ed66a3aefa7708beb389aecc769d5e514caec5df33cbd3fab004b82eaa9c",
+          "covered_core_mm2": 0.1922119558283322,
+          "covered_patch_mm2": 0.8427030173277189,
+          "centerline_within_core_mm": 0.7850542039823762,
+          "centerline_within_patch_mm": 2.4478842426098026
+        },
+        {
+          "arm": "run-06",
+          "gcode_sha256": "0a570eb83233ca09756e6b0d831fb466645fe1cfd2a22c33cf23def4fe4d1a52",
+          "covered_core_mm2": 0.0,
+          "covered_patch_mm2": 0.00016675866247468603,
+          "centerline_within_core_mm": 0.0,
+          "centerline_within_patch_mm": 0.0
+        }
+      ]
+    },
+    "watertight_section_controls": {
+      "count": 8,
+      "minimum_observed_fraction_matching_source": 0.998967
+    },
+    "local_cause": "A diagnostic 3MF preserving all original vertices closed two nearby gaps with two triangles. Four sham and four local-patch runs retained the disputed region. Those particular gaps have no demonstrated causal effect."
+  },
+  "repairs": {
+    "protocol": {
+      "file": "repair-protocol.json",
+      "sha256": "ecac26a4d32b2e295f0edaad0607fcc2fb490c86df7c3dfb92acfc0bb550b24e"
+    },
+    "orders": {
+      "timed-recipe-first": [
+        {
+          "method": "recipe",
+          "passed": true,
+          "elapsed_seconds": 66.859,
+          "measured_iterations": 2,
+          "arm_receipt": {
+            "file": "repair/timed-recipe-first/1-recipe/manifest.json",
+            "sha256": "7b710aaef1b03602e64fb4c7deca09d109dda451c938ecee246fef4e9c36840d"
+          },
+          "rejected": [
+            {
+              "iteration": 1,
+              "plan": {
+                "op": "fill"
+              },
+              "triangles": 99756,
+              "boundary_edges": 10789,
+              "nonmanifold_edges": 250,
+              "checks": {
+                "triangle_budget": true,
+                "longest_y": true,
+                "other_extents": true,
+                "closed_consistent_mesh": false
+              }
+            }
+          ],
+          "plan": {
+            "op": "voxel",
+            "voxel_mm": 0.2
+          },
+          "stl_sha256": "b1b17b3780b43270d1caa6f6c2bc4ce2d4d8d52b3b9c0f683ca054aad17022bc",
+          "canonical_geometry_sha256": "55c95579ab445ef9d1c2ded0d30c81f96c5703190e429e33fb12c4cf9e4ce727",
+          "triangles": 100000,
+          "dimensions_mm": [
+            42.237604,
+            55.260586,
+            40.260809
+          ],
+          "boundary_edges": 0,
+          "nonmanifold_over_two": 0,
+          "same_direction_edges": 0,
+          "signed_components_triangles": [
+            99988,
+            12
+          ],
+          "silhouettes": {
+            "quarter": 0.991473,
+            "front": 0.991735,
+            "side": 0.993878,
+            "back": 0.992141
+          },
+          "mean_silhouette_iou": 0.992307,
+          "slice_model_layers": {
+            "off": 200,
+            "on": 200,
+            "repeat-on": 200
+          },
+          "floating_warning": {
+            "off": true,
+            "on": false,
+            "repeat-on": false
+          },
+          "repeat_layers_with_bead_width_difference": [],
+          "replay_geometry_sha256": "55c95579ab445ef9d1c2ded0d30c81f96c5703190e429e33fb12c4cf9e4ce727"
+        },
+        {
+          "method": "bridge",
+          "passed": true,
+          "elapsed_seconds": 115.789,
+          "measured_iterations": 2,
+          "arm_receipt": {
+            "file": "repair/timed-recipe-first/2-bridge/manifest.json",
+            "sha256": "ca1bd74d1e519366c4ec394af615611a3c48e149f222ae6bf1b2eff6ac498afd"
+          },
+          "rejected": [
+            {
+              "iteration": 1,
+              "plan": {
+                "op": "fill"
+              },
+              "triangles": 99756,
+              "boundary_edges": 10789,
+              "nonmanifold_edges": 250,
+              "checks": {
+                "triangle_budget": true,
+                "longest_y": true,
+                "other_extents": true,
+                "closed_consistent_mesh": false
+              }
+            }
+          ],
+          "plan": {
+            "op": "voxel",
+            "voxel_mm": 0.2
+          },
+          "stl_sha256": "b1b17b3780b43270d1caa6f6c2bc4ce2d4d8d52b3b9c0f683ca054aad17022bc",
+          "canonical_geometry_sha256": "55c95579ab445ef9d1c2ded0d30c81f96c5703190e429e33fb12c4cf9e4ce727",
+          "triangles": 100000,
+          "dimensions_mm": [
+            42.237604,
+            55.260586,
+            40.260809
+          ],
+          "boundary_edges": 0,
+          "nonmanifold_over_two": 0,
+          "same_direction_edges": 0,
+          "signed_components_triangles": [
+            99988,
+            12
+          ],
+          "silhouettes": {
+            "quarter": 0.991473,
+            "front": 0.991735,
+            "side": 0.993878,
+            "back": 0.992141
+          },
+          "mean_silhouette_iou": 0.992307,
+          "slice_model_layers": {
+            "off": 200,
+            "on": 200,
+            "repeat-on": 200
+          },
+          "floating_warning": {
+            "off": true,
+            "on": false,
+            "repeat-on": false
+          },
+          "repeat_layers_with_bead_width_difference": [],
+          "replay_geometry_sha256": "55c95579ab445ef9d1c2ded0d30c81f96c5703190e429e33fb12c4cf9e4ce727"
+        }
+      ],
+      "timed-bridge-first": [
+        {
+          "method": "bridge",
+          "passed": true,
+          "elapsed_seconds": 95.162,
+          "measured_iterations": 2,
+          "arm_receipt": {
+            "file": "repair/timed-bridge-first/1-bridge/manifest.json",
+            "sha256": "c1ebc1c2fe0b0bdf177616ab75f334006df9769db296ac9b06bb154c2704c168"
+          },
+          "rejected": [
+            {
+              "iteration": 1,
+              "plan": {
+                "op": "fill"
+              },
+              "triangles": 99756,
+              "boundary_edges": 10789,
+              "nonmanifold_edges": 250,
+              "checks": {
+                "triangle_budget": true,
+                "longest_y": true,
+                "other_extents": true,
+                "closed_consistent_mesh": false
+              }
+            }
+          ],
+          "plan": {
+            "op": "voxel",
+            "voxel_mm": 0.2
+          },
+          "stl_sha256": "b1b17b3780b43270d1caa6f6c2bc4ce2d4d8d52b3b9c0f683ca054aad17022bc",
+          "canonical_geometry_sha256": "55c95579ab445ef9d1c2ded0d30c81f96c5703190e429e33fb12c4cf9e4ce727",
+          "triangles": 100000,
+          "dimensions_mm": [
+            42.237604,
+            55.260586,
+            40.260809
+          ],
+          "boundary_edges": 0,
+          "nonmanifold_over_two": 0,
+          "same_direction_edges": 0,
+          "signed_components_triangles": [
+            99988,
+            12
+          ],
+          "silhouettes": {
+            "quarter": 0.991473,
+            "front": 0.991735,
+            "side": 0.993878,
+            "back": 0.992141
+          },
+          "mean_silhouette_iou": 0.992307,
+          "slice_model_layers": {
+            "off": 200,
+            "on": 200,
+            "repeat-on": 200
+          },
+          "floating_warning": {
+            "off": true,
+            "on": false,
+            "repeat-on": false
+          },
+          "repeat_layers_with_bead_width_difference": [],
+          "replay_geometry_sha256": "55c95579ab445ef9d1c2ded0d30c81f96c5703190e429e33fb12c4cf9e4ce727"
+        },
+        {
+          "method": "recipe",
+          "passed": true,
+          "elapsed_seconds": 66.014,
+          "measured_iterations": 2,
+          "arm_receipt": {
+            "file": "repair/timed-bridge-first/2-recipe/manifest.json",
+            "sha256": "5455e1d453554005a56813e26b5c84d3795493f4005a3632a1e17b26d9253c45"
+          },
+          "rejected": [
+            {
+              "iteration": 1,
+              "plan": {
+                "op": "fill"
+              },
+              "triangles": 99756,
+              "boundary_edges": 10789,
+              "nonmanifold_edges": 250,
+              "checks": {
+                "triangle_budget": true,
+                "longest_y": true,
+                "other_extents": true,
+                "closed_consistent_mesh": false
+              }
+            }
+          ],
+          "plan": {
+            "op": "voxel",
+            "voxel_mm": 0.2
+          },
+          "stl_sha256": "b1b17b3780b43270d1caa6f6c2bc4ce2d4d8d52b3b9c0f683ca054aad17022bc",
+          "canonical_geometry_sha256": "55c95579ab445ef9d1c2ded0d30c81f96c5703190e429e33fb12c4cf9e4ce727",
+          "triangles": 100000,
+          "dimensions_mm": [
+            42.237604,
+            55.260586,
+            40.260809
+          ],
+          "boundary_edges": 0,
+          "nonmanifold_over_two": 0,
+          "same_direction_edges": 0,
+          "signed_components_triangles": [
+            99988,
+            12
+          ],
+          "silhouettes": {
+            "quarter": 0.991473,
+            "front": 0.991735,
+            "side": 0.993878,
+            "back": 0.992141
+          },
+          "mean_silhouette_iou": 0.992307,
+          "slice_model_layers": {
+            "off": 200,
+            "on": 200,
+            "repeat-on": 200
+          },
+          "floating_warning": {
+            "off": true,
+            "on": false,
+            "repeat-on": false
+          },
+          "repeat_layers_with_bead_width_difference": [],
+          "replay_geometry_sha256": "55c95579ab445ef9d1c2ded0d30c81f96c5703190e429e33fb12c4cf9e4ce727"
+        }
+      ]
+    },
+    "small_enclosed_component": {
+      "triangles": 12,
+      "closed": true,
+      "centroid_mm": [
+        -0.21648703515529633,
+        -10.98300838470459,
+        9.20766019821167
+      ],
+      "extents_mm": [
+        0.09223547577857971,
+        0.09324455261230469,
+        0.07458209991455078
+      ],
+      "signed_volume_mm3": 0.0006414400443857059,
+      "outer_winding_at_centroid": 1.0,
+      "distance_mm_from_small_centroid_to_outer_surface": 0.13128133326072194,
+      "max_small_shell_radius_mm": 0.0754394114697912
+    },
+    "operating_decision": "use_scripted_recipe_and_close_bridge_repair_pilot_for_this_job",
+    "rule": "Bridge must pass both orders and improve a hard pass, at least 30% verified elapsed time or at least two iterations in both orders. Same feedback policy. Active operator labor and independent agent judgment were not measured.",
+    "supported_scope": "The topology repair and print supports address different observations. A clean digital slice and successful replay do not certify a physical print."
+  },
+  "retained_attempts": {
+    "orca/run-01": "Automatic arrangement changed the supported model's yaw. Used the off run for initial measurements and repeated with a frozen placement.",
+    "repair/pair-01": "The mixed-namespace 3MF exporter failed the native import. Fixed it to retain Orca's exact XML and verified a native slice before restarting.",
+    "repair/pair-02": "The profile comparison rejected two 3MF bookkeeping fields. Verified all actual print settings against a same-placement control. Re-ran every timed arm from scratch."
+  },
+  "evidence": [
+    {
+      "file": "protocol.md",
+      "sha256": "34846f97d9d32d7a43b19a6a94dc603b6424171a21e371ae9698571e4511219d"
+    },
+    {
+      "file": "mesh/run-02/summary.json",
+      "sha256": "c1f682f1a247a79cc66f954e35a7f8121ba9b279f948c50d4dab2e4213164e1c"
+    },
+    {
+      "file": "mesh/run-02/topology.json.gz",
+      "sha256": "eb4edb96988f03125ee7d2279172290ecd703e26fc8a99645254d2e84d6baf7c"
+    },
+    {
+      "file": "mesh/run-02/sections.json.gz",
+      "sha256": "3d120563bc75773d79586bb25aa512f2cb3788c983a636c914c0fd5bc1ab50c3"
+    },
+    {
+      "file": "orca/result.json",
+      "sha256": "83224f0b70045f4f22ce71b0be071819a110e87b3d1f4bae702d093627eb6a48"
+    },
+    {
+      "file": "orca/replicate-deltas.json",
+      "sha256": "7efff8e930c77f5a9e2c37dcc9c662b5b3568664b58e7e2c3a642f817790b8b4"
+    },
+    {
+      "file": "correlation/matched-05-off.json",
+      "sha256": "3e3471ce6eb1fca2d91200df1e44c287f089fdeb9bfae1ed60f8cd67f1ba94ce"
+    },
+    {
+      "file": "toolpaths/run-05/off/summary.json",
+      "sha256": "0b1bce13fc996a335115df4ae7bb23b3acce23e76ad98e9224ef7792d22b922e"
+    },
+    {
+      "file": "toolpaths/run-05/on/summary.json",
+      "sha256": "4a620b4237ff1ba22e4ac62747fb781cea3191916f6c0af6da1ad6f7a256701f"
+    },
+    {
+      "file": "witness/native-support.json",
+      "sha256": "e2194d605eb4cc98da284ab601fb3eacedf08b250bd306c24a099368c31e50b6"
+    },
+    {
+      "file": "witness/method.json",
+      "sha256": "7dba1af519ef5107cec5c4fbf900e14db821552dcb33f6a03ba9f1e6cc43a1e3"
+    },
+    {
+      "file": "witness/study.json",
+      "sha256": "fae2c710ad6921da2d2590a119bf98b6be6837ce5d920e2bc093abf8fa9842f8"
+    },
+    {
+      "file": "mesh/causal-summary.json",
+      "sha256": "6026868403e7041976316290870db362eee449afa64b0ad7155fcf04fd3e78aa"
+    },
+    {
+      "file": "mesh/full-02/all.json",
+      "sha256": "9e62154efe283812332ab7dcfcb34ad8edf175a7e605dfedd622cb741869f7c8"
+    },
+    {
+      "file": "correlation/deposition-21_4.json",
+      "sha256": "d8c204899b8a7d4ebb01fe3cd677277a3b9ac08ca94fc5d1a7ba8877b0204e4a"
+    },
+    {
+      "file": "correlation/repair-components.json",
+      "sha256": "160c2ad8c0ff52852ab1f41e46991ee02bfa754bd177f327fb5676c6dd5f01f0"
+    },
+    {
+      "file": "correlation/repair-shell-position.json",
+      "sha256": "da8eabae039078faac4762fdd0d0c425a7a17c48c913b669193aaa79b67beb0b"
+    },
+    {
+      "file": "slice-evidence.png",
+      "sha256": "f28cc1e3fa461d76be4252245155551a1b8c364c0cf0e77ee7034616e8d47381"
+    }
+  ],
+  "upstream": {
+    "native_warning": "https://github.com/OrcaSlicer/OrcaSlicer/blob/ca1f360b83f989b85c18a63230dec6e19e3063db/src/libslic3r/PrintObject.cpp#L761-L783",
+    "geometric_predicate": "https://github.com/OrcaSlicer/OrcaSlicer/blob/ca1f360b83f989b85c18a63230dec6e19e3063db/src/libslic3r/Support/TreeSupport.cpp#L769-L845"
+  }
+}

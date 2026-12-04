@@ -130,6 +130,8 @@ def verified_job(directory, kind="run"):
     if kind == "rollback":
         from blender_rollback import verify_packet
         verify_packet(directory,data)
+    if kind in {"slice-diagnosis", "gryphon-repair-comparison"}:
+        verify_gryphon_study(directory, kind, assets)
     if kind == "run":
         source = load(directory/"source.json")
         frozen = load(directory/"freeze.json")["configuration"]
@@ -137,6 +139,38 @@ def verified_job(directory, kind="run"):
                 or data.get("profile_sha256") != frozen["effective_profile"]):
             raise ValueError("Manifest does not match the source or slicer configuration")
     return data
+
+
+def verify_gryphon_study(directory, kind, assets):
+    if "result.json" not in assets:
+        raise ValueError("Missing slice study result")
+    result = load(directory / "result.json")
+    if kind == "slice-diagnosis":
+        for arm in ("off", "on"):
+            metrics = result["inputs"][arm]
+            if (metrics["gcode_sha256"] != assets.get(f"{arm}/plate_1.gcode")
+                    or metrics["placement_sha256"] != assets.get(f"{arm}/placement.3mf")
+                    or metrics["cache_sha256"] != assets.get(metrics["cache_file"])):
+                raise ValueError("Native section or toolpath evidence does not match the report")
+        return
+    attempts = result.get("attempts", [])
+    if not attempts or not isinstance(result.get("passed"), bool):
+        raise ValueError("Missing repair outcomes")
+    for i, attempt in enumerate(attempts, 1):
+        rel = f"attempt-{i:02d}-result.json"
+        if rel not in assets or load(directory / rel) != attempt:
+            raise ValueError("Repair iteration does not match its independent record")
+    if result["passed"]:
+        selected = f"attempt-{len(attempts):02d}"
+        required = {f"{selected}/{f}" for f in ("figure.stl", "independent-shape.json", "independent/result.json",
+                                                "independent-replay.json", "fresh-replay/figure.stl")}
+        if result.get("selected") != selected or not required.issubset(assets):
+            raise ValueError("Missing selected repair and replay")
+        shape = load(directory / selected / "independent-shape.json")["geometry"]
+        replay = load(directory / selected / "independent-replay.json")
+        if (shape["sha256"] != assets[f"{selected}/figure.stl"] or replay["sha256"] != assets[f"{selected}/fresh-replay/figure.stl"]
+                or replay["geometry_sha256"] != shape["geometry_sha256"] or attempts[-1]["checks"].get("fresh_replay") is not True):
+            raise ValueError("Selected repair failed to match its fresh replay")
 
 
 def checked(path, expected):

@@ -426,6 +426,41 @@
           "message": "The column and reduced gryphon both showed a changed mesh before undo and matched the original scene afterward. See integrations/blender-bridge/rollback-validation.json."
         }
       ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:gryphon-slice-diagnosis",
+      "projectId": "generative-design-lab",
+      "title": "Locate the gryphon's floating slice regions",
+      "summary": "Compare measured mesh openings, actual slice contours and a paired supports-on slice before deciding whether to compare Blender repairs.",
+      "stage": "done",
+      "sequence": 130,
+      "prereqs": [
+        "generative-design-lab:blender-partial-edit-recovery"
+      ],
+      "linkedRunIds": [
+        "dias:codex-hook:97148cf8ab191da794a5d36d2e2a24253bdc728f50f3cb5511855ce28dd701d9"
+      ],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-12-04T06:37:11Z",
+        "updatedAt": "2026-12-04T07:18:32Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:gryphon-slice-diagnosis-start",
+          "kind": "created",
+          "at": "2026-12-04T06:37:11Z",
+          "message": "Matt authorized the read-only mesh and slicer diagnostic recommended by Gemini 4 Neon. The repair comparison depends on a demonstrated slicing defect."
+        },
+        {
+          "entryId": "ev:gryphon-slice-diagnosis-verified",
+          "kind": "stage-change",
+          "at": "2026-12-04T07:18:32Z",
+          "message": "The same repaired mesh passed both orders. The scripted recipe was faster. Overhang and contour evidence is in integrations/blender-bridge/slice-validation.json."
+        }
+      ]
     }
   ]
 }

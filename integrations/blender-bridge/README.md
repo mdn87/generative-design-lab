@@ -48,3 +48,7 @@ Each attempt gets its own directory. A failed job keeps its logs, partial output
 The test asks Blender to apply a displacement modifier to Figure and Companion in one call. Figure has the modifier. Companion does not. A job-local observer reads raw geometry and the modifier stacks immediately before Blender undoes the edit. A request ID, process ID, scene file and byte offsets in the event log bind that observation to the failing call. The coordinator independently opens the before and after scenes in Blender and reopens the earlier STL.
 
 The new `rollback` packet records `automatic_rollback` in `result.json`. A value of `true` requires evidence that the first mesh changed and that the measured post-call scene matches its starting state. A value of `false` means a measured change remained or restoration was incomplete. A conclusive observation of either outcome can pass the test if the independent recovery and isolation checks also pass. Missing evidence yields `null` and a failed packet. Existing `recover` packets keep their original meaning. [Measured cases and retained attempts](rollback-validation.json)
+
+## Slicing and repairing the reduced gryphon
+
+The first floating contours begin in air. An independent repeat also found a localized change in model extrusion with the same STL and profile. The scripted recipe and the typed bridge produced the same repaired geometry, and the recipe was faster in both orders. [Diagnosis, repair results and reproduction commands](slice-diagnosis.md)
