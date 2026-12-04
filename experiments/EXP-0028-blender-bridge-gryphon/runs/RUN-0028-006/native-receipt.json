@@ -1,0 +1,99 @@
+{
+  "execution": "RUN-0028-006",
+  "method": "Scripted Blender recipe, pair 2",
+  "private_location": ".vol/exp28-execution/fourth",
+  "native_result_sha256": "8fae45c331356da6dd35fb84f1bf1d7741b6d73bcd2a57e24fb10a90135df15f",
+  "evidence_files": {
+    ".vol/exp28-execution/fourth/inventory.json": "669dd15abd8e3ca541bfe87eafc47b452983d7fc3bb16636ccceb9846c5bb905",
+    ".vol/exp28-execution/fourth/events.jsonl": "c9faa6d45748cae1b66313f26c84a586c9d7e493a5679ff426c0b0974cdea05e",
+    ".vol/exp28-execution/fourth/verification/mesh-qa.json": "b330736e3c4629b5a939b4967a5ac2ec8acf7ad36274b9328bf33d3bd7ae2418",
+    ".vol/exp28-execution/fourth/verification/independent-slice/report.json": "e5cbe9cfd06199832d6d57cc48adcd9d6a475e18ecf8952e33082878851e2167",
+    ".vol/exp28-execution/fourth/reduce.py": "dcc28b7fe18c066f319940538633fc7099f46728654a4739e9daffe91cf59cd5",
+    ".vol/exp28-execution/fourth/delivery/edit-receipt.json": "1d6c7d3f2439e5961064d09489c2cd061a54834042e84e63d8bd415abfd611ce"
+  },
+  "checks": {
+    "input": true,
+    "delivered_geometry": true,
+    "independent_replay": true,
+    "digital_slice": true,
+    "four_views": true
+  },
+  "observations": [
+    "The delivered STL has 99,999 triangles and a 55.300 mm longest axis. Replay from the original GLB matched its canonical triangle digest at 0.001 mm.",
+    "OrcaSlicer produced model extrusion on 201 submitted layers and 201 independent layers using the pinned profile."
+  ],
+  "measurements": {
+    "method": "scripted",
+    "duration_to_seal_s": 256.534,
+    "duration_to_scoring_s": 256.009,
+    "dimensions_mm": [
+      42.341164,
+      55.299999,
+      40.315527
+    ],
+    "triangles": 99999,
+    "input_sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+    "submitted_stl_sha256": "0e72245784d147c91cd420c39ccfd662f121104496f96c400bedc3871be1bbd6",
+    "replay_stl_sha256": "0e72245784d147c91cd420c39ccfd662f121104496f96c400bedc3871be1bbd6",
+    "canonical_geometry_sha256": "688a34d402407ba85a7f14dbb7bc7d5603761b8e4a52fa408f16ae7b748e409a",
+    "replayed_geometry_sha256": "688a34d402407ba85a7f14dbb7bc7d5603761b8e4a52fa408f16ae7b748e409a",
+    "mesh": {
+      "is_watertight": false,
+      "is_winding_consistent": true,
+      "connected_components": 1,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0
+    },
+    "tool_calls": 2,
+    "agent_turns": 1,
+    "token_usage": [
+      {
+        "input_tokens": 148663,
+        "cached_input_tokens": 141568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 777,
+        "reasoning_output_tokens": 251
+      }
+    ],
+    "human_interventions": 0,
+    "time_limit_seconds": 1800,
+    "errors": [
+      {
+        "tool": "run_recipe",
+        "message": "tool call error: tool call failed for `station/run_recipe`\n\nCaused by:\n    timed out awaiting tools/call after 150s"
+      }
+    ],
+    "stage_end_elapsed_seconds": {
+      "start": 0.0,
+      "export": 205.048,
+      "submitted_slice": 207.793,
+      "fresh_replay": 248.092,
+      "mesh_qa": 250.916,
+      "fixed_views": 253.435,
+      "scored": 256.008
+    },
+    "effective_profile": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+    "repair_count": null,
+    "submitted_slice": {
+      "gcode_sha256": "886604561b3580b188fb4bf9953a1848a08fe81f02be14ac37acbc574553fdb7",
+      "extruding_layers": 201,
+      "positive_xy_moves": 115689,
+      "slice_10mm_moves": 359,
+      "effective_profile": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+      "floating_regions": true
+    },
+    "independent_reslice": {
+      "gcode_sha256": "87267f5c84bcfdb5da22fd13c6595e9d7fbb97bcc3ede597189bc4bb66806b74",
+      "extruding_layers": 201,
+      "positive_xy_moves": 115663,
+      "slice_10mm_moves": 361,
+      "effective_profile": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+      "floating_regions": true
+    },
+    "recipe_parameters": {
+      "target_triangles": 100000,
+      "longest_axis_mm": 55.3
+    },
+    "recipe_sha256": "dcc28b7fe18c066f319940538633fc7099f46728654a4739e9daffe91cf59cd5"
+  }
+}

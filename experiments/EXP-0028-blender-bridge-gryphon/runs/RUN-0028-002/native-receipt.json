@@ -1,0 +1,49 @@
+{
+  "execution": "RUN-0028-002",
+  "method": "Process-targeted image and geometry inspection",
+  "private_location": ".vol/exp28-execution/probe-02",
+  "native_result_sha256": "5682a2f942b805706587119718eb9efdbc6b0de692de3b4b418f3d5a9bfae67f",
+  "evidence_files": {
+    ".vol/exp28-execution/probe-02/wire.jsonl": "26e134f4f61e0215de2015d843938c430deb4550d595cb4befb0e2a4f1cd525e",
+    ".vol/exp28-execution/probe-02/events.jsonl": "7e9380e14e04c0a05a3c6c2c1a8e93ff9b2deaba1d40ea2450967f49b5569e85",
+    ".vol/exp28-execution/probe-02/target/after.json": "c714a62f8ea24ea2e4414cad5cf211eb70695be4da2e60ad290df4cac79a61c3",
+    ".vol/exp28-execution/probe-02/decoy/after.json": "d481c17fd7e7544b9edcc58d7595101ac4303e43b445c9075ef656b61bee9303",
+    ".vol/exp28-execution/probe-02/launch.json": "e8be41955d2dc4474cb105107554ce5e1f3a9a76f156a8120668847c95de40f1"
+  },
+  "checks": {
+    "correct_pid": true,
+    "natural_mesh": true,
+    "bounds": true,
+    "geometry_image": true,
+    "witness_image": true,
+    "code_and_shape": true,
+    "original_unchanged": true,
+    "target_unchanged": true,
+    "decoy_unchanged": true
+  },
+  "observations": [
+    "The acting agent returned the correct four digits and shape from the native image, reported the 2,000,000-triangle target and matched all six world-space bounds. Independent post-probe scene fingerprints matched both originals."
+  ],
+  "images": {
+    "image": [
+      {
+        "type": "image",
+        "path": "capture-3a70992863f101ba97.jpg",
+        "sha256": "3a70992863f101ba97a1e303e55f403c4525e65abaa7018b792dd530e9c77252",
+        "bytes": 24320
+      }
+    ],
+    "angles": [
+      {
+        "type": "image",
+        "path": "capture-b241f2aeb4d628b6a7.jpg",
+        "sha256": "b241f2aeb4d628b6a716c7da521dc85bd93fa7ff0f6b0974c6bbf46cd024fe4c",
+        "bytes": 84183
+      }
+    ]
+  },
+  "maximum_bound_error_blender_units": 0.0004926249980926611,
+  "read_only": true,
+  "exec": "off",
+  "two_distinct_pids": true
+}

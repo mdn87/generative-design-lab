@@ -1,0 +1,44 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0028-010",
+  "experiment_id": "EXP-0028",
+  "run_id": "RUN-0028-003",
+  "rubric_id": "RUBRIC-3D-RECON",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "human",
+    "name": "Matthew Newman",
+    "provider": null,
+    "model": null,
+    "version": null
+  },
+  "advisory_only": false,
+  "criteria": [
+    {
+      "criterion_id": "geometry-fidelity",
+      "score": null,
+      "verdict": "unknown",
+      "observations": [
+        "Matt rated candidate B 4/5 and selected tie for the visual comparison."
+      ],
+      "evidence_refs": [
+        "experiments/EXP-0028-blender-bridge-gryphon/evidence/visual-ballot.json"
+      ],
+      "confidence": 1
+    }
+  ],
+  "overall": {
+    "recommendation": "inconclusive",
+    "confidence": 1,
+    "summary": "The saved visual ballot rates both submitted figures equally. Workflow adoption has a separate decision.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "The original five-point ratings are preserved. The ballot did not collect the lab rubric score, criterion pass/fail or a confidence rating. Confidence here refers to transcription from the verified ballot."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0028-blender-bridge-gryphon/evidence/visual-ballot.json"
+  ],
+  "created_at": "2026-12-04T02:54:32.151Z"
+}

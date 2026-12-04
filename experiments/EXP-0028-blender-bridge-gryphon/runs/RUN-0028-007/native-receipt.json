@@ -1,0 +1,49 @@
+{
+  "execution": "RUN-0028-007",
+  "method": "Missing modifier and checkpoint restoration, scripted",
+  "private_location": ".vol/exp28-execution/recovery/scripted",
+  "native_result_sha256": "e8a2370a353db5852b5d83c373c4e5348b24b0809c655935fbba115d45f0475f",
+  "evidence_files": {
+    ".vol/exp28-execution/recovery/scripted/inventory.json": "7c89a1f5c9f00c088912ca839e40abd2ea78535afe0934edd8efd37612ec595c",
+    ".vol/exp28-execution/recovery/scripted/before-error.json": "d01e113be6c573764398e194af09be4539d9f7caf800612f9963939a10720aec",
+    ".vol/exp28-execution/recovery/scripted/after-error.json": "d01e113be6c573764398e194af09be4539d9f7caf800612f9963939a10720aec",
+    ".vol/exp28-execution/recovery/scripted/restore/after.json": "c714a62f8ea24ea2e4414cad5cf211eb70695be4da2e60ad290df4cac79a61c3",
+    ".vol/exp28-execution/recovery/scripted/error.json": "28d725c915842b67397f8f8bf38a4fa3fd3f3aa652e6911ca7d5bcc604e8694b",
+    ".vol/exp28-execution/recovery/scripted/external-pre-restore.json": "6b0af78f16fd8265247d647cd33fb4177226c0a4e01c10cde6d5196e50031247"
+  },
+  "checks": {
+    "bounded_edit_verified": true,
+    "refusal_preserved_prior_state": true,
+    "checkpoint_restored": true,
+    "external_artifact_same": true,
+    "missing_modifier_reported": true,
+    "original_unchanged": true,
+    "decoy_unchanged": true
+  },
+  "observations": [
+    "The route reported the missing modifier. Independent measurements found the 1.01× scale intact after the call, restored the original checkpoint in a fresh Blender process, and reimported the unchanged external STL."
+  ],
+  "reimported_mesh": {
+    "sha256": "a891863a71ab76916de1191fc216528c2162d0bb18f843c4399de32f002e469e",
+    "triangles": 2000000,
+    "bbox_mm": [
+      0.773198,
+      1.01,
+      0.736275
+    ],
+    "min_mm": [
+      -0.386599,
+      -0.505,
+      -0.368138
+    ],
+    "max_mm": [
+      0.386599,
+      0.505,
+      0.368138
+    ],
+    "geometry_sha256": "e4d37ddf3d541ecd6bab43c8bab06de28cda36e0134acf55416260c2b44b5044",
+    "bytes": 100000084
+  },
+  "automatic_rollback": null,
+  "human_interventions": 0
+}

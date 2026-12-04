@@ -12,8 +12,8 @@
     "experiments_total": 26,
     "experiments_concluded": 6,
     "experiments_positive": 6,
-    "runs_total": 112,
-    "evaluations_total": 117,
+    "runs_total": 120,
+    "evaluations_total": 127,
     "techniques_total": 1,
     "techniques_production_useful": 0,
     "capabilities_total": 12,
@@ -460,17 +460,17 @@
     {
       "id": "EXP-0028",
       "title": "Does a typed Blender bridge improve the gryphon editing workflow?",
-      "status": "proposed",
+      "status": "evaluating",
       "question": "On the same gryphon job, does explicit session selection and structured feedback help an agent inspect or recover an edit, or reduce the time to deliver independently verified slicer output?",
       "capability_ids": [
         "CAP-0011"
       ],
       "style_direction_ids": [],
       "benchmark_id": null,
-      "run_count": 0,
-      "evaluation_count": 0,
+      "run_count": 8,
+      "evaluation_count": 10,
       "verdict": null,
-      "next_action": "At execution authorization, freeze the desktop manifest and run the PID-bound inspection and blinded pixel probe described in protocol.md.",
+      "next_action": "Collect Matt's workflow adoption choice after the visual tie and the reverse-order and recovery results.",
       "path": "experiments/EXP-0028-blender-bridge-gryphon"
     }
   ],

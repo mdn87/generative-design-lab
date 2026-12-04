@@ -1,0 +1,25 @@
+{
+  "question": "Which gryphon better preserves the crest, individual feathers and overall silhouette?",
+  "pair": 1,
+  "card_revision": 1,
+  "ballot": {
+    "value": "tie",
+    "ratings": {
+      "a": 4,
+      "b": 4
+    },
+    "repeat_test": false,
+    "at": "2026-12-04T02:54:32.151Z",
+    "channel": "review-page",
+    "verified": "channel"
+  },
+  "identities_after_vote": {
+    "a": "Session-targeted Blender bridge",
+    "b": "Scripted Blender recipe"
+  },
+  "recorded_reason": null,
+  "native_answer_sha256": "ab3970acdbfe59511c485c82a2f5da56163c7fd6c2c80d4b0ae1a206a4355144",
+  "presentation_binding_sha256": "a69b27285c255698e8dc2e9213a1b1d66f6fd903b50485e382cf5d115fe31317",
+  "rating_scale": "1 to 5",
+  "scope": "Visible output quality for pair one. Workflow adoption is a separate decision."
+}

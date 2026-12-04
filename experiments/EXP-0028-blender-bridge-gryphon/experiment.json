@@ -4,10 +4,10 @@
   "id": "EXP-0028",
   "title": "Does a typed Blender bridge improve the gryphon editing workflow?",
   "slug": "blender-bridge-gryphon",
-  "status": "proposed",
+  "status": "evaluating",
   "owner": "Matthew Newman",
   "created_at": "2026-12-03",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "question": "On the same gryphon job, does explicit session selection and structured feedback help an agent inspect or recover an edit, or reduce the time to deliver independently verified slicer output?",
   "design_problem": "Reduce a detailed figure while preserving its proportions and print scale, keeping the original and a neighboring Blender session intact.",
   "intended_deliverable": "Matched STL, replay, mesh QA, fixed views and offline slice evidence from each arm, a separate recovery comparison, and a blinded human assessment.",
@@ -15,15 +15,25 @@
   "baseline": {
     "type": "previous_best",
     "description": "Rerun the EXP-0019 Blender recipe workflow on the same desktop and verify the delivered STL and independent re-slice.",
-    "measured": false,
+    "measured": true,
     "metrics": {
       "active_time_minutes": null,
-      "elapsed_time_minutes": null,
+      "elapsed_time_minutes": 4.2296,
       "direct_cost": null,
       "revision_count": null,
-      "quality_notes": "Prior submissions passed the geometry and digital slicer checks. This experiment needs fresh timings for both arms."
+      "quality_notes": "Fresh scripted control passed geometry, canonical replay, four fixed views and both digital slices. The execution summary records each order and the observed transport timeout."
     },
-    "artifact_refs": [],
+    "artifact_refs": [
+      {
+        "role": "fresh-baseline-measurements",
+        "path": "experiments/EXP-0028-blender-bridge-gryphon/evidence/execution.json",
+        "media_type": "application/json",
+        "status": "available",
+        "sha256": "8ad300e5832eca2456555738dadf91343e74acb3f063b61ecb3ffda3c8ad026c",
+        "external_location": null,
+        "byte_size": 3055
+      }
+    ],
     "notes": "The historical work order, original measurements and matched toolchain hashes are identified in protocol.md and planning-evidence.json."
   },
   "constraints": [
@@ -167,7 +177,7 @@
   "lessons": [],
   "technique_candidates": [],
   "conclusion_file": "experiments/EXP-0028-blender-bridge-gryphon/conclusion.md",
-  "next_action": "At execution authorization, freeze the desktop manifest and run the PID-bound inspection and blinded pixel probe described in protocol.md.",
+  "next_action": "Collect Matt's workflow adoption choice after the visual tie and the reverse-order and recovery results.",
   "tags": [
     "3d",
     "blender",

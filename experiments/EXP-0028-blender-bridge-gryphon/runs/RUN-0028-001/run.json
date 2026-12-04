@@ -1,0 +1,101 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0028-001",
+  "experiment_id": "EXP-0028",
+  "iteration": 1,
+  "status": "failed",
+  "source_system": "local_script",
+  "source_record": {
+    "repository": null,
+    "commit": null,
+    "path": "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-001/native-receipt.json",
+    "schema_version": "1",
+    "sha256": "ea08dd9ab6178532cfe829a0c6a4b1a6eb6a09a272cdfaf159895be224a48314",
+    "immutable": true
+  },
+  "generator": {
+    "provider": "local",
+    "model": "Blender workstation tools",
+    "model_revision": null,
+    "deployment": "local"
+  },
+  "environment": {
+    "hardware": "4070pc desktop",
+    "software": [
+      "Blender 4.4.3",
+      "OrcaSlicer 2.3.2-rc"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": "workstation",
+    "notes": "Private experiment copies and job-specific evidence."
+  },
+  "workflow": {
+    "name": "Probe launcher path check",
+    "version": "EXP-0028",
+    "hash": "d106fc8521ab9adab4cf9f0d6d0eb7eef14505b1cb22b63a55fbadde272894be",
+    "files": [
+      "experiments/EXP-0028-blender-bridge-gryphon/protocol.md"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": null,
+    "negative_prompt_path": null,
+    "prompt_sha256": null,
+    "notes": "Prompts belong to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {
+    "protocol": "EXP-0028",
+    "settings": {}
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "workstation_route",
+    "from": null,
+    "to": "Probe launcher path check",
+    "reason": "The executable lookup before a Blender process started."
+  },
+  "input_assets": [
+    {
+      "role": "original-source",
+      "path": null,
+      "media_type": "model/gltf-binary",
+      "status": "external",
+      "external_location": ".vol/out/hi3d/gryphon/mesh.glb",
+      "sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+      "byte_size": 60661236
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "native-run-result",
+      "path": null,
+      "media_type": "application/json",
+      "status": "external",
+      "external_location": ".vol/exp28-execution/probe-01/result.json",
+      "sha256": "030cb833a4d33343d6d8e71af57ec850377555b7426fdefa6426b79eb9c9fabc",
+      "byte_size": 9605
+    }
+  ],
+  "timing": {
+    "started_at": "2026-12-04T02:41:06.169666+00:00",
+    "ended_at": "2026-12-04T02:41:06.367495+00:00",
+    "duration_seconds": 0.198
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "No separate provider charge was captured for this execution.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": {
+    "category": "tooling",
+    "message": "The supervisor looked for the executable one directory above the extracted binary. Windows returned FileNotFoundError before it launched Blender.",
+    "evidence_refs": [
+      "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-001/native-receipt.json"
+    ],
+    "recoverable": true
+  },
+  "notes": "The corrected lookup used the same downloaded binary and the same source and fixtures."
+}

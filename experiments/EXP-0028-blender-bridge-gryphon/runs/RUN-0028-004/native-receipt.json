@@ -1,0 +1,205 @@
+{
+  "execution": "RUN-0028-004",
+  "method": "Session-targeted Blender bridge, pair 1",
+  "private_location": ".vol/exp28-execution/second",
+  "native_result_sha256": "f1f10130b9f95e300b818f78420b0df9e7f3932d6776220337c030642e4bf569",
+  "evidence_files": {
+    ".vol/exp28-execution/second/inventory.json": "b164f50467b839a24a423a5fade1dd4141de40f8a22dad2fe6279f85f1f2b4d3",
+    ".vol/exp28-execution/second/events.jsonl": "dd3a4f900129bda1213cc0a6a466d14f68b3277aec730c9b7b636e1cc51fd260",
+    ".vol/exp28-execution/second/verification/mesh-qa.json": "74a3397425cb62e6c77c6f5bd8d78bc2c079e8dae1d9e92817d45b791088e6f8",
+    ".vol/exp28-execution/second/verification/independent-slice/report.json": "cb9112ea3b1a9d3dac74cc2b39ec8bd6d4a8f47fb32b53da287a7d44b5298f16",
+    ".vol/exp28-execution/second/wire.jsonl": "9f6430ee9621a52dfce8fda79f3f6754f267e77072a7fc728fe74c81fbd52896",
+    ".vol/exp28-execution/second/replay/replay-steps.json": "27b3bf9b478403dda1df23301fe4b7f0726981bf50c9df59109950266345fc9f"
+  },
+  "checks": {
+    "input": true,
+    "delivered_geometry": true,
+    "independent_replay": true,
+    "digital_slice": true,
+    "four_views": true
+  },
+  "observations": [
+    "The delivered STL has 99,999 triangles and a 55.295 mm longest axis. Replay from the original GLB matched its canonical triangle digest at 0.001 mm.",
+    "OrcaSlicer produced model extrusion on 201 submitted layers and 201 independent layers using the pinned profile."
+  ],
+  "measurements": {
+    "method": "typed",
+    "duration_to_seal_s": 156.024,
+    "duration_to_scoring_s": 155.469,
+    "dimensions_mm": [
+      42.337543,
+      55.295273,
+      40.31208
+    ],
+    "triangles": 99999,
+    "input_sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+    "submitted_stl_sha256": "3ae220cc547842eed092c69005547e300449e3ef4ede377e55497717b8a8f864",
+    "replay_stl_sha256": "3ae220cc547842eed092c69005547e300449e3ef4ede377e55497717b8a8f864",
+    "canonical_geometry_sha256": "6237a09f8f2baa0dd7acbf1dc80da53b3a4967ed10d7921a5817825f8e8874b2",
+    "replayed_geometry_sha256": "6237a09f8f2baa0dd7acbf1dc80da53b3a4967ed10d7921a5817825f8e8874b2",
+    "mesh": {
+      "is_watertight": false,
+      "is_winding_consistent": true,
+      "connected_components": 1,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0
+    },
+    "tool_calls": 19,
+    "agent_turns": 1,
+    "token_usage": [
+      {
+        "input_tokens": 656310,
+        "cached_input_tokens": 618240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2568,
+        "reasoning_output_tokens": 985
+      }
+    ],
+    "human_interventions": 0,
+    "time_limit_seconds": 1800,
+    "errors": [],
+    "stage_end_elapsed_seconds": {
+      "start": 0.0,
+      "export": 107.707,
+      "submitted_slice": 110.883,
+      "fresh_replay": 149.555,
+      "mesh_qa": 151.134,
+      "fixed_views": 153.154,
+      "scored": 155.468
+    },
+    "effective_profile": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+    "repair_count": null,
+    "submitted_slice": {
+      "gcode_sha256": "d9ed41b26381994acfd7dbaf0984d61c2aac379319e98fdf50c30fcb944923b7",
+      "extruding_layers": 201,
+      "positive_xy_moves": 115383,
+      "slice_10mm_moves": 359,
+      "effective_profile": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+      "floating_regions": true
+    },
+    "independent_reslice": {
+      "gcode_sha256": "119ea94afcac1f5a6a2755bbbba974e9baba3b80263eb82b8ae2214ee85c2dab",
+      "extruding_layers": 201,
+      "positive_xy_moves": 115497,
+      "slice_10mm_moves": 358,
+      "effective_profile": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+      "floating_regions": true
+    },
+    "typed_replay": [
+      {
+        "tool": "modifier",
+        "arguments": {
+          "action": "add",
+          "objects": [
+            "Gryphon"
+          ],
+          "type": "DECIMATE",
+          "name": "OfflineSlice_Decimate",
+          "props": {
+            "decimate_type": "COLLAPSE",
+            "ratio": 0.05,
+            "use_collapse_triangulate": true
+          }
+        }
+      },
+      {
+        "tool": "modifier",
+        "arguments": {
+          "action": "apply",
+          "objects": [
+            "Gryphon"
+          ],
+          "name": "OfflineSlice_Decimate"
+        }
+      },
+      {
+        "tool": "object",
+        "arguments": {
+          "action": "transform",
+          "objects": [
+            "Gryphon"
+          ],
+          "scale": [
+            0.0553,
+            0.0553,
+            0.0553
+          ],
+          "relative": true
+        }
+      },
+      {
+        "tool": "object",
+        "arguments": {
+          "action": "apply",
+          "objects": [
+            "Gryphon"
+          ],
+          "options": {
+            "location": false,
+            "rotation": false,
+            "scale": true
+          }
+        }
+      },
+      {
+        "tool": "export",
+        "arguments": {
+          "path": "figure.stl",
+          "objects": [
+            "Gryphon"
+          ],
+          "selected": true,
+          "preset": null,
+          "options": {
+            "global_scale": 1,
+            "ascii_format": false
+          }
+        }
+      },
+      {
+        "tool": "object",
+        "arguments": {
+          "action": "transform",
+          "objects": [
+            "Gryphon"
+          ],
+          "scale": [
+            1000,
+            1000,
+            1000
+          ],
+          "relative": true
+        }
+      },
+      {
+        "tool": "object",
+        "arguments": {
+          "action": "apply",
+          "objects": [
+            "Gryphon"
+          ],
+          "options": {
+            "location": false,
+            "rotation": false,
+            "scale": true
+          }
+        }
+      },
+      {
+        "tool": "export",
+        "arguments": {
+          "path": "figure.stl",
+          "objects": [
+            "Gryphon"
+          ],
+          "selected": true,
+          "preset": null,
+          "options": {
+            "global_scale": 1,
+            "ascii_format": false
+          }
+        }
+      }
+    ]
+  }
+}
