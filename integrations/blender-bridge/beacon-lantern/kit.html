@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beacon Lantern · TableForge asset study</title>
+  <style>
+    *{box-sizing:border-box}html{color-scheme:dark}
+    body{margin:0;background:#111c20;color:#e9efea;font:16px/1.5 "Segoe UI",sans-serif}
+    main{width:min(100% - 36px,930px);margin:36px auto 50px}
+    h1,h2,p{margin:0}h1{font:500 clamp(36px,6vw,58px)/1.08 Georgia,serif;letter-spacing:-.03em}
+    header>p{max-width:640px;color:#beccca;margin:13px 0 22px}
+    .states{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    article{overflow:hidden;border:1px solid #3b5054;border-radius:12px;background:#1a292c}
+    .studio{display:block;width:100%;height:auto;background:radial-gradient(ellipse at 50% 48%,#314548,#223034 66%,#1b282c)}
+    .details{padding:15px 17px 17px}.details h2{font-size:20px;font-weight:600}
+    .icons{display:flex;gap:18px;align-items:end;margin:12px 0 15px}.icons figure{display:grid;justify-items:center;gap:4px;margin:0}
+    .icons figcaption{font-size:12px;white-space:nowrap;color:#bdc8c6}
+    a{color:#a8e7cf;text-underline-offset:.18em}a:hover{color:white}a:focus-visible{outline:2px solid white;outline-offset:3px}
+    footer{margin-top:20px;color:#c2ceca}footer>p{margin:7px 0}
+    @media(max-width:560px){.states{grid-template-columns:1fr}main{margin-top:22px}.studio{max-height:335px;object-fit:contain}}
+  </style>
+</head>
+<body><main>
+  <header><h1>Beacon Lantern</h1><p>A closed, loop-handled reward for TableForge’s Quarantine Relay, modeled from a blank Blender scene. Only the lens material changes between the two states.</p></header>
+  <div class="states">
+    <article>
+      <img class="studio" data-asset="lit.png" src="@@lit.png@@" alt="Brass lantern with a copper loop handle and a luminous turquoise lens" width="550" height="550">
+      <div class="details"><h2>Lit</h2>
+        <div class="icons">
+          <figure><img data-asset="lit-32.png" src="@@lit-32.png@@" alt="Lit inventory icon" width="32" height="32"><figcaption>32 px</figcaption></figure>
+          <figure><img data-asset="lit-96.png" src="@@lit-96.png@@" alt="Lit reward icon" width="96" height="96"><figcaption>96 px</figcaption></figure>
+        </div><a href="@@lit.glb@@" download="lit.glb">Download lit GLB</a>
+      </div>
+    </article>
+    <article>
+      <img class="studio" data-asset="dormant.png" src="@@dormant.png@@" alt="The same brass lantern with its lens dark teal" width="550" height="550">
+      <div class="details"><h2>Dormant</h2>
+        <div class="icons">
+          <figure><img data-asset="dormant-32.png" src="@@dormant-32.png@@" alt="Dormant inventory icon" width="32" height="32"><figcaption>32 px</figcaption></figure>
+          <figure><img data-asset="dormant-96.png" src="@@dormant-96.png@@" alt="Dormant reward icon" width="96" height="96"><figcaption>96 px</figcaption></figure>
+        </div><a href="@@dormant.glb@@" download="dormant.glb">Download dormant GLB</a>
+      </div>
+    </article>
+  </div>
+  <footer><p>Both GLB files contain the same 11,736 triangles. The geometry and object placements match byte for byte.</p>
+    <details><summary>Four Blender views</summary><img class="studio" data-asset="inspection.jpg" src="@@inspection.jpg@@" width="812" height="856" alt="Isometric, front, right, and back views of the lantern"></details>
+    <p><a href="@@beacon-lantern.blend@@" download="beacon-lantern.blend">Editable Blender scene</a> · <a href="@@author.py@@" download="author.py">Modeling script</a> · <a href="@@verification.json@@" download="verification.json">Export measurements</a></p>
+  </footer>
+</main></body></html>

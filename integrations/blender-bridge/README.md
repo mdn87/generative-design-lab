@@ -52,3 +52,18 @@ The new `rollback` packet records `automatic_rollback` in `result.json`. A value
 ## Slicing and repairing the reduced gryphon
 
 The first floating contours begin in air. An independent repeat also found a localized change in model extrusion with the same STL and profile. The scripted recipe and the typed bridge produced the same repaired geometry, and the recipe was faster in both orders. [Diagnosis, repair results and reproduction commands](slice-diagnosis.md)
+
+## Build the TableForge Beacon Lantern
+
+The Tideglass Beacon Lantern is a two-state inventory reward for TableForge’s Quarantine Relay. The [editable authoring script](beacon-lantern/author.py) creates the brass frame, leather handle and six-sided lens in an empty Blender scene.
+
+From a fresh checkout, install the Python requirements listed above and select the pinned Blender and bridge executables with `BLENDER_PATH` and `BLENDER_BRIDGE_PATH`. Both executables and the bridge library are checked against the configuration. This example uses Blender and the bridge only.
+
+```bash
+python scripts/tableforge_beacon_lantern.py .vol/beacon-lantern-01
+python scripts/blender_workflow.py verify .vol/beacon-lantern-01
+```
+
+Choose a new output directory for each attempt. `--blender`, `--bridge` and `--config` can supply explicit paths. Adding `--browser-channel msedge`, `chrome` or `chromium` exercises the offline page at desktop and mobile widths and saves a screenshot. The chosen browser must be installed.
+
+Open the generated `index.html` directly or copy that single file to another machine. It embeds both GLB downloads, the editable Blender scene and Python source, the two renders, 32 px and 96 px icons, a four-view inspection sheet and the export measurements. The builder checks both states against the prototype’s geometry and material fingerprints. A read-only bridge client with script execution disabled inspects the handle and lens in a dedicated Blender process and records the four named views. The output directory also retains the source files, native receipts and artifact hashes. A failed attempt keeps its partial outputs and failure manifest.
