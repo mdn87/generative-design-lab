@@ -145,6 +145,27 @@ def recipe_recovery(directory):
     bpy.ops.wm.save_as_mainfile(filepath=str(directory/"after-refusal.blend"),copy=True)
 
 
+def rollback_fixture(kind, destination):
+    if kind == "decoy":
+        bpy.ops.wm.read_factory_settings(use_empty=True)
+        bpy.ops.mesh.primitive_cube_add(size=3, location=(11,7,-2))
+        bpy.context.active_object.name = "Figure"
+        bpy.context.scene.name = "Reference workspace"
+    figure = bpy.context.scene.objects["Figure"]
+    if kind == "target":
+        modifier = figure.modifiers.new("Recovery displacement","DISPLACE")
+        modifier.direction = "X"
+        modifier.mid_level = 0
+        modifier.strength = max(figure.dimensions)*0.05
+    bpy.ops.mesh.primitive_cube_add(size=1,location=(0,0,-3))
+    bpy.context.active_object.name = "Companion"
+    bpy.ops.object.select_all(action="DESELECT")
+    figure.select_set(True)
+    bpy.context.view_layer.objects.active = figure
+    bpy.context.view_layer.update()
+    save_blend(destination)
+
+
 if __name__ == "__main__":
     command, *args = sys.argv[sys.argv.index("--")+1:]
     if command == "measure":
@@ -157,5 +178,11 @@ if __name__ == "__main__":
         probe_fixture(*args)
     elif command == "recover":
         recipe_recovery(*args)
+    elif command == "rollback-fixture":
+        rollback_fixture(*args)
+    elif command == "recovery-state":
+        sys.path.insert(0,str(Path(__file__).resolve().parent))
+        from blender_undo_observer import scene_state
+        write(args[0],scene_state())
     else:
         raise ValueError(f"Unknown Blender operation {command}")

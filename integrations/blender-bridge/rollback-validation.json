@@ -1,0 +1,102 @@
+{
+  "record_type": "blender_partial_edit_validation",
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T05:17:38.948380+00:00",
+  "scope": "Apply a named displacement to Figure and Companion in one typed native call. Only Figure has that modifier.",
+  "workstation": {
+    "configuration": "integrations/blender-bridge/exp0028.json",
+    "configuration_sha256": "c05963ed6464ed9d127867956a849885266b0af089c33cd0195f169d2727aeb6",
+    "blender_version": "4.4.3",
+    "bridge_release": "0.2.1",
+    "source_revision": "3e0b2b330babf77eef2296ee7cc1163be5b2ca4a"
+  },
+  "private_store": ".vol/blender-recovery-check",
+  "cases": [
+    {
+      "subject": "Generated fluted column",
+      "packet": "column-02",
+      "manifest_sha256": "04632c3cc8b1afc442a2feefef7997ef0ba471cb2358f429d18bd34d09454c1a",
+      "input_sha256": "a86a2e152cf081c7697423915c1b4222ceb6915b155f9c32facd70201d07c786",
+      "input_triangles": 4032,
+      "raw_vertex_sha256": {
+        "before": "a60dee5aaaca41c24f6a651edfa70c7330147d98694f55159983cfbd9afd1952",
+        "single_object_control": "d154ca88da725290d75aa0cba77fc2da5988ea67d518f71dc38eade795272340",
+        "immediately_before_undo": "d154ca88da725290d75aa0cba77fc2da5988ea67d518f71dc38eade795272340",
+        "after_failure": "a60dee5aaaca41c24f6a651edfa70c7330147d98694f55159983cfbd9afd1952"
+      },
+      "pre_call_snapshot_sha256": "baec8b5aa34882eec71b2b5056a3b7759845b6e75168a13d1606851b826fcda3",
+      "post_call_snapshot_sha256": "baec8b5aa34882eec71b2b5056a3b7759845b6e75168a13d1606851b826fcda3",
+      "independent_restore_snapshot_sha256": "baec8b5aa34882eec71b2b5056a3b7759845b6e75168a13d1606851b826fcda3",
+      "export_sha256": "28a487128fa6e468f2b9655802783a2632a10cd6b6cce452bd8181bb009dd1be",
+      "elapsed_seconds": 16.712,
+      "checks": {
+        "distinct_sessions": true,
+        "window_bound": true,
+        "identical_starts": true,
+        "single_object_control": true,
+        "expected_refusal": true,
+        "mutation_observed": true,
+        "independent_checkpoint_restored": true,
+        "decoy_unchanged": true,
+        "external_export_retained": true,
+        "source_intact": true
+      },
+      "automatic_rollback": true,
+      "bridge_reported_rollback": true,
+      "pre_undo_mutation_observed": true,
+      "undo_pre_samples": 1,
+      "post_call_matches_baseline": true
+    },
+    {
+      "subject": "Reduced EXP-0028 gryphon STL",
+      "packet": "gryphon-01",
+      "manifest_sha256": "a9109aa8e2dee6e1412b567e087299ce1752da43f1bc691b011ab7e204edd6f7",
+      "input_sha256": "0e72245784d147c91cd420c39ccfd662f121104496f96c400bedc3871be1bbd6",
+      "input_triangles": 99999,
+      "raw_vertex_sha256": {
+        "before": "f3175a78c5ba5829a3330048a540aaa1d31463fb37d5e1bbcd9524a132bd2b78",
+        "single_object_control": "b756f0be1bb672b766b7636bfe3321e456ad8e58687d885af4b31c50269800ea",
+        "immediately_before_undo": "b756f0be1bb672b766b7636bfe3321e456ad8e58687d885af4b31c50269800ea",
+        "after_failure": "f3175a78c5ba5829a3330048a540aaa1d31463fb37d5e1bbcd9524a132bd2b78"
+      },
+      "pre_call_snapshot_sha256": "5736dbcfe38fd6ea0a39ae43a3448ed2998700a1f76751f327ee7b8cccb5b4a0",
+      "post_call_snapshot_sha256": "5736dbcfe38fd6ea0a39ae43a3448ed2998700a1f76751f327ee7b8cccb5b4a0",
+      "independent_restore_snapshot_sha256": "5736dbcfe38fd6ea0a39ae43a3448ed2998700a1f76751f327ee7b8cccb5b4a0",
+      "export_sha256": "4b8a9b5436d4988ab0bc0b30491b3e3325ee53f3ba2ed744c41aa7c4bbcc929a",
+      "elapsed_seconds": 21.282,
+      "checks": {
+        "distinct_sessions": true,
+        "window_bound": true,
+        "identical_starts": true,
+        "single_object_control": true,
+        "expected_refusal": true,
+        "mutation_observed": true,
+        "independent_checkpoint_restored": true,
+        "decoy_unchanged": true,
+        "external_export_retained": true,
+        "source_intact": true
+      },
+      "automatic_rollback": true,
+      "bridge_reported_rollback": true,
+      "pre_undo_mutation_observed": true,
+      "undo_pre_samples": 1,
+      "post_call_matches_baseline": true
+    }
+  ],
+  "failed_attempts": [
+    {
+      "packet": "column-01",
+      "manifest_sha256": "f6ac7bcf6a7b88f178bfc463eb9e72935f5b3bfce3059323e65e316b57263007",
+      "automatic_rollback": null,
+      "reason": "The coordinator and Blender used different monotonic clock sources. The first scorer could not bind the pre-undo callback to the call. The replacement uses a request ID and byte offsets in the observer log."
+    }
+  ],
+  "default_case": {
+    "packet": "column-default-01",
+    "manifest_sha256": "800c2bf3790f966c48c76bd0f2ac22bc7e13b49255f0d43afba8b474bb0a8f21",
+    "status": "passed",
+    "automatic_rollback": null,
+    "meaning": "Both methods restored independent checkpoints following a refusal before the failing call edited the scene."
+  },
+  "interpretation": "The pinned bridge restored the measured geometry, transforms, modifier stacks and selection in this two-object operation on both meshes. The earlier STL survived. Other operations, file writes and physical printing were outside this test."
+}

@@ -391,6 +391,41 @@
           "message": "The gryphon and generated column passed both routes. The live image probe, checkpoint recovery and offline browser checks passed. See integrations/blender-bridge/validation.json."
         }
       ]
+    },
+    {
+      "schemaVersion": 1,
+      "chipId": "generative-design-lab:blender-partial-edit-recovery",
+      "projectId": "generative-design-lab",
+      "title": "Measure Blender rollback after a partial mesh edit",
+      "summary": "Observe a normal two-object modifier operation, compare the actual scene with a positive control, and verify checkpoint recovery.",
+      "stage": "done",
+      "sequence": 120,
+      "prereqs": [
+        "generative-design-lab:blender-bridge-workflow"
+      ],
+      "linkedRunIds": [
+        "dias:codex-hook:97148cf8ab191da794a5d36d2e2a24253bdc728f50f3cb5511855ce28dd701d9"
+      ],
+      "confidence": "reported",
+      "aheadOfPrereqs": null,
+      "timestamps": {
+        "createdAt": "2026-12-04T05:13:11Z",
+        "updatedAt": "2026-12-04T05:17:39Z"
+      },
+      "evidence": [
+        {
+          "entryId": "ev:blender-partial-edit-start",
+          "kind": "created",
+          "at": "2026-12-04T05:13:11Z",
+          "message": "The completed recovery exercise covered an error before the failing call changed the mesh. The protocol allows a separate measured partial-edit case."
+        },
+        {
+          "entryId": "ev:blender-partial-edit-verified",
+          "kind": "stage-change",
+          "at": "2026-12-04T05:17:39Z",
+          "message": "The column and reduced gryphon both showed a changed mesh before undo and matched the original scene afterward. See integrations/blender-bridge/rollback-validation.json."
+        }
+      ]
     }
   ]
 }

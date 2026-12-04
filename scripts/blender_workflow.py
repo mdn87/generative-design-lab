@@ -237,6 +237,8 @@ def parser():
             p.add_argument("--method","--route", choices=["recipe","bridge"], default="bridge")
         if name == "pair":
             p.add_argument("--repeat", action="store_true", help="Always repeat in reverse order")
+        if name == "recover":
+            p.add_argument("--case",choices=["missing-modifier","partial-edit"],default="missing-modifier")
         if name in {"run","pair","qualify"}:
             p.add_argument("--codex")
             p.add_argument("--model", default="gpt-5.6-sol")
@@ -263,7 +265,7 @@ def main():
     try:
         if args.command == "verify":
             kind = load(args.job/"manifest.json").get("kind")
-            require(kind in {"run","pair","qualify","recover"}, "Unknown evidence packet")
+            require(kind in {"run","pair","qualify","recover","rollback"}, "Unknown evidence packet")
             verified_job(args.job, kind)
             print(f"Verified {kind} packet {args.job}")
         elif args.command == "compare":
@@ -282,12 +284,16 @@ def main():
             else:
                 print(json.dumps(measured,indent=2))
         else:
-            if args.command in {"qualify","recover"}:
+            kind = args.command
+            if args.command=="recover" and args.case=="partial-edit":
+                from blender_rollback import run as action
+                kind = "rollback"
+            elif args.command in {"qualify","recover"}:
                 from blender_qualification import qualify, recover
                 action = qualify if args.command=="qualify" else recover
             else:
                 action = run_mesh if args.command=="run" else pair
-            print(one(args, args.command, action))
+            print(one(args, kind, action))
         return 0
     except Exception as exc:
         print(f"{args.command} failed: {describe_error(exc)}", file=sys.stderr)

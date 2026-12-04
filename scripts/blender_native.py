@@ -81,11 +81,11 @@ async def angles(job, session, destination):
                       angles=["iso", "front", "right", "back"], size=400, isolate=True), destination)
 
 
-async def snapshot(job, tools, session, directory, label):
+async def snapshot(job, tools, session, directory, label, *, measure="measure"):
     path = directory/(label+".blend")
     await call(job, session, "file", dict(action="save_copy", path=str(path)))
     metrics = directory/(label+".json")
-    await asyncio.to_thread(blender, job, tools, directory.name+"-"+label, "measure", metrics, scene=path)
+    await asyncio.to_thread(blender, job, tools, directory.name+"-"+label, measure, metrics, scene=path)
     return load(metrics)
 
 
