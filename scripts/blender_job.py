@@ -130,6 +130,9 @@ def verified_job(directory, kind="run"):
     if kind == "rollback":
         from blender_rollback import verify_packet
         verify_packet(directory,data)
+    if kind == "tableforge-beacon-lantern":
+        from tableforge_beacon_lantern import verify_packet
+        verify_packet(directory, data)
     if kind in {"slice-diagnosis", "gryphon-repair-comparison"}:
         verify_gryphon_study(directory, kind, assets)
     if kind == "run":

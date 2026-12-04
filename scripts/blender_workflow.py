@@ -265,7 +265,8 @@ def main():
     try:
         if args.command == "verify":
             kind = load(args.job/"manifest.json").get("kind")
-            require(kind in {"run","pair","qualify","recover","rollback","slice-diagnosis","gryphon-repair-comparison"}, "Unknown evidence packet")
+            require(kind in {"run","pair","qualify","recover","rollback","slice-diagnosis","gryphon-repair-comparison",
+                             "tableforge-beacon-lantern"}, "Unknown evidence packet")
             verified_job(args.job, kind)
             print(f"Verified {kind} packet {args.job}")
         elif args.command == "compare":
