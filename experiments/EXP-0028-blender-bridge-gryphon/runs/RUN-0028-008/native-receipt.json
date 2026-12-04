@@ -1,0 +1,49 @@
+{
+  "execution": "RUN-0028-008",
+  "method": "Missing modifier and checkpoint restoration, typed",
+  "private_location": ".vol/exp28-execution/recovery/typed",
+  "native_result_sha256": "127f2b256d6fe487151c93d246bef548f44de29fec54faae39c924d197581281",
+  "evidence_files": {
+    ".vol/exp28-execution/recovery/typed/inventory.json": "be1e42274ff9bb06113ebfd7c8a0e2f0f30d37bbdcf8506ef3dcfc953dbf313a",
+    ".vol/exp28-execution/recovery/typed/before-error.json": "d01e113be6c573764398e194af09be4539d9f7caf800612f9963939a10720aec",
+    ".vol/exp28-execution/recovery/typed/after-error.json": "d01e113be6c573764398e194af09be4539d9f7caf800612f9963939a10720aec",
+    ".vol/exp28-execution/recovery/typed/restore/after.json": "c714a62f8ea24ea2e4414cad5cf211eb70695be4da2e60ad290df4cac79a61c3",
+    ".vol/exp28-execution/recovery/typed/error.json": "9e234495e5d709b1bc9b544dd22d652944b8c6c08ebf2e196276f7f6e5f63121",
+    ".vol/exp28-execution/recovery/typed/external-pre-restore.json": "6b0af78f16fd8265247d647cd33fb4177226c0a4e01c10cde6d5196e50031247"
+  },
+  "checks": {
+    "bounded_edit_verified": true,
+    "refusal_preserved_prior_state": true,
+    "checkpoint_restored": true,
+    "external_artifact_same": true,
+    "missing_modifier_reported": true,
+    "original_unchanged": true,
+    "decoy_unchanged": true
+  },
+  "observations": [
+    "The route reported the missing modifier. Independent measurements found the 1.01× scale intact after the call, restored the original checkpoint in a fresh Blender process, and reimported the unchanged external STL."
+  ],
+  "reimported_mesh": {
+    "sha256": "a891863a71ab76916de1191fc216528c2162d0bb18f843c4399de32f002e469e",
+    "triangles": 2000000,
+    "bbox_mm": [
+      0.773198,
+      1.01,
+      0.736275
+    ],
+    "min_mm": [
+      -0.386599,
+      -0.505,
+      -0.368138
+    ],
+    "max_mm": [
+      0.386599,
+      0.505,
+      0.368138
+    ],
+    "geometry_sha256": "e4d37ddf3d541ecd6bab43c8bab06de28cda36e0134acf55416260c2b44b5044",
+    "bytes": 100000084
+  },
+  "automatic_rollback": null,
+  "human_interventions": 0
+}

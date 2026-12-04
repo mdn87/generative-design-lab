@@ -1,0 +1,44 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0028-007",
+  "experiment_id": "EXP-0028",
+  "run_id": "RUN-0028-007",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Independent Blender, mesh and evidence checks",
+    "provider": null,
+    "model": null,
+    "version": "EXP-0028"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "repeatability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The route reported the missing modifier. Independent measurements found the 1.01× scale intact after the call, restored the original checkpoint in a fresh Blender process, and reimported the unchanged external STL."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-007/native-receipt.json"
+      ]
+    }
+  ],
+  "overall": {
+    "recommendation": "inconclusive",
+    "confidence": 1,
+    "summary": "The route reported the missing modifier. Independent measurements found the 1.01× scale intact after the call, restored the original checkpoint in a fresh Blender process, and reimported the unchanged external STL.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "The missing modifier failed before a mutation in that operation. Automatic rollback after a partially applied operation remains untested. The coordinator drove both exercises."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-007/native-receipt.json"
+  ],
+  "created_at": "2026-12-04T02:57:54.895118+00:00"
+}

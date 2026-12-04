@@ -1,0 +1,94 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0028-008",
+  "experiment_id": "EXP-0028",
+  "iteration": 8,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": {
+    "repository": null,
+    "commit": null,
+    "path": "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-008/native-receipt.json",
+    "schema_version": "1",
+    "sha256": "4f5988535926855f9fc5965def8d80b4cfc2f4dee81469facf40cb7a6be52897",
+    "immutable": true
+  },
+  "generator": {
+    "provider": "local",
+    "model": "Blender workstation tools",
+    "model_revision": null,
+    "deployment": "local"
+  },
+  "environment": {
+    "hardware": "4070pc desktop",
+    "software": [
+      "Blender 4.4.3",
+      "OrcaSlicer 2.3.2-rc"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": "workstation",
+    "notes": "Private experiment copies and job-specific evidence."
+  },
+  "workflow": {
+    "name": "Missing modifier and checkpoint restoration, typed",
+    "version": "EXP-0028",
+    "hash": "d106fc8521ab9adab4cf9f0d6d0eb7eef14505b1cb22b63a55fbadde272894be",
+    "files": [
+      "experiments/EXP-0028-blender-bridge-gryphon/protocol.md"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": null,
+    "negative_prompt_path": null,
+    "prompt_sha256": null,
+    "notes": "Prompts belong to this run as evidence, not to a canonical prompt library."
+  },
+  "parameters": {
+    "protocol": "EXP-0028",
+    "settings": {}
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "workstation_route",
+    "from": null,
+    "to": "Missing modifier and checkpoint restoration, typed",
+    "reason": "The route used for the same ordinary missing-modifier error on a disposable copy."
+  },
+  "input_assets": [
+    {
+      "role": "original-source",
+      "path": null,
+      "media_type": "model/gltf-binary",
+      "status": "external",
+      "external_location": ".vol/out/hi3d/gryphon/mesh.glb",
+      "sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+      "byte_size": 60661236
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "native-run-result",
+      "path": null,
+      "media_type": "application/json",
+      "status": "external",
+      "external_location": ".vol/exp28-execution/recovery/typed/result.json",
+      "sha256": "127f2b256d6fe487151c93d246bef548f44de29fec54faae39c924d197581281",
+      "byte_size": 866
+    }
+  ],
+  "timing": {
+    "started_at": "2026-12-04T02:57:55.539755+00:00",
+    "ended_at": "2026-12-04T02:58:06.682438+00:00",
+    "duration_seconds": 11.143
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "No separate provider charge was captured for this execution.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "The missing modifier failed before a mutation in that operation. Automatic rollback after a partially applied operation remains untested. The coordinator drove both exercises."
+}

@@ -1,0 +1,46 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0028-001",
+  "experiment_id": "EXP-0028",
+  "run_id": "RUN-0028-001",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Independent Blender, mesh and evidence checks",
+    "provider": null,
+    "model": null,
+    "version": "EXP-0028"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "handoff",
+      "score": 0,
+      "verdict": "fail",
+      "observations": [
+        "The supervisor looked for the executable one directory above the extracted binary. Windows returned FileNotFoundError before it launched Blender."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-001/native-receipt.json"
+      ]
+    }
+  ],
+  "overall": {
+    "recommendation": "inconclusive",
+    "confidence": 1,
+    "summary": "The supervisor looked for the executable one directory above the extracted binary. Windows returned FileNotFoundError before it launched Blender.",
+    "blocking_failures": [
+      "The supervisor looked for the executable one directory above the extracted binary. Windows returned FileNotFoundError before it launched Blender."
+    ]
+  },
+  "limitations": [
+    "The corrected lookup used the same downloaded binary and the same source and fixtures."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-001/native-receipt.json"
+  ],
+  "created_at": "2026-12-04T02:41:06.367495+00:00"
+}

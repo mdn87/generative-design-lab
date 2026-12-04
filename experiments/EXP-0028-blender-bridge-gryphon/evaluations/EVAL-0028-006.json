@@ -1,0 +1,56 @@
+{
+  "record_type": "evaluation",
+  "schema_version": "1.0.0",
+  "id": "EVAL-0028-006",
+  "experiment_id": "EXP-0028",
+  "run_id": "RUN-0028-006",
+  "rubric_id": "RUBRIC-PRODUCTION",
+  "rubric_version": "1.0.0",
+  "evaluator": {
+    "type": "automated_metric",
+    "name": "Independent Blender, mesh and evidence checks",
+    "provider": null,
+    "model": null,
+    "version": "EXP-0028"
+  },
+  "advisory_only": true,
+  "criteria": [
+    {
+      "criterion_id": "repeatability",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "The delivered STL has 99,999 triangles and a 55.300 mm longest axis. Replay from the original GLB matched its canonical triangle digest at 0.001 mm."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-006/native-receipt.json"
+      ]
+    },
+    {
+      "criterion_id": "handoff",
+      "score": 3,
+      "verdict": "pass",
+      "observations": [
+        "OrcaSlicer produced model extrusion on 201 submitted layers and 201 independent layers using the pinned profile."
+      ],
+      "confidence": 1,
+      "evidence_refs": [
+        "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-006/native-receipt.json"
+      ]
+    }
+  ],
+  "overall": {
+    "recommendation": "inconclusive",
+    "confidence": 1,
+    "summary": "The delivered STL has 99,999 triangles and a 55.300 mm longest axis. Replay from the original GLB matched its canonical triangle digest at 0.001 mm. OrcaSlicer produced model extrusion on 201 submitted layers and 201 independent layers using the pinned profile.",
+    "blocking_failures": []
+  },
+  "limitations": [
+    "Offline slicing retained the floating-region warning. Mesh QA found an open surface. Physical printing and visual acceptance need different evidence."
+  ],
+  "source_evidence": [
+    "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-006/native-receipt.json"
+  ],
+  "created_at": "2026-12-04T02:57:44.662277+00:00"
+}

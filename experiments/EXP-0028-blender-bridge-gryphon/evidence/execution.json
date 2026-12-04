@@ -1,0 +1,72 @@
+{
+  "source_sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+  "frozen_at": "2026-12-04T02:39:35.179256+00:00",
+  "setup_manifest_sha256": "8fb362067195429e604a4b9fb76a1a92a6d33c8e3ffcc8e094acb1f2cfb9d731",
+  "work_order_sha256": "e6f90250105c0ffa9c30bea337cb99d2f4343193b47775eb6bb30cba67c2f8fd",
+  "bridge_release": "v0.2.1",
+  "bridge_pin": "3e0b2b330babf77eef2296ee7cc1163be5b2ca4a",
+  "release_tree_difference": "Only documentation and branding differ from the pinned source.",
+  "bridge_binary_sha256": "a4f538273e4ae02abfa161e7db1dc1ddb24be47954a3058dd0012712753052d5",
+  "bridge_dll_sha256": "07429026c4835e38d0873a59d5a5d5c7747c4097dbf41ea7d174fcbe4027dfe5",
+  "shared_calibration": {
+    "wall_seconds": 2.062,
+    "extruding_layers": 100,
+    "effective_profile": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca"
+  },
+  "one_time_setup": {
+    "release_download_and_integrity_seconds": 2.885,
+    "failed_launcher_seconds": 0.198,
+    "two_process_probe_seconds": 30.153,
+    "measured_bridge_specific_components_seconds": 33.236,
+    "pair1_candidate_plus_measured_components_seconds": 189.26,
+    "offline_workstation_elapsed_from_release_fetch_to_qualified_probe_seconds": 483.19,
+    "separately_timed_scorer_and_harness_authoring_seconds": null,
+    "note": "The broader workstation interval includes overlapping fixture preparation, calibration, harness work and idle time. The measured bridge-specific component total excludes those intervals."
+  },
+  "pairs": [
+    {
+      "pair": 1,
+      "control_seconds": 253.777,
+      "candidate_seconds": 156.024,
+      "seconds_saved": 97.753,
+      "fraction_saved": 0.38519,
+      "practical_threshold_met": true
+    },
+    {
+      "pair": 2,
+      "control_seconds": 256.534,
+      "candidate_seconds": 153.109,
+      "seconds_saved": 103.425,
+      "fraction_saved": 0.40316,
+      "practical_threshold_met": true
+    }
+  ],
+  "repeat_trigger": "Pair one crossed both frozen timing thresholds.",
+  "practical_speed_replicated": true,
+  "recovery": {
+    "original_and_decoy_matched": true,
+    "automatic_post_mutation_rollback": null,
+    "human_intervention_advantage": false,
+    "coordinator_driven": true
+  },
+  "review": {
+    "channel": "Protected UTP judge",
+    "voting_pair": 1,
+    "views": [
+      "quarter",
+      "front",
+      "side",
+      "back",
+      "independent 10 mm slice"
+    ],
+    "both_previews_match": true,
+    "offline_desktop_images_verified": 10,
+    "private_presentation_binding_sha256": "a69b27285c255698e8dc2e9213a1b1d66f6fd903b50485e382cf5d115fe31317",
+    "blind_media_distinct": true
+  },
+  "limitations": [
+    "The scripted recipe exceeded the 150-second tool-response window in both orders. Each worker then verified the exported STL. The measured difference applies to this harness and desktop.",
+    "The geometry checks and digital extrusion do not establish physical print quality.",
+    "Post-mutation automatic rollback and a comparative agent-driven recovery advantage remain unmeasured."
+  ]
+}

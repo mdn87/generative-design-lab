@@ -1,0 +1,109 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0028-005",
+  "experiment_id": "EXP-0028",
+  "iteration": 5,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": {
+    "repository": null,
+    "commit": null,
+    "path": "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-005/native-receipt.json",
+    "schema_version": "1",
+    "sha256": "4223ba4477133092c219fcad5e0ab7f5f5186782b706a5e5085886b4502df900",
+    "immutable": true
+  },
+  "generator": {
+    "provider": "OpenAI",
+    "model": "gpt-5.6-sol",
+    "model_revision": null,
+    "deployment": "desktop_app"
+  },
+  "environment": {
+    "hardware": "4070pc desktop",
+    "software": [
+      "Blender 4.4.3",
+      "OrcaSlicer 2.3.2-rc",
+      "Codex CLI 0.173.0"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": "workstation",
+    "notes": "Private experiment copies and job-specific evidence."
+  },
+  "workflow": {
+    "name": "Session-targeted Blender bridge, pair 2",
+    "version": "EXP-0028",
+    "hash": "d106fc8521ab9adab4cf9f0d6d0eb7eef14505b1cb22b63a55fbadde272894be",
+    "files": [
+      "experiments/EXP-0028-blender-bridge-gryphon/protocol.md"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": null,
+    "negative_prompt_path": null,
+    "prompt_sha256": "431b85bfe167900820818a0b4d7c29752e052918f838fe295512cf5a687f8fae",
+    "notes": "The original work order and transcript remain in the private run directory."
+  },
+  "parameters": {
+    "protocol": "EXP-0028",
+    "settings": {
+      "model": "gpt-5.6-sol",
+      "reasoning_effort": "medium",
+      "triangle_target": 100000,
+      "longest_axis_target_mm": 55.3
+    }
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "workstation_route",
+    "from": null,
+    "to": "Session-targeted Blender bridge, pair 2",
+    "reason": "The route used to inspect, edit and export one fresh copy."
+  },
+  "input_assets": [
+    {
+      "role": "original-source",
+      "path": null,
+      "media_type": "model/gltf-binary",
+      "status": "external",
+      "external_location": ".vol/out/hi3d/gryphon/mesh.glb",
+      "sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+      "byte_size": 60661236
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "native-run-result",
+      "path": null,
+      "media_type": "application/json",
+      "status": "external",
+      "external_location": ".vol/exp28-execution/third/result.json",
+      "sha256": "641099ed00eb1683e14528a5b651cc5b3434be079c941b8104eeca75772a3954",
+      "byte_size": 6161
+    },
+    {
+      "role": "submitted-stl",
+      "path": null,
+      "media_type": "model/stl",
+      "status": "external",
+      "external_location": ".vol/exp28-execution/third/delivery/figure.stl",
+      "sha256": "44616e42a13001e2a4fe053ec64f0386dc90b262ee43c72a68c792ae21feec4b",
+      "byte_size": 5000034
+    }
+  ],
+  "timing": {
+    "started_at": "2026-12-04T02:50:55.019519+00:00",
+    "ended_at": "2026-12-04T02:53:28.128199+00:00",
+    "duration_seconds": 153.109
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "No separate provider charge was captured for this execution.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "Offline slicing retained the floating-region warning. Mesh QA found an open surface. Physical printing and visual acceptance need different evidence."
+}

@@ -1,0 +1,160 @@
+{
+  "execution": "RUN-0028-005",
+  "method": "Session-targeted Blender bridge, pair 2",
+  "private_location": ".vol/exp28-execution/third",
+  "native_result_sha256": "641099ed00eb1683e14528a5b651cc5b3434be079c941b8104eeca75772a3954",
+  "evidence_files": {
+    ".vol/exp28-execution/third/inventory.json": "024490c2ea9028699bcc082ef04c6c7032a6c2781a9c0a60cbc55ab9deb09af3",
+    ".vol/exp28-execution/third/events.jsonl": "984da099683b1c14bd2e0e55fac45e021b40e7a2141567272de472f3f489db7e",
+    ".vol/exp28-execution/third/verification/mesh-qa.json": "fae949826d303fb4fd1c1e033867b013e4004d554d80fa96b09b068ce00cf0f2",
+    ".vol/exp28-execution/third/verification/independent-slice/report.json": "c4f7813a2d2e84d02bc09ce80fb402b651e6dd76e40698a444bb5c2763e62963",
+    ".vol/exp28-execution/third/wire.jsonl": "95b2d600b8b579702cffab42f75388fd68abc8b98cb020512d89856253389d29",
+    ".vol/exp28-execution/third/replay/replay-steps.json": "e8217e1e56f7546fbfe338660a1a74279b8a7f7986cfc57116abbfb4ede73f96"
+  },
+  "checks": {
+    "input": true,
+    "delivered_geometry": true,
+    "independent_replay": true,
+    "digital_slice": true,
+    "four_views": true
+  },
+  "observations": [
+    "The delivered STL has 99,999 triangles and a 55.295 mm longest axis. Replay from the original GLB matched its canonical triangle digest at 0.001 mm.",
+    "OrcaSlicer produced model extrusion on 201 submitted layers and 201 independent layers using the pinned profile."
+  ],
+  "measurements": {
+    "method": "typed",
+    "duration_to_seal_s": 153.109,
+    "duration_to_scoring_s": 152.558,
+    "dimensions_mm": [
+      42.337543,
+      55.295269,
+      40.31208
+    ],
+    "triangles": 99999,
+    "input_sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+    "submitted_stl_sha256": "44616e42a13001e2a4fe053ec64f0386dc90b262ee43c72a68c792ae21feec4b",
+    "replay_stl_sha256": "44616e42a13001e2a4fe053ec64f0386dc90b262ee43c72a68c792ae21feec4b",
+    "canonical_geometry_sha256": "d1c7c60f469887d2ff8e6a46c61dabf6910fd584f34c40b2e32815548d5e1403",
+    "replayed_geometry_sha256": "d1c7c60f469887d2ff8e6a46c61dabf6910fd584f34c40b2e32815548d5e1403",
+    "mesh": {
+      "is_watertight": false,
+      "is_winding_consistent": true,
+      "connected_components": 1,
+      "duplicate_faces": 0,
+      "degenerate_faces": 0
+    },
+    "tool_calls": 12,
+    "agent_turns": 1,
+    "token_usage": [
+      {
+        "input_tokens": 536104,
+        "cached_input_tokens": 489088,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2338,
+        "reasoning_output_tokens": 1100
+      }
+    ],
+    "human_interventions": 0,
+    "time_limit_seconds": 1800,
+    "errors": [],
+    "stage_end_elapsed_seconds": {
+      "start": 0.0,
+      "export": 103.204,
+      "submitted_slice": 105.704,
+      "fresh_replay": 146.383,
+      "mesh_qa": 148.23,
+      "fixed_views": 150.188,
+      "scored": 152.558
+    },
+    "effective_profile": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+    "repair_count": null,
+    "submitted_slice": {
+      "gcode_sha256": "dae9d0902e26a216acd1eeb02c44c6958911becdf3900b00c2dbe5513a1192c7",
+      "extruding_layers": 201,
+      "positive_xy_moves": 115555,
+      "slice_10mm_moves": 352,
+      "effective_profile": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+      "floating_regions": true
+    },
+    "independent_reslice": {
+      "gcode_sha256": "793b7973a5219637f1aafa2fec4d10ae9358200d3be3cd51fc59a576949103aa",
+      "extruding_layers": 201,
+      "positive_xy_moves": 115562,
+      "slice_10mm_moves": 356,
+      "effective_profile": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+      "floating_regions": true
+    },
+    "typed_replay": [
+      {
+        "tool": "modifier",
+        "arguments": {
+          "action": "add",
+          "objects": [
+            "Gryphon"
+          ],
+          "type": "DECIMATE",
+          "name": "Offline Slice Decimate",
+          "props": {
+            "ratio": 0.05,
+            "use_collapse_triangulate": true
+          }
+        }
+      },
+      {
+        "tool": "modifier",
+        "arguments": {
+          "action": "apply",
+          "objects": [
+            "Gryphon"
+          ],
+          "name": "Offline Slice Decimate"
+        }
+      },
+      {
+        "tool": "object",
+        "arguments": {
+          "action": "transform",
+          "objects": [
+            "Gryphon"
+          ],
+          "relative": true,
+          "scale": [
+            55.3,
+            55.3,
+            55.3
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "arguments": {
+          "action": "apply",
+          "objects": [
+            "Gryphon"
+          ],
+          "options": {
+            "location": false,
+            "rotation": false,
+            "scale": true
+          }
+        }
+      },
+      {
+        "tool": "export",
+        "arguments": {
+          "path": "figure.stl",
+          "objects": [
+            "Gryphon"
+          ],
+          "selected": false,
+          "preset": null,
+          "options": {
+            "global_scale": 1,
+            "ascii_format": false
+          }
+        }
+      }
+    ]
+  }
+}

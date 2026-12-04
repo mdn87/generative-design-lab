@@ -1,0 +1,16 @@
+{
+  "execution": "RUN-0028-001",
+  "method": "Probe launcher path check",
+  "private_location": ".vol/exp28-execution/probe-01",
+  "native_result_sha256": "030cb833a4d33343d6d8e71af57ec850377555b7426fdefa6426b79eb9c9fabc",
+  "evidence_files": {
+    ".vol/exp28-execution/probe-01/native-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "checks": {
+    "native_launch": false
+  },
+  "observations": [
+    "The supervisor looked for the executable one directory above the extracted binary. Windows returned FileNotFoundError before it launched Blender."
+  ],
+  "retry": "RUN-0028-002"
+}

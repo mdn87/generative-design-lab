@@ -1,0 +1,95 @@
+{
+  "record_type": "run",
+  "schema_version": "1.0.0",
+  "id": "RUN-0028-002",
+  "experiment_id": "EXP-0028",
+  "iteration": 2,
+  "status": "completed",
+  "source_system": "local_script",
+  "source_record": {
+    "repository": null,
+    "commit": null,
+    "path": "experiments/EXP-0028-blender-bridge-gryphon/runs/RUN-0028-002/native-receipt.json",
+    "schema_version": "1",
+    "sha256": "2584173d897bd08d5c72c9db07cb07f49ba9da8c3a36dc30784989c4d197e613",
+    "immutable": true
+  },
+  "generator": {
+    "provider": "OpenAI",
+    "model": "gpt-5.6-sol",
+    "model_revision": null,
+    "deployment": "desktop_app"
+  },
+  "environment": {
+    "hardware": "4070pc desktop",
+    "software": [
+      "Blender 4.4.3",
+      "OrcaSlicer 2.3.2-rc",
+      "Codex CLI 0.173.0"
+    ],
+    "operating_system": "Windows 11",
+    "instance_type": "workstation",
+    "notes": "Private experiment copies and job-specific evidence."
+  },
+  "workflow": {
+    "name": "Process-targeted image and geometry inspection",
+    "version": "EXP-0028",
+    "hash": "d106fc8521ab9adab4cf9f0d6d0eb7eef14505b1cb22b63a55fbadde272894be",
+    "files": [
+      "experiments/EXP-0028-blender-bridge-gryphon/protocol.md"
+    ]
+  },
+  "prompt_evidence": {
+    "prompt_path": null,
+    "negative_prompt_path": null,
+    "prompt_sha256": "5fc6a3782d524901ed24fa36d599ae651761b70f92b5615c55f40063e0dccb90",
+    "notes": "The original work order and transcript remain in the private run directory."
+  },
+  "parameters": {
+    "protocol": "EXP-0028",
+    "settings": {}
+  },
+  "seed": null,
+  "changed_variable": {
+    "name": "workstation_route",
+    "from": null,
+    "to": "Process-targeted image and geometry inspection",
+    "reason": "Job-local read-only bridge with two live scenes."
+  },
+  "input_assets": [
+    {
+      "role": "original-source",
+      "path": null,
+      "media_type": "model/gltf-binary",
+      "status": "external",
+      "external_location": ".vol/out/hi3d/gryphon/mesh.glb",
+      "sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+      "byte_size": 60661236
+    }
+  ],
+  "output_assets": [
+    {
+      "role": "native-run-result",
+      "path": null,
+      "media_type": "application/json",
+      "status": "external",
+      "external_location": ".vol/exp28-execution/probe-02/result.json",
+      "sha256": "5682a2f942b805706587119718eb9efdbc6b0de692de3b4b418f3d5a9bfae67f",
+      "byte_size": 1296
+    }
+  ],
+  "timing": {
+    "started_at": "2026-12-04T02:41:42.819609+00:00",
+    "ended_at": "2026-12-04T02:42:12.972436+00:00",
+    "duration_seconds": 30.153
+  },
+  "cost": {
+    "amount": null,
+    "currency": "USD",
+    "basis": "No separate provider charge was captured for this execution.",
+    "estimated": false
+  },
+  "manual_interventions": [],
+  "error": null,
+  "notes": "This inspection qualifies the observed tool and image route on the tested desktop."
+}
