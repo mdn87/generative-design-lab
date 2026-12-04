@@ -58,6 +58,8 @@ python -m http.server 4174 --directory site
 
 ## Start the next experiment
 
+To run a Blender mesh through decimation, fresh replay, independent OrcaSlicer checks and a private visual comparison, use the [Blender mesh workflow](integrations/blender-bridge/README.md).
+
 The original seed experiments are concluded. Use the curriculum and progress report to select the next queued production question. Before generating anything:
 
 1. Add a source layout and target references under the experiment's `assets/` folders.

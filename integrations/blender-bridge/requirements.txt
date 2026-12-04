@@ -1,0 +1,8 @@
+# Coordinator environment. Blender supplies its own Python and NumPy.
+mcp>=1.27,<2
+Pillow>=10.1,<13
+numpy>=1.26,<3
+scipy>=1.11,<2
+trimesh>=4.4,<6
+networkx>=3,<4
+playwright>=1.42,<2

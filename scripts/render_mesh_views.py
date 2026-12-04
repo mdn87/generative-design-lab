@@ -4,11 +4,11 @@ Every arm's output and the ground-truth STL go through the same camera, lights, 
 material fallback, so the contact sheets compare models rather than render setups.
 
     "C:/Program Files/Blender Foundation/Blender 4.4/blender.exe" -b -P scripts/render_mesh_views.py -- \
-        <mesh> <out_prefix> [--views front,quarter,side,back] [--size 768] [--up Y|-Y|Z|auto] [--yaw deg|auto] [--matte]
+        <mesh> <out_prefix> [--views front,quarter,side,back] [--size 768] [--up Y|-Y|Z|auto] [--yaw deg|auto] [--framing-mm size] [--matte]
 
 Writes <out_prefix>-<view>.png per view (transparent background). Textured GLBs render with their
 own materials; STL/OBJ without materials (and --matte) get the same neutral matte as the inputs.
-Objects are centered and scaled so the longest bbox axis is 1. Up axis: GLB is Y-up by spec
+Objects are centered and scaled to the optional shared framing size or their own longest axis. Up axis: GLB is Y-up by spec
 (Blender's importer converts it); STL has no convention, so the Hero Forge STLs use --up Y.
 """
 import bpy, sys, math, os
@@ -87,7 +87,10 @@ lo, hi = bbox(obj)
 longest = max(hi - lo)
 center = (lo + hi) / 2
 obj.data.transform(Matrix.Translation(-center))
-obj.data.transform(Matrix.Scale(1.0 / longest, 4))
+framing = float(opts.get("--framing-mm", longest))
+if not math.isfinite(framing) or framing <= 0:
+    raise ValueError("View framing must have a positive finite size")
+obj.data.transform(Matrix.Scale(1.0 / framing, 4))
 obj.data.update()
 obj.matrix_world = Matrix.Identity(4)
 bpy.context.view_layer.update()

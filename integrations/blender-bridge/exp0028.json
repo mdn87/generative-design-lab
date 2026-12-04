@@ -1,0 +1,25 @@
+{
+  "name": "EXP-0028 Windows desktop",
+  "bridge_revision": "3e0b2b330babf77eef2296ee7cc1163be5b2ca4a",
+  "libraries": {"orca": "OrcaSlicer.dll", "bridge": "bmcp_bridge.dll"},
+  "sha256": {
+    "blender": "6c243e1b6a07031750688e441627d27ce7327a05326292add8a79142fcf7e1f3",
+    "orca": "868d1df892d29a48927364eee905413fb4ff482998b23a5c140ff975421c4c14",
+    "orca_library": "702733aaeaf9479b61d585f972bc605f702e3f7fdc00d24f832104428d93eccc",
+    "bridge": "a4f538273e4ae02abfa161e7db1dc1ddb24be47954a3058dd0012712753052d5",
+    "bridge_library": "07429026c4835e38d0873a59d5a5d5c7747c4097dbf41ea7d174fcbe4027dfe5"
+  },
+  "profiles": {
+    "vendor": "Elegoo",
+    "machine": "Elegoo Neptune 4 (0.4 nozzle)",
+    "process": "0.20mm Standard @Elegoo Neptune4 (0.4 nozzle)",
+    "filament": "Generic PLA @Elegoo"
+  },
+  "profile_files": {
+    "machine.json": "b8036fab76ed8b64b503ff05539fa7a8ed8a0551a84acb65c8363f8b9574760d",
+    "process.json": "3f1eab5da600af00149257c006122ed68ff832ebcf0b3b7d718ae3051b0858f9",
+    "filament.json": "d8b61432d4db193cc77ef284ded2a60a58744a4f68d05ded6da8d2b454c71571"
+  },
+  "effective_profile": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+  "cube_layers": 100
+}

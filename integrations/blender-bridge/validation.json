@@ -1,0 +1,318 @@
+{
+  "record_type": "blender_workflow_validation",
+  "schema_version": 1,
+  "recorded_at": "2026-12-04T04:50:34.850289+00:00",
+  "private_store": ".vol/blender-workflow-delivery",
+  "planning": "experiments/EXP-0028-blender-bridge-gryphon/planning-evidence.json",
+  "workstation": "Windows desktop, Blender 4.4.3 and OrcaSlicer 2.3.2-rc with the EXP-0028 configuration.",
+  "comparison_conditions": "Sequential arms in each pair. The example mesh was also used for separate workstation checks. Elapsed times include setup, rendering, QA, replay and slicing.",
+  "pairs": {
+    "gryphon_direct": {
+      "private_packet": "gryphon-01",
+      "manifest_sha256": "bfd1a340a6c365e074f80872346fa741a855ea7d24a512f2d294d429fb18786b",
+      "source_sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+      "effective_profile_sha256": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+      "parameters": {
+        "size_mm": 55.3,
+        "triangles": 100000,
+        "layer_mm": 10,
+        "render_size": 580,
+        "yaw": 180,
+        "tolerances": {
+          "size_mm": 0.1,
+          "triangle_fraction": 0.05
+        }
+      },
+      "runs": [
+        {
+          "run_manifest_sha256": "ec27644874ad87e94020fb480e08f50e21b49e25982c0ba6d2bf2d12bdd2f166",
+          "input_triangles": 2000000,
+          "output_triangles": 99999,
+          "dimensions_mm": [
+            42.341164,
+            55.299999,
+            40.315527
+          ],
+          "geometry_sha256": "688a34d402407ba85a7f14dbb7bc7d5603761b8e4a52fa408f16ae7b748e409a",
+          "fresh_replay": true,
+          "model_extrusion_layers": 201,
+          "layer_z_mm": 10.0,
+          "layer_moves": 354,
+          "watertight": false,
+          "connected_components": 1,
+          "elapsed_seconds": 104.252,
+          "edit_seconds": 37.739,
+          "arm": "1-recipe",
+          "method": "recipe"
+        },
+        {
+          "run_manifest_sha256": "ce20bed8e8818beedfe4170f73c21c14060b0c8b4d1880eccccc09d586772ba6",
+          "input_triangles": 2000000,
+          "output_triangles": 99999,
+          "dimensions_mm": [
+            42.341164,
+            55.299999,
+            40.315527
+          ],
+          "geometry_sha256": "688a34d402407ba85a7f14dbb7bc7d5603761b8e4a52fa408f16ae7b748e409a",
+          "fresh_replay": true,
+          "model_extrusion_layers": 201,
+          "layer_z_mm": 10.0,
+          "layer_moves": 351,
+          "watertight": false,
+          "connected_components": 1,
+          "elapsed_seconds": 95.3,
+          "edit_seconds": 37.983,
+          "arm": "1-bridge",
+          "method": "bridge"
+        }
+      ],
+      "offline_html_sha256": "b4495922b3114b0000eb258e4654fb1949d5f94b89e283db5f63cf423e07bc6b",
+      "offline_views_checked": 10,
+      "external_browser_requests": 0
+    },
+    "fluted_column_agent": {
+      "private_packet": "column-agent-03",
+      "manifest_sha256": "562e5e2af616daee0a629755113542d7ad31b12644a361b2b9ffbf5631a09c67",
+      "source_sha256": "a86a2e152cf081c7697423915c1b4222ceb6915b155f9c32facd70201d07c786",
+      "effective_profile_sha256": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+      "parameters": {
+        "size_mm": 36.0,
+        "triangles": 1200,
+        "layer_mm": 10,
+        "render_size": 384,
+        "yaw": 180,
+        "tolerances": {
+          "size_mm": 0.1,
+          "triangle_fraction": 0.05
+        },
+        "driver": "agent",
+        "model": "gpt-5.6-sol"
+      },
+      "runs": [
+        {
+          "run_manifest_sha256": "53c16d6ccccb9a2c2501e2ff1028081d76926ba4fe1e136dd6448a0514882ad8",
+          "input_triangles": 4032,
+          "output_triangles": 1200,
+          "dimensions_mm": [
+            35.999998,
+            26.068586,
+            31.113157
+          ],
+          "geometry_sha256": "5b6c3132d2f19f68ac613c5c0e9dfc8a2f8506bd30da87a0150cd4439d78fbd8",
+          "fresh_replay": true,
+          "model_extrusion_layers": 156,
+          "layer_z_mm": 10.0,
+          "layer_moves": 303,
+          "watertight": true,
+          "connected_components": 1,
+          "elapsed_seconds": 30.149,
+          "edit_seconds": 20.087,
+          "arm": "1-recipe",
+          "method": "recipe"
+        },
+        {
+          "run_manifest_sha256": "4c1c5943a2dd1f68ae19736dffce4ae6986eaf1f3b0f9aff284376b30f676e38",
+          "input_triangles": 4032,
+          "output_triangles": 1200,
+          "dimensions_mm": [
+            35.999998,
+            26.068586,
+            31.113157
+          ],
+          "geometry_sha256": "5b6c3132d2f19f68ac613c5c0e9dfc8a2f8506bd30da87a0150cd4439d78fbd8",
+          "fresh_replay": true,
+          "model_extrusion_layers": 156,
+          "layer_z_mm": 10.0,
+          "layer_moves": 303,
+          "watertight": true,
+          "connected_components": 1,
+          "elapsed_seconds": 46.196,
+          "edit_seconds": 37.397,
+          "arm": "1-bridge",
+          "method": "bridge"
+        },
+        {
+          "run_manifest_sha256": "4448ccebef992597dca5481e1f8073ce901446cee25a2d7bd414e4e4165dc27f",
+          "input_triangles": 4032,
+          "output_triangles": 1200,
+          "dimensions_mm": [
+            35.999998,
+            26.068586,
+            31.113157
+          ],
+          "geometry_sha256": "5b6c3132d2f19f68ac613c5c0e9dfc8a2f8506bd30da87a0150cd4439d78fbd8",
+          "fresh_replay": true,
+          "model_extrusion_layers": 156,
+          "layer_z_mm": 10.0,
+          "layer_moves": 303,
+          "watertight": true,
+          "connected_components": 1,
+          "elapsed_seconds": 38.721,
+          "edit_seconds": 28.958,
+          "arm": "2-bridge",
+          "method": "bridge"
+        },
+        {
+          "run_manifest_sha256": "f657727418710748f26e74eac5dda89f7fe8a4294be1b91bd64864a3a5fca17a",
+          "input_triangles": 4032,
+          "output_triangles": 1200,
+          "dimensions_mm": [
+            35.999998,
+            26.068586,
+            31.113157
+          ],
+          "geometry_sha256": "5b6c3132d2f19f68ac613c5c0e9dfc8a2f8506bd30da87a0150cd4439d78fbd8",
+          "fresh_replay": true,
+          "model_extrusion_layers": 156,
+          "layer_z_mm": 10.0,
+          "layer_moves": 303,
+          "watertight": true,
+          "connected_components": 1,
+          "elapsed_seconds": 29.245,
+          "edit_seconds": 19.599,
+          "arm": "2-recipe",
+          "method": "recipe"
+        }
+      ],
+      "offline_html_sha256": "a1a014df8907d43ef9288a148a424b06bc09e5fa47877e1f99e9b87bebf47bf4",
+      "offline_views_checked": 10,
+      "external_browser_requests": 0
+    },
+    "gryphon_agent": {
+      "private_packet": "gryphon-agent-01",
+      "manifest_sha256": "afd9e2a541edfb54788a133fd71e65e8456e60a12dc55f3a599a2bed943d263a",
+      "source_sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+      "effective_profile_sha256": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+      "parameters": {
+        "size_mm": 55.3,
+        "triangles": 100000,
+        "layer_mm": 10,
+        "render_size": 580,
+        "yaw": 180,
+        "tolerances": {
+          "size_mm": 0.1,
+          "triangle_fraction": 0.05
+        },
+        "driver": "agent",
+        "model": "gpt-5.6-sol"
+      },
+      "runs": [
+        {
+          "run_manifest_sha256": "61a9360cc0f685b7ab2804e37524e9b68cafa4824d2fdde5aacf33ec7704b9b5",
+          "input_triangles": 2000000,
+          "output_triangles": 99999,
+          "dimensions_mm": [
+            42.341164,
+            55.299999,
+            40.315527
+          ],
+          "geometry_sha256": "688a34d402407ba85a7f14dbb7bc7d5603761b8e4a52fa408f16ae7b748e409a",
+          "fresh_replay": true,
+          "model_extrusion_layers": 201,
+          "layer_z_mm": 10.0,
+          "layer_moves": 351,
+          "watertight": false,
+          "connected_components": 1,
+          "elapsed_seconds": 119.028,
+          "edit_seconds": 57.988,
+          "arm": "1-recipe",
+          "method": "recipe"
+        },
+        {
+          "run_manifest_sha256": "a8c9efa639c8d4bb4eed6d7668262c0a2d3ea86d9f0b40c57b14785233cdf24c",
+          "input_triangles": 2000000,
+          "output_triangles": 99999,
+          "dimensions_mm": [
+            42.341164,
+            55.299999,
+            40.315527
+          ],
+          "geometry_sha256": "688a34d402407ba85a7f14dbb7bc7d5603761b8e4a52fa408f16ae7b748e409a",
+          "fresh_replay": true,
+          "model_extrusion_layers": 201,
+          "layer_z_mm": 10.0,
+          "layer_moves": 351,
+          "watertight": false,
+          "connected_components": 1,
+          "elapsed_seconds": 133.814,
+          "edit_seconds": 76.112,
+          "arm": "1-bridge",
+          "method": "bridge"
+        }
+      ],
+      "offline_html_sha256": "05cf161234c208c444d83f14c006dbc5c05d003a5b1adb8fbfdbbd15a6a4e3d7",
+      "offline_views_checked": 10,
+      "external_browser_requests": 0
+    }
+  },
+  "station_checks": {
+    "qualify": {
+      "private_packet": "column-inspection-03",
+      "manifest_sha256": "ff327ee78da28ebc9e68e0bd4f934de9dbc77cbfad1419a5d8309ad5f84786dd",
+      "checks": {
+        "distinct_sessions": true,
+        "identity_and_mesh": true,
+        "bounds": true,
+        "visual_witness": true,
+        "images_delivered": true,
+        "target_unchanged": true,
+        "decoy_unchanged": true,
+        "source_unchanged": true
+      }
+    },
+    "recover": {
+      "private_packet": "column-recovery-02",
+      "manifest_sha256": "72fc3df09f602a515dc36a3e82f9bead67cbc262e42d92f12100e9eeef264391",
+      "checks": {
+        "distinct_sessions": true,
+        "refusal_observed": true,
+        "earlier_edit_retained": true,
+        "checkpoint_restored": true,
+        "external_export_retained": true,
+        "decoy_unchanged": true,
+        "source_unchanged": true,
+        "recipe_refusal": true,
+        "recipe_earlier_edit_retained": true,
+        "recipe_checkpoint_restored": true,
+        "recipe_external_export_retained": true,
+        "matched_export": true
+      }
+    }
+  },
+  "failed_attempts": [
+    {
+      "private_packet": "column-inspection-01",
+      "manifest_sha256": "f9ce581d23a1558f182003467195bba08850b2be59699e98d8232b385bcd1dfd",
+      "reason": "The model reported the correct witness under different field names. The strict scorer rejected the answer."
+    },
+    {
+      "private_packet": "column-inspection-02",
+      "manifest_sha256": "c20ba61f6f563995e489771241b783550af5f9486cb862dccace15011399762a",
+      "reason": "The model put the correct XYZ bounds in the object field. Six explicit numeric fields resolved the response contract."
+    },
+    {
+      "private_packet": "column-agent-01",
+      "manifest_sha256": "63d5939f50f199439295a2be04588830279742525673cde1b708d180aed927f5",
+      "reason": "Blender stalled when started inside the model tool process. The coordinator stopped that job-owned process, and now runs long native calls outside the agent transport."
+    },
+    {
+      "private_packet": "column-agent-02",
+      "manifest_sha256": "b17f195ab754a42c1579bb9812fcdbd679c2b51ba0cd389f24ba4dcafb9df46c",
+      "reason": "The native scene receipt appended an unsaved-changes indicator after a successful edit. The path guard now recognises the displayed marker and still requires the assigned file."
+    }
+  ],
+  "reference_check": {
+    "input": "Retained EXP-0028 first scripted STL and G-code",
+    "triangles": 99999,
+    "geometry_sha256": "688a34d402407ba85a7f14dbb7bc7d5603761b8e4a52fa408f16ae7b748e409a",
+    "model_extrusion_layers": 201,
+    "positive_model_moves": 115604,
+    "layer_10mm_moves": 359
+  },
+  "limitations": [
+    "The gryphon has one connected component and failed the watertightness check. OrcaSlicer warned about floating regions.",
+    "The recovery fault was a refusal before the failing operation mutated the scene. Automatic rollback after a partial mutation remains unmeasured.",
+    "No physical print or new human review was performed. These operational runs do not set a lab verdict."
+  ]
+}
