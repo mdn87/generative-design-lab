@@ -1,0 +1,23 @@
+{
+  "record_type": "fit_specimen",
+  "schema_version": "1.0.0",
+  "id": "FIT-0001",
+  "title": "Square peg-and-socket slip-fit coupon",
+  "origin": "project-authored",
+  "license": "Repository LICENSE; parametric geometry written for this lab, no external model or image input",
+  "third_party_inputs": [],
+  "generator": "scripts/design_review.py (build_coupon)",
+  "units": "mm",
+  "socket": {"outer_mm": 24.0, "thickness_mm": 6.0},
+  "peg": {"nominal_mm": 10.0, "height_mm": 10.0},
+  "layout_gap_mm": 6.0, "min_wall_mm": 1.2, "build_volume_mm": [180.0, 180.0, 180.0], "tolerance_mm": 0.001,
+  "variants": {
+    "conventional": {"clearance_per_side_mm": 0.2, "rationale": "Common FDM slip-fit allowance used as the baseline."},
+    "candidate": {"clearance_per_side_mm": 0.15, "rationale": "Single declared variable: a tighter per-side clearance."}
+  },
+  "physical_limits": [
+    "Digital checks measure the mesh, not a printed part. Printer, nozzle, material, slicer and first layer move real clearance by more than the 0.05 mm difference between variants.",
+    "Physical fit, print quality and taste require a printed coupon and a human; this record never sets a verdict."
+  ],
+  "human_verdict": null
+}

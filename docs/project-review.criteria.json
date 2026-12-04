@@ -1,0 +1,22 @@
+{
+  "project": "generative-design-lab",
+  "change": "fit-and-contour",
+  "criteria": [
+    {"id": "exp0010-input-hashes", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "exp0010-registered-replay", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "exp0010-originals-read-only", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "exp0010-evidence-preserved", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "fit-specimen-rights", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "bm0002-rights-restriction", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "lab-human-verdict-null", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "fit-conventional-geometry", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "fit-candidate-geometry", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "fit-printable-mesh", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "fit-mesh-qa-crosscheck", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "fit-runtime-cost-provenance", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "fit-reproducibility", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "fit-safe-export-rollback", "kind": "software", "owner": "lab-maintainer", "access": "project_restricted"},
+    {"id": "fit-physical-fit", "kind": "human", "owner": "operator", "access": "project_restricted", "requires": ["fit-conventional-geometry", "fit-candidate-geometry", "fit-printable-mesh"]},
+    {"id": "fit-print-quality-and-taste", "kind": "human", "owner": "operator", "access": "project_restricted", "requires": ["fit-specimen-rights", "fit-printable-mesh"]}
+  ]
+}
