@@ -1,0 +1,189 @@
+{
+  "scope": "Planning and review-format calibration for EXP-0028. No bridge, performance or physical-print results.",
+  "source": {
+    "repository": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "commit": "3e0b2b330babf77eef2296ee7cc1163be5b2ca4a"
+  },
+  "lab_baseline_commit": "08a4c29b7b26f7ee89cf85f8032a90893ab0984c",
+  "manual_l1": {
+    "pull_request": "https://github.com/mdn87/aeta/pull/27",
+    "reviewed_head": "2f967fc18bf1599bfb4e580750aa742c916a3dbc"
+  },
+  "native_aeta": {
+    "operation": "aeta run",
+    "context_mode": "direct",
+    "fixture_atlas": false,
+    "framework_revision_observed_before_intake": "5e9715bb8afa554dc2f274088ef71dfe3d5964aa",
+    "private_run_root": ".vol/exp28-blender-plan/aeta",
+    "reason_for_second_intake": "The first packet omitted the central transaction, session and image implementations. The second added pinned extracts and the actual lab brief without changing target or approval state.",
+    "runs": [
+      {
+        "run_id": "2026-12-03-204438",
+        "created_at": "2026-12-04T01:44:38Z",
+        "backend": "claude",
+        "input_kind": "repo",
+        "input_packet_sha256": "a25326d92217344826d13504766f065af9cd8c18842bd7a29245723fa4cd23d6",
+        "opportunity": "narrow",
+        "opportunity_confidence": 0.72,
+        "accepted_units": [
+          "Typed inspection tool surface",
+          "Read-only and exec gating"
+        ],
+        "target": "needs-operator",
+        "target_confidence": 0.5,
+        "target_rationale": "Target appraisal confidence is below the continuation threshold (0.7).",
+        "target_modules": [],
+        "status": "appraisal-stopped",
+        "dispatchable_prompt_present": false,
+        "dispatch": null,
+        "native_file_sha256": {
+          "meta.json": "f73e09c6a0c5337b994c35fe8a51a6b7d403c01139b8094bdf1327b0e3b39fb3",
+          "analysis/source-appraisal.json": "b4ceda7f6cbea1aaf14f543a8b5eca77740bed3be745ae70060aa17f70a02b38",
+          "analysis/opportunity-appraisal.json": "9fc62af7c0ac463ddd100adddae0bf43e0d6df58f2b1a7bcf5d25ac630f0cac9",
+          "analysis/target-appraisal.json": "5ae80eca793c213de11a3e426ce223d68ad926fe5c14e893a61a1535377276de",
+          "intake/routing.json": "bb0662b80ffa0c2290be24b52f55b412de3eaa0af83323820eb0979ae5d6aaa3",
+          "input/submitted.txt": "c413834474102c89ebfe8f528d49db5fde2acbf90d96b3f0b719edc3afccce61"
+        }
+      },
+      {
+        "run_id": "2026-12-03-205002",
+        "created_at": "2026-12-04T01:50:02Z",
+        "backend": "claude",
+        "input_kind": "repo",
+        "input_packet_sha256": "b0f052f188f23d0719905b2a3f3cc338081bef07cf4a26120e497ef922863095",
+        "opportunity": "narrow",
+        "opportunity_confidence": 0.72,
+        "accepted_units": [
+          "Transactional edit receipts",
+          "Explicit Blender process targeting",
+          "Labelled multi-angle visual feedback"
+        ],
+        "target": "needs-operator",
+        "target_confidence": 0.5,
+        "target_rationale": "Target appraisal confidence is below the continuation threshold (0.7).",
+        "target_modules": [],
+        "status": "appraisal-stopped",
+        "dispatchable_prompt_present": false,
+        "dispatch": null,
+        "native_file_sha256": {
+          "meta.json": "c3fc89e7b0198c09c921ad84f016c722cc8b41a71d4acd19217b266291f2170e",
+          "analysis/source-appraisal.json": "42ceeaeede018d3d6d69b1c3c4be955e2d641005d1fb3df3a1c21b9239a94128",
+          "analysis/opportunity-appraisal.json": "df4cae7e82c2ba36575192fb39e940b28d38b0c32b013a76af3f242825d25ee9",
+          "analysis/target-appraisal.json": "3c4e7a1fdb214e2d736cde387173dd7f8928392488451ce0f0b842033fb09b5d",
+          "intake/routing.json": "cc60778f751a04a4be1775039474973d35aa5ccca6f974134de6b59e4d364126",
+          "input/submitted.txt": "fb10dae30a07c3ff2c8d730c01de6497075295c7dd90a7394b8f65b57969d3b5"
+        }
+      }
+    ]
+  },
+  "autowork_roundtable": {
+    "workflow": "roundtable.three-amigos",
+    "status": "completed",
+    "session_status": "converged",
+    "controller_revision": "7a779e885a0bc7120d5a195432af447a10b00206",
+    "catalog_revision": "6936d2966130f1e398ad48745310fe7c384e38abbe74979b54ff82a70faca527",
+    "controller_selection": "The default installation reported unreviewed contract drift. The matched installed v2 controller qualified the workflow using its unmodified catalog.",
+    "authority": {
+      "participants": 4,
+      "write": false,
+      "remote": false,
+      "metered": false
+    },
+    "provider_cli_version": "0.164.0",
+    "participant_roles": [
+      "facilitator",
+      "product",
+      "implementer",
+      "tester"
+    ],
+    "models": [
+      "gpt-5.6-luna"
+    ],
+    "verified_completed_turns": 5,
+    "brief_sha256": "62f6ea18ada2e32f5b556158678a91d28bc88c05377215f1157fb672c0ed6037",
+    "workflow_receipt_sha256": "da2077079d832a4007cd920e262e51651cbc523471447eb75852e6e3f1b65fba",
+    "session_sha256": "d3ae18de3ad9f4d8f48b3d29c3991d96f2c9d65f674c053d8d96cd258423e355",
+    "participant_result_sha256": [
+      "c90bc6a0472b4d3d201c355f993273f1e17eac8f883bdfa86feeb0252ef0eef0",
+      "1a132081d8d723be110b84b6b524f0635ec5e98df22f7987451d5e9f9ce3670c",
+      "129f3fe8ef705e42441cb76bd43e791942fbe5a9fc732097835acc1f1e62b888",
+      "e2cff712c13527fc876efdf6f496b8cea303c0de1a2003aa37d2ec0bb6ea5251",
+      "76d3cae6b75a9127fc5cabdf5c57af1abf1a04810a43de07756082509384168b"
+    ],
+    "prior_attempts": [
+      {
+        "workflow_status": "held",
+        "observation": "The CLI held the request at its one-participant limit.",
+        "workflow_receipt_sha256": "6222235e0d8643b7b4df864ce09cbf07bd06d708a1e6addc6aa8974abc76ce4b"
+      },
+      {
+        "workflow_status": "failed",
+        "observation": "The session header rejected a multiline topic before dispatch.",
+        "workflow_receipt_sha256": "1301630a7996df96ce9c408fa6cf6bc33d957e7863c3e067207ec12dc6a551ad"
+      },
+      {
+        "workflow_status": "failed",
+        "observation": "Provider preflight rejected an unqualified CLI version before releasing the task.",
+        "workflow_receipt_sha256": "2487039a242ef3860581d322c58854353dbb0381285fb718c7035bac7f6030fd"
+      },
+      {
+        "workflow_status": "failed",
+        "observation": "Two turns completed. The next participant transport failed while encoding the Windows input.",
+        "workflow_receipt_sha256": "3738576d67257f3c13ed9789299fd883ecb8f2a1ed5c218fe0c40471d5d90f86"
+      }
+    ],
+    "applied_findings": [
+      "Freeze comparable tools, budgets, evidence and timing boundaries before either arm. Keep unequal access distinct from different observed retries.",
+      "Verify target and decoy identity, actual pixels, independent replay and file-level recovery. Failed or ambiguous hard gates support no winner.",
+      "Separate blind visual preference from adoption. Seal the ballot before mapping, timing or receipts are revealed and reverse a worthwhile pair."
+    ]
+  },
+  "local_baseline_preflight": {
+    "mesh_sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+    "mesh_bytes": 60661236,
+    "matched_exp0019_binaries_sha256": {
+      "blender_exe": "6c243e1b6a07031750688e441627d27ce7327a05326292add8a79142fcf7e1f3",
+      "orca_exe": "868d1df892d29a48927364eee905413fb4ff482998b23a5c140ff975421c4c14",
+      "orca_dll": "702733aaeaf9479b61d585f972bc605f702e3f7fdc00d24f832104428d93eccc"
+    },
+    "blender_version": "4.4.3",
+    "orca_version": "2.3.2-rc",
+    "profile_file_sha256": {
+      "filament.json": "d8b61432d4db193cc77ef284ded2a60a58744a4f68d05ded6da8d2b454c71571",
+      "machine.json": "b8036fab76ed8b64b503ff05539fa7a8ed8a0551a84acb65c8363f8b9574760d",
+      "process.json": "3f1eab5da600af00149257c006122ed68ff832ebcf0b3b7d718ae3051b0858f9"
+    },
+    "historical_effective_profile_sha256": "0467dd5707dade687f388566cd666a157e7250e144239bdcaf89af87e4a6b8ca",
+    "prior_private_helper_sha256": {
+      "blind_qa.py": "3e2cbf698b44a02c1a0d7a7c3cc9cb39a3f1e729a1fcc640bc5d543e1432131c",
+      "gcode_check.py": "cc3dbb0b2682cbf7af56329959a8d9aeea18572f7d2a3a3551cd569bce680332",
+      "make_preview.py": "21b950a71d744b5ed8ae520914d23e7985fa5ad1e185e44d10956e577d209d1e",
+      "preview-template.html": "22e71631d32fe6880172a1b4407874755a479579c6276d6bbdc627a4816cb691"
+    }
+  },
+  "review_format_calibration": {
+    "private_result_sha256": "5794a43b2978b57ba299ac0d3401393eebb3e4ba8a064d6f6c30137c0d7a298a",
+    "utp_source_revision": "b8bd851174587205af96c8add809adfa68ff3ebe",
+    "utp_checks": {
+      "synthetic_distinct_pngs": {
+        "exit": 0,
+        "response": "No problems found."
+      },
+      "synthetic_identical_pngs": {
+        "exit": 20,
+        "response": "S31-blind-candidates: the two candidate previews are identical"
+      }
+    },
+    "desktop_source": "Prior EXP-0019 pair 02 review, opened in Edge offline.",
+    "desktop_html_sha256": "e3e6b194e43a0bc74ac3e5aee7710083a7cb1e8c82636ed88503aa8c559da95c",
+    "views_decoded_on_both_sides": [
+      "quarter",
+      "front",
+      "side",
+      "back",
+      "layer"
+    ],
+    "page_errors": [],
+    "human_ballot": null
+  }
+}
