@@ -7,9 +7,6 @@ import unittest
 from html.parser import HTMLParser
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from threading import Thread
-from urllib.error import HTTPError
-from urllib.request import Request, urlopen
 
 HARNESS = next((Path(__file__).resolve().parents[1] / "experiments").glob("EXP-0025-*/harness"))
 sys.path.insert(0, str(HARNESS))
@@ -245,7 +242,7 @@ class BlindReviewTest(unittest.TestCase):
             subprocess.run(["git", "-C", str(repo), *args], check=True, capture_output=True)
         return str(repo), subprocess.run(["git", "-C", str(repo), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
 
-    def test_practice_ballot_stays_blind_until_saved_and_then_is_sealed(self):
+    def test_practice_package_keeps_identities_private_and_both_previews_work(self):
         with TemporaryDirectory() as folder:
             root = Path(folder)
             tasks = [{"id": t["id"], "prompt": t["prompt"]} for t in bundle.REVIEW_TASKS]
@@ -261,62 +258,25 @@ class BlindReviewTest(unittest.TestCase):
             for secret in ("torc", "TORC", "ordinary", "987654321", "tlaneaa", str(root / "kits"), "[redacted]"):
                 self.assertNotIn(secret, served)
             self.assertIn("project record", (public / "B/kit/index.html").read_text(encoding="utf-8"))
-            server = review.make_server(public, Path(out["private"]))
-            thread = Thread(target=server.serve_forever, daemon=True)
-            thread.start()
-            url = f"http://127.0.0.1:{server.server_port}"
-            def get(path):
-                with urlopen(url + path, timeout=5) as response:
-                    return response.read()
-            def post(value, origin=url):
-                req = Request(url + "/vote", data=json.dumps(value).encode(), headers={"Content-Type": "application/json", "Origin": origin})
-                with urlopen(req, timeout=5) as response:
-                    return json.load(response)
-            try:
-                self.assertEqual(json.loads(get("/state")), {"recorded": False})
-                with self.assertRaises(HTTPError) as hidden:
-                    get("/../private/reveal.json")
-                self.assertEqual(hidden.exception.code, 404)
-                hidden.exception.close()
-                manifest = json.loads(get("/manifest.json"))
-                self.assertEqual(sorted(manifest["kits"]), ["A", "B"])
-                previews = []
+            manifest = json.loads((public / "manifest.json").read_bytes())
+            previews = []
 
-                class PreviewParser(HTMLParser):
-                    def handle_starttag(self, tag, attrs):
-                        if tag == "iframe":
-                            previews.append(dict(attrs))
+            class PreviewParser(HTMLParser):
+                def handle_starttag(self, tag, attrs):
+                    if tag == "iframe":
+                        previews.append(dict(attrs))
 
-                PreviewParser().feed(get("/").decode("utf-8"))
-                self.assertEqual([p["title"] for p in previews], [f"Kit {k}" for k in manifest["order"]])
-                for frame, label in zip(previews, manifest["order"]):
-                    entry = manifest["kits"][label]["entry"]
-                    self.assertEqual(frame["src"], entry)
-                    self.assertTrue(get("/" + entry))
-                vote = {"freeze": manifest["freeze"], "tasks": {k: {t["id"]: "pass" for t in tasks} for k in "AB"},
-                        "fitness": {"A": "fit", "B": "fit_with_revisions"}, "preference": "tie", "note": "Both work."}
-                incomplete = dict(vote, tasks={"A": vote["tasks"]["A"]})
-                with self.assertRaises(HTTPError) as bad:
-                    post(incomplete)
-                self.assertEqual(bad.exception.code, 400)
-                bad.exception.close()
-                with self.assertRaises(HTTPError) as foreign:
-                    post(vote, "http://example.invalid")
-                self.assertEqual(foreign.exception.code, 403)
-                foreign.exception.close()
-                self.assertEqual(json.loads(get("/state")), {"recorded": False})
-                state = post(vote)
-                self.assertEqual(state["vote"]["preference"], "tie")
-                self.assertEqual(state["reveal"]["kits"]["B"]["method"], "torc")
-                self.assertEqual(post(vote), state)
-                with self.assertRaises(HTTPError) as conflict:
-                    post(dict(vote, preference="neither"))
-                self.assertEqual(conflict.exception.code, 409)
-                conflict.exception.close()
-            finally:
-                server.shutdown()
-                server.server_close()
-                thread.join(timeout=5)
+            PreviewParser().feed((public / "index.html").read_text(encoding="utf-8"))
+            self.assertEqual([p["title"] for p in previews], [f"Kit {k}" for k in manifest["order"]])
+            for frame, label in zip(previews, manifest["order"]):
+                entry = manifest["kits"][label]["entry"]
+                self.assertEqual(frame["src"], entry)
+                self.assertTrue((public / entry).is_file())
+            vote = {"freeze": manifest["freeze"], "tasks": {k: {t["id"]: "pass" for t in tasks} for k in "AB"},
+                    "fitness": {"A": "fit", "B": "fit_with_revisions"}, "preference": "tie", "note": "Both work."}
+            with self.assertRaises(ValueError):
+                review.checked_vote(dict(vote, tasks={"A": vote["tasks"]["A"]}), manifest)
+            self.assertEqual(review.checked_vote(vote, manifest)["preference"], "tie")
 
     def test_neither_is_a_valid_judgement(self):
         manifest = {"freeze": "f", "tasks": [{"id": "trace"}]}

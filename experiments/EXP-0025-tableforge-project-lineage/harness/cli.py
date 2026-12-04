@@ -5,12 +5,14 @@ import argparse
 import json
 import subprocess
 import sys
-import webbrowser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "scripts"))
+
 from exp25 import common  # noqa: E402
+from utp_ballot import add_options, review as shared_review
 
 
 def show(value) -> None:
@@ -46,19 +48,11 @@ def practice_kits(root: Path) -> dict:
     return kits
 
 
-def serve(public: Path, private: Path, port: int, open_browser: bool) -> None:
+def serve(public, private, args, client=None):
     from exp25 import review
-    server = review.make_server(public, private, port)
-    url = f"http://127.0.0.1:{server.server_port}/"
-    print(url, flush=True)
-    if open_browser:
-        webbrowser.open(url)
-    try:
-        server.serve_forever()
-    except KeyboardInterrupt:
-        pass
-    finally:
-        server.server_close()
+    state = shared_review("kits", public, private, review.checked_vote, once=args.once,
+                          restore=args.restore_ballot, open_browser=not args.no_open, client=client)
+    print(json.dumps(state), flush=True)
 
 
 def main(argv=None) -> int:
@@ -99,13 +93,14 @@ def main(argv=None) -> int:
     s.add_argument("--entry", action="append", required=True, help="LANE=relative/path/to/entry.html")
     s.add_argument("--commit", action="append", help="LANE=commit (default: the lead repository's HEAD)")
     s.add_argument("--replay-entry", action="append", help="LANE=path to a changed-input app in the fresh integrator's committed tree")
-    s = sub.add_parser("review-serve", help="Open the blind desktop review")
+    s = sub.add_parser("review-serve", help="Open the shared UTP review for a frozen package")
     s.add_argument("--dir", type=Path, help="Review folder (default: the latest package)")
-    s.add_argument("--port", type=int, default=0)
+    add_options(s)
     s.add_argument("--no-open", action="store_true")
     sub.add_parser("rehearse", help="Run every operator command in a throwaway root with a stand-in for claude")
-    s = sub.add_parser("review-practice", help="Package two fixture kits and open a practice ballot")
-    s.add_argument("--port", type=int, default=0)
+    s = sub.add_parser("review-practice", help="Package two fixture kits and open a disposable UTP ballot")
+    s.add_argument("--port", type=int, default=0, help=argparse.SUPPRESS)
+    s.set_defaults(once=False, restore_ballot=None)
     s.add_argument("--no-open", action="store_true")
     s.add_argument("--no-serve", action="store_true")
     args = p.parse_args(argv)
@@ -183,7 +178,7 @@ def main(argv=None) -> int:
         show(review.package(out, kits, common.load_json(private / "frozen/private/review-tasks.json")["tasks"], forbidden))
     elif args.cmd == "review-serve":
         folder = args.dir or sorted(p for p in (private / "review").glob("2*") if p.is_dir())[-1]
-        serve(folder / "public", folder / "private", args.port, not args.no_open)
+        serve(folder / "public", folder / "private", args)
     elif args.cmd == "rehearse":
         import tempfile
         from exp25 import rehearsal
@@ -199,7 +194,9 @@ def main(argv=None) -> int:
         result = review.package(base / "review", kits, tasks, forbidden)
         show(result)
         if not args.no_serve:
-            serve(Path(result["public"]), Path(result["private"]), args.port, not args.no_open)
+            from utp_practice import disposable_client
+            with disposable_client() as practice:
+                serve(Path(result["public"]), Path(result["private"]), args, client=practice)
     return 0
 
 

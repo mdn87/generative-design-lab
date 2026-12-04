@@ -17,8 +17,8 @@ Both lead sessions overlapped and used the same model and reasoning setting. Eac
 
 Tuan reconciled 458 provider responses through blind delivery. The saved ballot controls the reveal of the methods and totals. The guided pilot was excluded. Human acceptance has a separate record.
 
-To reopen the local review, run the following command from the lab checkout.
+The four-card film review was answered and sealed. This command checks its private receipt. For a new freeze it opens the shared UTP page and collects all four answers. See the [shared review instructions](../../docs/blind-review.md).
 
 ```sh
-python experiments/EXP-0024-independent-video-workflows/serve_review.py .vol/exp24-independent/review .vol/exp24-independent/control --port 61427
+python experiments/EXP-0024-independent-video-workflows/serve_review.py .vol/exp24-independent/review .vol/exp24-independent/control --once
 ```
