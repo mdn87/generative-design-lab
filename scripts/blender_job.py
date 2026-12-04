@@ -127,6 +127,9 @@ def verified_job(directory, kind="run"):
             raise ValueError(f"Incomplete {kind} checks")
     if kind == "pair" and not {"orders.json","comparison/comparison.json","comparison/index.html"}.issubset(assets):
         raise ValueError("Incomplete pair")
+    if kind == "rollback":
+        from blender_rollback import verify_packet
+        verify_packet(directory,data)
     if kind == "run":
         source = load(directory/"source.json")
         frozen = load(directory/"freeze.json")["configuration"]
