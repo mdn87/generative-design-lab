@@ -26,7 +26,7 @@ For Mica motion, both editors submitted settings before either output was judged
 
 The live ballot records a first-attempt preference and an independent retest selection for each workload. Saving it reveals the methods, failed checks and reconciled totals. The evidence store keeps the ballot with the corresponding review hash.
 
-To reopen the private local review from this checkout, run the following command and use the URL it prints.
+Run the command below to find the sealed ballot. For a new frozen batch it opens a shared UTP review, using the anonymous letters already assigned to each pair. See the [shared review instructions](../../docs/blind-review.md).
 
 ```sh
 python experiments/EXP-0022-remaining-handoff-screen/serve_review.py .vol/exp22-batch/review .vol/exp22-batch/control

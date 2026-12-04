@@ -1,8 +1,4 @@
-"""Package two anonymous kits and serve Matt's blind ballot before any method or cost is revealed.
-
-Adapted from EXP-0024's serve_review.py: the same loopback-only server, origin check, sealed
-first ballot and private reveal kept outside the served folder.
-"""
+"""Package and validate the two anonymous kit submissions for the shared UTP ballot."""
 from __future__ import annotations
 
 import io
@@ -11,14 +7,9 @@ import re
 import secrets
 import subprocess
 import tarfile
-from datetime import datetime, timezone
-from functools import partial
-from hashlib import sha256
 from html import escape
-from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from threading import Lock
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote
 
 PAGE = Path(__file__).resolve().parent / "review.html"
 TASK_RESULTS = ("pass", "fail", "unclear")
@@ -186,77 +177,3 @@ def checked_vote(payload, manifest):
             raise ValueError(f"The {key} text must fit in {limit:,} characters.")
         texts[key] = value.strip()
     return {"tasks": tasks, "fitness": fitness, "preference": preference, **texts}
-
-
-class Handler(SimpleHTTPRequestHandler):
-    def list_directory(self, path):
-        self.send_error(404)
-
-    def log_message(self, *args):
-        pass
-
-    def reply(self, data, status=200):
-        raw = json.dumps(data, ensure_ascii=False).encode()
-        self.send_response(status)
-        self.send_header("Content-Type", "application/json; charset=utf-8")
-        self.send_header("Cache-Control", "no-store")
-        self.send_header("Content-Length", str(len(raw)))
-        self.end_headers()
-        self.wfile.write(raw)
-
-    def state(self):
-        ballot = self.server.private / "human-review.json"
-        if not ballot.exists():
-            return {"recorded": False}
-        vote = read(ballot)
-        if vote["freeze"] != read(Path(self.directory) / "manifest.json")["freeze"]:
-            raise ValueError("The saved ballot belongs to a different review.")
-        return {"recorded": True, "vote": vote["vote"], "reveal": read(self.server.private / "reveal.json")}
-
-    def do_GET(self):
-        if urlsplit(self.path).path == "/state":
-            with self.server.lock:
-                self.reply(self.state())
-            return
-        super().do_GET()
-
-    def do_POST(self):
-        if urlsplit(self.path).path != "/vote":
-            self.send_error(404)
-            return
-        expected = f"127.0.0.1:{self.server.server_port}"
-        if self.headers.get("Host") != expected or self.headers.get("Origin") != "http://" + expected:
-            self.send_error(403)
-            return
-        try:
-            size = int(self.headers.get("Content-Length", 0))
-            if not 0 < size <= 32768 or self.headers.get_content_type() != "application/json":
-                raise ValueError("Expected a small JSON ballot.")
-            manifest = read(Path(self.directory) / "manifest.json")
-            vote = checked_vote(json.loads(self.rfile.read(size)), manifest)
-            with self.server.lock:
-                ballot = self.server.private / "human-review.json"
-                if ballot.exists():
-                    if read(ballot)["vote"] != vote:
-                        self.reply({"error": "The first saved ballot has already been recorded."}, 409)
-                        return
-                else:
-                    value = {"freeze": manifest["freeze"], "reviewer": self.server.reviewer, "vote": vote,
-                             "received_at": datetime.now(timezone.utc).isoformat(), "source": "local blind review"}
-                    raw = (json.dumps(value, indent=2, ensure_ascii=False) + "\n").encode()
-                    pending = ballot.with_name(sha256(raw).hexdigest()[:20] + ".pending")
-                    with pending.open("xb") as f:
-                        f.write(raw)
-                    pending.replace(ballot)
-                self.reply(self.state())
-        except (ValueError, TypeError, KeyError) as exc:
-            self.reply({"error": str(exc)}, 400)
-
-
-def make_server(public: Path, private: Path, port=0, reviewer="Matthew Newman"):
-    public, private = Path(public).resolve(), Path(private).resolve()
-    if private.is_relative_to(public):
-        raise ValueError("The private records must be outside the directory served to the reviewer.")
-    server = ThreadingHTTPServer(("127.0.0.1", port), partial(Handler, directory=str(public)))
-    server.private, server.lock, server.reviewer = private, Lock(), reviewer
-    return server

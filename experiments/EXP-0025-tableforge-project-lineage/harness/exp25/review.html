@@ -39,39 +39,13 @@ pre { white-space: pre-wrap; word-break: break-word; background: var(--bg); padd
 <body>
 <main>
 <h1>Relay artwork review kits</h1>
-<p class="lead">Try the same tasks in both kits. Save your judgment to reveal the methods and token totals.</p>
+<p class="lead">Inspect both kits here. Record your answers on the shared UTP review page.</p>
 <div class="inputs" id="inputs" hidden><label for="package">Compare on</label><select id="package"><option value="entry">Submitted encounters</option><option value="replay_entry">Changed encounters (fresh developer replay)</option></select></div>
 <section class="kits" aria-label="Side-by-side kit comparison"><!-- kit previews --></section>
-<form id="ballot">
-<section><h2>Tasks</h2><table id="tasks"></table></section>
-<section><h2>Fit for the intended use</h2><table id="fitness"></table></section>
-<section><h2>Preference</h2>
-<div id="preference"></div>
-<p><label for="interventions">Help or interventions you needed</label></p><textarea id="interventions" maxlength="2000"></textarea>
-<p><label for="note">Reasons and notes</label></p><textarea id="note" maxlength="4000"></textarea>
-<p><button type="submit">Save ballot</button></p><div class="error" id="error"></div>
-</section>
-</form>
-<section id="sealed" hidden><h2>Methods and token use</h2><pre id="reveal"></pre><details><summary>Your saved ballot</summary><pre id="vote"></pre></details></section>
 </main>
 <script>
-const RESULTS = [["pass", "Pass"], ["fail", "Fail"], ["unclear", "Unclear"]];
-const FITNESS = [["fit", "Fit"], ["fit_with_revisions", "Fit with revisions"], ["not_fit", "Not fit"]];
-const PREFS = [["A", "Prefer A"], ["B", "Prefer B"], ["tie", "Tie"], ["neither", "Neither"]];
-let manifest;
-function radios(name, options) {
-  return options.map(([value, text]) => `<label><input type="radio" name="${name}" value="${value}" required> ${text}</label>`).join("");
-}
-function picked(name) { const el = document.querySelector(`input[name="${name}"]:checked`); return el ? el.value : null; }
-function show(state) {
-  if (!state.recorded) return;
-  document.getElementById("ballot").hidden = true;
-  document.getElementById("sealed").hidden = false;
-  document.getElementById("vote").textContent = JSON.stringify(state.vote, null, 2);
-  document.getElementById("reveal").textContent = state.reveal.summary_text || JSON.stringify(state.reveal, null, 2);
-}
 async function load() {
-  manifest = await (await fetch("manifest.json", {cache: "no-store"})).json();
+  const manifest = await (await fetch("manifest.json")).json();
   if (Object.values(manifest.kits).some(kit => kit.replay_entry)) {
     document.getElementById("inputs").hidden = false;
     document.getElementById("package").addEventListener("change", event => {
@@ -88,26 +62,7 @@ async function load() {
       }
     });
   }
-  document.getElementById("tasks").innerHTML = `<tr><th>Task</th>${manifest.order.map(k => `<th>Kit ${k}</th>`).join("")}</tr>` +
-    manifest.tasks.map(t => `<tr><td>${t.prompt}</td>${manifest.order.map(k => `<td class="choice">${radios(`task-${k}-${t.id}`, RESULTS)}</td>`).join("")}</tr>`).join("");
-  document.getElementById("fitness").innerHTML = manifest.order.map(k => `<tr><td>Kit ${k}</td><td class="choice">${radios(`fit-${k}`, FITNESS)}</td></tr>`).join("");
-  document.getElementById("preference").innerHTML = radios("preference", PREFS);
-  show(await (await fetch("state", {cache: "no-store"})).json());
 }
-document.getElementById("ballot").addEventListener("submit", async event => {
-  event.preventDefault();
-  const tasks = {}, fitness = {};
-  for (const k of ["A", "B"]) {
-    tasks[k] = Object.fromEntries(manifest.tasks.map(t => [t.id, picked(`task-${k}-${t.id}`)]));
-    fitness[k] = picked(`fit-${k}`);
-  }
-  const body = {freeze: manifest.freeze, tasks, fitness, preference: picked("preference"),
-                interventions: document.getElementById("interventions").value, note: document.getElementById("note").value};
-  const response = await fetch("vote", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
-  const data = await response.json();
-  if (!response.ok) { document.getElementById("error").textContent = data.error || "The ballot was not saved."; return; }
-  show(data);
-});
 load();
 </script>
 </body>

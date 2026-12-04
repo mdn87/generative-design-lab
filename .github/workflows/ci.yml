@@ -24,6 +24,25 @@ jobs:
         run: python scripts/validate_repo.py
       - name: Run tests
         run: python -m unittest discover -s tests -v
+      - name: Check out the supported UTP service
+        if: matrix.python-version == '3.12'
+        uses: actions/checkout@v4
+        with:
+          repository: mdn87/utp
+          ref: db996a791213e961b867dcfa7ba0df77fc857eb3
+          path: .test-deps/utp
+          persist-credentials: false
+      - name: Build the disposable review service
+        if: matrix.python-version == '3.12'
+        working-directory: .test-deps/utp
+        run: |
+          npm ci
+          npm run build
+      - name: Exercise all three ballot commands on the protected page
+        if: matrix.python-version == '3.12'
+        env:
+          UTP_LAB_CLI: ${{ github.workspace }}/.test-deps/utp/dist/src/cli/main.js
+        run: python -m unittest discover -s tests -p test_utp_service_ballots.py -v
       - name: Rebuild dashboard index
         run: python scripts/build_index.py
       - name: Verify generated index is committed
