@@ -1,5 +1,7 @@
 # EXP-0028 decision record
 
+**Matt accepted the bridge for a limited pilot.** Use a job-local Blender process for similar edits on disposable scenes, with independent checkpoints and export verification. Matt waived further user testing for this experiment. [Recorded workflow decision](evidence/workflow-decision.json)
+
 Matt judged the two gryphons a **tie** and rated each **4/5**. After the vote, UTP revealed A as the session-targeted Blender bridge and B as the scripted recipe. Matt supplied no written reason. [Recorded ballot](evidence/visual-ballot.json)
 
 ## Desktop measurements
@@ -19,7 +21,7 @@ With two Blender processes open, the agent measured the intended object and iden
 
 Both routes reported the missing modifier, preserved an earlier 1.01× edit, and restored the original geometry from a checkpoint. The exported STL survived and independently reimported with its original hash. The failed call stopped before changing the object, so automatic rollback after a partial edit remains untested. [Recipe receipt](runs/RUN-0028-007/native-receipt.json) · [Bridge receipt](runs/RUN-0028-008/native-receipt.json)
 
-Mesh QA found open surfaces and OrcaSlicer warned about floating regions. The runs ended at digital slicing. Workflow adoption is a separate human decision.
+Mesh QA found open surfaces and OrcaSlicer warned about floating regions. The runs ended at digital slicing.
 
 ## Planning record before execution
 

@@ -1,0 +1,17 @@
+{
+  "question": "Which Blender workflow should the lab carry forward for this kind of gryphon edit?",
+  "card_revision": 1,
+  "answer": {
+    "value": "pilot",
+    "sureness": "leaning",
+    "feedback": "needed_more",
+    "at": "2026-12-04T03:15:50.508Z",
+    "channel": "review-page",
+    "verified": "channel"
+  },
+  "selected_option": "Continue the job-local bridge pilot",
+  "scope": "Use the bridge for similar disposable jobs with checkpoints and independent verification.",
+  "native_answer_sha256": "bc0001fd7b1fa33677d8b3e6d9a9b44947466265ebb20e6f37be23ca09a32ade",
+  "additional_user_testing": "Waived by the experiment owner after this decision.",
+  "confidence_encoding": "UTP recorded the middle of its three sureness choices, leaning. The lab represents this as the midpoint 0.5 on its required 0–1 scale. The reviewer supplied a qualitative rating."
+}

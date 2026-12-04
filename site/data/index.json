@@ -10,8 +10,8 @@
   },
   "summary": {
     "experiments_total": 26,
-    "experiments_concluded": 6,
-    "experiments_positive": 6,
+    "experiments_concluded": 7,
+    "experiments_positive": 7,
     "runs_total": 120,
     "evaluations_total": 127,
     "techniques_total": 1,
@@ -460,7 +460,7 @@
     {
       "id": "EXP-0028",
       "title": "Does a typed Blender bridge improve the gryphon editing workflow?",
-      "status": "evaluating",
+      "status": "concluded",
       "question": "On the same gryphon job, does explicit session selection and structured feedback help an agent inspect or recover an edit, or reduce the time to deliver independently verified slicer output?",
       "capability_ids": [
         "CAP-0011"
@@ -469,8 +469,8 @@
       "benchmark_id": null,
       "run_count": 8,
       "evaluation_count": 10,
-      "verdict": null,
-      "next_action": "Collect Matt's workflow adoption choice after the visual tie and the reverse-order and recovery results.",
+      "verdict": "conditionally_useful",
+      "next_action": "Use the job-local bridge on the next comparable Blender edit with an independent checkpoint and export check.",
       "path": "experiments/EXP-0028-blender-bridge-gryphon"
     }
   ],

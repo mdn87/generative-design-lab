@@ -4,7 +4,7 @@
   "id": "EXP-0028",
   "title": "Does a typed Blender bridge improve the gryphon editing workflow?",
   "slug": "blender-bridge-gryphon",
-  "status": "evaluating",
+  "status": "concluded",
   "owner": "Matthew Newman",
   "created_at": "2026-12-03",
   "updated_at": "2026-12-04",
@@ -173,11 +173,20 @@
       "purpose": "Check repeatability before relying on an apparent practical benefit."
     }
   ],
-  "human_verdict": null,
+  "human_verdict": {
+    "verdict": "conditionally_useful",
+    "decided_by": "Matthew Newman",
+    "decided_at": "2026-12-04",
+    "rationale": "Matt chose to continue the job-local bridge pilot for similar disposable Blender edits and waived further user testing. UTP recorded his confidence as leaning.",
+    "conditions": [
+      "Use a job-local Blender process on a disposable scene with an independent checkpoint and independent verification of the exported mesh."
+    ],
+    "confidence": 0.5
+  },
   "lessons": [],
   "technique_candidates": [],
   "conclusion_file": "experiments/EXP-0028-blender-bridge-gryphon/conclusion.md",
-  "next_action": "Collect Matt's workflow adoption choice after the visual tie and the reverse-order and recovery results.",
+  "next_action": "Use the job-local bridge on the next comparable Blender edit with an independent checkpoint and export check.",
   "tags": [
     "3d",
     "blender",
