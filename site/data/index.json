@@ -5,11 +5,11 @@
     "name": "Generative Design Lab",
     "version": "0.2.1",
     "phase": "manual-discovery",
-    "last_updated": "2026-11-21",
+    "last_updated": "2026-12-03",
     "human_final_authority": true
   },
   "summary": {
-    "experiments_total": 25,
+    "experiments_total": 26,
     "experiments_concluded": 6,
     "experiments_positive": 6,
     "runs_total": 112,
@@ -456,6 +456,22 @@
       "verdict": null,
       "next_action": "All seven planned TableForge comparisons have human feedback and reconciled token totals. A project-wide judgment about equivalent quality remains open. If disputed receipts become a product requirement, specify whether the GM must be able to continue the review.",
       "path": "experiments/EXP-0025-tableforge-project-lineage"
+    },
+    {
+      "id": "EXP-0028",
+      "title": "Does a typed Blender bridge improve the gryphon editing workflow?",
+      "status": "proposed",
+      "question": "On the same gryphon job, does explicit session selection and structured feedback help an agent inspect or recover an edit, or reduce the time to deliver independently verified slicer output?",
+      "capability_ids": [
+        "CAP-0011"
+      ],
+      "style_direction_ids": [],
+      "benchmark_id": null,
+      "run_count": 0,
+      "evaluation_count": 0,
+      "verdict": null,
+      "next_action": "At execution authorization, freeze the desktop manifest and run the PID-bound inspection and blinded pixel probe described in protocol.md.",
+      "path": "experiments/EXP-0028-blender-bridge-gryphon"
     }
   ],
   "capabilities": [

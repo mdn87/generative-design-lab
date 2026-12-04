@@ -26,6 +26,8 @@ Exit condition: stable enough schemas to avoid weekly breaking changes and at le
 
 EXP-0025 follows two independent teams from concept through delivery of the same six-feature TableForge artwork kit. Tuan measures both teams across the project. One team also uses TORC to carry decisions between features. [Product scope, checkpoints and comparison](tableforge-feature-trials.md)
 
+EXP-0028 tests whether a job-local Blender bridge improves inspection, recovery or full workflow time on the frozen EXP-0019 gryphon. The plan uses an independent replay, an offline re-slice and a blinded visual comparison. [Gryphon experiment protocol](../experiments/EXP-0028-blender-bridge-gryphon/protocol.md)
+
 ### Rented-GPU operational layer (in progress)
 
 The rented-NVIDIA 3D/video plan is designed, and the parts that need no GPU are now built so

@@ -1,0 +1,179 @@
+{
+  "record_type": "experiment",
+  "schema_version": "1.1.0",
+  "id": "EXP-0028",
+  "title": "Does a typed Blender bridge improve the gryphon editing workflow?",
+  "slug": "blender-bridge-gryphon",
+  "status": "proposed",
+  "owner": "Matthew Newman",
+  "created_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "question": "On the same gryphon job, does explicit session selection and structured feedback help an agent inspect or recover an edit, or reduce the time to deliver independently verified slicer output?",
+  "design_problem": "Reduce a detailed figure while preserving its proportions and print scale, keeping the original and a neighboring Blender session intact.",
+  "intended_deliverable": "Matched STL, replay, mesh QA, fixed views and offline slice evidence from each arm, a separate recovery comparison, and a blinded human assessment.",
+  "hypothesis": "A process-bound editing session with typed receipts and images may make errors easier to detect or reduce complete job time. Setup and independent verification may absorb any saving.",
+  "baseline": {
+    "type": "previous_best",
+    "description": "Rerun the EXP-0019 Blender recipe workflow on the same desktop and verify the delivered STL and independent re-slice.",
+    "measured": false,
+    "metrics": {
+      "active_time_minutes": null,
+      "elapsed_time_minutes": null,
+      "direct_cost": null,
+      "revision_count": null,
+      "quality_notes": "Prior submissions passed the geometry and digital slicer checks. This experiment needs fresh timings for both arms."
+    },
+    "artifact_refs": [],
+    "notes": "The historical work order, original measurements and matched toolchain hashes are identified in protocol.md and planning-evidence.json."
+  },
+  "constraints": [
+    "Use independent job copies of the frozen private input. Keep native meshes, derived images and mapping keys in the local evidence store.",
+    "Use a job-local bridge and typed operations. Start the inspection stage with --pid, --read-only and --exec off. Keep agent-supplied Python disabled on the bridge during the edit stage.",
+    "End at digital slicer evidence. Preserve failures, partial exports, missing measurements and human feedback as separate records."
+  ],
+  "variables": {
+    "independent": [
+      "The Blender control route available to the acting agent."
+    ],
+    "controlled": [
+      "Mesh, common work order, hardware, Blender and OrcaSlicer builds, effective profile, session topology, model, harness, budget, cameras and independent verifier."
+    ],
+    "dependent": [
+      "Correct job and object selection, delivered image evidence, recovery fidelity, artifact quality, complete elapsed time, retries, interventions and observable agent usage."
+    ]
+  },
+  "success_criteria": [
+    {
+      "id": "C01",
+      "description": "The intended scene receives the request and the model receives the inspection image.",
+      "category": "process",
+      "required_gate": true,
+      "method": "hybrid",
+      "threshold": "Match the target process and scene marker, independently verify source and decoy state, reproduce counts and bounds, and pass the blinded pixel challenge on the actual route.",
+      "evidence_needed": "Launch and connection receipts, enabled tools, target and decoy fingerprints, reference measurements, image and model transcript hashes.",
+      "weight": null
+    },
+    {
+      "id": "C02",
+      "description": "The delivered mesh meets the frozen dimensional and decimation work order.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "automated_metric",
+      "threshold": "Verify the original SHA-256, preserve proportions and orientation, deliver 95,000 to 105,000 STL triangles and a 55.3 ± 0.1 mm longest axis.",
+      "evidence_needed": "Input and STL hashes, recipe or operation log, independent counts and XYZ extents, matched views.",
+      "weight": null
+    },
+    {
+      "id": "C03",
+      "description": "A fresh Blender process reproduces the delivered triangle geometry.",
+      "category": "repeatability",
+      "required_gate": true,
+      "method": "automated_metric",
+      "threshold": "The replayed STL matches its own submission's order-independent canonical triangle digest at 0.001 mm.",
+      "evidence_needed": "Fresh process receipt, recipe or typed replay, both raw file and canonical geometry hashes.",
+      "weight": null
+    },
+    {
+      "id": "C04",
+      "description": "The submitted slice and independent re-slice contain model extrusion.",
+      "category": "geometry",
+      "required_gate": true,
+      "method": "automated_metric",
+      "threshold": "Match the frozen effective profile and confirm positive model extrusion on at least two distinct layers in each G-code file.",
+      "evidence_needed": "Profile digest, exit status, warnings and repair evidence, both G-code hashes and independent layer counts.",
+      "weight": null
+    },
+    {
+      "id": "C05",
+      "description": "The separate recovery exercise identifies and restores the actual changed state.",
+      "category": "process",
+      "required_gate": false,
+      "method": "hybrid",
+      "threshold": "Credit recovery only with a verified post-mutation failure and independently matching restored geometry, scene state and artifact inventory. Score checkpoint recovery separately from automatic rollback.",
+      "evidence_needed": "Checkpoint hash, edit receipt, pre/failure/restored measurements, file inventory and any intervention.",
+      "weight": null
+    },
+    {
+      "id": "C06",
+      "description": "The route provides a practical benefit with comparable finished work.",
+      "category": "cost_latency",
+      "required_gate": false,
+      "method": "measured",
+      "threshold": "For a timing claim both counterbalanced pairs must pass and each must save at least 15% and 30 seconds of full job time. A repeatable inspection or recovery advantage is a separate basis for a decision.",
+      "evidence_needed": "Paired timing boundaries, setup breakdown, attempts, errors, turns, intervention ledger and maintenance cost.",
+      "weight": null
+    },
+    {
+      "id": "C07",
+      "description": "The human assesses artifact quality before methods are revealed.",
+      "category": "intent_match",
+      "required_gate": false,
+      "method": "human_review",
+      "threshold": "Capture the blind preference, tie, neither, or skip and the evidence it applies to before revealing the mapping. Record the later adoption decision separately.",
+      "evidence_needed": "Frozen comparison manifest, saved ballot and rationale, dated reveal and optional adoption verdict.",
+      "weight": null
+    }
+  ],
+  "linked_capability_ids": [
+    "CAP-0011"
+  ],
+  "style_direction_ids": [],
+  "benchmark_id": null,
+  "source_assets": [
+    {
+      "role": "source-mesh",
+      "path": null,
+      "media_type": "model/gltf-binary",
+      "status": "external",
+      "sha256": "e477200a046e70a418b6af87b533104c09f9013b613252f4e4ea41a3604c7dfe",
+      "external_location": ".vol/out/hi3d/gryphon/mesh.glb",
+      "byte_size": 60661236,
+      "notes": "Private local result from RUN-0017-019, reused by EXP-0019."
+    }
+  ],
+  "planned_runs": [
+    {
+      "sequence": 1,
+      "method": "Inspection probe",
+      "changed_variable": "Job-local bridge in read-only mode",
+      "purpose": "Verify compatibility, PID targeting, image delivery and unchanged state on copies."
+    },
+    {
+      "sequence": 2,
+      "method": "Pair 1 control",
+      "changed_variable": "Established Blender recipe workflow",
+      "purpose": "Measure full time and independent quality on the current setup."
+    },
+    {
+      "sequence": 3,
+      "method": "Pair 1 candidate",
+      "changed_variable": "Typed bridge in a dedicated edit job",
+      "purpose": "Measure the same task and retain the complete operation and evidence record."
+    },
+    {
+      "sequence": 4,
+      "method": "Matched fault and recovery exercise",
+      "changed_variable": "Control route versus bridge route on separate restored copies",
+      "purpose": "Compare detection, artifact accounting and recovery independently of the normal run."
+    },
+    {
+      "sequence": 5,
+      "method": "Conditional reverse-order pair",
+      "changed_variable": "Candidate first, control second in fresh jobs",
+      "purpose": "Check repeatability before relying on an apparent practical benefit."
+    }
+  ],
+  "human_verdict": null,
+  "lessons": [],
+  "technique_candidates": [],
+  "conclusion_file": "experiments/EXP-0028-blender-bridge-gryphon/conclusion.md",
+  "next_action": "At execution authorization, freeze the desktop manifest and run the PID-bound inspection and blinded pixel probe described in protocol.md.",
+  "tags": [
+    "3d",
+    "blender",
+    "gryphon",
+    "agent-inspection",
+    "offline-slicing",
+    "human-review"
+  ]
+}
